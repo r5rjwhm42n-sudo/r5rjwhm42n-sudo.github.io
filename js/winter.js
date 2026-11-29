@@ -30,6 +30,14 @@
   document.body.dataset.team = teamKey;
   document.body.dataset.sportLabel = T.label;   // read by the shared share-a-result image
   const to = (href, key = teamKey) => (MANY ? `${href}?team=${key}` : href);
+  /* tell search engines which address this page is: the boys and girls pages are different pages, and the bare
+     folder (no ?team=) is the same page as the team it opens */
+  if (!$('link[rel="canonical"]')) {
+    const c = document.createElement("link");
+    c.rel = "canonical";
+    c.href = `https://danversfalconsathletics.org${location.pathname.replace(/index\.html$/, "")}${MANY ? `?team=${teamKey}` : ""}`;
+    document.head.appendChild(c);
+  }
   if (MANY) document.title = document.title.replace(S.name, T.label);
   $$("[data-t]").forEach((el) => { el.textContent = { label: T.label, season: S.season, intro: T.historyIntro || "", bygame: `${S.game} by ${S.game}`.replace(/\b[a-z]/g, (c) => c.toUpperCase()).replace(" By ", " by "), past: T.pastIntro || "The last three winters, game by game, with each season's record, captains and honors." }[el.dataset.t]; });
   const US = T.teamName || "Danvers";   // a co-op team plays under its own name

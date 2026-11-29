@@ -17,6 +17,14 @@
   const T = TEAMS[teamKey];
   document.body.dataset.team = teamKey;   // read by the shared Add to calendar buttons
   const to = (href, key = teamKey) => `${href}?team=${key}`;
+  /* tell search engines which address this page is: the boys and girls pages are different pages, and the bare
+     folder (no ?team=) is the same page as the team it opens */
+  if (!document.querySelector('link[rel="canonical"]')) {
+    const c = document.createElement("link");
+    c.rel = "canonical";
+    c.href = `https://danversfalconsathletics.org${location.pathname.replace(/index\.html$/, "")}?team=${teamKey}`;
+    document.head.appendChild(c);
+  }
   document.title = document.title.replace("Soccer", T.label);
   $$("[data-t]").forEach((el) => { el.textContent = { label: T.label, season: SEASON, intro: T.historyIntro }[el.dataset.t]; });
 
