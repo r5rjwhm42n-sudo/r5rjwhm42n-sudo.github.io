@@ -441,14 +441,14 @@
       const sport = (e) => (s.teams.length > 1 && !s.meets ? `${e.team.split(" ")[0]} · ` : "");
       card.querySelector(".tc-live").innerHTML = `
         ${recs ? `<div class="tc-recs">${recs}<span class="tc-recs-k">${s.teams.length > 1 ? "Records" : "Record"}</span></div>`
-          : !last && (next || s.teams.some((t) => t.last)) ? `<div class="tc-recs"><span class="tc-recs-k">${next ? `Opens ${dayShort(next.date)}` : "Schedule coming soon"}</span></div>${
-              s.teams.some((t) => t.last) ? `<div class="tc-rank">Last ${SEASON === "winter" ? "winter" : "season"}: ${s.teams.filter((t) => t.last).map((t) => esc(`${t.label ? `${t.label} ` : ""}${t.last.split(" in ")[0]}`)).join(" · ")}</div>` : ""}`
+          : !last && (next || s.teams.some((t) => t.last)) ? `<div class="tc-recs"><span class="tc-recs-k">${next ? `Opens ${dayShort(next.date)}` : "Schedule coming soon"}</span></div>`
           : `<div class="tc-recs"><span class="tc-recs-k">Season under way</span></div>`}
         ${rank ? `<div class="tc-rank">${esc(rank)}</div>` : ""}
         <dl class="tc-games">
           ${last ? `<div><dt>Last</dt><dd>${sport(last)}${esc(last.title)} · ${lastRes}</dd></div>` : ""}
-          ${next ? `<div><dt>Next</dt><dd>${sport(next)}${esc(next.title)} · ${next.dateTbd ? esc(next.dates || "Date TBA") : `${dayShort(next.date)}${next.timeTbd ? "" : `, ${timeOf(next)}`}`}</dd></div>` : ""}
-        </dl>`;
+          ${next ? `<div class="${!last ? "tc-next-big" : ""}"><dt>Next</dt><dd>${sport(next)}${esc(next.title)} · ${next.dateTbd ? esc(next.dates || "Date TBA") : `${dayShort(next.date)}${next.timeTbd ? "" : `, ${timeOf(next)}`}`}</dd></div>` : ""}
+        </dl>
+        ${!recs && !last && s.teams.some((t) => t.last) ? `<p class="tc-last">Last ${SEASON === "winter" ? "winter" : "season"}: ${s.teams.filter((t) => t.last).map((t) => esc(`${t.label ? `${t.label} ` : ""}${t.last.split(" in ")[0]}`)).join(" · ")}</p>` : ""}`;   /* before a season: the next game stands out, last winter is a footnote */
     });
   }
 

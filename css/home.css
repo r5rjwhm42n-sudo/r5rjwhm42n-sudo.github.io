@@ -607,3 +607,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .hero-stats { min-height: 107px; }
 @media (max-width: 640px) { .hero-stats { min-height: 80px; } }
 @media (min-width: 861px) { .hub-hero .next-up[hidden] { display: block; visibility: hidden; min-height: 391px; } }
+
+/* team cards before a season: the next game is the line that stands out, last winter a quiet footnote under it */
+.tc-games .tc-next-big { padding: 8px 10px; border-radius: 6px; background: #eef2fb; }
+.tc-games .tc-next-big dd { color: var(--ink); font-weight: 700; }
+.tc-last { margin: 8px 0 0; font-size: 13px; color: var(--muted); }

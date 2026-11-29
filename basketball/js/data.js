@@ -43,7 +43,7 @@ const TEAMS = {
     short: "Boys",
     headCoach: "Jabari Clarke",
     heroTitle: "Falcons open Dec. 11 at Marblehead",
-    preview: "Danvers went 9–11 last winter under Jabari Clarke, now in his fourth season. Tryouts begin Monday, Nov. 30, and the season tips off Friday, Dec. 11 against Marblehead at Salem Academy's Read Gymnasium.",
+    preview: "Tryouts begin Monday, Nov. 30, and the season tips off Friday, Dec. 11 against Marblehead at Salem Academy's Read Gymnasium. Jabari Clarke is in his fourth season as coach; Danvers went 9–11 last winter.",
     stripTile: ["State titles", 3, "2012 · 2013 · 2015"],
     scheduleNote: "Dates, times and gyms are from the school's ArbiterLive schedule for 2026–27 and can change; it has the latest.",
     links: {
@@ -507,8 +507,8 @@ const TEAMS = {
     label: "Girls Basketball",
     short: "Girls",
     headCoach: "David Chisholm",
-    heroTitle: "After a record 19–2, Falcons open Dec. 11 at Peabody",
-    preview: "Danvers won the Northeastern Conference and set a school record at 19–2 last winter. Tryouts begin Monday, Nov. 30, with a scrimmage against Somerville on Dec. 7 and the opener Friday, Dec. 11 at Peabody.",
+    heroTitle: "Falcons open Dec. 11 at Peabody",
+    preview: "Tryouts begin Monday, Nov. 30, with a scrimmage against Somerville on Dec. 7 and the opener Friday, Dec. 11 at Peabody. Last winter Danvers won the Northeastern Conference and set a school record at 19–2.",
     stripTile: ["NEC titles", 5, "Latest in 2026"],
     scheduleNote: "Dates, times and gyms are from the school's ArbiterLive schedule for 2026–27 and can change; it has the latest.",
     links: {

@@ -20,12 +20,12 @@
     {
      "name": "Michael Rinella",
      "grade": "Jr.",
-     "note": "6th in the 4x400 relay (3:38.76) at the Division 4 meet."
+     "note": "6th in the 4x400 relay (3:38.76) at the Division 4 meet; 7th in the 300 meters (39.66) at the NEC Winter Invitational."
     },
     {
      "name": "Chris McCrea",
      "grade": "Sr.",
-     "note": "6th in the 4x400 relay (3:38.76) at the Division 4 meet."
+     "note": "6th in the 4x400 relay (3:38.76) at the Division 4 meet; 5th in the 300 meters (39.45) at the NEC Winter Invitational."
     },
     {
      "name": "Chuck Garlin",
@@ -35,7 +35,7 @@
     {
      "name": "Nate Flint",
      "grade": "Jr.",
-     "note": "22nd in the 4x200 relay (1:41.71) at the Division 4 meet."
+     "note": "22nd in the 4x200 relay (1:41.71) with Kaio Borghardt, Zachary Dunn and Daniel Hnatowicz at the Division 4 meet."
     },
     {
      "name": "Chris Davis",
@@ -45,7 +45,7 @@
     {
      "name": "Nick Figuerido",
      "grade": "Sr.",
-     "note": "6th in the 4x400 relay (3:38.76) at the Division 4 meet."
+     "note": "6th in the 4x400 relay (3:38.76) at the Division 4 meet; 10th in the 300 meters (39.93) at the NEC Winter Invitational."
     },
     {
      "name": "Bradley Piscitello",
@@ -75,22 +75,22 @@
     {
      "name": "Jason Giacalone",
      "grade": "",
-     "note": "7th in the 4x200 relay (1:45.07) at the NEC Winter Invitational."
+     "note": "7th in the 4x200 relay (1:45.07) with Chris Davis, Juan Ibanez and Nate Flint at the NEC Winter Invitational."
     },
     {
      "name": "Juan Ibanez",
      "grade": "",
-     "note": "7th in the 4x200 relay (1:45.07) at the NEC Winter Invitational."
+     "note": "7th in the 4x200 relay (1:45.07) with Chris Davis, Jason Giacalone and Nate Flint at the NEC Winter Invitational."
     },
     {
      "name": "Kaio Borghardt",
      "grade": "So.",
-     "note": "22nd in the 4x200 relay (1:41.71) at the Division 4 meet."
+     "note": "22nd in the 4x200 relay (1:41.71) with Zachary Dunn, Nate Flint and Daniel Hnatowicz at the Division 4 meet."
     },
     {
      "name": "Zachary Dunn",
      "grade": "Fr.",
-     "note": "22nd in the 4x200 relay (1:41.71) at the Division 4 meet."
+     "note": "22nd in the 4x200 relay (1:41.71) at the Division 4 meet; 16th in the 55 meters prelims (7.26) at the NEC Winter Invitational."
     },
     {
      "name": "Sam Randall",
@@ -145,7 +145,7 @@
     {
      "name": "Daniel Hnatowicz",
      "grade": "Sr.",
-     "note": "22nd in the 4x200 relay (1:41.71) at the Division 4 meet."
+     "note": "22nd in the 4x200 relay (1:41.71) with Kaio Borghardt, Zachary Dunn and Nate Flint at the Division 4 meet."
     },
     {
      "name": "Timothy Bowler",
@@ -187,12 +187,12 @@
     {
      "name": "Michael Rinella",
      "grade": "Sr.",
-     "note": "13th in the 4x400 relay (3:44.90) at the Division 4 meet."
+     "note": "13th in the 4x400 relay (3:44.90) with William Conklin, Chuck Garlin and Nate Flint at the Division 4 meet."
     },
     {
      "name": "Nate Flint",
      "grade": "Sr.",
-     "note": "13th in the 4x400 relay (3:44.90) at the Division 4 meet."
+     "note": "13th in the 4x400 relay (3:44.90) with William Conklin, Michael Rinella and Chuck Garlin at the Division 4 meet."
     }
    ],
    "2025–26": [
@@ -234,7 +234,7 @@
     {
      "name": "Braylon Al-Nabulsi",
      "grade": "Jr.",
-     "note": "12th in the 4x200 relay (1:35.89) at the Division 4 meet."
+     "note": "12th in the 4x200 relay (1:35.89) with Julian Capece, Jack Curcuru and Zachary Dunn at the Division 4 meet."
     },
     {
      "name": "Mason Ellsworth",
@@ -321,12 +321,12 @@
     {
      "name": "Gianluca Locilento",
      "grade": "Fr.",
-     "note": "8th in the 4x200 relay (1:54.87) at NEC Meet #2."
+     "note": "8th in the 4x200 relay (1:54.87) with Luca D'Angelo, Connor Wells and Brendan Lahr at NEC Meet #2."
     },
     {
      "name": "Luca D'Angelo",
      "grade": "",
-     "note": "8th in the 4x200 relay (1:54.87) at NEC Meet #2."
+     "note": "8th in the 4x200 relay (1:54.87) with Connor Wells, Brendan Lahr and Gianluca Locilento at NEC Meet #2."
     },
     {
      "name": "Nick Figuerido",
@@ -430,7 +430,7 @@
     {
      "name": "Jenea Cash",
      "grade": "So.",
-     "note": "19th in the 4x200 relay (1:56.93) at the Division 4 meet."
+     "note": "19th in the 4x200 relay (1:56.93) with Tess Ryan, Sabina Sturgeon and Ava Patch at the Division 4 meet."
     },
     {
      "name": "Jordan Turcotte",
@@ -507,17 +507,17 @@
     {
      "name": "Flavia Locilento",
      "grade": "Fr.",
-     "note": "NEC All-Conference. 10th in the 4x200 relay (1:54.81) at the Division 4 meet."
+     "note": "NEC All-Conference. 10th in the 4x200 relay (1:54.81) with Tess Ryan, Sabina Sturgeon and Jenea Cash at the Division 4 meet."
     },
     {
      "name": "Jenea Cash",
      "grade": "Jr.",
-     "note": "NEC All-Conference. 10th in the 4x200 relay (1:54.81) at the Division 4 meet."
+     "note": "NEC All-Conference. 10th in the 4x200 relay (1:54.81) with Tess Ryan, Sabina Sturgeon and Flavia Locilento at the Division 4 meet."
     },
     {
      "name": "Ava Patch",
      "grade": "Jr.",
-     "note": "14th in the 4x800 relay (11:21.44) and 14th in the 600 meters (1:45.94) at the Division 4 meet."
+     "note": "14th in the 600 meters (1:45.94) and 14th in the 4x800 relay (11:21.44) at the Division 4 meet."
     },
     {
      "name": "Emily Sullivan",
@@ -559,12 +559,12 @@
     {
      "name": "Flavia Locilento",
      "grade": "So.",
-     "note": "5th in the 4x200 relay (1:50.63) at the Division 4 meet."
+     "note": "5th in the 4x200 relay (1:50.63) with Tess Ryan, Sabina Sturgeon and Margaret Lamar at the Division 4 meet."
     },
     {
      "name": "Margaret Lamar",
      "grade": "Fr.",
-     "note": "5th in the 4x200 relay (1:50.63) at the Division 4 meet."
+     "note": "5th in the 4x200 relay (1:50.63) with Tess Ryan, Flavia Locilento and Sabina Sturgeon at the Division 4 meet."
     },
     {
      "name": "Ava Patch",
@@ -656,22 +656,22 @@
     {
      "name": "Elizabeth Owen",
      "grade": "",
-     "note": "6th in the 4x200 relay (2:19.03) at NEC Meet #2."
+     "note": "6th in the 4x200 relay (2:19.03) with Claudia Drakos, Mariellen Owen and Amelia Gilmore at NEC Meet #2."
     },
     {
      "name": "Mariellen Owen",
      "grade": "",
-     "note": "6th in the 4x200 relay (2:19.03) at NEC Meet #2."
+     "note": "6th in the 4x200 relay (2:19.03) with Claudia Drakos, Elizabeth Owen and Amelia Gilmore at NEC Meet #2."
     },
     {
      "name": "Amelia Gilmore",
      "grade": "",
-     "note": "6th in the 4x200 relay (2:19.03) at NEC Meet #2."
+     "note": "6th in the 4x200 relay (2:19.03) with Claudia Drakos, Elizabeth Owen and Mariellen Owen at NEC Meet #2."
     },
     {
      "name": "Ruth Gasinowski",
      "grade": "",
-     "note": "5th in the 4x400 relay (4:53.48) at NEC Meet #2."
+     "note": "5th in the 4x400 relay (4:53.48) with Isabella Drakos, Chloe Hertigan and Sabina Sturgeon at NEC Meet #2."
     },
     {
      "name": "Olivia St. Pierre",
@@ -776,7 +776,7 @@
    {
     "name": "Braylon Al-Nabulsi",
     "grade": "Sr.",
-    "note": "Last winter: 12th in the 4x200 relay (1:35.89) at the Division 4 meet."
+    "note": "Last winter: 12th in the 4x200 relay (1:35.89) with Julian Capece, Jack Curcuru and Zachary Dunn at the Division 4 meet."
    }
   ],
   "girls": [
@@ -793,12 +793,12 @@
    {
     "name": "Flavia Locilento",
     "grade": "Jr.",
-    "note": "Last winter: 5th in the 4x200 relay (1:50.63) at the Division 4 meet."
+    "note": "Last winter: 5th in the 4x200 relay (1:50.63) with Tess Ryan, Sabina Sturgeon and Margaret Lamar at the Division 4 meet."
    },
    {
     "name": "Margaret Lamar",
     "grade": "So.",
-    "note": "Last winter: 5th in the 4x200 relay (1:50.63) at the Division 4 meet."
+    "note": "Last winter: 5th in the 4x200 relay (1:50.63) with Tess Ryan, Flavia Locilento and Sabina Sturgeon at the Division 4 meet."
    },
    {
     "name": "Madyson Danish",
