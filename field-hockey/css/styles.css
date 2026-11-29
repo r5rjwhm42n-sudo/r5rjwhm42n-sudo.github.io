@@ -10,10 +10,10 @@
   --line: #dfe4ee;
   --bg: #f3f5f9;
   --white: #ffffff;
-  --win: #1a8a4a;
+  --win: #15803d;
   --loss: #c8322b;
   --gold: #f0b429;
-  --tie: #6d7890;
+  --tie: #5f6a82;
   --r: 4px;
   --shadow: 0 1px 2px rgba(11, 31, 77, .06), 0 6px 18px rgba(11, 31, 77, .07);
   --display: "Saira Condensed", "Arial Narrow", Impact, sans-serif;
@@ -36,7 +36,7 @@ button { font: inherit; cursor: pointer; color: inherit; }
 .topbar .wrap { display: flex; align-items: center; gap: 16px; padding-top: 6px; padding-bottom: 6px; }
 .tb-info { flex: 1; }
 .tb-links { margin-left: auto; white-space: nowrap; }
-.tb-links a { color: var(--white); text-decoration: none; margin-left: 18px; font-weight: 600; }
+.tb-links a { display: inline-block; padding: 3px 0; color: var(--white); text-decoration: none; margin-left: 18px; font-weight: 600; }
 .tb-links a:hover { text-decoration: underline; }
 /* Boys / Girls switch */
 .teamswitch { display: flex; flex: none; padding: 2px; border-radius: 4px; background: rgba(255, 255, 255, .12); }
@@ -77,10 +77,10 @@ button { font: inherit; cursor: pointer; color: inherit; }
 .hero .wrap { position: relative; z-index: 1; }
 .hero-home .wrap { display: grid; grid-template-columns: 1.3fr .7fr; gap: 44px; align-items: center; padding-top: 64px; padding-bottom: 96px; }
 .hero .eyebrow { display: inline-block; background: var(--white); color: var(--royal); padding: 4px 12px 3px; border-radius: 4px; }
-.hero h1 { font-size: clamp(42px, 6.4vw, 78px); margin: 18px 0 16px; letter-spacing: .005em; }
+.hero h1, .hero .h1 { font-size: clamp(42px, 6.4vw, 78px); margin: 18px 0 16px; letter-spacing: .005em; }
 .hero p { max-width: 560px; font-size: 18px; color: #dbe5fb; margin: 0 0 26px; }
 .page-banner .wrap { padding-top: 46px; padding-bottom: 46px; }
-.page-banner h1 { font-size: clamp(46px, 7.5vw, 84px); margin-bottom: 0; }
+.page-banner h1, .page-banner .h1 { font-size: clamp(46px, 7.5vw, 84px); margin-bottom: 0; }
 .page-banner p { margin: 12px 0 0; }
 .page-banner::after { width: 300px; height: 300px; right: 20px; bottom: -60px; }
 
@@ -160,7 +160,7 @@ section.block:last-of-type { padding-bottom: 64px; }
 .coach-line { margin: 16px 0 0; }
 .legend-row { display: flex; gap: 18px; flex-wrap: wrap; margin-bottom: 12px; font-size: 13px; font-weight: 600; color: var(--muted); }
 .legend-row i { display: inline-block; width: 14px; height: 14px; border-radius: 3px; margin-right: 7px; vertical-align: -2px; }
-.s1 { background: #0b1f4d; } .s2 { background: #18479f; } .s3 { background: #5b8be6; } .s4 { background: #a9c2f5; } .s5 { background: #7a869e; }
+.s1 { background: #0b1f4d; } .s2 { background: #18479f; } .s3 { background: #3f6fd0; } .s4 { background: #a9c2f5; } .s5 { background: #7a869e; }
 .bar-row { display: grid; grid-template-columns: 190px 1fr 90px; align-items: center; gap: 16px; padding: 10px 0; border-top: 1px solid var(--line); }
 .bar-row .nm { font-family: var(--display); font-weight: 700; font-size: 22px; text-transform: uppercase; line-height: 1.05; }
 .bar-row .nm small { display: block; font-family: var(--body); font-weight: 600; font-size: 12px; letter-spacing: .04em; color: var(--muted); }
@@ -187,7 +187,7 @@ section.block:last-of-type { padding-bottom: 64px; }
 .jersey.unknown { background: rgba(255, 255, 255, .18); color: #c5d4f5; font-size: 24px; }
 .player-top h3 { font-size: 27px; }
 .posline { font-size: 14px; color: #dbe5fb; margin-top: 5px; display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
-.pos { font-size: 12px; font-weight: 700; letter-spacing: .04em; background: rgba(255, 255, 255, .18); border-radius: 4px; padding: 0 7px; }
+.pos { color: #fff; font-size: 12px; font-weight: 700; letter-spacing: .04em; background: rgba(255, 255, 255, .18); border-radius: 4px; padding: 0 7px; }
 .cap { font-size: 11px; font-weight: 700; letter-spacing: .08em; background: var(--gold); color: var(--navy); border-radius: 4px; padding: 1px 7px; }
 .player-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(70px, 1fr)); border-bottom: 1px solid var(--line); }
 .player-stats div { padding: 12px 6px 10px; text-align: center; border-right: 1px solid var(--line); }

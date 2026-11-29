@@ -71,6 +71,11 @@
   const startOf = (g) => (g.dateTbd || g.timeTbd ? "" : timeOf(g.date));
   const multi = (g) => !!g.name;   // a tournament or multi-team meet goes by its own name
   const vs = (g) => (multi(g) ? "" : g.home ? "vs" : "at");
+  /* the schedule strip has room for a few words: "Game at Gloucester: opponent to be announced" reads "at Gloucester · TBA" */
+  const stripWho = (g) => {
+    const w = who(g) || "", m = w.match(/^(home game|game (?:at|vs) [^:]+):\s*opponent to be announced$/i);
+    return m ? `${/^home/i.test(m[1]) ? "Home" : m[1].replace(/^game /i, "")} · TBA` : w;
+  };
   const who = (g) => (multi(g) ? g.name : g.opponent);
   const kind = (g) => g.kind || (g.scrimmage ? "Scrimmage" : g.postseason ? `MIAA ${g.round || "tournament"}` : g.tournament ? "Tournament" : g.league ? "NEC" : "Non-league");
   const outcome = { W: "Win", L: "Loss", T: "Tie" };
@@ -140,12 +145,17 @@
         <div class="scores-track">${GAMES.map((g) => `
           <button class="sc ${g === next ? "next" : ""}" data-game="${g.id}">
             <div class="when">${esc(dayOf(g, dateShort))}${g.result ? " · Final" : ""}</div>
-            <div class="who">${vs(g)} ${esc(who(g))}</div>
+            <div class="who">${vs(g)} ${esc(stripWho(g))}</div>
             <div class="res ${g.cancelled ? "cx" : g.result || (g.place ? "pl" : awaiting(g) ? "cx" : "up")}">${g.cancelled ? "Cancelled" : g.result ? `${g.result} ${g.us}–${g.them}` : g.place ? esc(placing(g)) : awaiting(g) ? esc(g.resultNote || "") : startOf(g) || esc(g.round || "Time TBA")}</div>
           </button>`).join("")}</div>
       </div></div>`);
     const track = $(".scores-track"), focus = $(".sc.next", track) || $(".sc:last-child", track);
-    if (focus) track.scrollLeft = Math.max(0, focus.offsetLeft - track.offsetLeft - track.clientWidth + focus.offsetWidth * 2);
+    /* bring the next game into view, with the last result peeking in on its left (on a phone the strip is narrow,
+       so this matters: measured from the strip itself, not from the page) */
+    if (focus) {
+      const x = focus.getBoundingClientRect().left - track.getBoundingClientRect().left + track.scrollLeft;
+      track.scrollLeft = Math.max(0, Math.min(x, Math.max(x - track.clientWidth * .3, x + focus.offsetWidth - track.clientWidth)));
+    }
   }
   $(".nav-toggle").addEventListener("click", (e) => {
     const open = $(".nav").classList.toggle("open");
@@ -294,12 +304,15 @@
           ${lastYear ? `<a class="btn btn-ghost" href="#seasons">Last season</a>` : ""}
         </div>`;
       if (next) {
-        const dan = row(US, T.boardTag ? esc(T.boardTag) : lastYear ? esc(lastYear.record) : "", false, true);
+        /* no numbers beside the names before a game (last season's record there read like a score): the countdown
+           goes on the board instead, so the opener shows once at the top instead of three times */
+        const dan = row(US, T.boardTag ? esc(T.boardTag) : "", false, true);
         const opp = row(who(next), "", false, false);
         $("#scoreboard").innerHTML = `
           <button class="card scoreboard spot-board" data-game="${next.id}" aria-label="${played.length ? `Next ${S.game}` : "Season opener"} details">
             <div class="sb-top"><span>${played.length ? `Next ${S.game}` : "Season opener"}</span><span>${esc(dayOf(next, dateShort))}</span></div>
             ${next.home ? opp + dan : dan + opp}
+            ${startOf(next) ? `<div class="countdown sb-count" id="countdown"></div>` : ""}
             <div class="sb-foot"><span>${esc([next.site, startOf(next)].filter(Boolean).join(" · "))}</span><b>Details ›</b></div>
           </button>`;
       }
@@ -310,7 +323,8 @@
       (COMPETE && played.length ? tile(["Latest", esc(played[played.length - 1].place), esc(who(played[played.length - 1]))])
         : played.length ? tile(["Record", record, T.noLeague ? esc(T.league || "") : `NEC ${rec((g) => g.league)}`])
         : lastYear ? tile(["Last season", esc(lastYear.record), esc(finishLine(lastYear.finish) || lastYear.post || "")]) : "") +
-      (next ? `<button class="card next-game" data-game="${next.id}">
+      (next && !prev && $("#countdown") ? tile([`${cap(S.games)} this winter`, GAMES.filter((g) => !g.cancelled).length, `${GAMES.filter((g) => g.home && !g.cancelled).length} at home · ${GAMES.filter((g) => !g.home && !g.cancelled).length} away`])
+        : next ? `<button class="card next-game" data-game="${next.id}">
         <div>
           <div class="k">${played.length ? `Next ${S.game}` : "Season opener"}</div>
           <h3>${vs(next)} ${esc(who(next))}</h3>

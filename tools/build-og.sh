@@ -61,10 +61,15 @@ shoot() {   # shoot <output name> <query string>
   echo "images/og/$1.jpg"
 }
 
-shoot hub "sport=hub"
+shoot hub "sport=hub"                 # the front page: this winter's teams
+shoot fall "sport=hub&season=fall"    # fall.html
 for sport in football soccer field-hockey volleyball golf cross-country esports; do
   stats=stats; [ "$sport" = cross-country ] && stats=runners
   for page in index schedule "$stats" history media; do
     shoot "$sport-$page" "sport=$sport&page=$page"
   done
+done
+# the winter sports are one page each
+for sport in basketball hockey wrestling indoor-track swim-dive gymnastics; do
+  shoot "$sport-index" "sport=$sport"
 done

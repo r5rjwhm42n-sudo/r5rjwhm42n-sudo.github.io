@@ -1,9 +1,10 @@
 /* =====================================================================
    "Add to calendar" and "Tickets" buttons, shared by every team site and
    the hub. Any element with data-addcal="<feed>" gets them:
-     data-addcal  football · soccer (follows the Boys/Girls switch) ·
-                  field-hockey · volleyball · golf · cross-country ·
-                  esports · all-sports
+     data-addcal  football · soccer, basketball, hockey, indoor-track (follow
+                  the Boys/Girls switch) · field-hockey · volleyball · golf ·
+                  cross-country · esports · wrestling · swim-dive ·
+                  gymnastics · all-sports
      data-label   optional button text (default "Add to calendar")
      class light  for a light background
    The feeds are the files in /calendars, built from each team's data.js by
@@ -55,12 +56,13 @@
 
   document.querySelectorAll("[data-addcal]").forEach((el, i) => {
     let feed = el.dataset.addcal;
-    if (feed === "soccer") feed = `${document.body.dataset.team || "girls"}-soccer`;
+    /* sports with a boys and a girls team have one feed per team, following the Boys/Girls switch */
+    if (["soccer", "basketball", "hockey", "indoor-track"].includes(feed)) feed = `${document.body.dataset.team || "girls"}-${feed}`;
     const path = `${HOST}/calendars/${feed}.ics`;
     const links = [
       ["Apple Calendar", `webcal://${path}`],
       ["Google Calendar", `https://calendar.google.com/calendar/render?cid=${encodeURIComponent(`webcal://${path}`)}`],
-      ["Outlook", `https://outlook.live.com/calendar/0/addfromweb?url=${encodeURIComponent(`https://${path}`)}&name=${encodeURIComponent(NAMES[feed])}`],
+      ["Outlook", `https://outlook.live.com/calendar/0/addfromweb?url=${encodeURIComponent(`https://${path}`)}&name=${encodeURIComponent(NAMES[feed] || `Danvers ${document.body.dataset.sportLabel || "Falcons"}`)}`],
       ["Download (.ics)", `https://${path}`]
     ];
     const t = tickets();

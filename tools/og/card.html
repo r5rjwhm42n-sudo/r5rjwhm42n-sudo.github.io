@@ -2,7 +2,8 @@
 <!-- Link preview card (1200×630) for one page of the sites, photographed by
      tools/build-og.sh into images/og/. Reads the team's data.js, so the
      record and next game on the card are current when it's rebuilt.
-     card.html?sport=football&page=schedule   ·   card.html?sport=hub -->
+     card.html?sport=football&page=schedule   ·   card.html?sport=basketball
+     card.html?sport=hub (this winter's front page)   ·   card.html?sport=hub&season=fall -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -17,6 +18,7 @@
   .photo { position: absolute; top: 0; right: 0; bottom: 0; width: 640px; background-size: cover; background-position: center; }
   .mosaic { position: absolute; top: 0; right: 0; bottom: 0; width: 640px; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 3px; }
   .mosaic div { background-size: cover; background-position: center; }
+  .mosaic.two { grid-template-columns: 1fr; }
   .shade { position: absolute; inset: 0; background: linear-gradient(90deg, var(--navy) 0%, var(--navy) 44%, rgba(11, 31, 77, .82) 58%, rgba(11, 31, 77, .25) 100%); }
   .bars { position: absolute; top: -20%; bottom: -20%; left: 520px; width: 80px; background: rgba(255, 255, 255, .06); transform: skewX(-18deg); box-shadow: 120px 0 0 rgba(255, 255, 255, .035); }
   .content { position: absolute; left: 64px; top: 56px; bottom: 56px; width: 640px; display: flex; flex-direction: column; }
@@ -47,9 +49,12 @@
   const sport = q.get("sport") || "hub", page = q.get("page") || "index";
   const ROOT = "../../";
   const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-  const NAMES = ["TEAM", "TEAMS", "SCHEDULE", "MEETS", "GAMES", "TITLES", "NEC_TITLES", "PHOTOS"];
+  const NAMES = ["SPORT", "TEAM", "TEAMS", "SCHEDULE", "MEETS", "GAMES", "TITLES", "NEC_TITLES", "PHOTOS"];
   const load = (s) => fetch(`${ROOT}${s}/js/data.js`).then((r) => r.text())
     .then((src) => new Function(`${src}\n;return {${NAMES.map((n) => `${n}: typeof ${n} === "undefined" ? undefined : ${n}`).join(",")}};`)());
+  /* the winter sites: one data.js with SPORT and TEAMS (one team, or boys and girls) */
+  const WINTER = { basketball: "Basketball", hockey: "Hockey", wrestling: "Wrestling", "indoor-track": "Indoor Track", "swim-dive": "Swim & Dive", gymnastics: "Gymnastics" };
+  const season = q.get("season") || "winter";
   const LABEL = { football: "Football", soccer: "Soccer", "field-hockey": "Field Hockey", volleyball: "Volleyball", "cross-country": "Cross Country", golf: "Golf", esports: "Esports" };
   const PAGE = { index: "", schedule: "Schedule & Results", stats: "Stats & Roster", runners: "Runners", history: "History", media: "Highlights & Media" };
   const TEAM_PHOTO = { football: "football", soccer: "girls-soccer", "field-hockey": "field-hockey", volleyball: "volleyball", "cross-country": "boys-xc", golf: "golf" };
@@ -64,8 +69,26 @@
   const nextFact = (g) => g && [`Next`, g.name || g.tournament ? (g.short || g.name || g.opponent) : `${g.home ? "vs" : "at"} ${g.opponent}`, `${day(g.date)}${time(g)}`];
   const fact = ([k, v, d]) => `<div><span>${esc(k)}</span><b>${esc(v)}</b>${d ? `<small>${esc(d)}</small>` : ""}</div>`;
 
-  let title, sub = "Danvers High School · Fall 2026", pill = "", facts = [], photo = "", mosaic = null;
-  if (sport === "hub") {
+  let title, sub = "Danvers High School · Fall 2026", small = "", pill = "", facts = [], photo = "", mosaic = null, mosaicTwo = false;
+  if (sport === "hub" && season === "winter") {
+    const all = {};
+    await Promise.all(Object.keys(WINTER).map(async (s) => { all[s] = await load(s).catch(() => null); }));
+    let wins = 0, games = [], label = "";
+    for (const [s, d] of Object.entries(all)) {
+      if (!d) continue;
+      label = d.SPORT.season;
+      for (const T of Object.values(d.TEAMS)) {
+        wins += T.schedule.filter((g) => g.result === "W" && !g.scrimmage).length;
+        games.push(...T.schedule.map((g) => ({ ...g, label: T.label })));
+      }
+    }
+    const nx = upcoming(games.filter((g) => g.opponent || g.name));
+    title = "Every Falcon.<br>Every score.";
+    sub = "Danvers Falcons Team Sites";
+    small = `Danvers High School · Winter ${label}`;
+    facts = [["Teams", "6 sports"], wins ? ["Wins this winter", `${wins}`] : null, nx && ["Next up", nx.label, `${nx.name || `${nx.home ? "vs" : "at"} ${nx.opponent}`} · ${day(nx.date)}`]].filter(Boolean);
+    mosaic = ["girls-basketball", "boys-hockey", "wrestling", "girls-indoor-track"];
+  } else if (sport === "hub") {
     const all = {};
     await Promise.all(Object.keys(LABEL).map(async (s) => { all[s] = await load(s).catch(() => null); }));
     let wins = 0, games = [];
@@ -78,8 +101,25 @@
     const nx = upcoming(games.filter((g) => g.opponent || g.tournament));
     title = "Every Falcon.<br>Every score.";
     sub = "Danvers Falcons Team Sites";
+    small = "Danvers High School · Fall 2026";
     facts = [["Teams", "7 sports"], ["Wins this fall", `${wins}`], nx && ["Next up", `${nx.label}`, `${nx.tournament ? nx.opponent : `${nx.home ? "vs" : "at"} ${nx.opponent}`} · ${day(nx.date)}`]].filter(Boolean);
     mosaic = ["football", "girls-soccer", "volleyball", "field-hockey"];
+  } else if (WINTER[sport]) {
+    const d = await load(sport);
+    const teams = Object.values(d.TEAMS);
+    title = WINTER[sport];
+    sub = `Danvers High School · Winter ${d.SPORT.season}`;
+    /* this winter's record once games are played, last winter's until then */
+    facts = teams.map((T) => {
+      const r = rec(T.schedule, sport === "hockey");
+      const who = teams.length > 1 ? T.short : "";
+      return r ? [who || "Record", r] : T.past?.[0]?.record ? [who || "Last winter", T.past[0].record, who ? "Last winter" : ""] : null;
+    }).filter(Boolean);
+    const nx = upcoming(teams.flatMap((T) => T.schedule.map((g) => ({ ...g, who: teams.length > 1 ? T.short : "" }))).filter((g) => g.opponent || g.name));
+    if (nx) facts.push(["Next", `${nx.who ? `${nx.who} ` : ""}${nx.name ? nx.name.replace(/ at .*/, "") : `${nx.home ? "vs" : "at"} ${nx.opponent}`}`, `${day(nx.date)}${time(nx)}`]);
+    const keys = Object.keys(d.TEAMS);
+    if (keys.length > 1) mosaic = keys.map((k) => `${k}-${sport}`), mosaicTwo = true;
+    else photo = `${ROOT}images/teams/${sport}.jpg`;
   } else {
     const d = await load(sport);
     title = LABEL[sport];
@@ -113,12 +153,12 @@
   }
 
   document.getElementById("card").innerHTML = `
-    ${mosaic ? `<div class="mosaic">${mosaic.map((m) => `<div style="background-image:url('${ROOT}images/teams/${m}.jpg')"></div>`).join("")}</div>`
+    ${mosaic ? `<div class="mosaic${mosaicTwo ? " two" : ""}">${mosaic.map((m) => `<div style="background-image:url('${ROOT}images/teams/${m}.jpg')"></div>`).join("")}</div>`
       : photo ? `<div class="photo" style="background-image:url('${photo}')"></div>`
       : `<svg class="art" viewBox="0 0 64 64" aria-hidden="true"><path d="M20 20h24c7 0 11 5 12.5 13l2.2 12.5c1 6-5.5 9.5-9.5 5.2L42 43H22l-7.2 7.7c-4 4.3-10.5.8-9.5-5.2L7.5 33C9 25 13 20 20 20z"/><path d="M19 28v10M14 33h10"/><circle cx="43" cy="30" r="2.4" fill="currentColor"/><circle cx="49" cy="36" r="2.4" fill="currentColor"/></svg>`}
     <div class="shade"></div><div class="bars"></div>
     <div class="content">
-      <div class="brand"><span class="badge"><img src="${ROOT}images/falcons-logo.png" alt=""></span><span class="kicker">${sport === "hub" ? esc(sub) : "Danvers Falcons"}<small>${sport === "hub" ? "Danvers High School · Fall 2026" : esc(sub)}</small></span></div>
+      <div class="brand"><span class="badge"><img src="${ROOT}images/falcons-logo.png" alt=""></span><span class="kicker">${sport === "hub" ? esc(sub) : "Danvers Falcons"}<small>${sport === "hub" ? esc(small) : esc(sub)}</small></span></div>
       <h1 class="${title.length > 11 && sport !== "hub" ? "long" : ""}">${sport === "hub" ? title : esc(title)}</h1>
       ${pill ? `<div class="page">${esc(pill)}</div>` : ""}
       <div class="facts">${facts.map(fact).join("")}</div>

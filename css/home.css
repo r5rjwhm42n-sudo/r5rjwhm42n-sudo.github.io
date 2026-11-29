@@ -9,7 +9,7 @@
   --line: #dfe4ee;
   --bg: #f3f5f9;
   --white: #ffffff;
-  --win: #1a8a4a;
+  --win: #15803d;
   --loss: #c8322b;
   --tie: #5b647a;
   --gold: #f0b429;
@@ -52,11 +52,12 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .nav a:hover { color: var(--white); background: var(--royal-dk); border-bottom-color: var(--white); }
 
 /* ---------- Scores ticker ---------- */
-.ticker { display: flex; background: var(--white); border-bottom: 1px solid var(--line); position: relative; z-index: 3; }
+.ticker { display: flex; min-height: 77px; background: var(--white); border-bottom: 1px solid var(--line); position: relative; z-index: 3; }   /* its space is kept from the start, so nothing below jumps when it fills in */
+.ticker[hidden] { display: none; }
 .ticker-label { flex: none; display: flex; align-items: center; gap: 8px; padding: 0 18px 0 max(20px, calc((100vw - 1160px) / 2 + 108px)); background: var(--navy); color: var(--white); font-family: var(--display); font-weight: 700; font-size: 15px; letter-spacing: .1em; text-transform: uppercase; }
 .ticker-label .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--gold); }
 .ticker-view { flex: 1; min-width: 0; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 28px, #000 calc(100% - 28px), transparent); mask-image: linear-gradient(90deg, transparent, #000 28px, #000 calc(100% - 28px), transparent); }
-.ticker-track { display: flex; width: max-content; animation: tick var(--dur, 70s) linear infinite; }
+.ticker-track { display: flex; width: max-content; animation: tick var(--dur, 70s) linear 3s infinite; }   /* starts after 3 s, so the first card reads in full */
 .ticker:hover .ticker-track, .ticker:focus-within .ticker-track { animation-play-state: paused; }
 @keyframes tick { to { transform: translateX(-50%); } }
 .tk-run { display: flex; }
@@ -65,6 +66,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .tk-when { font-size: 11.5px; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
 .tk-who { font-family: var(--display); font-weight: 700; font-size: 18px; text-transform: uppercase; line-height: 1.15; white-space: nowrap; }
 .tk-res { font-size: 14px; font-weight: 700; }
+.tk-res.up { color: var(--royal); }
 .W { color: var(--win); } .L { color: var(--loss); } .T { color: var(--tie); } .F { color: var(--royal); }
 
 /* ---------- Newsletter button (header, beside Search) ---------- */
@@ -290,12 +292,17 @@ button { font: inherit; color: inherit; cursor: pointer; }
 }
 @media (max-width: 640px) {
   .wrap { padding: 0 16px; }
-  .topbar .wrap { flex-direction: column; gap: 2px; }
+  /* one row for the season switch and the official link, one short line for the note under them */
+  .topbar .wrap { flex-flow: row wrap; align-items: center; column-gap: 12px; row-gap: 3px; }
+  .topbar .tb-note { order: 3; flex-basis: 100%; font-size: 12px; }
+  .topbar .wrap > a { margin-left: auto; }
+  .hub-hero .btn-row a[href="#week"] { display: none; }   /* the ticker above already shows what's coming up */
   .hbar { height: 58px; }
   .badge { width: 62px; height: 62px; margin-bottom: -16px; }
   .badge img { width: 44px; height: 44px; }
   .brand-text { font-size: 23px; }
-  .ticker-label { padding: 0 12px 0 16px; }
+  .ticker-label { padding: 0 10px 0 16px; font-size: 13px; }
+  .ticker-label .dot { display: none; }
   .hs { padding-right: 10px; margin-right: 12px; }
   .hs-v { font-size: 42px; }
   .hs-k { font-size: 13px; letter-spacing: .06em; line-height: 1.15; }
@@ -589,3 +596,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 
 /* ---------- winter front page: nine team photos ---------- */
 @media (min-width: 1081px) { body[data-season="winter"] .gallery { grid-template-columns: repeat(5, 1fr); } }
+
+/* phones: the newsletter strip under the header already names the issue, so its header button steps back */
+@media (max-width: 640px) {
+  .news-btn { background: transparent; border-color: rgba(255, 255, 255, .55); color: var(--white); }
+}

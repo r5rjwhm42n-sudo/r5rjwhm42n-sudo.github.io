@@ -171,7 +171,7 @@
       });
       x.fillStyle = "rgba(255,255,255,.18)"; x.fillRect(P, y + 222, W - P * 2, 3);
       const word = { W: "WIN", L: "LOSS", T: "TIE" }[m.result] || "FINAL";
-      pill(word, P, y + 470, m.result === "W" ? "#1a8a4a" : m.result === "L" ? "#c8322b" : "#5b647a", "#fff", 30);
+      pill(word, P, y + 470, m.result === "W" ? "#15803d" : m.result === "L" ? "#c8322b" : "#5b647a", "#fff", 30);
       y += 560;
     } else if (m.kind === "place") {
       x.fillStyle = "#fff"; font(800, 330); x.fillText(String(m.place).toUpperCase(), P - 6, y + 300);
@@ -186,7 +186,7 @@
         if (r.result) {
           x.textAlign = "right"; font(800, 150); x.fillText(`${r.us}–${r.them}`, W - P, top + 140); x.textAlign = "left";
           const kw = (font(800, 110), x.measureText(k.toUpperCase()).width);
-          pill(r.result === "W" ? "WIN" : "LOSS", P + kw + 30, top + 66, r.result === "W" ? "#1a8a4a" : "#c8322b", "#fff", 30);
+          pill(r.result === "W" ? "WIN" : "LOSS", P + kw + 30, top + 66, r.result === "W" ? "#15803d" : "#c8322b", "#fff", 30);
         } else if (r.race) {
           x.fillStyle = "#dbe5fb"; font(600, 34, B); x.textAlign = "right"; x.fillText(r.race, W - P, top + 124); x.textAlign = "left";
         }
@@ -438,6 +438,7 @@
       const row = document.querySelector(`main .game[data-game="${g[1]}"], main .game[data-meet="${g[1]}"]`)
         || document.querySelector(`[data-game="${g[1]}"], [data-meet="${g[1]}"]`);
       if (!row) { if (tries < 20) setTimeout(() => deepLink(tries + 1), 150); return; }
+      document.dispatchEvent(new CustomEvent("fx:show", { detail: row }));   // open its list if it's folded (js/fx.js)
       row.scrollIntoView({ block: "center" });
       row.click();
       unhash();
@@ -447,6 +448,7 @@
     const want = decodeURIComponent(p[1]).toLowerCase();
     const card = [...document.querySelectorAll(".player")].find((c) => (c.querySelector("h3")?.textContent || "").toLowerCase().includes(want));
     if (!card) { if (tries < 20) setTimeout(() => deepLink(tries + 1), 150); return; }
+    document.dispatchEvent(new CustomEvent("fx:show", { detail: card }));
     card.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "center" });
     card.classList.remove("dfa-found");
     void card.offsetWidth;

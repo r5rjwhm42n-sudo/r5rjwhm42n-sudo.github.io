@@ -112,3 +112,14 @@ table.records.results td.res-note { font-size: 14.5px; color: var(--muted); whit
 @media (max-width: 640px) { .game.past .result.cancelled { font-size: 11px; padding: 5px 8px; max-width: 100%; white-space: normal; } }
 /* long co-op names like Marblehead/Swampscott wrap instead of running off a phone screen */
 .game .opp { overflow-wrap: anywhere; }
+
+/* the season opener's countdown, on the scoreboard card at the top before the first game */
+.sb-count { padding: 14px 18px 2px; border-top: 1px solid var(--line); }
+.sb-count div { background: var(--navy); color: var(--white); min-width: 62px; }
+.sb-count span { color: #b9c6e6; }
+
+/* a strip of three tiles in two columns on a phone: the last one runs the full width instead of sitting alone */
+@media (max-width: 980px) { .home-strip .strip > .tile:last-child:nth-child(odd) { grid-column: 1 / -1; } }
+
+/* before the first game the strip is three plain tiles (the opener's countdown is on the scoreboard): even columns */
+@media (min-width: 981px) { .home-strip .strip:not(:has(.next-game)) { grid-template-columns: repeat(3, 1fr); } }

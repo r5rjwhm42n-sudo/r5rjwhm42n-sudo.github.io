@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#18479f">
 <title>Danvers Falcons Winter Sports</title>
-<meta name="description" content="Team sites for Danvers High School Falcons sports — live records, scores, schedules, team photos, history and highlights.">
+<meta name="description" content="Team sites for Danvers High School Falcons sports — current records, scores, schedules, team photos, history and highlights.">
 <link rel="canonical" href="https://danversfalconsathletics.org/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Danvers Falcons Teams">
 <meta property="og:title" content="Danvers Falcons Winter Sports">
-<meta property="og:description" content="Team sites for Danvers High School Falcons sports — live records, scores, schedules, team photos, history and highlights.">
+<meta property="og:description" content="Team sites for Danvers High School Falcons sports — current records, scores, schedules, team photos, history and highlights.">
 <meta property="og:url" content="https://danversfalconsathletics.org/">
 <meta property="og:image" content="https://danversfalconsathletics.org/images/og/hub.jpg">
 <meta property="og:image:width" content="1200">
@@ -51,7 +51,8 @@
 </svg>
 
 <div class="topbar"><div class="wrap">
-  <span>A Danvers High School DECA student project · Not the official school website</span>
+  <div class="fx-seasons" role="group" aria-label="Choose a season"><a href="fall.html">Fall</a><a href="./" class="on" aria-current="true">Winter</a></div>
+  <span class="tb-note"><span class="tb-long">A Danvers High School </span>DECA student project · Not the official school website</span>
   <a href="https://www.danversfalconsathletics.com/" target="_blank" rel="noopener">Official Falcons Athletics →</a>
 </div></div>
 <header class="site-header"><div class="wrap hbar with-news">
@@ -65,8 +66,8 @@
   <a class="news-btn" href="newsletter/" title="Athletic Department newsletter" aria-label="Athletic Department newsletter"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4.5h12.5v15H6.5A2.5 2.5 0 0 1 4 17z"/><path d="M16.5 8.5H20v8.5a2.5 2.5 0 0 1-2.5 2.5"/><path d="M7.5 8.5h5.5M7.5 12h5.5M7.5 15.5h3.5"/></svg><span>Newsletter</span></a>
 </div></header>
 
-<div class="ticker" id="ticker" hidden>
-  <div class="ticker-label"><span class="dot"></span>Scores</div>
+<div class="ticker" id="ticker">
+  <div class="ticker-label"><span class="dot"></span><span id="ticker-name">Scores</span></div>
   <div class="ticker-view"><div class="ticker-track" id="ticker-track"></div></div>
 </div>
 
@@ -94,7 +95,7 @@
     <div>
       <div class="eyebrow">Danvers High School · Winter 2026–27</div>
       <h1>Every Falcon.<br>Every score.</h1>
-      <p class="lede">Live records, the latest results, this week's games and decades of history for every Danvers High team, all in one place.</p>
+      <p class="lede">Current records, the latest results, this week's games and decades of history for every Danvers High team, all in one place.</p>
       <div class="hero-stats" id="hero-stats"></div>
       <div class="btn-row">
         <a class="btn btn-primary" href="#teams">Pick a team</a>
@@ -198,7 +199,7 @@
 </div></section>
 
 <section class="block" id="photos"><div class="wrap">
-  <div class="section-head"><h2>Team Photos</h2><span class="sub">Last winter's teams · click any photo to see it full size</span></div>
+  <div class="section-head"><h2>Team Photos</h2><span class="sub">Last winter's teams · tap any photo to see it full size</span></div>
   <div class="gallery" id="gallery-grid">
     <figure class="gal"><button type="button" data-full="images/teams/boys-basketball.jpg" data-cap="Boys Basketball · 2025–26"><img src="images/teams/boys-basketball.jpg" alt="The 2025–26 Danvers boys basketball team" loading="lazy"></button><figcaption><b>Boys Basketball</b> 2025–26</figcaption></figure>
     <figure class="gal"><button type="button" data-full="images/teams/girls-basketball.jpg" data-cap="Girls Basketball · 2025–26"><img src="images/teams/girls-basketball.jpg" alt="The 2025–26 Danvers girls basketball team" loading="lazy"></button><figcaption><b>Girls Basketball</b> 2025–26</figcaption></figure>
@@ -217,7 +218,7 @@
   <div class="section-head"><h2>A Winning Tradition</h2><span class="sub">From each team's history page</span></div>
   <div class="trad">
     <div class="card trad-main">
-      <div class="trad-total"><b id="titles-total">—</b><div><div class="k">Conference titles</div><div class="d">Northeastern Conference championships won by <span id="titles-programs">these</span> Falcons programs. Hover a bar for the years.</div></div></div>
+      <div class="trad-total"><b id="titles-total">—</b><div><div class="k">Conference titles</div><div class="d">Northeastern Conference championships won by <span id="titles-programs">these</span> Falcons programs. Tap or hover on a bar for the years.</div></div></div>
       <div class="title-bars" id="title-bars"></div>
     </div>
     <div class="facts" id="tradition-tiles"></div>

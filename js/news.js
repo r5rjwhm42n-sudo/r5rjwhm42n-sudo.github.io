@@ -12,5 +12,7 @@
   const titles = issue.sections.filter((s) => s.title).map((s) => s.title.replace(/\s*\(.*\)$/, ""));
   strip.querySelector(".ns-title").textContent = issue.title.replace(/\s+(and|&)\s+.*$/i, "");   // "October Newsletter"
   strip.querySelector(".ns-sub").textContent = titles.slice(0, 3).join(" · ") + (titles.length > 3 ? " and more" : "");
+  /* "New" for the first two weeks; after that it's simply the latest issue */
+  if (age >= 14) strip.querySelector(".ns-label").textContent = "Latest";
   strip.hidden = false;
 })();

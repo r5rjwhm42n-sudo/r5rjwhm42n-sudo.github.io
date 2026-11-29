@@ -387,7 +387,7 @@
     .dfs-txt small { font-size: 13.5px; color: #5b647a; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .dfs-txt mark { background: linear-gradient(transparent 55%, rgba(240,180,41,.55) 55%); color: inherit; padding: 0 1px; }
     .dfs-tag { font: 800 13px/1 var(--display); letter-spacing: .08em; text-transform: uppercase; padding: 5px 8px 4px; border-radius: 5px; background: #f3f5f9; color: #5b647a; white-space: nowrap; }
-    .dfs-tag.W { background: #1a8a4a; color: #fff; } .dfs-tag.L { background: #c8322b; color: #fff; } .dfs-tag.T { background: #5b647a; color: #fff; }
+    .dfs-tag.W { background: #15803d; color: #fff; } .dfs-tag.L { background: #c8322b; color: #fff; } .dfs-tag.T { background: #5b647a; color: #fff; }
     .dfs-tag.up { background: #f0b429; color: #0b1f4d; } .dfs-tag.done { background: #18479f; color: #fff; }
     .dfs-go { color: #18479f; font-weight: 700; opacity: 0; transform: translateX(-4px); transition: all .15s; }
     .dfs-item.on .dfs-go { opacity: 1; transform: none; }

@@ -12,6 +12,11 @@
 (function () {
   const ROOT = new URL("..", document.currentScript.src).href;   // the site root, from /js/fx.js
   const ON_HUB = !!document.querySelector(".hub-hero");
+  /* every other script has run by now (this one loads last; deferred ones run just before DOMContentLoaded): the
+     header and the page are drawn, so show the page
+     (css/fx.css keeps it out of sight until then, so nothing jumps down while it loads) */
+  const ready = () => document.documentElement.classList.add("fx-ready");
+  document.readyState === "loading" ? document.addEventListener("DOMContentLoaded", ready) : ready();   // after any deferred script too
   const OUT = 'target="_blank" rel="noopener"';
 
   /* ---------- Sound: always on; it plays from the visitor's first click, tap or key press (browsers allow nothing sooner) ---------- */
@@ -114,7 +119,7 @@
   /* on the two front pages it sits at the start of the top bar, and beside "Pick Your Team" */
   if (ON_HUB) {
     const bar = document.querySelector(".topbar .wrap"), head = document.querySelector("#teams .section-head");
-    if (bar) bar.insertAdjacentHTML("afterbegin", seasons());
+    if (bar && !bar.querySelector(".fx-seasons")) bar.insertAdjacentHTML("afterbegin", seasons());   // index.html and fall.html have it in their markup already, so the bar doesn't grow
     if (head) head.insertAdjacentHTML("beforeend", seasons("light"));
   }
   /* homepage sections; "State tournament" and "Latest results" only show when there's something in them */
@@ -195,6 +200,9 @@
       return { href: sec ? `#${id}` : a.getAttribute("href"), file: f, id: sec ? id : null, label: pageName(f, a.textContent.trim(), dir), current: !sec && a.classList.contains("active") };
     }).sort((a, b) => PAGE_ORDER.indexOf(a.file) - PAGE_ORDER.indexOf(b.file));
     const homeHref = (pages.find((p) => p.file === "index.html") || { href: "index.html" }).href;
+    /* the hidden site menu points at the old page addresses; point it at the sections too, so search engines
+       follow the page itself instead of the forwarding pages */
+    siteNav.querySelectorAll("a").forEach((a) => { const id = SECTION_OF[a.getAttribute("href").split("?")[0]]; if (id && document.getElementById(id)) a.setAttribute("href", `#${id}`); });
 
     /* header: the Menu button at the end */
     const btn = document.createElement("button");
@@ -296,14 +304,54 @@
     /* leaving the page by a menu link: put the page back the way it was for the back button */
     addEventListener("pagehide", () => { menu.hidden = true; menu.classList.remove("open"); btn.setAttribute("aria-expanded", "false"); document.documentElement.classList.remove("fx-menu-open"); });
 
-    /* a visitor's first time on any team site: a one-time note under the Menu button, which pulses a few times.
-       It goes when they open the Menu, close the note, or after 8 seconds, and never comes back. */
-    const hint = menuHint(btn, name, pages);
+    /* section tabs, always on screen: in the header on a wide screen, a row under it on smaller ones. The section
+       on screen is underlined (and scrolled into view on a phone); a tap glides there. They replace the one-time
+       note under the Menu button and the "Next up" corner note, which only existed because the sections were hidden. */
+    const secs = pages.filter((p) => p.id && p.id !== "top");
+    let tabs = null;
+    if (secs.length > 1) {
+      tabs = document.createElement("nav");
+      tabs.className = "fx-tabs";
+      tabs.setAttribute("aria-label", `${name} page sections`);
+      tabs.innerHTML = `<div class="fx-tabs-in">${secs.map((p) => `<a href="#${p.id}" data-section="${p.id}">${p.label}</a>`).join("")}</div>`;
+      bar.insertBefore(tabs, bar.querySelector(".dfs-open") || btn);
+      document.documentElement.classList.add("fx-has-tabs");
+      const row = tabs.querySelector(".fx-tabs-in"), tabLinks = [...row.querySelectorAll("a")];
+      let cur, queued = false;
+      const mark = () => {
+        queued = false;
+        const line = (header ? header.getBoundingClientRect().bottom : 0) + innerHeight * .25;
+        let on = null;
+        secs.forEach((p) => { if (document.getElementById(p.id).getBoundingClientRect().top <= line) on = p.id; });
+        if (on === cur) return;
+        cur = on;
+        tabLinks.forEach((a) => {
+          const yes = a.dataset.section === on;
+          a.classList.toggle("on", yes);
+          if (yes) a.setAttribute("aria-current", "location"); else a.removeAttribute("aria-current");
+        });
+        const a = tabLinks.find((x) => x.dataset.section === on);
+        if (a && row.scrollWidth > row.clientWidth + 2) row.scrollTo({ left: a.offsetLeft - (row.clientWidth - a.offsetWidth) / 2, behavior: REDUCED ? "auto" : "smooth" });
+      };
+      addEventListener("scroll", () => { if (!queued) { queued = true; requestAnimationFrame(mark); } }, { passive: true });
+      addEventListener("resize", mark);
+      addEventListener("load", mark, { once: true });
+      mark();
+      tabs.addEventListener("click", (e) => {
+        const a = e.target.closest("a[data-section]");
+        const sec = a && document.getElementById(a.dataset.section);
+        if (!sec) return;
+        e.preventDefault();
+        jump(sec);
+      });
+    }
+    /* without tabs (a one-section site): a one-time note under the Menu button on a visitor's first team site */
+    const hint = tabs ? { done() {} } : menuHint(btn, name, pages);
 
     /* "Next up": a small note in the bottom corner names the section after the one on screen, so nobody stops
        scrolling too soon; it comes in once the visitor starts scrolling, goes on the last section, and a click glides there */
     const parts = pages.filter((p) => p.id && document.getElementById(p.id));
-    if (parts.length > 1) {
+    if (parts.length > 1 && !tabs) {
       const nx = document.createElement("a");
       nx.className = "fx-next";
       nx.innerHTML = '<span class="fx-next-txt" aria-hidden="true"><span class="fx-next-k">Next up</span><b></b></span><span class="fx-next-arrow" aria-hidden="true"></span>';
@@ -503,14 +551,17 @@
   /* ---------- The winter front page: a light snowfall for the first 10 seconds ---------- */
   function snow() {
     if (!ON_HUB || document.body.dataset.season !== "winter" || REDUCED) return;
+    /* the snow falls in the hero only, between its photos and its words, so it never lands on text */
+    const hero = document.querySelector(".hub-hero");
+    if (!hero) return;
     const cv = document.createElement("canvas");
     cv.className = "fx-snow";
     cv.setAttribute("aria-hidden", "true");
-    document.body.appendChild(cv);
+    hero.insertBefore(cv, hero.querySelector(".hero-in"));
     const ctx = cv.getContext("2d");
     const dpr = Math.min(2, window.devicePixelRatio || 1);
     let W = 0, H = 0;
-    const size = () => { W = innerWidth; H = innerHeight; cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); };
+    const size = () => { W = hero.clientWidth; H = hero.clientHeight; cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); };
     size();
     addEventListener("resize", size);
     const count = Math.round(Math.min(80, Math.max(30, (W * H) / 15000)));   // light: a few dozen flakes
@@ -545,6 +596,112 @@
     requestAnimationFrame(frame);
   }
   snow();
+
+  /* ---------- Skip link: the first thing the keyboard reaches, straight past the header and the schedule strip ---------- */
+  (function skipLink() {
+    const main = document.querySelector("main");
+    if (!main || document.querySelector(".fx-skip")) return;
+    main.id = main.id || "main-content";
+    const a = document.createElement("a");
+    a.className = "fx-skip";
+    a.href = `#${main.id}`;
+    a.textContent = "Skip to content";
+    a.addEventListener("click", (e) => { e.preventDefault(); main.setAttribute("tabindex", "-1"); main.focus(); main.scrollIntoView(); });
+    document.body.prepend(a);
+  })();
+
+  /* ---------- Wide tables and charts: a fade at the edge and "Swipe for more" when they run off the screen, keyboard
+     scrolling, and charts of past seasons start at the latest years ---------- */
+  (function scrollers() {
+    const boxes = () => [...document.querySelectorAll("main .table-scroll, main .st-scroll")];
+    const label = (el) => (el.closest("section")?.querySelector("h2, h3")?.textContent || "Table").trim();
+    const edge = (el) => el.classList.toggle("fx-more", el.scrollLeft + el.clientWidth < el.scrollWidth - 4);
+    const charts = new WeakSet();
+    const check = () => boxes().forEach((el) => {
+      const wide = el.scrollWidth > el.clientWidth + 4;
+      el.classList.toggle("fx-wide", wide);
+      if (wide) {
+        if (!el.hasAttribute("tabindex")) { el.tabIndex = 0; el.setAttribute("role", "region"); el.setAttribute("aria-label", `${label(el)} (scrolls sideways)`); }
+        if (!el.dataset.fxScroll) { el.dataset.fxScroll = "1"; el.addEventListener("scroll", () => edge(el), { passive: true }); }
+        /* a chart of every season (The Climb) opens on the recent end */
+        if (el.closest(".linechart") && !charts.has(el)) { charts.add(el); el.scrollLeft = el.scrollWidth; }
+        if (!el.previousElementSibling?.classList.contains("fx-swipe")) el.insertAdjacentHTML("beforebegin", `<p class="fx-swipe" aria-hidden="true">${el.closest(".linechart") ? "Swipe back for earlier years" : "Swipe for more"} <span>→</span></p>`);
+      } else if (el.previousElementSibling?.classList.contains("fx-swipe")) el.previousElementSibling.remove();
+      edge(el);
+    });
+    check();
+    addEventListener("load", check, { once: true });
+    let t = 0;
+    addEventListener("resize", () => { clearTimeout(t); t = setTimeout(check, 200); });
+    /* "Show all" buttons and other late changes can make a table wider */
+    document.addEventListener("click", () => setTimeout(check, 60));
+  })();
+
+  /* ---------- Long lists: the first few, then "Show all" (player cards, highlight videos, the schedule, a past
+     season game by game), so a team's page isn't fifty screens long on a phone. A search link to a player or a
+     game opens its list first (extras.js sends fx:show). ---------- */
+  (function longLists() {
+    const LISTS = [["#players", 6, "players"], ["#videos", 3, "videos"], ["#upcoming", 6, null], ["#season-games", 10, null]];
+    const deep = /^#(p|g)=/.test(location.hash);
+    const boxes = [];
+    for (const [sel, n, word] of LISTS) {
+      const box = document.querySelector(`main ${sel}`);
+      if (!box) continue;
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "chip show-more fx-more-btn";
+      box.after(btn);
+      let open = deep;
+      const items = () => [...box.children].filter((x) => x.offsetParent !== null || x.classList.contains("fx-cut"));
+      const apply = () => {
+        const all = items(), cut = all.length > n + 2;
+        all.forEach((x, i) => x.classList.toggle("fx-cut", cut && !open && i >= n));
+        btn.hidden = !cut;
+        btn.setAttribute("aria-expanded", String(open));
+        btn.textContent = open ? "Show fewer" : `Show all ${all.length}${word ? ` ${word}` : ""}`;
+      };
+      btn.addEventListener("click", () => {
+        open = !open;
+        apply();
+        if (!open) box.scrollIntoView({ block: "nearest" });
+      });
+      new MutationObserver(() => { if (!open) apply(); else btn.hidden = !(items().length > n + 2); }).observe(box, { childList: true });
+      apply();
+      boxes.push({ box, show() { if (!open) { open = true; apply(); } } });
+    }
+    document.addEventListener("fx:show", (e) => boxes.forEach((b) => { if (b.box.contains(e.detail)) b.show(); }));
+  })();
+
+  /* ---------- Long source notes: two lines, then "How we checked this" for the rest ---------- */
+  (function notes() {
+    const fold = () => document.querySelectorAll("main p.sub.fine").forEach((el) => {
+      if (el.hidden || el.dataset.fxNote === "open") return;
+      let btn = el.nextElementSibling?.classList.contains("fx-note-btn") ? el.nextElementSibling : null;
+      if (!btn && el.textContent.trim().length < 220) return;
+      el.classList.add("fx-clamp");
+      const long = el.scrollHeight > el.clientHeight + 2;
+      if (!btn && long) {
+        btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "fx-note-btn";
+        btn.textContent = "How we checked this";
+        btn.setAttribute("aria-expanded", "false");
+        btn.addEventListener("click", () => {
+          const open = el.dataset.fxNote !== "open";
+          el.dataset.fxNote = open ? "open" : "";
+          el.classList.toggle("fx-clamp", !open);
+          btn.textContent = open ? "Show less" : "How we checked this";
+          btn.setAttribute("aria-expanded", String(open));
+        });
+        el.after(btn);
+      }
+      if (btn) btn.hidden = !long;
+      if (!long) el.classList.remove("fx-clamp");
+    });
+    fold();
+    addEventListener("load", fold, { once: true });
+    document.addEventListener("click", (e) => { if (!e.target.closest(".fx-note-btn")) setTimeout(fold, 80); });
+  })();
 
   /* ---------- Hover effects ---------- */
   /* every button gets an arrow that tilts on hover: a "↗" already in the label is used, otherwise a "→" is added

@@ -53,41 +53,41 @@
 
   const ADAPT = {
     football(d) {
-      const ev = d.SCHEDULE.map((g) => ({ ...gameEvent("football", "Football", "football/schedule.html", g), tickets: g.home ? d.TEAM.tickets : g.tickets }));
+      const ev = d.SCHEDULE.map((g) => ({ ...gameEvent("football", "Football", "football/#schedule", g), tickets: g.home ? d.TEAM.tickets : g.tickets }));
       return { teams: [{ label: null, events: ev, record: record(ev.filter((e) => e.result)) }],
         rank: rankText(d.TEAM.ranking),
-        titles: [{ name: "Football", href: "football/history.html", years: d.TITLES.filter((t) => /NEC/.test(t.label)).map((t) => t.year) }] };
+        titles: [{ name: "Football", href: "football/#history", years: d.TITLES.filter((t) => /NEC/.test(t.label)).map((t) => t.year) }] };
     },
     soccer(d) {
       const teams = ["girls", "boys"].map((k) => {
         const T = d.TEAMS[k];
-        const ev = T.schedule.filter((g) => !g.scrimmage).map((g) => gameEvent("soccer", T.label, `soccer/schedule.html?team=${k}`, g));
+        const ev = T.schedule.filter((g) => !g.scrimmage).map((g) => gameEvent("soccer", T.label, `soccer/?team=${k}#schedule`, g));
         return { key: k, label: T.short, events: ev, record: record(ev.filter((e) => e.result), true),
           rank: rankText(T.ranking, T.division), tile: T.historyTile, titleLabel: T.label, necTitles: T.necTitles };
       });
       return { teams, rank: null,
-        titles: teams.map((t) => ({ name: t.titleLabel, href: `soccer/history.html?team=${t.key}`, years: t.necTitles || [] })),
+        titles: teams.map((t) => ({ name: t.titleLabel, href: `soccer/?team=${t.key}#history`, years: t.necTitles || [] })),
         tiles: teams.filter((t) => t.tile).map((t) => [t.titleLabel, ...t.tile]) };
     },
     "field-hockey"(d) {
-      const ev = d.SCHEDULE.filter((g) => !g.scrimmage).map((g) => gameEvent("field-hockey", "Field Hockey", "field-hockey/schedule.html", g));
+      const ev = d.SCHEDULE.filter((g) => !g.scrimmage).map((g) => gameEvent("field-hockey", "Field Hockey", "field-hockey/#schedule", g));
       return { teams: [{ label: null, events: ev, record: record(ev.filter((e) => e.result), true) }],
         rank: rankText(d.TEAM.ranking, d.TEAM.division),
-        titles: [{ name: "Field Hockey", href: "field-hockey/history.html", years: d.NEC_TITLES || [] }],
+        titles: [{ name: "Field Hockey", href: "field-hockey/#history", years: d.NEC_TITLES || [] }],
         tiles: d.HISTORY_TILE ? [["Field Hockey", ...d.HISTORY_TILE]] : [] };
     },
     volleyball(d) {
-      const ev = d.SCHEDULE.filter((g) => !g.scrimmage).map((g) => gameEvent("volleyball", "Volleyball", "volleyball/schedule.html", g));
+      const ev = d.SCHEDULE.filter((g) => !g.scrimmage).map((g) => gameEvent("volleyball", "Volleyball", "volleyball/#schedule", g));
       return { teams: [{ label: null, events: ev, record: record(ev.filter((e) => e.result)) }],
         rank: rankText(d.TEAM.ranking, d.TEAM.division),
-        titles: [{ name: "Volleyball", href: "volleyball/history.html", years: d.NEC_TITLES || [] }],
+        titles: [{ name: "Volleyball", href: "volleyball/#history", years: d.NEC_TITLES || [] }],
         tiles: d.HISTORY_TILE ? [["Volleyball", ...d.HISTORY_TILE]] : [] };
     },
     golf(d) {
-      const ev = d.SCHEDULE.map((g) => gameEvent("golf", "Golf", "golf/schedule.html", g));
+      const ev = d.SCHEDULE.map((g) => gameEvent("golf", "Golf", "golf/#schedule", g));
       return { teams: [{ label: null, events: ev, record: record(ev.filter((e) => e.result)) }],
         rank: null,
-        titles: [{ name: "Golf", href: "golf/history.html", years: d.NEC_TITLES || [] }] };
+        titles: [{ name: "Golf", href: "golf/#history", years: d.NEC_TITLES || [] }] };
     },
     "cross-country"(d) {
       const squads = [["boys", "Boys"], ["girls", "Girls"]];
@@ -95,7 +95,7 @@
       const meetEvent = (m, k, label) => {
         const s = (k && m[k]) || {};
         return {
-          sport: "cross-country", team: label ? `${label} Cross Country` : "Cross Country", href: "cross-country/schedule.html",
+          sport: "cross-country", team: label ? `${label} Cross Country` : "Cross Country", href: "cross-country/#schedule",
           date: m.date, timeTbd: m.timeTbd || m.dateTbd, home: m.home, site: m.site, opponent: m.opponent || null,
           title: m.name || `${m.home === false ? "at" : "vs"} ${m.opponent}`,
           result: s.result || null,
@@ -113,13 +113,13 @@
         squadResults: squads.filter(([k]) => m[k]?.result).map(([k, label]) => [label, m[k].result, `${m[k].us}–${m[k].them}`]) }));
       const tiles = d.TITLES.filter((t) => /State Champions/.test(t.label)).map((t) => [`${t.squad === "boys" ? "Boys" : "Girls"} Cross Country`, "State champions", String(t.year), t.label]);
       return { teams, meets, rank: null,
-        titles: squads.map(([k, label]) => ({ name: `${label} Cross Country`, href: "cross-country/history.html", years: d.TITLES.filter((t) => t.squad === k && /NEC/.test(t.label)).map((t) => t.year) })),
+        titles: squads.map(([k, label]) => ({ name: `${label} Cross Country`, href: "cross-country/#history", years: d.TITLES.filter((t) => t.squad === k && /NEC/.test(t.label)).map((t) => t.year) })),
         tiles };
     },
     esports(d) {
       const game = Object.fromEntries((d.GAMES || []).map((g) => [g.id, g]));
       const ev = d.SCHEDULE.filter((m) => game[m.game]).map((m) => ({
-        sport: "esports", team: `Esports · ${game[m.game].short}`, href: "esports/schedule.html", date: m.date,
+        sport: "esports", team: `Esports · ${game[m.game].short}`, href: "esports/#schedule", date: m.date,
         opponent: m.opponent, title: m.opponent ? `${m.home === false ? "at" : "vs"} ${m.opponent}` : `${game[m.game].short} · ${m.round || `Week ${m.week}`}`,
         result: m.result || null, score: m.result ? `${m.us}–${m.them}` : null, final: !!m.result, off: !!m.off, summary: m.summary || null
       }));
@@ -175,7 +175,7 @@
         S[f].photos = S[f].photos || all[i].PHOTOS || (all[i].TEAMS ? ["girls", "boys"].flatMap((k) => (all[i].TEAMS[k].photos || []).map((p) => ({ ...p, team: all[i].TEAMS[k].label }))) : []);
       } catch (e) { console.warn(`Hub: could not read ${f} data`, e); }
     });
-    if (!Object.keys(S).length) return;
+    if (!Object.keys(S).length) { $("#ticker").hidden = true; return; }
 
     /* every game/meet once, for the countdown, schedule and ticker */
     const EVENTS = [];
@@ -190,7 +190,7 @@
     const UPCOMING = upcomingOf(EVENTS.filter(listed));
     const FINALS = finalsOf(RESULT_ITEMS.filter(listed));
 
-    renderTicker(FINALS.slice(0, 16));
+    renderTicker(FINALS.slice(0, 16), UPCOMING.slice(0, 12));
     renderToday(UPCOMING);
     renderNext(UPCOMING[0]);
     renderSpotlight(all[FOLDERS.indexOf("football")]);
@@ -207,13 +207,17 @@
   });
 
   /* ---------- Scores ticker ---------- */
-  function renderTicker(items) {
+  /* the latest scores; before a season's first result, the games coming up instead (so the bar is never empty) */
+  function renderTicker(items, ahead = []) {
     const bar = $("#ticker");
-    if (!items.length) return;
+    const coming = !items.length;
+    if (coming) items = ahead.filter((e) => !e.off && !e.dateTbd);
+    if (!items.length) { bar.hidden = true; return; }
+    $("#ticker-name").textContent = coming ? "Coming up" : "Scores";
     const one = items.map((e) => `<a class="tk" href="${esc(e.href)}">
-        <span class="tk-when">${esc(e.team)} · ${fmt(e.date, { month: "short", day: "numeric" })}</span>
+        <span class="tk-when">${esc(e.team)} · ${fmt(e.date, coming ? { weekday: "short", month: "short", day: "numeric" } : { month: "short", day: "numeric" })}</span>
         <span class="tk-who">${esc(e.title)}</span>
-        <span class="tk-res ${resClass(e.result)}">${esc(resText(e))}</span></a>`).join("");
+        ${coming ? `<span class="tk-res up">${esc(e.timeTbd ? "Time TBA" : fmt(e.date, { hour: "numeric", minute: "2-digit" }))}</span>` : `<span class="tk-res ${resClass(e.result)}">${esc(resText(e))}</span>`}</a>`).join("");
     $("#ticker-track").innerHTML = `<div class="tk-run">${one}</div>${calm ? "" : `<div class="tk-run" aria-hidden="true">${one.replace(/<a /g, '<a tabindex="-1" ')}</div>`}`;
     $("#ticker-track").style.setProperty("--dur", `${Math.max(40, items.length * 5)}s`);
     bar.hidden = false;
@@ -278,7 +282,7 @@
     const ours = `${games.filter((x) => x.result === "W").length}–${games.filter((x) => x.result === "L").length}`;
     const photo = d.PHOTOS?.[0]?.src;
     const page = new URL("football/", location.href).href;
-    const recap = `football/schedule.html#g=${g.id}`;
+    const recap = `football/#g=${g.id}`;
     const opp = window.DFA ? DFA.badge(g.opponent, "sp-logo") : "";
     const side = (logo, name, line, pts, win) => `
       <div class="sp-side ${win ? "win" : ""}">${logo}<div class="sp-name"><b>${esc(name)}</b><small>${esc(line)}</small></div>${pts == null ? "" : `<span class="sp-pts">${pts}</span>`}</div>`;
@@ -393,9 +397,16 @@
     }
     const week = upcoming.filter((e) => new Date(e.date).getTime() < NOW + 7 * 24 * HOUR).length;
     const stat = (v, k, d) => `<div class="hs"><div class="hs-v" data-count="${v}">${v}</div><div class="hs-k">${k}</div><div class="hs-d">${d}</div></div>`;
+    /* before the season's first result, zeros would make the page look empty: count down to opening day instead,
+       and show how many teams there are until a week has games in it */
+    const first = upcoming.find((e) => !e.off && !e.dateTbd);
+    const days = first ? Math.max(0, Math.ceil((new Date(first.date).setHours(0, 0, 0, 0) - new Date().setHours(0, 0, 0, 0)) / (24 * HOUR))) : 0;
+    const teams = Object.values(S).reduce((n, s) => n + (s.teams.length || 1), 0);
     $("#hero-stats").innerHTML =
-      stat(w, `Wins this ${SEASON}`, "Games, matches and meets won") +
-      stat(week, week === 1 ? "Game this week" : "Games this week", "Meets and matches included") +
+      (w || !first ? stat(w, `Wins this ${SEASON}`, "Games, matches and meets won")
+        : stat(days, days === 1 ? "Day to opening day" : "Days to opening day", `${esc(first.team)}, ${esc(fmt(first.date, { month: "short", day: "numeric" }))}`)) +
+      (week ? stat(week, week === 1 ? "Game this week" : "Games this week", "Meets and matches included")
+        : stat(teams, "Teams", `${Object.keys(S).length} ${SEASON} sports, boys and girls`)) +
       stat(titles, "Conference titles", "All-time, across the programs");
     countUp($$("#hero-stats [data-count]"));
   }

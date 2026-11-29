@@ -1,3 +1,8 @@
+/* Until the page's scripts have drawn the header and the page, keep the page out of sight so nothing jumps down
+   while it loads. js/fx.js (loaded last) adds .fx-ready; without scripts the page still shows after 2.5 seconds. */
+html:not(.fx-ready) main { visibility: hidden; animation: fx-show 0s 2.5s forwards; }
+@keyframes fx-show { to { visibility: visible; } }
+
 /* =====================================================================
    Shared effects for every page (hub, newsletter and all team sites),
    loaded after each page's own stylesheet. Built by js/fx.js.
@@ -10,8 +15,8 @@
 .fx-foot :focus-visible { outline: 3px solid var(--royal); outline-offset: 3px; }
 .fx-foot-grid { display: grid; grid-template-columns: minmax(0, 1.3fr) repeat(3, minmax(0, .7fr)); gap: 32px; }
 .fx-foot h2 { margin: 0 0 14px; font-family: var(--display); font-weight: 700; font-size: 17px; letter-spacing: .1em; text-transform: uppercase; color: var(--royal); line-height: 1.2; }
-.fx-foot ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
-.fx-foot ul a { color: var(--ink); font-weight: 600; text-decoration: none; transition: color .2s; }
+.fx-foot ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.fx-foot ul a { display: inline-block; padding: 4px 0; color: var(--ink); font-weight: 600; text-decoration: none; transition: color .2s; }   /* 24px+ tall, easy to tap */
 .fx-foot ul a:hover { color: var(--royal); }
 .fx-foot li[hidden] { display: none; }
 
@@ -216,6 +221,33 @@ html.fx-has-cursor .fx-cursor, html.fx-has-cursor .fx-ring { display: block; }
 }
 
 /* =====================================================================
+   SECTION TABS (team sites): in the header on a wide screen, a row of their own under it on smaller ones
+   ===================================================================== */
+.fx-tabs { align-self: stretch; display: flex; min-width: 0; margin: 0 4px 0 auto; }
+.fx-tabs-in { position: relative; display: flex; min-width: 0; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; }
+.fx-tabs-in::-webkit-scrollbar { display: none; }
+.fx-tabs a { flex: none; display: flex; align-items: center; padding: 0 13px; border-top: 3px solid transparent; border-bottom: 3px solid transparent;
+  font-family: var(--display); font-weight: 700; font-size: 17px; letter-spacing: .06em; text-transform: uppercase; white-space: nowrap;
+  color: #dbe5fb; text-decoration: none; transition: color .15s, border-color .15s, background-color .15s; }
+.fx-tabs a:hover { color: var(--white); }
+.fx-tabs a.on { color: var(--white); border-bottom-color: var(--gold); }
+.fx-tabs a:focus-visible { outline: 3px solid var(--white); outline-offset: -4px; }
+@media (max-width: 1180px) {
+  .fx-has-tabs .site-header .hbar { flex-wrap: wrap; height: auto; }
+  .fx-has-tabs .site-header .hbar > .brand { height: 70px; }
+  .fx-tabs { order: 9; flex: 1 0 100%; height: 44px; margin: 0 -20px; padding-left: 10px; background: rgba(11, 31, 77, .4); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .08); }
+  .fx-tabs-in { -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 26px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 26px), transparent); }
+  .fx-tabs a { padding: 0 12px; font-size: 15px; }
+  /* a smaller logo that stays inside the bar, so the tabs get the whole row */
+  .fx-has-tabs .site-header .badge { width: 54px; height: 54px; margin-bottom: 0; }
+  .fx-has-tabs .site-header .badge img { width: 38px; height: 38px; }
+}
+@media (max-width: 720px) {
+  .fx-has-tabs .site-header .hbar > .brand { height: 62px; }
+  .fx-tabs { padding-left: 8px; }
+}
+
+/* =====================================================================
    HEADER FIT (team sites on phones)
    ===================================================================== */
 @media (max-width: 720px) {
@@ -288,7 +320,7 @@ html.fx-soon-locked, html.fx-soon-locked body { overflow: hidden; }
 .fx-soon-card p { margin: 14px 0 0; font-size: 17px; line-height: 1.5; color: #dbe5fb; }
 .fx-soon-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 26px; }
 /* the winter front page's snowfall */
-.fx-snow { position: fixed; inset: 0; z-index: 80; width: 100%; height: 100%; pointer-events: none; }
+.fx-snow { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; pointer-events: none; }   /* inside the front page's hero, under its words and cards */
 
 /* ---------- Fall history pages: past seasons, game by game (js/pastgames.js) ---------- */
 #past-games .filters { margin-bottom: 12px; }
@@ -296,7 +328,7 @@ html.fx-soon-locked, html.fx-soon-locked body { overflow: hidden; }
 .pg-sum b { font-family: var(--display); font-weight: 800; font-size: 19px; letter-spacing: .04em; color: var(--ink); }
 table.pg-table td { vertical-align: top; }
 .pg-res { display: inline-block; min-width: 1.4em; font-family: var(--display); font-weight: 800; }
-.pg-w { color: var(--win, #1a8a4a); } .pg-l { color: var(--loss, #c8322b); } .pg-t { color: var(--tie, var(--muted)); }
+.pg-w { color: var(--win, #15803d); } .pg-l { color: var(--loss, #c8322b); } .pg-t { color: var(--tie, var(--muted)); }
 .pg-none { color: var(--muted); }
 .pg-va { color: var(--muted); }
 .pg-tag { display: inline-block; margin-left: 6px; padding: 0 7px; border: 1px solid var(--line); border-radius: 4px; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--royal); white-space: nowrap; }
@@ -306,3 +338,32 @@ table.pg-table td { vertical-align: top; }
   table.pg-table td:last-child { min-width: 150px; }
   .pg-dow { display: none; }
 }
+
+/* phones: the short form of the top bar's "student project" note */
+@media (max-width: 640px) { .tb-long { display: none; } }
+
+/* skip link: out of sight until the keyboard reaches it */
+.fx-skip { position: fixed; left: 12px; top: 10px; z-index: 10001; padding: 10px 16px; border-radius: 6px; background: var(--white, #fff); color: var(--royal, #18479f);
+  font: 700 15px var(--body, sans-serif); text-decoration: none; box-shadow: 0 6px 20px rgba(11, 31, 77, .3); transform: translateY(-160%); transition: transform .15s; }
+.fx-skip:focus { transform: none; outline: 3px solid var(--gold, #f0b429); }
+/* wide tables and charts: a fade at the edge while there's more to the side, and a hint above them */
+.fx-wide.fx-more { -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 40px), rgba(0, 0, 0, .25)); mask-image: linear-gradient(90deg, #000 calc(100% - 40px), rgba(0, 0, 0, .25)); }
+.fx-wide:focus-visible { outline: 3px solid var(--royal, #18479f); outline-offset: 2px; }
+.fx-swipe { display: none; margin: 0 0 6px; text-align: right; font-size: 13px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--muted, #5b647a); }
+.fx-swipe span { display: inline-block; animation: fx-nudge 1.6s ease-in-out 3; }
+@keyframes fx-nudge { 50% { transform: translateX(5px); } }
+@media (max-width: 900px), (pointer: coarse) { .fx-swipe { display: block; } }
+@media (prefers-reduced-motion: reduce) { .fx-swipe span { animation: none; } }
+
+/* the smallest phones: beside the Boys/Girls switch there's room for "All Sports" but not the school's team page link too */
+@media (max-width: 400px) { .teamswitch ~ .tb-links a:first-child { display: none; } }
+
+/* long lists folded to their first few (js/fx.js) */
+.fx-cut { display: none !important; }
+.fx-more-btn { display: block; margin: 16px auto 0; }
+.fx-more-btn[hidden] { display: none; }
+
+/* long source notes folded to two lines (js/fx.js) */
+.fx-clamp { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }
+.fx-note-btn { margin: 4px 0 0; padding: 4px 0; border: 0; background: none; color: var(--royal, #18479f); font: 700 13px var(--body, sans-serif); cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+.fx-note-btn[hidden] { display: none; }
