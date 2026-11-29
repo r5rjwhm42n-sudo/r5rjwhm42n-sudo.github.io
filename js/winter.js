@@ -71,6 +71,8 @@
   const startOf = (g) => (g.dateTbd || g.timeTbd ? "" : timeOf(g.date));
   const multi = (g) => !!g.name;   // a tournament or multi-team meet goes by its own name
   const vs = (g) => (multi(g) ? "" : g.home ? "vs" : "at");
+  /* headlines keep a date on one line ("Dec. 10", not "Dec." at the end of one line and "10" on the next) */
+  const keepDate = (s) => s.replace(/\b(Jan|Feb|Mar|Apr|May|June|July|Aug|Sept?|Oct|Nov|Dec)\. (\d)/g, "$1.\u00a0$2");
   /* the schedule strip has room for a few words: "Game at Gloucester: opponent to be announced" reads "at Gloucester · TBA" */
   const stripWho = (g) => {
     const w = who(g) || "", m = w.match(/^(home game|game (?:at|vs) [^:]+):\s*opponent to be announced$/i);
@@ -279,7 +281,7 @@
       }[prev.result];
       $("#hero-story").innerHTML = `
         <div class="eyebrow">Final · ${dateShort(prev.date)}</div>
-        <h1>${headline}</h1>
+        <h1>${keepDate(headline)}</h1>
         <p>${esc(prev.summary || `The Falcons are ${record} through ${plural(played.length, S.game)}.`)}</p>
         <div class="btn-row">
           <button class="btn btn-primary" data-game="${prev.id}">${cap(S.game)} recap</button>
@@ -297,7 +299,7 @@
       /* before the first game: the season ahead, with the opener on the board */
       $("#hero-story").innerHTML = `
         <div class="eyebrow">${esc(S.season)} season${next ? ` · ${COMPETE && played.length ? "Next" : "Opens"} ${esc(dayOf(next, dateShort))}` : ""}</div>
-        <h1>${esc(T.heroTitle || `${SCHOOL.name} ${T.label}`)}</h1>
+        <h1>${keepDate(esc(T.heroTitle || `${SCHOOL.name} ${T.label}`))}</h1>
         <p>${esc(T.preview || "")}</p>
         <div class="btn-row">
           <a class="btn btn-primary" href="#schedule">Full schedule</a>
