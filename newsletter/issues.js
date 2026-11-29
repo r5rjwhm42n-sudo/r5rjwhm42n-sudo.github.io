@@ -11,8 +11,8 @@ window.NEWSLETTERS = [
   "title": "October Newsletter and Information",
   "cover": {
    "src": "images/m3pjq/f-cpdzhomif.jpg",
-   "w": 1800,
-   "h": 1199,
+   "w": 1600,
+   "h": 1066,
    "alt": ""
   },
   "sections": [
