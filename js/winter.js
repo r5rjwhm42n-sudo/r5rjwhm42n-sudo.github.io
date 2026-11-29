@@ -115,8 +115,8 @@
   const hasStats = PLAYERS.some((p) => Object.keys(p.totals).length);
 
   /* ---------- Top bar, header, schedule strip ---------- */
-  const NAV = [["index.html", "Home"], ["schedule.html", "Schedule"], ["stats.html", "Team"], ["seasons.html", "Past seasons"],
-               ["history.html", "History"], ["media.html", "Media"]]
+  const NAV = [["index.html", "Home"], ["schedule.html", "Schedule"], ["stats.html", "Team"],
+               ["history.html", "History"], ["media.html", "Media"]]   // past seasons are a section of History, as on the fall sites
     .filter(([href]) => href !== "history.html" || (T.seasons || []).length || (T.banners || []).length || (T.milestones || []).length);   // no History link for a team with none on file
   const header = $("#site-header");
   header.insertAdjacentHTML("beforebegin", `
@@ -301,7 +301,7 @@
         <p>${esc(T.preview || "")}</p>
         <div class="btn-row">
           <a class="btn btn-primary" href="#schedule">Full schedule</a>
-          ${lastYear ? `<a class="btn btn-ghost" href="#seasons">Last season</a>` : ""}
+          <a class="btn btn-ghost" href="#stats">Meet the team</a>
         </div>`;
       if (next) {
         /* no numbers beside the names before a game (last season's record there read like a score): the countdown
@@ -319,12 +319,18 @@
     }
 
     const n = played.length || 1;
-    $("#scorestrip").innerHTML =
-      (COMPETE && played.length ? tile(["Latest", esc(played[played.length - 1].place), esc(who(played[played.length - 1]))])
+    const live = (g) => !g.cancelled && !g.result && !g.place && new Date(g.date) > NOW - 3 * 36e5;
+    const firstHome = GAMES.find((g) => g.home && live(g));
+    const count = (f) => GAMES.filter((g) => !g.cancelled && f(g)).length;
+    $("#scorestrip").innerHTML = !played.length && next && $("#countdown")
+      ? tile([`${cap(S.games)} this winter`, count(() => true), `${count((g) => g.home)} at home · ${count((g) => !g.home)} away`]) +
+        (firstHome ? tile([firstHome === next ? "Opener at home" : "Home opener", esc(dayOf(firstHome, (iso) => fmt(iso, { month: "short", day: "numeric" }))), `${vs(firstHome)} ${esc(stripWho(firstHome))}${startOf(firstHome) ? ` · ${esc(startOf(firstHome))}` : ""}`])
+          : T.stripTile ? tile(T.stripTile) : "") +
+        (lastYear ? tile(["Last winter", esc(lastYear.record), esc(finishLine(lastYear.finish) || lastYear.post || "")]) : "")
+      : (COMPETE && played.length ? tile(["Latest", esc(played[played.length - 1].place), esc(who(played[played.length - 1]))])
         : played.length ? tile(["Record", record, T.noLeague ? esc(T.league || "") : `NEC ${rec((g) => g.league)}`])
         : lastYear ? tile(["Last season", esc(lastYear.record), esc(finishLine(lastYear.finish) || lastYear.post || "")]) : "") +
-      (next && !prev && $("#countdown") ? tile([`${cap(S.games)} this winter`, GAMES.filter((g) => !g.cancelled).length, `${GAMES.filter((g) => g.home && !g.cancelled).length} at home · ${GAMES.filter((g) => !g.home && !g.cancelled).length} away`])
-        : next ? `<button class="card next-game" data-game="${next.id}">
+      (next ? `<button class="card next-game" data-game="${next.id}">
         <div>
           <div class="k">${played.length ? `Next ${S.game}` : "Season opener"}</div>
           <h3>${vs(next)} ${esc(who(next))}</h3>

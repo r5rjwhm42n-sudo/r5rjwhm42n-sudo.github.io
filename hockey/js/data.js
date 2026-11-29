@@ -336,12 +336,12 @@ const TEAMS = {
         ],
         note: "Game stories from the Boston Globe's high school scoreboard. Open a game to read its story.",
         keyPlayers: [
-          { name: "Cooper Dunham", grade: "Sr.", note: "NEC All-Conference. Factored in every goal of the 4–1 tournament win at Westfield with a hat trick and an assist, and scored twice against Gloucester, Winthrop and Masconomet." },
-          { name: "Owen Swanton", grade: "Jr.", note: "NEC All-Star. Scored the overtime winner against Gloucester, had a goal and two assists against Peabody and scored at Westfield." },
-          { name: "Evan Morey", note: "NEC All-Star in goal. 22 saves in his first game in net, at Gloucester, and a 16-save shutout of Triton." },
-          { name: "Thomas Fish", note: "Captain. A hat trick and an assist in the 9–0 win over Triton, and the MIAA Bruins Sportsmanship Award." },
+          { name: "Cooper Dunham", grade: "Sr.", note: "NEC All-Conference. A hat trick and an assist in the 4–1 tournament win at Westfield." },
+          { name: "Owen Swanton", grade: "Jr.", note: "NEC All-Star. Scored the overtime winner against Gloucester." },
+          { name: "Evan Morey", note: "NEC All-Star in goal, with a 16-save shutout of Triton." },
+          { name: "Thomas Fish", note: "Captain and winner of the MIAA Bruins Sportsmanship Award." },
           { name: "Drew Godfried", note: "Captain and NEC All-Conference." },
-          { name: "Connor Dembowski", grade: "So.", note: "His first varsity goal came against Winthrop; three days later he scored twice at Peabody." }
+          { name: "Connor Dembowski", grade: "So.", note: "Scored his first varsity goal against Winthrop, then two at Peabody." }
         ]
       },
       {
@@ -497,9 +497,9 @@ const TEAMS = {
         ],
         note: "Game stories from the Boston Globe's high school scoreboard. Open a game to read its story.",
         keyPlayers: [
-          { name: "Seamus Cary", note: "Captain. A hat trick in the 5–2 win at Beverly and a goal in the 4–3 tournament win over Nashoba." },
-          { name: "Josh Henry", note: "Captain and NEC All-Conference. Two goals at Haverhill in the Newburyport Bank Classic and a goal against Nashoba. Salem News all-star." },
-          { name: "Colby Medeiros", note: "A first-period hat trick in the 3–2 win at Winthrop and two goals at Beverly." },
+          { name: "Seamus Cary", note: "Captain. A hat trick in the 5–2 win at Beverly." },
+          { name: "Josh Henry", note: "Captain, NEC All-Conference and a Salem News all-star." },
+          { name: "Colby Medeiros", note: "A first-period hat trick in the 3–2 win at Winthrop." },
           { name: "Cody Standring", note: "A 21-save shutout at Haverhill." }
         ],
         awards: "Salem News all-stars: Cooper Dunham, Josh Henry"
@@ -881,10 +881,10 @@ const TEAMS = {
         ],
         note: "Game stories from the Boston Globe's high school scoreboard. Open a game to read its story.",
         keyPlayers: [
-          { name: "Asuka Keough", grade: "Jr.", note: "NEHL All-Conference and a Boston Globe All-Scholastic honorable mention. The Panthers' top scorer in the Globe's stories: a hat trick against Winthrop to clinch the league title, and two goals and two assists against Andover." },
-          { name: "Avery LeBlanc", grade: "So.", note: "NEHL All-Star. The playmaker: four assists against Andover, three at Medford and two on Keough's goals at Peabody." },
-          { name: "Meredith Johnston", grade: "Sr.", note: "NEHL All-Conference. A first-period hat trick at Medford and two goals and an assist against Andover." },
-          { name: "Zoie Abell", note: "Broke a 2–2 tie in the upset of No. 13 Medfield and scored twice at Masconomet." },
+          { name: "Asuka Keough", grade: "Jr.", note: "NEHL All-Conference. Her hat trick against Winthrop clinched the league title." },
+          { name: "Avery LeBlanc", grade: "So.", note: "NEHL All-Star and the playmaker, with four assists against Andover." },
+          { name: "Meredith Johnston", grade: "Sr.", note: "NEHL All-Conference. A first-period hat trick at Medford." },
+          { name: "Zoie Abell", note: "Broke a 2–2 tie in the upset of No. 13 Medfield." },
           { name: "Ashley Freitas", note: "NEHL All-Star and the MIAA Bruins Sportsmanship Award." }
         ]
       },
@@ -1048,11 +1048,11 @@ const TEAMS = {
         ],
         note: "Game stories from the Boston Globe's high school scoreboard. Open a game to read its story.",
         keyPlayers: [
-          { name: "Meredith Johnston", grade: "Jr.", note: "Hat tricks against Medford and at Marblehead, plus two goals against Gloucester, Andover and Masconomet." },
-          { name: "Bradie Arnold", note: "A hat trick in the 9–3 win at Marblehead and two assists against Masconomet." },
-          { name: "Victoria Willington", grade: "Jr.", note: "In goal: shutouts of Medford and Marblehead, and 26 saves at Andover." },
-          { name: "Asuka Keough", grade: "So.", note: "Two goals and an assist in the shutout of Marblehead and two goals against Melrose." },
-          { name: "Morgan Linskey", note: "The overtime winner against Melrose and two goals against Newburyport." }
+          { name: "Meredith Johnston", grade: "Jr.", note: "Hat tricks against Medford and at Marblehead." },
+          { name: "Bradie Arnold", note: "A hat trick in the 9–3 win at Marblehead." },
+          { name: "Victoria Willington", grade: "Jr.", note: "In goal: shutouts of Medford and Marblehead." },
+          { name: "Asuka Keough", grade: "So.", note: "Two goals and an assist in the shutout of Marblehead." },
+          { name: "Morgan Linskey", note: "The overtime winner against Melrose." }
         ]
       },
       {
@@ -1134,8 +1134,8 @@ const TEAMS = {
     news: [],
     photos: [],
     returning: [
-      { name: "Asuka Keough", grade: "Sr.", note: "Last winter's top scorer, an NEHL All-Conference pick and a Boston Globe All-Scholastic honorable mention, with the title-clinching hat trick against Winthrop." },
-      { name: "Avery LeBlanc", grade: "Jr.", note: "An NEHL All-Star last winter, with four assists in one game against Andover." },
+      { name: "Asuka Keough", grade: "Sr.", note: "NEHL All-Conference and a Boston Globe All-Scholastic honorable mention last winter." },
+      { name: "Avery LeBlanc", grade: "Jr.", note: "NEHL All-Star last winter, with four assists against Andover." },
       { name: "Emily Tibbetts", grade: "Sr.", note: "Scored against Wakefield/Wilmington and Gloucester last winter." }
     ],
     returningNote: "Picked from last winter's results and game stories.",

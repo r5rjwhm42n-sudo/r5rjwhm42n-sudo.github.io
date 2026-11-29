@@ -99,10 +99,10 @@ const TEAMS = {
         ],
         note: "Every meet on the school's ArbiterLive schedule, with scores from ArbiterLive and the Boston Globe. The 6–1 record, the captains and the honors are from the Salem News, the Boston Globe and Local Headline News; the season high, 148.4 against Essex Tech, was the best regular-season score of the winter.",
         keyPlayers: [
-          { name: "Kaylee Wescott", note: "NEC/CAL MVP and Boston Globe All-Scholastic as a sophomore. Won the MIAA State Individuals all-around, then took 2nd in the all-around at both the North sectional and the state meet." },
-          { name: "Camryn Donovan", note: "Senior captain, NEC/CAL all-star and Boston Globe All-Scholastic; 4th in the all-around at the state meet." },
+          { name: "Kaylee Wescott", note: "NEC/CAL MVP and Boston Globe All-Scholastic; won the MIAA State Individuals all-around." },
+          { name: "Camryn Donovan", note: "Senior captain and Boston Globe All-Scholastic; 4th in the state all-around." },
           { name: "Maddie Wescott", note: "Senior captain, a captain for three winters." },
-          { name: "Sophia Catinazzo", note: "NEC/CAL all-star as a sophomore; 7th on vault at the North sectional." },
+          { name: "Sophia Catinazzo", note: "NEC/CAL all-star as a sophomore." },
           { name: "Callie Donovan", note: "NEC/CAL all-star for the second straight winter." }
         ],
         tiles: [["Record", "6–1", "Regular season, per the Salem News"], ["Season high", "148.4", "vs. Essex Tech, Feb. 9"]]
@@ -126,8 +126,8 @@ const TEAMS = {
         note: "Every meet on the school's ArbiterLive schedule, with the scores entered there and Masconomet's score from its own results page. Postseason results are from the Salem News.",
         record: "5–1",
         keyPlayers: [
-          { name: "Kaylee Wescott", note: "Won the North sectional all-around title (38.725) as a freshman and was the NEC all-around all-star." },
-          { name: "Camryn Donovan", note: "NEC all-star on bars (9.525 average) and 7th in the all-around at the North sectional." },
+          { name: "Kaylee Wescott", note: "North sectional all-around champion (38.725) as a freshman." },
+          { name: "Camryn Donovan", note: "NEC all-star on bars (9.525 average)." },
           { name: "Callie Donovan", note: "NEC all-star on vault (9.225 average)." },
           { name: "Maddie Wescott", note: "Team captain for the second straight winter." }
         ],

@@ -442,7 +442,7 @@
       card.querySelector(".tc-live").innerHTML = `
         ${recs ? `<div class="tc-recs">${recs}<span class="tc-recs-k">${s.teams.length > 1 ? "Records" : "Record"}</span></div>`
           : !last && (next || s.teams.some((t) => t.last)) ? `<div class="tc-recs"><span class="tc-recs-k">${next ? `Opens ${dayShort(next.date)}` : "Schedule coming soon"}</span></div>${
-              s.teams.some((t) => t.last) ? `<div class="tc-rank">Last season: ${s.teams.filter((t) => t.last).map((t) => esc(`${t.label ? `${t.label} ` : ""}${t.last.split(" in ")[0]}`)).join(" · ")}</div>` : ""}`
+              s.teams.some((t) => t.last) ? `<div class="tc-rank">Last ${SEASON === "winter" ? "winter" : "season"}: ${s.teams.filter((t) => t.last).map((t) => esc(`${t.label ? `${t.label} ` : ""}${t.last.split(" in ")[0]}`)).join(" · ")}</div>` : ""}`
           : `<div class="tc-recs"><span class="tc-recs-k">Season under way</span></div>`}
         ${rank ? `<div class="tc-rank">${esc(rank)}</div>` : ""}
         <dl class="tc-games">

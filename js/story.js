@@ -5,8 +5,8 @@
    race each other (rushing yards, goals or kills) as the games go by.
    Built from the site's data.js, so it grows with every result.
    The winter sites (one data.js with SPORT and TEAMS) pass their sport and
-   team in as WIN; before a winter team's first game it replays last winter,
-   at the top of Past Seasons.
+   team in as WIN. Like the fall sites, it tells this season's story, so it
+   shows up after a team's first result.
    ===================================================================== */
 (function (WIN) {
   const SPORT = location.pathname.split("/").filter(Boolean)[0];
@@ -40,14 +40,6 @@
       score: `${g.us}–${g.them}`, us: g.us, them: g.them, margin: g.us - g.them, home: g.home, sets: g.sets, raw: g }));
     const ahead = real.filter((g) => !g.result && !g.dateTbd && new Date(g.date) > Date.now() - 3 * 36e5).slice(0, 4)
       .map((g) => ({ id: g.id, date: g.date, abbr: abbr(g.opponent), title: vs(g) }));
-    if (WIN && !games.length) {
-      /* preseason: last winter, from the Past Seasons rows [date, home, opponent, type, result, us, them, ...] */
-      const p = (WIN.team.past || []).find((x) => (x.games || []).some((r) => /^[WLT]$/.test(r[4] || "") && r[5] != null));
-      if (!p) return { lines: [{ label: null, games: [] }], ahead: [] };
-      const pg = p.games.filter((r) => /^[WLT]$/.test(r[4] || "") && r[5] != null).map((r, i) => ({ id: `p${i}`, date: `${r[0]}T12:00`, abbr: abbr(r[2]),
-        title: `${r[1] ? "vs" : "at"} ${r[2]}`, result: r[4], score: `${r[5]}–${r[6]}`, us: r[5], them: r[6], margin: r[5] - r[6], home: !!r[1], raw: {} }));
-      return { lines: [{ label: null, games: pg }], attr: "data-past", unit: WIN.sport.game, ahead: [], past: p.season };
-    }
     return { lines: [{ label: null, games }], attr: "data-game", unit: WIN ? WIN.sport.game : SPORT === "volleyball" || SPORT === "golf" ? "match" : "game", ahead };
   }
 
@@ -172,7 +164,7 @@
       <path class="st-line" d="${d}" stroke="${COLORS[li]}" style="stroke-dasharray:${cum[cum.length - 1]};stroke-dashoffset:${cum[cum.length - 1]}" data-len="${cum[cum.length - 1]}"/>
       ${l.games.map((x, i) => {
         const [cx, cy] = pts[i], up = x.result !== "L";
-        return `<g class="st-node ${x.result}" ${S.attr}="${x.id}" data-step="${i}" style="--x:${cx}px;--y:${cy}px" ${S.past ? 'role="img"' : 'tabindex="0" role="button"'} aria-label="${esc(`${md(x.date)} ${x.title}, ${x.result} ${x.score}`)}">
+        return `<g class="st-node ${x.result}" ${S.attr}="${x.id}" data-step="${i}" style="--x:${cx}px;--y:${cy}px" tabindex="0" role="button" aria-label="${esc(`${md(x.date)} ${x.title}, ${x.result} ${x.score}`)}">
           <title>${esc(`${md(x.date)} · ${x.title} · ${x.result} ${x.score}`)}</title>
           <circle cx="${cx}" cy="${cy}" r="15" ${S.lines.length > 1 ? `stroke="${COLORS[li]}"` : ""}/>
           <text class="st-r" x="${cx}" y="${cy + 5}">${x.result}</text>
@@ -201,7 +193,7 @@
   const sec = document.createElement("section");
   sec.className = "block st";
   sec.innerHTML = `<div class="wrap">
-    <div class="section-head"><h2>${WIN ? esc(S.past || WIN.sport.season) : new Date(games[0]?.date || S.lines[1]?.games[0]?.date || Date.now()).getFullYear()} Season Story</h2>
+    <div class="section-head"><h2>${WIN ? esc(WIN.sport.season) : new Date(games[0]?.date || S.lines[1]?.games[0]?.date || Date.now()).getFullYear()} Season Story</h2>
       <button class="st-play" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.6M4 4v4h4"/></svg>Replay the season</button></div>
     <div class="card st-card">
       <div class="st-top">
@@ -210,14 +202,14 @@
         ${S.lines.length > 1 ? `<div class="st-key">${S.lines.map((l, i) => `<span><i style="background:${COLORS[i]}"></i>${l.label}</span>`).join("")}</div>` : `<div class="st-form" id="st-form"></div>`}
       </div>
       <div class="st-scroll">${svg}</div>
-      <p class="st-hint">Above the .500 line, the Falcons have won more than they've lost. ${S.past ? `This is last winter, ${S.unit} by ${S.unit}; this winter's story starts after the first ${S.unit}.` : `Tap any ${S.unit} for the ${WIN ? "details" : `full ${S.unit === "game" ? "box score" : "result"}`}.`}</p>
+      <p class="st-hint">Above the .500 line, the Falcons have won more than they've lost. Tap any ${S.unit} for the ${WIN ? "details" : `full ${S.unit === "game" ? "box score" : "result"}`}.</p>
     </div>
     <div class="st-grid2 ${R ? "" : "solo"}">
       ${R ? `<div class="card st-race"><div class="st-race-h"><h3>${R.label}</h3><span id="st-race-at">Season leaders</span></div><div class="st-bars" id="st-bars"></div></div>` : ""}
       <div class="st-beats">${B.map(([k, v, d], i) => `<div class="card st-beat" style="--i:${i}"><div class="k">${esc(k)}</div><div class="v">${esc(v)}</div><div class="d">${esc(d)}</div></div>`).join("")}</div>
     </div>
   </div>`;
-  const banner = ((S.past && document.getElementById("seasons")) || HISTORY || document.querySelector("main")).querySelector(".page-banner");
+  const banner = (HISTORY || document.querySelector("main")).querySelector(".page-banner");
   banner ? banner.after(sec) : document.querySelector("main")?.prepend(sec);
 
   /* ---------- Playback ---------- */

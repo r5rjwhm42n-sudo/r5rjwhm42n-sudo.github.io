@@ -123,3 +123,6 @@ table.records.results td.res-note { font-size: 14.5px; color: var(--muted); whit
 
 /* before the first game the strip is three plain tiles (the opener's countdown is on the scoreboard): even columns */
 @media (min-width: 981px) { .home-strip .strip:not(:has(.next-game)) { grid-template-columns: repeat(3, 1fr); } }
+
+/* Past Seasons now sits inside History: a little room above its game-by-game list */
+.bygame-h { margin: 34px 0 14px; }

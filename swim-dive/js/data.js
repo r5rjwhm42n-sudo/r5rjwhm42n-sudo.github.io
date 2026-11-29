@@ -86,9 +86,9 @@ const TEAMS = {
         photo: { src: "../images/teams/swim-dive.jpg", caption: "The 2025–26 Danvers swim and dive team. Photo from the Danvers High School athletics page." },
         post: "36th at the Division 2 state meet (6 points), all from Zachary Cotter's 11th in the 100 backstroke",
         keyPlayers: [
-          { name: "Zachary Cotter", note: "Senior. 11th in the 100 backstroke (57.70) and 17th in the 100 freestyle (51.13) at the Division 2 state meet, after 14th in the 100 free at the North sectional." },
-          { name: "Max Scott", note: "20th in the 100 breaststroke at the Division 2 state meet (1:06.18). An NEC All-Star, after NEC All-Conference the winter before. The MIAA's results list him in the class of 2029, which doesn't fit with a 2024–25 All-Conference pick; the two sources disagree." },
-          { name: "Caleb Clark", note: "An NEC All-Star (the Boston Globe's league list)." }
+          { name: "Zachary Cotter", note: "11th in the 100 backstroke (57.70) at the Division 2 state meet." },
+          { name: "Max Scott", note: "NEC All-Star. 20th in the 100 breaststroke (1:06.18) at the Division 2 state meet." },
+          { name: "Caleb Clark", note: "NEC All-Star." }
         ]
       },
       {
@@ -110,8 +110,8 @@ const TEAMS = {
         record: "3–4",
         post: "Zachary Cotter, 16th in the 100 backstroke at the Division 2 state meet",
         keyPlayers: [
-          { name: "Zachary Cotter", note: "NEC All-Conference and a Salem News all-star. 16th in the 100 backstroke at the Division 2 state meet (57.84) as a junior." },
-          { name: "Max Scott", note: "NEC All-Conference." },
+          { name: "Zachary Cotter", note: "NEC All-Conference and a Salem News all-star." },
+          { name: "Max Scott", note: "NEC All-Conference. (The MIAA lists a Max Scott in the class of 2029, which doesn't fit; the sources disagree.)" },
           { name: "Caleb Clark", note: "NEC All-Star." }
         ]
       },

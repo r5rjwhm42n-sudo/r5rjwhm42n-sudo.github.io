@@ -6,7 +6,7 @@
    ===================================================================== */
 (function () {
   const installed = () => matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
-  if (installed()) return;
+  if (installed()) { document.querySelector(".hub-hero .btn-app")?.remove(); return; }   // the button is in the page; not needed inside the app
 
   const ua = navigator.userAgent;
   const IOS = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
@@ -69,7 +69,7 @@
 
   const row = document.querySelector(".hub-hero .btn-row");
   if (!row) return;
-  const btn = document.createElement("button");
+  const btn = row.querySelector(".btn-app") || document.createElement("button");   // index.html and fall.html already have it
   btn.type = "button";
   btn.className = "btn btn-ghost btn-app";
   btn.innerHTML = `${ICONS.phone}Get the app`;
@@ -83,5 +83,5 @@
     }
     sheet();
   });
-  row.appendChild(btn);
+  if (!btn.isConnected) row.appendChild(btn);
 })();

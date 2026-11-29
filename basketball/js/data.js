@@ -221,10 +221,10 @@ const TEAMS = {
           {
             name: "Kyle Sillars",
             grade: "Sr.",
-            note: "Captain and NEC All-Star. MVP of the Gloucester Holiday Tournament (19 points, 6 steals, 5 assists in the final), with 23 points against Winthrop and 23 and 8 rebounds against Peabody. Salem News all-star."
+            note: "Captain, NEC All-Star and MVP of the Gloucester Holiday Tournament."
           },
-          { name: "Luca Tirella", note: "Captain and NEC All-Star. Double-doubles in three straight wins the Globe covered: 19 points and 13 rebounds at Gloucester, 20 and 15 against Peabody, 16 and 10 against Gloucester." },
-          { name: "Connor DiTomaso", grade: "Sr.", note: "Captain. His late 3-pointer sealed the 66–62 win over Peabody, Danvers' first over the Tanners in more than five years." },
+          { name: "Luca Tirella", note: "Captain and NEC All-Star, with double-doubles in three straight wins." },
+          { name: "Connor DiTomaso", grade: "Sr.", note: "Captain. His late 3-pointer sealed the 66–62 win over Peabody." },
           { name: "Randall Martin", note: "11 points and strong defense in the 60–56 win over Winthrop." }
         ],
         awards: "Salem News all-star: Kyle Sillars"
@@ -329,7 +329,7 @@ const TEAMS = {
         ],
         note: "Game stories from the Boston Globe's high school scoreboard. Open a game to read its story.",
         keyPlayers: [
-          { name: "Kevin Ahearn", note: "Captain. 18 points and 6 rebounds in the opening win at Bishop Fenwick." },
+          { name: "Kevin Ahearn", note: "Captain. 18 points and 6 rebounds in the opener at Bishop Fenwick." },
           { name: "Zach Calabro", note: "Captain. 15 points in each of the wins at Bishop Fenwick and at Winthrop." },
           { name: "Kyle Sillars", grade: "Jr.", note: "18 points, 8 rebounds and 6 assists at Bishop Fenwick." }
         ]
@@ -748,12 +748,12 @@ const TEAMS = {
           {
             name: "Angie Djoko",
             grade: "Sr.",
-            note: "NEC Player of the Year and the program's fourth 1,000-point scorer. Double-doubles almost every night: 27 points and 22 rebounds as Danvers beat Peabody to clinch its first NEC title since 2019, and 21 points, 20 rebounds and 8 steals against Masconomet."
+            note: "NEC Player of the Year and the program's fourth 1,000-point scorer."
           },
-          { name: "Annabel Boyd", grade: "Jr.", note: "NEC All-Star. 13 points and 5 assists against Masconomet, 12 points with two late 3-pointers at Marblehead, and 10 points, 5 rebounds and 5 assists at Swampscott." },
-          { name: "Kayda Brown", note: "Captain and NEC All-Star. 16 points with three 3-pointers against Revere, 13 against Manchester Essex and 12 in the 39–36 win over Beverly." },
-          { name: "Sienna Lynch", note: "NEC All-Star. 14 points and 4 assists at Manchester Essex, 11 points and 6 rebounds at Hamilton-Wenham, and three blocks against Saugus." },
-          { name: "Lila Flynn", note: "Captain and a defensive spark: 5 steals and 9 rebounds against Manchester Essex, 4 steals against Saugus." },
+          { name: "Annabel Boyd", grade: "Jr.", note: "NEC All-Star. 13 points and 5 assists against Masconomet." },
+          { name: "Kayda Brown", note: "Captain and NEC All-Star. 16 points with three 3-pointers against Revere." },
+          { name: "Sienna Lynch", note: "NEC All-Star. 14 points and 4 assists at Manchester Essex." },
+          { name: "Lila Flynn", note: "Captain and a defensive spark: 5 steals and 9 rebounds against Manchester Essex." },
           { name: "Stella Shairs", grade: "Fr.", note: "16 points, 7 rebounds and 5 steals in the win over Salem." }
         ]
       },

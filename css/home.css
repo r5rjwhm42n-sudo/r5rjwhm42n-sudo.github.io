@@ -601,3 +601,9 @@ button { font: inherit; color: inherit; cursor: pointer; }
 @media (max-width: 640px) {
   .news-btn { background: transparent; border-color: rgba(255, 255, 255, .55); color: var(--white); }
 }
+
+/* the hero's numbers and its Next Up card fill in once the teams' data arrives: keep their space from the start,
+   so nothing in the hero moves when they do (on a first visit that can take half a second) */
+.hero-stats { min-height: 107px; }
+@media (max-width: 640px) { .hero-stats { min-height: 80px; } }
+@media (min-width: 861px) { .hub-hero .next-up[hidden] { display: block; visibility: hidden; min-height: 391px; } }

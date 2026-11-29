@@ -211,9 +211,9 @@ const TEAMS = {
         photo: { src: "../images/teams/wrestling.jpg", caption: "The 2025–26 Danvers wrestling team. Photo from the Danvers High School athletics page." },
         note: "Every meet on the school's ArbiterLive schedule for the season. Scores come from ArbiterLive and the Boston Globe; tournaments are scored for individuals, and a few duals have no score on file. The season record is from the school's record book. Game stories from the Boston Globe's high school scoreboard. Open a meet to read its story. At the Division 3 state meet Logan Jacques (126 pounds) placed 6th and Dylan Kinney wrestled at 285; Danvers scored 11.5 points, 40th in the state. At the Division 3 North sectional Danvers scored 61 points with a 3rd-place finisher, a 4th and three 6ths; Tyngsborough/Dracut won.",
         keyPlayers: [
-          { name: "Logan Jacques", note: "NEC All-Star. Placed 6th at 126 pounds at the Division 3 state meet, a year after placing 5th at the North sectional." },
+          { name: "Logan Jacques", note: "NEC All-Star. 6th at 126 pounds at the Division 3 state meet." },
           { name: "Tommy Duval and Drew McMahon", note: "Won their bouts in the win at Triton." },
-          { name: "Dylan Kinney", note: "Qualified for the Division 3 state meet at 285 pounds from the North sectional." }
+          { name: "Dylan Kinney", note: "Qualified for the Division 3 state meet at 285 pounds." }
         ],
         post: "12th of 14 at the Division 3 North sectional; Logan Jacques 6th at 126 pounds at the Division 3 state meet"
       },
