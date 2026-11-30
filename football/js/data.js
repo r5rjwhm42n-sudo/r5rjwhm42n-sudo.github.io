@@ -45,7 +45,8 @@ const TEAM = {
       { seeds: [2, 7], score: [49, 14], date: "2026-11-13T19:00", site: "Doucette Stadium, Tewksbury" },
       { seeds: [3, 6], score: [40, 35], date: "2026-11-13T18:30", site: "Morse Field, Danvers" },
       { seeds: [1, 5], score: [28, 29], date: "2026-11-20T18:30", site: "Bridgewater-Raynham Regional High School, Bridgewater" },
-      { seeds: [2, 3], score: [28, 7], date: "2026-11-20T18:00", site: "Burlington High School, Burlington" }
+      { seeds: [2, 3], score: [28, 7], date: "2026-11-20T18:00", site: "Burlington High School, Burlington" },
+      { seeds: [2, 5], date: "2026-12-06T15:00", site: "Alumni Stadium, Boston College" }
     ]
   },
   headCoach: "Ryan Nolan",
