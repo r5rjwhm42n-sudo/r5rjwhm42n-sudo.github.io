@@ -141,3 +141,7 @@ table.records.results td.res-note { font-size: 14.5px; color: var(--muted); whit
 /* text for screen readers only */
 .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
 .book li b abbr { text-decoration: none; }
+/* record books: the marks share one column, as wide as the widest mark in the list, so every name starts at the same place */
+.book ol { display: grid; grid-template-columns: auto 1fr; column-gap: 10px; }
+.book li { grid-column: 1 / -1; grid-template-columns: subgrid; }
+.book li b { font-variant-numeric: tabular-nums; }
