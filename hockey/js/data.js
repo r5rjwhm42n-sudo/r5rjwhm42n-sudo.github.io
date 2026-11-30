@@ -724,7 +724,17 @@ const TEAMS = {
       { kind: "Instagram", title: "@danversfalconsathletics", text: "The Danvers High School athletic department's Instagram: game days, results and photos for every team.", url: "https://www.instagram.com/danversfalconsathletics/", go: "Instagram" }
     ],
     news: [],
-    photos: [],
+    photos: [
+      { src: "images/action/goalie-in-the-crease.jpg", caption: "The goalie set in the crease", credit: "@danversfalconsathletics" },
+      { src: "images/action/skating-it-up-ice.jpg", caption: "Carrying it up the ice", credit: "@danversfalconsathletics" },
+      { src: "images/action/letting-it-go.jpg", caption: "Letting a shot go", credit: "@danversfalconsathletics" },
+      { src: "images/action/on-the-rush.jpg", caption: "The Falcons on the rush", credit: "@danversfalconsathletics" },
+      { src: "images/action/goal-at-the-bench.jpg", caption: "Celebrating a goal at the bench", credit: "@danversfalconsathletics" },
+      { src: "images/action/in-front-of-the-net.jpg", caption: "A battle in front of the net", credit: "@danversfalconsathletics" },
+      { src: "images/action/past-the-bench.jpg", caption: "Skating past the bench", credit: "@danversfalconsathletics" },
+      { src: "images/action/pink-tape.jpg", caption: "Skating with the puck", credit: "@danversfalconsathletics" },
+      { src: "images/action/goal-celebration.jpg", caption: "A goal celebration", credit: "@danversfalconsathletics" }
+    ],
     returning: [
       { name: "Owen Swanton", grade: "Sr.", note: "NEC All-Star last winter and the overtime hero against Gloucester." },
       { name: "Connor Dembowski", grade: "Jr.", note: "Two goals at Peabody as a sophomore." },

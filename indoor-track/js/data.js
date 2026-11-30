@@ -250,7 +250,9 @@ const TEAMS = {
       { kind: "Instagram", title: "@danversfalconsathletics", text: "The Danvers High School athletic department's Instagram: game days, results and photos for every team.", url: "https://www.instagram.com/danversfalconsathletics/", go: "Instagram" }
     ],
     news: [],
-    photos: [],
+    photos: [
+      { src: "images/action/side-by-side.jpg", caption: "Side by side down the straight", credit: "@danversfalconsathletics" }
+    ],
     returningNote: "Every Falcon who competed at last winter's state meets and is back this winter. The cards are written in js/athletes.js.",
     returningTitle: "Returning athletes to watch",
     division: "MIAA Division 4",
@@ -473,7 +475,10 @@ const TEAMS = {
       { kind: "Instagram", title: "@danversfalconsathletics", text: "The Danvers High School athletic department's Instagram: game days, results and photos for every team.", url: "https://www.instagram.com/danversfalconsathletics/", go: "Instagram" }
     ],
     news: [],
-    photos: [],
+    photos: [
+      { src: "images/action/in-the-pack.jpg", caption: "Running in the pack", credit: "@danversfalconsathletics" },
+      { src: "images/action/high-jump.jpg", caption: "Clearing the bar in the high jump", credit: "@danversfalconsathletics" }
+    ],
     returningNote: "Every Falcon who competed at last winter's state meets and is back this winter. The cards are written in js/athletes.js.",
     returningTitle: "Returning athletes to watch",
     division: "MIAA Division 4",

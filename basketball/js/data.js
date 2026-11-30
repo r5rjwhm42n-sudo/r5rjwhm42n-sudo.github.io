@@ -498,7 +498,12 @@ const TEAMS = {
       { kind: "Instagram", title: "@danversfalconsathletics", text: "The Danvers High School athletic department's Instagram: game days, results and photos for every team.", url: "https://www.instagram.com/danversfalconsathletics/", go: "Instagram" }
     ],
     news: [],
-    photos: [],
+    photos: [
+      { src: "images/action/going-up.jpg", caption: "Going up at the rim", credit: "@danversfalconsathletics" },
+      { src: "images/action/on-defense.jpg", caption: "Locked in on defense", credit: "@danversfalconsathletics" },
+      { src: "images/action/bringing-it-up.jpg", caption: "Bringing the ball up the floor", credit: "@danversfalconsathletics" },
+      { src: "images/action/taking-it-to-the-hole.jpg", caption: "Attacking off the dribble", credit: "@danversfalconsathletics" }
+    ],
     division: "MIAA Division 2"
   },
 
@@ -959,7 +964,9 @@ const TEAMS = {
         url: "https://www.salemnews.com/sports/danvers-star-djoko-named-nec-player-of-the-year/article_cbe94190-178b-4ec5-969d-576d0f0b71fc.html"
       }
     ],
-    photos: [],
+    photos: [
+      { src: "images/action/pushing-the-pace.jpg", caption: "Pushing the pace", credit: "@danversfalconsathletics" }
+    ],
     returning: [
       { name: "Annabel Boyd", grade: "Sr.", note: "NEC All-Star last winter, and on the varsity since her sophomore year." },
       { name: "Kendall Murphy", grade: "Sr.", note: "6 points, 7 rebounds and 6 assists at Masconomet last winter." },

@@ -172,7 +172,7 @@
       try {
         S[f] = ADAPT[f](all[i]);
         /* soccer keeps a photo list per team */
-        S[f].photos = S[f].photos || all[i].PHOTOS || (all[i].TEAMS ? ["girls", "boys"].flatMap((k) => (all[i].TEAMS[k].photos || []).map((p) => ({ ...p, team: all[i].TEAMS[k].label }))) : []);
+        S[f].photos = S[f].photos || all[i].PHOTOS || (all[i].TEAMS ? Object.values(all[i].TEAMS).flatMap((T) => (T.photos || []).map((p) => ({ ...p, team: T.label }))) : []);
       } catch (e) { console.warn(`Hub: could not read ${f} data`, e); }
     });
     if (!Object.keys(S).length) { $("#ticker").hidden = true; return; }

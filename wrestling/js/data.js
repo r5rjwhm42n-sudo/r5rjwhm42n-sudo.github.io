@@ -401,7 +401,11 @@ const TEAMS = {
       { kind: "Instagram", title: "@danversfalconsathletics", text: "The Danvers High School athletic department's Instagram: game days, results and photos for every team.", url: "https://www.instagram.com/danversfalconsathletics/", go: "Instagram" }
     ],
     news: [],
-    photos: [],
+    photos: [
+      { src: "images/action/on-the-mat.jpg", caption: "Working on the mat against Gloucester", credit: "@danversfalconsathletics" },
+      { src: "images/action/takedown.jpg", caption: "Driving for a takedown", credit: "@danversfalconsathletics" },
+      { src: "images/action/face-off.jpg", caption: "Squaring off", credit: "@danversfalconsathletics" }
+    ],
     division: "MIAA Division 3"
   }
 };
