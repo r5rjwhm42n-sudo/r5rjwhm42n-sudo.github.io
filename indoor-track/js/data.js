@@ -43,7 +43,7 @@ const TEAMS = {
     stripTile: ["NEC Championship", "Jan 30", "Reggie Lewis Center, Boston"],
     scheduleNote: "The schedule is from the school's ArbiterLive page and the Falcons athletics site, and can change. State divisional and All-State meets follow the conference championship for athletes who qualify.",
     links: { school: "https://danverspublicschools.org/dhs/athletics/winter-track-and-field/", schedule: "https://www.arbiterlive.com/Teams?entityId=5538" },
-    staff: [["Head coach", "Tom Walsh"], ["Assistant coaches", "Tim West, Pat Hennessey & Jeff Bartlett"]],
+    staff: [["Head coach", "Tom Walsh"], ["Assistant coaches", "Pat Hennessey & Jeff Bartlett"]],
     about: [
       "Danvers runs winter track and field for boys and girls of every experience level. No background is needed, and many Falcons are multi-sport athletes trying the sport for the first time. Athletes are encouraged to try different events through the season.",
       "The Falcons compete in the Northeastern Conference against schools such as Marblehead, Peabody and Saugus, and the meets with Beverly and Swampscott are the most anticipated of the winter. Each year Danvers athletes qualify for the state divisional and All-State meets.",
@@ -168,6 +168,7 @@ const TEAMS = {
         season: "2025–26",
         record: "3–6",
         coach: "Tom Walsh",
+        captains: "Ben Wilhelm, Mason Ellsworth, Zach Dunn",
         allLeague: "Zach Dunn",
         allStars: "Julian Capece",
         games: [
@@ -228,7 +229,7 @@ const TEAMS = {
       [2013, null, null, null, "John Norris", "Unbeaten in the NEC South (7–0)", ""]
     ],
     honors: [
-      { year: 2026, captains: "", allLeague: "Zach Dunn", note: "NEC All-Star: Julian Capece; Salem News all-star: Zach Dunn" },
+      { year: 2026, captains: "Ben Wilhelm, Mason Ellsworth, Zach Dunn", allLeague: "Zach Dunn", note: "NEC All-Star: Julian Capece; Salem News all-star: Zach Dunn" },
       { year: 2025, captains: "", allLeague: "Owen Shanbar, Will Conklin", note: "William Conklin, Division 4 two-mile champion; Meet of Champions: JJ Rooney (mile), William Conklin (two-mile); Salem News all-star: Will Conklin" },
       { year: 2024, captains: "", allLeague: "", note: "Sean Moore, Division 4 two-mile champion and 8th at the Meet of Champions; William Conklin 2nd in the Division 4 two-mile" },
       { year: 2023, captains: "", allLeague: "", note: "Will Conklin, 7th in the Division 2 two-mile as a sophomore; Chris McCrea, 8th in the 600" },
@@ -270,7 +271,7 @@ const TEAMS = {
     stripTile: ["NEC Championship", "Jan 30", "Reggie Lewis Center, Boston"],
     scheduleNote: "The schedule is from the school's ArbiterLive page and the Falcons athletics site, and can change. State divisional and All-State meets follow the conference championship for athletes who qualify.",
     links: { school: "https://danverspublicschools.org/dhs/athletics/winter-track-and-field/", schedule: "https://www.arbiterlive.com/Teams?entityId=5538" },
-    staff: [["Head coach", "Erin St. Pierre"], ["Assistant coaches", "Tim West, Pat Hennessey & Jeff Bartlett"]],
+    staff: [["Head coach", "Erin St. Pierre"], ["Assistant coaches", "Pat Hennessey & Jeff Bartlett"]],
     about: [
       "Danvers runs winter track and field for boys and girls of every experience level. No background is needed, and many Falcons are multi-sport athletes trying the sport for the first time. Athletes are encouraged to try different events through the season.",
       "The Falcons compete in the Northeastern Conference against schools such as Marblehead, Peabody and Saugus, and the meets with Beverly and Swampscott are the most anticipated of the winter. Each year Danvers athletes qualify for the state divisional and All-State meets.",

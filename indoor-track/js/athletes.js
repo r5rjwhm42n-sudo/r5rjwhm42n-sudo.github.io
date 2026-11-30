@@ -772,11 +772,6 @@
     "name": "Marcus Morais",
     "grade": "Sr.",
     "note": "Last winter: 26th in the mile (5:04.62) at the Division 4 meet."
-   },
-   {
-    "name": "Braylon Al-Nabulsi",
-    "grade": "Sr.",
-    "note": "Last winter: 12th in the 4x200 relay (1:35.89) with Julian Capece, Jack Curcuru and Zachary Dunn at the Division 4 meet."
    }
   ],
   "girls": [
