@@ -491,7 +491,7 @@
       x: Math.random() * W, y: Math.random() * H * 1.1 - H * 0.2, r: 1 + Math.random() * 2.4,
       vy: 0.35 + Math.random() * 0.75, sway: Math.random() * Math.PI * 2, vs: 0.008 + Math.random() * 0.014, a: 0.5 + Math.random() * 0.4
     }));
-    const RUN = 10000, FADE = 2000;   // ten seconds in all, the last two fading out
+    const RUN = 4000, FADE = 1000;   // four seconds in all, the last one fading out (the site owner's pick, Nov. 30, 2026)
     let start = null, last = null;
     const frame = (t) => {
       if (start == null) start = last = t;
