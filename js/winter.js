@@ -605,12 +605,33 @@
     $("#champions").innerHTML = (T.champions || []).map(([year, name, what]) => `<tr><td class="yr">${esc(year)}</td><td><b>${esc(name)}</b></td><td>${esc(what)}</td></tr>`).join("");
     hide($("#champions"), !(T.champions || []).length);
 
-    const book = (title, lists) => `
-      <h3 class="book-head">${title}</h3>
-      <div class="grid g4">${Object.entries(lists).map(([cat, rows]) => `
-        <div class="card book"><div class="k">${cat}</div><ol>${rows.map(([name, num, when]) =>
-          `<li><b>${num}</b><span>${esc(name)}${when ? `<small>${esc(when)}</small>` : ""}</span></li>`).join("")}</ol></div>`).join("")}</div>`;
+    /* a record book: a card per event, its top five showing ("Show all" for the rest), or, for a long book in "pick"
+       mode, a row of event buttons and one event's whole list at a time */
+    const RB = window.RB_MODE || "fold", TOP = 5;
+    const entry = ([name, num, when], i) => `<li${RB === "fold" && i >= TOP ? ' class="rb-more" hidden' : ""}><b>${esc(num)}</b><span>${esc(name)}${when ? `<small>${esc(when)}</small>` : ""}</span></li>`;
+    const card = ([cat, rows], i, pick, first = 0) => `
+        <div class="card book"${pick ? ` data-i="${i}"${i !== first ? " hidden" : ""}` : ""}><div class="k">${esc(cat)}</div><ol>${rows.map(entry).join("")}</ol>${
+          !pick && RB === "fold" && rows.length > TOP ? `<button type="button" class="rb-all" aria-expanded="false">Show all ${rows.length}</button>` : ""}</div>`;
+    const book = (title, lists) => {
+      const ents = Object.entries(lists), pick = RB === "pick" && ents.length > 8;
+      const first = Math.max(0, ents.findIndex(([cat]) => /^55 meters$/i.test(cat)));   // open on the event most runners know
+      return `<h3 class="book-head">${title}</h3>` + (pick
+        ? `<div class="filters book-pick" role="tablist" aria-label="Choose an event">${ents.map(([cat], i) => `<button type="button" class="chip" role="tab" aria-selected="${i === first}" data-i="${i}">${esc(cat)}</button>`).join("")}</div>
+           <div class="book-one">${ents.map((e, i) => card(e, i, true, first)).join("")}</div>`
+        : `<div class="grid g4">${ents.map((e, i) => card(e, i, false)).join("")}</div>`);
+    };
     $("#record-book").innerHTML = T.records ? Object.entries(T.records).map(([title, lists]) => book(esc(title), lists)).join("") : "";
+    /* the open event's button in view in a row that scrolls */
+    $$("#record-book .book-pick").forEach((w) => { const on = w.querySelector('[aria-selected="true"]'); if (on) w.scrollLeft = Math.max(0, on.offsetLeft - w.offsetLeft - 8); });
+    $("#record-book").addEventListener("click", (e) => {
+      const all = e.target.closest(".rb-all");
+      if (all) { all.closest(".book").querySelectorAll(".rb-more").forEach((li) => { li.hidden = false; }); all.remove(); return; }
+      const chip = e.target.closest(".book-pick .chip");
+      if (!chip) return;
+      const wrap = chip.closest(".book-pick");
+      wrap.querySelectorAll(".chip").forEach((c) => c.setAttribute("aria-selected", String(c === chip)));
+      wrap.nextElementSibling.querySelectorAll(".book").forEach((c) => { c.hidden = c.dataset.i !== chip.dataset.i; });
+    });
     hide($("#record-book"), !T.records);
     if (T.links?.recordBook) $("#record-book-link").href = T.links.recordBook; else $("#record-book-link").hidden = true;
 
