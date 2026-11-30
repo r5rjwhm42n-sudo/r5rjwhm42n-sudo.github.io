@@ -138,3 +138,6 @@ table.records.results td.res-note { font-size: 14.5px; color: var(--muted); whit
   .book-pick::-webkit-scrollbar { display: none; }
   .book-pick .chip { flex: none; }
 }
+/* text for screen readers only */
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
+.book li b abbr { text-decoration: none; }

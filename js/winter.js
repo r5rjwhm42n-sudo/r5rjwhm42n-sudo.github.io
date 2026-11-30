@@ -607,8 +607,10 @@
 
     /* a record book: a card per event, its top five showing ("Show all" for the rest), or, for a long book in "pick"
        mode, a row of event buttons and one event's whole list at a time */
-    const RB = window.RB_MODE || "fold", TOP = 5;
-    const entry = ([name, num, when], i) => `<li${RB === "fold" && i >= TOP ? ' class="rb-more" hidden' : ""}><b>${esc(num)}</b><span>${esc(name)}${when ? `<small>${esc(when)}</small>` : ""}</span></li>`;
+    const RB = window.RB_MODE || "pick", TOP = 5;   // the design panel picked one event at a time
+    /* a hand-timed mark ("6.5h"): the h is spelled out for screen readers, so it isn't read as hours */
+    const mark = (num) => (/^[\d:.]+h$/.test(num) ? `${esc(num.slice(0, -1))}<abbr title="hand-timed">h</abbr><span class="vh"> hand-timed</span>` : esc(num));
+    const entry = ([name, num, when], i) => `<li${RB === "fold" && i >= TOP ? ' class="rb-more" hidden' : ""}><b>${mark(num)}</b><span>${esc(name)}${when ? `<small>${esc(when)}</small>` : ""}</span></li>`;
     const card = ([cat, rows], i, pick, first = 0) => `
         <div class="card book"${pick ? ` data-i="${i}"${i !== first ? " hidden" : ""}` : ""}><div class="k">${esc(cat)}</div><ol>${rows.map(entry).join("")}</ol>${
           !pick && RB === "fold" && rows.length > TOP ? `<button type="button" class="rb-all" aria-expanded="false">Show all ${rows.length}</button>` : ""}</div>`;
@@ -622,7 +624,16 @@
     };
     $("#record-book").innerHTML = T.records ? Object.entries(T.records).map(([title, lists]) => book(esc(title), lists)).join("") : "";
     /* the open event's button in view in a row that scrolls */
-    $$("#record-book .book-pick").forEach((w) => { const on = w.querySelector('[aria-selected="true"]'); if (on) w.scrollLeft = Math.max(0, on.offsetLeft - w.offsetLeft - 8); });
+    const seat = () => $$("#record-book .book-pick").forEach((w) => {
+      const on = w.querySelector('[aria-selected="true"]');
+      if (!on || w.scrollWidth <= w.clientWidth + 2) return;
+      const r = on.getBoundingClientRect(), wr = w.getBoundingClientRect();
+      if (r.left >= wr.left && r.right <= wr.right - 28) return;   // already fully in view
+      w.scrollLeft += r.left - wr.left - 16;   // the page's own 16px inset
+    });
+    seat();
+    document.fonts?.ready.then(seat);   // button widths change once the fonts arrive
+    addEventListener("load", seat, { once: true });
     $("#record-book").addEventListener("click", (e) => {
       const all = e.target.closest(".rb-all");
       if (all) { all.closest(".book").querySelectorAll(".rb-more").forEach((li) => { li.hidden = false; }); all.remove(); return; }
