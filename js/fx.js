@@ -5,9 +5,8 @@
      · team sites: a round Menu button with a full-screen menu that jumps to each
        section of the sport's one long page ("You're here" follows the scroll) and
        to the other sports (first visit: a one-time note under the button)
-     · hover effects: button sweeps and arrows, a pull toward the mouse, card tilt
-       and shine, and a dot-and-ring cursor (the last three for a mouse only)
-     · sound effects made in the browser (no sound files), always on
+     · hover effects: button sweeps and arrows, a pull toward the mouse, and card
+       tilt and shine (the last two for a mouse only); no sounds and no custom cursor
    ===================================================================== */
 (function () {
   const ROOT = new URL("..", document.currentScript.src).href;   // the site root, from /js/fx.js
@@ -19,85 +18,8 @@
   document.readyState === "loading" ? document.addEventListener("DOMContentLoaded", ready) : ready();   // after any deferred script too
   const OUT = 'target="_blank" rel="noopener"';
 
-  /* ---------- Sound: always on; it plays from the visitor's first click, tap or key press (browsers allow nothing sooner) ---------- */
-  const Sound = (function () {
-    let ctx = null, master = null, last = 0, kicked = false;
-    function make() {
-      if (ctx) return;
-      try {
-        const AC = window.AudioContext || window.webkitAudioContext;
-        ctx = new AC();
-        master = ctx.createGain();
-        master.gain.value = .9;
-        master.connect(ctx.destination);
-      } catch (e) { ctx = null; }
-    }
-    /* browsers only let a page play sound after a click, tap or key press on it; this runs on each of those */
-    function unlock() {
-      make();
-      if (!ctx || ctx.state === "running") return;
-      ctx.resume().catch(() => {});
-      if (!kicked) {   // older iPhones only open up once something actually plays during the tap: a silent blip
-        kicked = true;
-        try { const s = ctx.createBufferSource(); s.buffer = ctx.createBuffer(1, 1, 22050); s.connect(ctx.destination); s.start(0); } catch (e) { /* not needed elsewhere */ }
-      }
-    }
-    /* a visitor who already clicked on this site may hear sound on the next page straight away where the
-       browser says so (Chrome, Edge, Firefox); everywhere else the player is made during the first click,
-       which is the one way Safari reliably allows */
-    function wake() {
-      if (ctx) return;
-      const policy = navigator.getAutoplayPolicy ? navigator.getAutoplayPolicy("audiocontext") : null;
-      const ua = navigator.userActivation;
-      let fromHere = false;
-      try { fromHere = new URL(document.referrer).origin === location.origin; } catch (e) { /* no referrer */ }
-      if (policy === "allowed" || (policy === null && fromHere && ua && ua.hasBeenActive)) make();
-    }
-    function ready() {
-      if (!ctx) return false;
-      if (ctx.state === "running") return true;
-      ctx.resume().catch(() => {});
-      /* not allowed to play yet: only queue a sound during the click or key press that starts it,
-         so hover ticks don't pile up and all play at once later */
-      const ua = navigator.userActivation;
-      return !ua || ua.isActive;
-    }
-    function tone(o) {
-      if (!ready()) return;
-      const t = ctx.currentTime + (o.delay || 0), osc = ctx.createOscillator(), g = ctx.createGain();
-      osc.type = o.type || "sine";
-      osc.frequency.setValueAtTime(o.f, t);
-      if (o.f2) osc.frequency.exponentialRampToValueAtTime(o.f2, t + o.d);
-      g.gain.setValueAtTime(.0001, t);
-      g.gain.exponentialRampToValueAtTime(o.g, t + .008);
-      g.gain.exponentialRampToValueAtTime(.0001, t + o.d);
-      osc.connect(g); g.connect(master);
-      osc.start(t); osc.stop(t + o.d + .03);
-    }
-    function noise(o) {
-      if (!ready()) return;
-      const t = ctx.currentTime, len = Math.floor(ctx.sampleRate * o.d), buf = ctx.createBuffer(1, len, ctx.sampleRate), data = buf.getChannelData(0);
-      for (let i = 0; i < len; i++) data[i] = Math.random() * 2 - 1;
-      const src = ctx.createBufferSource(), f = ctx.createBiquadFilter(), g = ctx.createGain();
-      src.buffer = buf;
-      f.type = "bandpass"; f.Q.value = 1.3;
-      f.frequency.setValueAtTime(o.from, t);
-      f.frequency.exponentialRampToValueAtTime(o.to, t + o.d);
-      g.gain.setValueAtTime(.0001, t);
-      g.gain.exponentialRampToValueAtTime(o.g, t + o.d * .35);
-      g.gain.exponentialRampToValueAtTime(.0001, t + o.d);
-      src.connect(f); f.connect(g); g.connect(master);
-      src.start(t); src.stop(t + o.d + .02);
-    }
-    return {
-      unlock,
-      wake,
-      revive() { if (ctx && ctx.state !== "running") ctx.resume().catch(() => {}); },
-      hover() { const n = performance.now(); if (n - last < 70) return; last = n; tone({ f: 2100, d: .035, g: .024, type: "triangle" }); },   // soft tick
-      click() { tone({ f: 660, f2: 320, d: .09, g: .055 }); },                                     // tap
-      swish() { noise({ d: .34, g: .06, from: 500, to: 5600 }); },                                 // a menu opens, a tab changes
-    };
-  })();
+  /* ---------- Sound: turned off at the site owner's request (Nov. 30, 2026); calls to it do nothing ---------- */
+  const Sound = { wake() {}, unlock() {}, revive() {}, click() {}, hover() {}, swish() {} };
 
   /* ---------- Footer ---------- */
   /* The front page (index.html) shows the winter sports, the season under way; the fall sports have their own
@@ -844,54 +766,5 @@
     });
     document.addEventListener("pointerout", (e) => { if (!e.relatedTarget) hide(); });
   }
-  if (MOUSE.matches && MOTION_OK.matches) cursor();
-
-  /* ---------- Sound effects (always on) ---------- */
-  /* sound can start on any click, tap or key press (browsers differ on which one counts) */
-  Sound.wake();
-  ["pointerdown", "pointerup", "mousedown", "touchend", "click"].forEach((type) => document.addEventListener(type, Sound.unlock, { capture: true, passive: true }));
-  addEventListener("pageshow", (e) => { if (e.persisted) Sound.revive(); });   // back to a page the browser kept in memory
-
-  /* a tap on every click: on press with a mouse; on phones when the tap lands (that's when they allow sound) */
-  let pressType = "mouse";
-  const tapTarget = (t) => t.closest("a, button");
-  document.addEventListener("pointerdown", (e) => {
-    pressType = e.pointerType;
-    if (e.pointerType === "mouse" && tapTarget(e.target)) Sound.click();
-  }, true);
-  document.addEventListener("click", (e) => {
-    if (pressType !== "mouse" && e.detail > 0 && tapTarget(e.target)) Sound.click();
-    pressType = "mouse";
-  }, true);
-  document.addEventListener("keydown", (e) => {
-    Sound.unlock();
-    const a = document.activeElement;
-    if ((e.key === "Enter" || e.key === " ") && a && a.matches("a, button")) Sound.click();
-  }, true);
-
-  /* a soft tick on hover (mouse only) */
-  const HOVERABLE = `a[href], button, [role="button"], [role="tab"], summary, ${CARDS}`;
-  let lastHover = null;
-  document.addEventListener("pointerover", (e) => {
-    if (e.pointerType !== "mouse") return;
-    const t = e.target.closest(HOVERABLE);
-    if (t && t !== lastHover) { lastHover = t; Sound.hover(); } else if (!t) lastHover = null;
-  });
-
-  /* a swish when a menu or dropdown opens, or a tab or filter changes */
-  const SWITCHES = '[aria-expanded], [role="tab"], [aria-pressed]';
-  const isOn = (el) => ["aria-expanded", "aria-selected", "aria-pressed"].some((a) => el.getAttribute(a) === "true");
-  let pressed = null;
-  document.addEventListener("click", (e) => {
-    const el = e.target.closest(SWITCHES);
-    pressed = el && !el.matches(".fx-menu-btn") ? { el, was: isOn(el) } : null;   // the Menu button swishes on its own
-  }, true);
-  document.addEventListener("click", () => {
-    if (pressed && !pressed.was && (!pressed.el.isConnected || isOn(pressed.el))) Sound.swish();
-    pressed = null;
-  });
-  /* pop-up windows: game details, search, the app sheet */
-  new MutationObserver((list) => {
-    if (list.some((m) => m.target.matches("dialog[open], details[open]"))) Sound.swish();
-  }).observe(document.body, { subtree: true, attributes: true, attributeFilter: ["open"] });
+  /* the custom dot-and-ring cursor is off at the site owner's request (Nov. 30, 2026): the normal pointer everywhere */
 })();
