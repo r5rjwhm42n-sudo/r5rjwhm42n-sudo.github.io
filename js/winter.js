@@ -615,7 +615,7 @@
         <div class="card book"${pick ? ` data-i="${i}"${i !== first ? " hidden" : ""}` : ""}><div class="k">${esc(cat)}</div><ol>${rows.map(entry).join("")}</ol>${
           !pick && RB === "fold" && rows.length > TOP ? `<button type="button" class="rb-all" aria-expanded="false">Show all ${rows.length}</button>` : ""}</div>`;
     const book = (title, lists) => {
-      const ents = Object.entries(lists), pick = RB === "pick" && ents.length > 8;
+      const ents = Object.entries(lists), pick = RB === "pick" && ents.length > 3;
       const first = Math.max(0, ents.findIndex(([cat]) => /^55 meters$/i.test(cat)));   // open on the event most runners know
       return `<h3 class="book-head">${title}</h3>` + (pick
         ? `<div class="filters book-pick" role="tablist" aria-label="Choose an event">${ents.map(([cat], i) => `<button type="button" class="chip" role="tab" aria-selected="${i === first}" data-i="${i}">${esc(cat)}</button>`).join("")}</div>

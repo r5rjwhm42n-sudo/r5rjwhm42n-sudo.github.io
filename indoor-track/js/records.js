@@ -52,4 +52,49 @@
     TEAMS.boys.records = { "All-time top ten (athletic.net)": B };
     TEAMS.boys.links = { ...(TEAMS.boys.links || {}), recordBook: "https://www.athletic.net/team/19210/track-and-field-indoor/records" };
   }
+
+  /* Girls: athletic.net's all-time top ten (desktop view, with each mark's year and meet) for the events sent so far.
+     Left out as glitches: two shot puts of 72 and 74 feet entered under the team's name at relay meets. The other events
+     keep the best marks on file until their athletic.net lists are added (the 4x400's first place wasn't in view). */
+  const at = (year, meet) => `${year} · ${meet}`;
+  const G = {
+    "4x800 relay": [[R, "10:26.89", at(2000, "New England Boys and Girls Indoor Championships")], [R, "10:42.01", at(2008, "Division 3 State Relays")],
+      [R, "10:42.98", at(2020, "MSTCA Division 3 State Relays")], [relay("Gabby Sherrick", "Samantha Tenney", "Allison Kasprzak", "Haley Murphy"), "10:50.36", at(2020, "MIAA D3 Championship")],
+      [R, "11:02.11", at(2010, "MSTCA Div 3 State Relays")], [relay("Ava Patch", "Olivia Henry", "Addison Moore", "Lila Doucette"), "11:04.83", at(2026, "MSTCA Kalperis Relays, Division 4")],
+      [R, "11:13.95", at(2019, "MSTCA D3 Relays")], [R, "11:16.97", at(2012, "MSTCA Div III Relays")], [R, "11:18.31", at(1997, "21st Annual MSTCA Girls' Invitational")],
+      [relay("Grace Conklin", "Addison Lamar", "Emily Sullivan", "Ava Patch"), "11:21.44", at(2025, "MIAA Division 4 Championship")]],
+    "Sprint medley (1600 m)": [[R, "4:24.96", at(2008, "Division 3 State Relays")], [relay("Christina Kaczynski", "Maria Pantazelos", "Lauren Sundquist", "Rachel Kaczynski"), "4:28.80", at(2010, "McIntyre Elite Relays")],
+      [relay("Haley Dyer", "Amanda Caldarone", "Lauren Sundquist", "Corinne Previte"), "4:42.47", at(2011, "Division 3 Relays")], [R, "4:43.17", at(2018, "MSTCA Division 3 State Relays")],
+      [R, "4:43.64", at(2006, "Class C Relays")], [relay("Erin Barker", "Lexy Bean", "Renee' Pohle", "Emily Behem"), "4:44.94", at(2011, "Division 3 Relays")],
+      [R, "4:47.61", at(2013, "State Coaches Relays D3")], [R, "4:50.53", at(2014, "MSTCA Division 4 Relays")], [R, "4:53.57", at(2007, "Division 3 State Relays")],
+      [relay("Claudia Drakos", "Jenea Cash", "Flavia Locilento", "Emily Sullivan"), "4:56.74", at(2026, "MSTCA Kalperis Relays, Division 4")]],
+    "Distance medley (4000 m)": [[R, "13:07.73", at(2007, "Division 3 State Relays")], [relay("Christina Kaczynski", "Megan Taylor", "Kaitlyn Hartnett"), "13:14.51", at(2007, "McIntyre Elite Relays")],
+      [R, "13:19.81", at(2012, "MSTCA Div III Relays")], [relay("Rachel Kaczynski", "Megan Taylor", "Christina Kaczynski", "Haley Dyer"), "13:34.55", at(2010, "MSTCA Div 3 State Relays")],
+      [R, "13:36.97", at(2022, "MSTCA D3 State Relays")], [relay("Grace Conklin", "Sabina Sturgeon", "Madyson Danish", "Addison Lamar"), "13:40.42", at(2026, "MSTCA Kalperis Relays, Division 4")],
+      [R, "13:53.73", at(2016, "MSTCA Division 4 Relays")], [R, "13:54.51", at(2019, "MSTCA D3 Relays")], [R, "13:59.76", at(2017, "MSTCA Division 4 Relays")],
+      [relay("Hailey O'Connor", "Sabina Sturgeon", "Ava Patch", "Grace Conklin"), "14:01.74", at(2025, "MSTCA Division 4 James Kalperis Relays")]],
+    "4x50 shuttle hurdles (33 in.)": [[R, "35.21", at(2017, "MSTCA Division 4 Relays")], [R, "35.73", at(2018, "MSTCA Division 3 State Relays")],
+      [relay("Katrina Staaf", "Jennifer Bottari", "Gracie Ingraham"), "35.76", at(2011, "Division 3 Relays")], [R, "38.03", at(2008, "Division 3 State Relays")]],
+    "Shot put (4 kg)": [["Rhiannon Amor", "36-8", at(2000, "New England Boys and Girls Indoor Championships")], ["Olivia Bryan", "35-2¾", at(2016, "NEC Championship")],
+      ["Karen Hovey", "34-3¼", at(2015, "MIAA Division 4 State Championship")], ["Meghan Kellard", "33-11½", at(2013, "NEC Championship")],
+      ["Cali Abbatessa", "33-6", at(2023, "MIAA Division 3 Championship")], ["Marle Christenson", "33-4½", at(2010, "Danvers vs Marblehead")],
+      ["Carson Garvin", "33-1", at(2011, "Beverly vs Danvers")], ["Samantha DiBella", "32-6", at(2012, "MIAA Division 3 Championship")]],
+    "High jump": [["Kara Pydynkowski", "5-3", at(2004, "New England Championships")], ["Ashley Brooks", "5-2", at(2013, "NEC Championship")],
+      ["Elizabeth Burgess", "4-10½", at(2009, "MSTCA Invitational")], ["Megan Taylor", "4-10", at(2010, "Northeast Conference Meet")], ["Xanthi Pantazelos", "4-10", at(2013, "Coaches Invitational Meet")],
+      ["Courtney Godfrey", "4-10", at(2009, "Winter Festival, Small Schools")], ["Katie MacDonald", "4-10", at(1997, "21st Annual MSTCA Girls' Invitational")],
+      ["Allison Kasprzak", "4-8", at(2020, "Northeast Conference Championships")], ["Amanda Caldarone", "4-8", at(2009, "Winter Festival, Small Schools")],
+      ["Devon Sigman", "4-8", at(1997, "21st Annual MSTCA Girls' Invitational")]],
+    "Long jump": [["Angela Caldarone", "17-0¼", at(2015, "MSTCA Invitational")], ["Erin St. Pierre", "16-5¼", at(2014, "MSTCA Speed Classic")],
+      ["Maria Pantazelos", "14-11½", at(2010, "MSTCA Team Pentathlon")], ["Jennifer Bottari", "14-0½", at(2011, "Division 3 Relays")], ["Jordan Turcotte", "13-4½", at(2022, "NEC Meet #1")],
+      ["Kelsey O'Brien", "13-4¼", at(2010, "MSTCA Team Pentathlon")], ["Amanda Caldarone", "13-4", at(2011, "Division 3 Relays")],
+      ["Shileigh Carpenter", "13-3½", at(2026, "NEC Week #6, Gloucester, Swampscott, Danvers and Beverly")], ["Claudia Drakos", "13-0¾", at(2023, "NEC Championship")],
+      ["Emily Behem", "12-10½", at(2012, "NEC Championship")]]
+  };
+  if (TEAMS.girls) {
+    const old = Object.values(TEAMS.girls.records || {})[0] || {};
+    const OLD = { "4x800 relay": 1, "High jump": 1, "Long jump": 1, "Shot put": 1 };   // now on the athletic.net list
+    const rest = Object.fromEntries(Object.entries(old).filter(([ev]) => !OLD[ev]));
+    TEAMS.girls.records = { "All-time top ten (athletic.net)": G, ...(Object.keys(rest).length ? { "Best marks on file, 2022–2026 (until athletic.net's list for these events is added)": rest } : {}) };
+    TEAMS.girls.links = { ...(TEAMS.girls.links || {}), recordBook: "https://www.athletic.net/team/19210/track-and-field-indoor/records" };
+  }
 })();
