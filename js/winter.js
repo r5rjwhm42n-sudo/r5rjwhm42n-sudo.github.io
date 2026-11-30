@@ -607,7 +607,7 @@
 
     /* a record book: a card per event, its top five showing ("Show all" for the rest), or, for a long book in "pick"
        mode, a row of event buttons and one event's whole list at a time */
-    const RB = window.RB_MODE || "pick", TOP = 5;   // the design panel picked one event at a time
+    const RB = window.RB_MODE || "fold", TOP = 5;   // every event as a card, its top five showing (the site owner's pick, Nov. 30, 2026)
     /* a hand-timed mark ("6.5h"): the h is spelled out for screen readers, so it isn't read as hours */
     const mark = (num) => (/^[\d:.]+h$/.test(num) ? `${esc(num.slice(0, -1))}<abbr title="hand-timed">h</abbr><span class="vh"> hand-timed</span>` : esc(num));
     const entry = ([name, num, when], i) => `<li${RB === "fold" && i >= TOP ? ' class="rb-more" hidden' : ""}><b>${mark(num)}</b><span>${esc(name)}${when ? `<small>${esc(when)}</small>` : ""}</span></li>`;

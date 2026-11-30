@@ -145,3 +145,8 @@ table.records.results td.res-note { font-size: 14.5px; color: var(--muted); whit
 .book ol { display: grid; grid-template-columns: auto 1fr; column-gap: 10px; }
 .book li { grid-column: 1 / -1; grid-template-columns: subgrid; }
 .book li b { font-variant-numeric: tabular-nums; }
+/* record books as cards (every event, top five): three across on a computer, two on a tablet, one on a phone,
+   so each name and its year and meet have room to read */
+#record-book .grid.g4 { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 980px) { #record-book .grid.g4 { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) { #record-book .grid.g4 { grid-template-columns: 1fr; } }
