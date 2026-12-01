@@ -151,5 +151,5 @@ table.records.results td.res-note { font-size: 14.5px; color: var(--muted); whit
 @media (max-width: 980px) { #record-book .grid.g4 { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 640px) { #record-book .grid.g4 { grid-template-columns: 1fr; } }
 
-/* action photos (upright shots from the team's Instagram): an upright frame, so heads and feet aren't cut off */
-#photos .photo { aspect-ratio: 4 / 5; }
+/* action photos: the fall sports' 4:3 frame (from styles.css), and one big photo per row on phones (the designer panel's pick, Dec. 1, 2026) */
+@media (max-width: 720px) { #photos.g4 { grid-template-columns: 1fr; } }

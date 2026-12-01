@@ -499,10 +499,10 @@ const TEAMS = {
     ],
     news: [],
     photos: [
-      { src: "images/action/going-up.jpg", caption: "Going up at the rim", credit: "@danversfalconsathletics" },
-      { src: "images/action/on-defense.jpg", caption: "Locked in on defense", credit: "@danversfalconsathletics" },
-      { src: "images/action/bringing-it-up.jpg", caption: "Bringing the ball up the floor", credit: "@danversfalconsathletics" },
-      { src: "images/action/taking-it-to-the-hole.jpg", caption: "Attacking off the dribble", credit: "@danversfalconsathletics" }
+      { src: "images/action/jump-ball.jpg", caption: "Going up for the jump ball", credit: "@danversfalconsathletics" },
+      { src: "images/action/attacking-the-defense.jpg", caption: "Attacking off the dribble", credit: "@danversfalconsathletics" },
+      { src: "images/action/guarding-the-ball.jpg", caption: "Locked in on defense", credit: "@danversfalconsathletics" },
+      { src: "images/action/free-throw.jpg", caption: "At the free-throw line", credit: "@danversfalconsathletics" }
     ],
     division: "MIAA Division 2"
   },
@@ -965,7 +965,9 @@ const TEAMS = {
       }
     ],
     photos: [
-      { src: "images/action/pushing-the-pace.jpg", caption: "Pushing the pace", credit: "@danversfalconsathletics" }
+      { src: "images/action/girls-on-the-break.jpg", caption: "Bringing the ball up the floor", credit: "@danversfalconsathletics" },
+      { src: "images/action/girls-against-essex-tech.jpg", caption: "Working against Essex Tech's defense", credit: "@danversfalconsathletics" },
+      { src: "images/action/girls-hands-up.jpg", caption: "Hands up on defense", credit: "@danversfalconsathletics" }
     ],
     returning: [
       { name: "Annabel Boyd", grade: "Sr.", note: "NEC All-Star last winter, and on the varsity since her sophomore year." },

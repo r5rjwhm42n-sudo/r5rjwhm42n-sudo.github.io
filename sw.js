@@ -5,7 +5,7 @@
    the saved copy; images and fonts come from the saved copy first.
    Bump VERSION to clear old saved copies.
    ===================================================================== */
-const VERSION = "dfa-v9";   // v9: lighter photos, section tabs, winter previews and calendar buttons (Nov. 29, 2026)
+const VERSION = "dfa-v10";  // v10: sharp winter action photos; the old blurry ones are gone (Dec. 1, 2026)
 const CORE = [
   "/", "/offline.html", "/css/home.css", "/js/home.js", "/js/common.js", "/css/fx.css", "/js/fx.js",
   "/images/falcons-logo.png", "/images/icons/icon-192.png", "/manifest.webmanifest"

@@ -539,7 +539,7 @@
     });
   }
 
-  /* ---------- Photos: action shots from every site's PHOTOS join the team photos ---------- */
+  /* ---------- Photos: action shots from every site's PHOTOS, then the team photos ---------- */
   function renderGallery(S) {
     const NAMES_BY = { football: "Football", soccer: "Soccer", "field-hockey": "Field Hockey", volleyball: "Volleyball", "cross-country": "Cross Country", golf: "Golf", esports: "Esports", cheer: "Cheer",
       basketball: "Basketball", hockey: "Hockey", wrestling: "Wrestling", "indoor-track": "Indoor Track", "swim-dive": "Swim & Dive", gymnastics: "Gymnastics" };
@@ -558,7 +558,9 @@
     const fig = (p, more) => `<figure class="gal"${more ? " data-more hidden" : ""}>
         <button type="button" data-full="${esc(p.src)}" data-cap="${esc(p.caption)}"><img src="${esc(p.src)}" alt="${esc(p.caption)}" loading="lazy"></button>
         <figcaption><b>${esc(p.team)}</b> ${esc(p.caption)}</figcaption></figure>`;
-    $("#gallery-grid").insertAdjacentHTML("beforeend", first.map((p) => fig(p)).join("") + rest.map((p) => fig(p, true)).join(""));
+    /* the action shots lead and the team photos follow them (the designer panel, Dec. 1, 2026); "More photos" adds the rest at the end */
+    $("#gallery-grid").insertAdjacentHTML("afterbegin", first.map((p) => fig(p)).join(""));
+    $("#gallery-grid").insertAdjacentHTML("beforeend", rest.map((p) => fig(p, true)).join(""));
     if (!rest.length) return;
     $("#gallery-grid").insertAdjacentHTML("afterend", `<div class="gal-more"><button class="btn" type="button" aria-expanded="false" aria-controls="gallery-grid"><span class="gal-more-t">More photos</span></button></div>`);
     const more = $(".gal-more .btn");

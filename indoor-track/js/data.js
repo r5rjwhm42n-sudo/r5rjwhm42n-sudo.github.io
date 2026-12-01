@@ -251,7 +251,8 @@ const TEAMS = {
     ],
     news: [],
     photos: [
-      { src: "images/action/side-by-side.jpg", caption: "Side by side down the straight", credit: "@danversfalconsathletics" }
+      { src: "images/action/boys-shot-put.jpg", caption: "Winding up in the shot put", credit: "@danversfalconsathletics" },
+      { src: "images/action/boys-side-by-side.jpg", caption: "Two Falcons racing side by side", credit: "@danversfalconsathletics" }
     ],
     returningNote: "Every Falcon who competed at last winter's state meets and is back this winter. The cards are written in js/athletes.js.",
     returningTitle: "Returning athletes to watch",
@@ -476,8 +477,11 @@ const TEAMS = {
     ],
     news: [],
     photos: [
-      { src: "images/action/in-the-pack.jpg", caption: "Running in the pack", credit: "@danversfalconsathletics" },
-      { src: "images/action/high-jump.jpg", caption: "Clearing the bar in the high jump", credit: "@danversfalconsathletics" }
+      { src: "images/action/girls-high-jump.jpg", caption: "Clearing the bar in the high jump", credit: "@danversfalconsathletics" },
+      { src: "images/action/girls-over-a-hurdle.jpg", caption: "Over a hurdle", credit: "@danversfalconsathletics" },
+      { src: "images/action/girls-in-the-pack.jpg", caption: "Running in the pack", credit: "@danversfalconsathletics" },
+      { src: "images/action/girls-mid-race.jpg", caption: "Mid-race on the track", credit: "@danversfalconsathletics" },
+      { src: "images/action/girls-two-falcons.jpg", caption: "Two Falcons racing past the hurdles", credit: "@danversfalconsathletics" }
     ],
     returningNote: "Every Falcon who competed at last winter's state meets and is back this winter. The cards are written in js/athletes.js.",
     returningTitle: "Returning athletes to watch",

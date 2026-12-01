@@ -402,9 +402,9 @@ const TEAMS = {
     ],
     news: [],
     photos: [
-      { src: "images/action/on-the-mat.jpg", caption: "Working on the mat against Gloucester", credit: "@danversfalconsathletics" },
-      { src: "images/action/takedown.jpg", caption: "Driving for a takedown", credit: "@danversfalconsathletics" },
-      { src: "images/action/face-off.jpg", caption: "Squaring off", credit: "@danversfalconsathletics" }
+      { src: "images/action/driving-for-a-takedown.jpg", caption: "Driving for a takedown against Gloucester", credit: "@danversfalconsathletics" },
+      { src: "images/action/working-for-a-pin.jpg", caption: "Working for a pin", credit: "@danversfalconsathletics" },
+      { src: "images/action/working-on-the-mat.jpg", caption: "Working on the mat", credit: "@danversfalconsathletics" }
     ],
     division: "MIAA Division 3"
   }

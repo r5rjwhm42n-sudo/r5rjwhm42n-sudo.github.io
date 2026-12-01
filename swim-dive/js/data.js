@@ -172,7 +172,11 @@ const TEAMS = {
       { kind: "Instagram", title: "@danversfalconsathletics", text: "The Danvers High School athletic department's Instagram: game days, results and photos for every team.", url: "https://www.instagram.com/danversfalconsathletics/", go: "Instagram" }
     ],
     news: [],
-    photos: [],
+    photos: [
+      { src: "images/action/on-the-board.jpg", caption: "On the diving board", credit: "@danversfalconsathletics" },
+      { src: "images/action/stroke-for-stroke.jpg", caption: "Racing stroke for stroke", credit: "@danversfalconsathletics" },
+      { src: "images/action/breaststroke.jpg", caption: "Swimming the breaststroke", credit: "@danversfalconsathletics" }
+    ],
     seasonsLabel: "on file",
     recordsNote: "A season is listed by the year it ended, and blank cells are details not on file.",
     honorsNote: "NEC awards from the Daily Item and the Salem News, 2025 picks from the school's team page and state qualifiers from the MIAA's meet program. Captains aren't posted for these seasons."

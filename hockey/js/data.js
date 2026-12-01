@@ -725,15 +725,10 @@ const TEAMS = {
     ],
     news: [],
     photos: [
-      { src: "images/action/goalie-in-the-crease.jpg", caption: "The goalie set in the crease", credit: "@danversfalconsathletics" },
-      { src: "images/action/skating-it-up-ice.jpg", caption: "Carrying it up the ice", credit: "@danversfalconsathletics" },
-      { src: "images/action/letting-it-go.jpg", caption: "Letting a shot go", credit: "@danversfalconsathletics" },
-      { src: "images/action/on-the-rush.jpg", caption: "The Falcons on the rush", credit: "@danversfalconsathletics" },
-      { src: "images/action/goal-at-the-bench.jpg", caption: "Celebrating a goal at the bench", credit: "@danversfalconsathletics" },
-      { src: "images/action/in-front-of-the-net.jpg", caption: "A battle in front of the net", credit: "@danversfalconsathletics" },
-      { src: "images/action/past-the-bench.jpg", caption: "Skating past the bench", credit: "@danversfalconsathletics" },
-      { src: "images/action/pink-tape.jpg", caption: "Skating with the puck", credit: "@danversfalconsathletics" },
-      { src: "images/action/goal-celebration.jpg", caption: "A goal celebration", credit: "@danversfalconsathletics" }
+      { src: "images/action/celebrating-against-beverly.jpg", caption: "Celebrating a goal against Beverly", credit: "@danversfalconsathletics" },
+      { src: "images/action/goalie-set.jpg", caption: "The goalie set in the crease", credit: "@danversfalconsathletics" },
+      { src: "images/action/skating-up-ice.jpg", caption: "Skating up the ice", credit: "@danversfalconsathletics" },
+      { src: "images/action/together-at-the-bench.jpg", caption: "The Falcons together at the bench", credit: "@danversfalconsathletics" }
     ],
     returning: [
       { name: "Owen Swanton", grade: "Sr.", note: "NEC All-Star last winter and the overtime hero against Gloucester." },
