@@ -404,6 +404,7 @@ const TEAMS = {
     photos: [
       { src: "images/action/driving-for-a-takedown.jpg", caption: "Driving for a takedown against Gloucester", credit: "@danversfalconsathletics" },
       { src: "images/action/working-for-a-pin.jpg", caption: "Working for a pin", credit: "@danversfalconsathletics" },
+      { src: "images/action/on-the-mat-against-gloucester.jpg", caption: "Working on the mat against Gloucester", credit: "@danversfalconsathletics" },
       { src: "images/action/working-on-the-mat.jpg", caption: "Working on the mat", credit: "@danversfalconsathletics" }
     ],
     division: "MIAA Division 3"
