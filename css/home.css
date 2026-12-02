@@ -1,5 +1,39 @@
 /* Danvers Falcons hub page. Same royal/navy look as the team sites, with the
    team photos up front and live scores pulled from each site's data. */
+
+/* Until Saira Condensed and Source Sans 3 arrive from Google Fonts, the page shows in a stand-in font. A plain
+   system font is much wider, so the hero's headline, numbers and buttons wrapped onto extra lines and the hero
+   was about 300px taller on a desktop, then snapped shut when the real fonts came in. These stand-ins are Arial
+   (Liberation Sans or Arimo on Linux and ChromeOS, the same widths) scaled to the real fonts' widths and line
+   heights, so the page has the same shape before and after. They cover only the letters the real fonts cover
+   (Google's latin set), so once the fonts are in, nothing on the page is drawn with them. Sizes are measured
+   over this page's own text, with the digits sized on their own (Saira's are much wider than its letters); the
+   ascent and descent are the real fonts' own (Saira Condensed 1.135/.439, Source Sans 3 1.024/.4, no line gap). */
+@font-face { font-family: "Saira Condensed Fallback"; font-weight: 600; size-adjust: 69.4%; ascent-override: 163.54%; descent-override: 63.26%; line-gap-override: 0%;
+  src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"), local("LiberationSans-Bold"), local("Arimo Bold"), local("Arimo-Bold"); unicode-range: U+0000-002F, U+003A-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Saira Condensed Fallback"; font-weight: 600; size-adjust: 79.5%; ascent-override: 142.77%; descent-override: 55.22%; line-gap-override: 0%;
+  src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"), local("LiberationSans-Bold"), local("Arimo Bold"), local("Arimo-Bold"); unicode-range: U+0030-0039; }
+@font-face { font-family: "Saira Condensed Fallback"; font-weight: 700; size-adjust: 68.2%; ascent-override: 166.42%; descent-override: 64.37%; line-gap-override: 0%;
+  src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"), local("LiberationSans-Bold"), local("Arimo Bold"), local("Arimo-Bold"); unicode-range: U+0000-002F, U+003A-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Saira Condensed Fallback"; font-weight: 700; size-adjust: 80%; ascent-override: 141.88%; descent-override: 54.88%; line-gap-override: 0%;
+  src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"), local("LiberationSans-Bold"), local("Arimo Bold"), local("Arimo-Bold"); unicode-range: U+0030-0039; }
+@font-face { font-family: "Saira Condensed Fallback"; font-weight: 800; size-adjust: 68.6%; ascent-override: 165.45%; descent-override: 63.99%; line-gap-override: 0%;
+  src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"), local("LiberationSans-Bold"), local("Arimo Bold"), local("Arimo-Bold"); unicode-range: U+0000-002F, U+003A-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Saira Condensed Fallback"; font-weight: 800; size-adjust: 80.8%; ascent-override: 140.47%; descent-override: 54.33%; line-gap-override: 0%;
+  src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"), local("LiberationSans-Bold"), local("Arimo Bold"), local("Arimo-Bold"); unicode-range: U+0030-0039; }
+@font-face { font-family: "Source Sans 3 Fallback"; font-weight: 400; size-adjust: 92.4%; ascent-override: 110.82%; descent-override: 43.29%; line-gap-override: 0%;
+  src: local("Arial"), local("ArialMT"), local("Liberation Sans"), local("LiberationSans"), local("Arimo"), local("Arimo-Regular"); unicode-range: U+0000-002F, U+003A-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Source Sans 3 Fallback"; font-weight: 400; size-adjust: 89.4%; ascent-override: 114.54%; descent-override: 44.74%; line-gap-override: 0%;
+  src: local("Arial"), local("ArialMT"), local("Liberation Sans"), local("LiberationSans"), local("Arimo"), local("Arimo-Regular"); unicode-range: U+0030-0039; }
+@font-face { font-family: "Source Sans 3 Fallback"; font-weight: 600; size-adjust: 89.1%; ascent-override: 114.93%; descent-override: 44.89%; line-gap-override: 0%;
+  src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"), local("LiberationSans-Bold"), local("Arimo Bold"), local("Arimo-Bold"); unicode-range: U+0000-002F, U+003A-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Source Sans 3 Fallback"; font-weight: 600; size-adjust: 92.2%; ascent-override: 111.06%; descent-override: 43.38%; line-gap-override: 0%;
+  src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"), local("LiberationSans-Bold"), local("Arimo Bold"), local("Arimo-Bold"); unicode-range: U+0030-0039; }
+@font-face { font-family: "Source Sans 3 Fallback"; font-weight: 700; size-adjust: 86.1%; ascent-override: 118.93%; descent-override: 46.46%; line-gap-override: 0%;
+  src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"), local("LiberationSans-Bold"), local("Arimo Bold"), local("Arimo-Bold"); unicode-range: U+0000-002F, U+003A-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Source Sans 3 Fallback"; font-weight: 700; size-adjust: 94.9%; ascent-override: 107.9%; descent-override: 42.15%; line-gap-override: 0%;
+  src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"), local("LiberationSans-Bold"), local("Arimo Bold"), local("Arimo-Bold"); unicode-range: U+0030-0039; }
+
 :root {
   --royal: #18479f;
   --royal-dk: #123a85;
@@ -16,8 +50,8 @@
   --r: 4px;
   --shadow: 0 1px 2px rgba(11, 31, 77, .06), 0 6px 18px rgba(11, 31, 77, .07);
   --shadow-up: 0 2px 4px rgba(11, 31, 77, .08), 0 14px 28px rgba(11, 31, 77, .13);
-  --display: "Saira Condensed", "Arial Narrow", Impact, sans-serif;
-  --body: "Source Sans 3", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --display: "Saira Condensed", "Saira Condensed Fallback", "Arial Narrow", Impact, sans-serif;
+  --body: "Source Sans 3", "Source Sans 3 Fallback", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 
 * { box-sizing: border-box; }
