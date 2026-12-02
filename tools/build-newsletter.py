@@ -8,11 +8,13 @@ Reads the newsletter's content from the Smore page, saves its photos (resized)
 in newsletter/images/<key>/, and writes newsletter/issues.js, newest issue first.
 The newsletter page builds itself from issues.js, and the hub shows the newest one.
 The page is fetched with ?nocount=1 so running this tool never adds a Smore view.
+Photos are resized with sips on a Mac and with Pillow anywhere else.
 """
 import html
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -25,6 +27,8 @@ ISSUES = os.path.join(OUT, "issues.js")
 PREFIX = "window.NEWSLETTERS = "
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36"
 MAX_PX = 1000
+SIPS = shutil.which("sips")
+MONTHS = "January|February|March|April|May|June|July|August|September|October|November|December"
 
 
 def get(url):
@@ -168,6 +172,53 @@ def shape(ps):
 
 
 # ---------- photos ----------
+def has_alpha(raw):
+    if SIPS:
+        return "hasAlpha: yes" in subprocess.run([SIPS, "-g", "hasAlpha", raw], capture_output=True, text=True).stdout
+    from PIL import Image
+    with Image.open(raw) as im:
+        return im.mode in ("RGBA", "LA", "PA") or (im.mode == "P" and "transparency" in im.info)
+
+
+def shrink(raw, path, max_px, png):
+    """Fit the photo inside max_px (never larger than it came) as a PNG, or a JPEG at quality 78."""
+    if SIPS:
+        fmt = ["-s", "format", "png"] if png else ["-s", "format", "jpeg", "-s", "formatOptions", "78"]
+        subprocess.run([SIPS, "-Z", str(max_px), *fmt, raw, "--out", path], check=True, capture_output=True)
+        return
+    from PIL import Image, ImageOps
+    with Image.open(raw) as im:
+        im = ImageOps.exif_transpose(im)
+        im.thumbnail((max_px, max_px), Image.LANCZOS)
+        if png:
+            im.save(path, "PNG", optimize=True)
+        else:
+            im.convert("RGB").save(path, "JPEG", quality=78, optimize=True, progressive=True)
+
+
+def size_of(path):
+    if SIPS:
+        dims = subprocess.run([SIPS, "-g", "pixelWidth", "-g", "pixelHeight", path], capture_output=True, text=True).stdout
+        return tuple(int(x) for x in re.findall(r"pixel(?:Width|Height): (\d+)", dims))
+    from PIL import Image
+    with Image.open(path) as im:
+        return im.size
+
+
+def link_preview(src, out):
+    """The 1200x630 link preview: the photo 1200 wide, cut to 630 tall through its middle."""
+    if SIPS:
+        subprocess.run([SIPS, "--resampleWidth", "1200", src, "--out", out], check=True, capture_output=True)
+        subprocess.run([SIPS, "--cropToHeightWidth", "630", "1200", "-s", "format", "jpeg", "-s", "formatOptions", "80", out, "--out", out],
+                       check=True, capture_output=True)
+        return
+    from PIL import Image
+    with Image.open(src) as im:
+        im = im.convert("RGB").resize((1200, round(im.height * 1200 / im.width)), Image.LANCZOS)
+        top = max(0, (im.height - 630) // 2)
+        im.crop((0, top, 1200, top + 630)).save(out, "JPEG", quality=80, optimize=True, progressive=True)
+
+
 def save_photo(key, pic, max_px=MAX_PX):
     src = (pic or {}).get("full") or (pic or {}).get("original_url")
     if not src:
@@ -183,13 +234,11 @@ def save_photo(key, pic, max_px=MAX_PX):
             raw = os.path.join(tmp, "photo" + os.path.splitext(src)[1].lower())
             with open(raw, "wb") as f:
                 f.write(get(src))
-            alpha = "hasAlpha: yes" in subprocess.run(["sips", "-g", "hasAlpha", raw], capture_output=True, text=True).stdout
+            alpha = has_alpha(raw)
             path = os.path.join(folder, name + (".png" if alpha else ".jpg"))
-            fmt = ["-s", "format", "png"] if alpha else ["-s", "format", "jpeg", "-s", "formatOptions", "78"]
-            subprocess.run(["sips", "-Z", str(max_px), *fmt, raw, "--out", path], check=True, capture_output=True)
+            shrink(raw, path, max_px, alpha)
     name = os.path.basename(path)
-    dims = subprocess.run(["sips", "-g", "pixelWidth", "-g", "pixelHeight", path], capture_output=True, text=True).stdout
-    w, h = (int(x) for x in re.findall(r"pixel(?:Width|Height): (\d+)", dims))
+    w, h = size_of(path)
     return {"src": f"images/{key}/{name}", "w": w, "h": h, "alt": (pic.get("alt_text") or "").strip()}
 
 
@@ -230,6 +279,7 @@ def build(url):
         t = b.get("_t")
         if t == "text.title":
             title = re.sub(r"\s+", " ", b.get("title") or "").strip()
+            title = re.sub(rf"\b({MONTHS})(?=Newsletter\b)", r"\1 ", title)   # "NovemberNewsletter" -> "November Newsletter"
             if not issue["title"] and not b.get("_toc") and not issue["sections"]:
                 issue["title"] = title
             else:
@@ -254,6 +304,13 @@ def build(url):
             section["blocks"].append({"type": "file", "name": (b.get("file_name") or "Download").strip(),
                                       "kind": (b.get("file_type") or "").upper() or None,
                                       "size": b.get("file_size_in_bytes"), "url": b["access_url"]})
+        elif t == "items":
+            for it in b.get("items") or []:
+                body = paragraphs(it.get("description") or [])
+                pic = save_photo(key, it) if (it.get("full") or it.get("original_url")) else None
+                heading = re.sub(r"\s+", " ", it.get("title") or "").strip()
+                if body or pic or heading:
+                    section["blocks"].append({"type": "text", "heading": heading or None, "html": body, "image": pic})
         elif t in ("image", "picture", "gallery"):
             for pic in b.get("pictures") or [b.get("picture")]:
                 img = save_photo(key, pic)
@@ -298,10 +355,7 @@ def main(args):
     # link preview (1200×630) from the newest issue's cover photo
     cover = issues[0].get("cover")
     if cover:
-        og = os.path.join(ROOT, "images", "og", "newsletter.jpg")
-        subprocess.run(["sips", "--resampleWidth", "1200", os.path.join(OUT, cover["src"]), "--out", og], check=True, capture_output=True)
-        subprocess.run(["sips", "--cropToHeightWidth", "630", "1200", "-s", "format", "jpeg", "-s", "formatOptions", "80", og, "--out", og],
-                       check=True, capture_output=True)
+        link_preview(os.path.join(OUT, cover["src"]), os.path.join(ROOT, "images", "og", "newsletter.jpg"))
 
 
 if __name__ == "__main__":
