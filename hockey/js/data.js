@@ -44,7 +44,7 @@ const TEAMS = {
     division: "MIAA Division 3",
     headCoach: "Bill Sheehan",
     heroTitle: "Falcons drop the puck Dec. 14 against Somerville",
-    preview: "Tryouts begin Monday, Nov. 30, and the season opens Monday, Dec. 14 against Somerville at Bourque Arena. Last winter Danvers went 10–10–2, finished second in the conference and won a state tournament game at Westfield before falling in the Round of 16.",
+    preview: "Tryouts began Monday, Nov. 30. After preseason scrimmages at Amherst-Pelham on Dec. 6 and Bishop Fenwick on Dec. 7, the season opens Monday, Dec. 14 against Somerville at Bourque Arena. Last winter Danvers went 10–10–2, finished second in the conference and won a state tournament game at Westfield before falling in the Round of 16.",
     stripTile: ["State titles", 2, "1994 · 2001"],
     scheduleNote: "The 2026–27 schedule and rinks are from the school's ArbiterLive page and can change; it has the latest.",
     links: {
@@ -59,8 +59,12 @@ const TEAMS = {
       "The Falcons skate in the Northeastern Conference against Gloucester, Marblehead, Masconomet, Saugus and Winthrop. The most anticipated games each winter are against rivals Beverly and Peabody.",
       "The Danvers Hockey Boosters support the program at danversfalconshockey.com. Coaching staff as listed on the school's team page."
     ],
-    rosterNote: "The 2026–27 roster will be posted after tryouts, which begin Monday, Nov. 30.",
+    rosterNote: "The 2026–27 roster will be posted after tryouts, which began Monday, Nov. 30.",
     schedule: [
+      { id: 20, date: "2026-12-06T12:00", opponent: "Amherst-Pelham", home: false, league: false, scrimmage: true, site: "Mullins Center practice rink, Amherst", result: null,
+        name: "Scrimmage at Amherst-Pelham", notes: ["Preseason, a week into practice", "Not counted in the record"] },
+      { id: 21, date: "2026-12-07T19:15", opponent: "Bishop Fenwick", home: false, league: false, scrimmage: true, site: "McVann-O'Keefe Skating Rink, Peabody", result: null,
+        name: "Scrimmage at Bishop Fenwick", notes: ["Preseason, a week before the Dec. 14 opener", "Not counted in the record"] },
       { id: 1, date: "2026-12-14T19:30", opponent: "Somerville", mascot: "Highlanders", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },
       { id: 2, date: "2026-12-16T18:30", opponent: "Essex Tech", mascot: "Hawks", home: false, league: false, site: "Essex Sports Center, Middleton", result: null },
       { id: 3, date: "2026-12-19T19:30", opponent: "Saugus", mascot: "Sachems", home: false, league: true, site: "Kasabuski Rink, Saugus", result: null },

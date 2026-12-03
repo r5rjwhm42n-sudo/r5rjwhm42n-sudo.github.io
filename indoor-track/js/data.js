@@ -49,7 +49,7 @@ const TEAMS = {
       "The Falcons compete in the Northeastern Conference against schools such as Marblehead, Peabody and Saugus, and the meets with Beverly and Swampscott are the most anticipated of the winter. Each year Danvers athletes qualify for the state divisional and All-State meets.",
       "Boys and girls home meets are held together in the Danvers High School field house, 60 Cabot Road. Program information from the school's team page."
     ],
-    rosterNote: "The 2026–27 roster will be posted after practice begins Monday, Nov. 30.",
+    rosterNote: "The 2026–27 roster will be posted once the team is set.",
     schedule: [
       {
         id: 1,
@@ -280,7 +280,7 @@ const TEAMS = {
       "The Falcons compete in the Northeastern Conference against schools such as Marblehead, Peabody and Saugus, and the meets with Beverly and Swampscott are the most anticipated of the winter. Each year Danvers athletes qualify for the state divisional and All-State meets.",
       "Boys and girls home meets are held together in the Danvers High School field house, 60 Cabot Road. Program information from the school's team page."
     ],
-    rosterNote: "The 2026–27 roster will be posted after practice begins Monday, Nov. 30.",
+    rosterNote: "The 2026–27 roster will be posted once the team is set.",
     schedule: [
       {
         id: 1,

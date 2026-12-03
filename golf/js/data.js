@@ -266,7 +266,7 @@ const PLAYERS = [
   { name: "Austin Patuto", grade: "Sr.", captain: false },
   { name: "Tommy Surette", grade: "Sr.", captain: false },
   { name: "Ben Campbell", grade: "Jr.", captain: false },
-  { name: "Wes Maylor", grade: "Jr.", captain: false, note: "2025 NEC All-Star" },
+  { name: "Wes Maylor", grade: "Jr.", captain: false, note: "NEC All-Star in 2025 and 2026" },
   { name: "Anthony Sheehan", grade: "So.", captain: false },
   { name: "Lucas Silva", grade: "So.", captain: false },
   { name: "Brady Swanton", grade: "So.", captain: false },
@@ -297,7 +297,7 @@ const TITLES = [
 /* w/l/t = overall, lw/ll/lt = league. note is optional.
    2021–2026 are regular-season results from the school's schedule page. */
 const SEASONS = [
-  { year: 2026, w: 9, l: 8, t: 1, lw: 7, ll: 5, lt: 1, note: "11th at Division 2 North sectional · 4th at NEC Open" },
+  { year: 2026, w: 9, l: 8, t: 1, lw: 7, ll: 5, lt: 1, note: "11th at Division 2 North sectional · 4th at NEC Open · Wes Maylor NEC All-Star" },
   { year: 2025, w: 8, l: 9, t: 1, lw: 5, ll: 7, lt: 1, note: "Thomas Fish NEC All-Conference" },
   { year: 2024, w: 8, l: 11, t: 1, lw: 5, ll: 7, lt: 1 },
   { year: 2023, w: 5, l: 9, t: 1, lw: 3, ll: 9, lt: 1, note: "Bobby Fish NEC Player of the Year" },

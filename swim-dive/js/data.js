@@ -39,7 +39,7 @@ const TEAMS = {
     heroTitle: "Falcons open Dec. 17 at Peabody",
     preview: "The co-ed swimming and diving team opens Thursday, Dec. 17 at Peabody, at the Peabody YMCA. Eleven meets are on the schedule: eight duals, three at home at St. John's Prep in January, and three seven-team NEC meets at the Peabody YMCA. Practice begins Monday, Nov. 30 at St. John's Prep.",
     stripTile: ["State tournament", "D2 North", "Boys and girls · MIAA"],
-    noScheduleNote: "This winter's meets haven't been posted yet. Practice begins Monday, Nov. 30 at St. John's Prep.",
+    noScheduleNote: "This winter's meets haven't been posted yet. Practice began Monday, Nov. 30 at St. John's Prep.",
     scheduleNote: "The schedule is from the school's ArbiterLive page and can change. The NEC meet and the MIAA state meets follow for swimmers and divers who qualify.",
     links: { school: "https://danverspublicschools.org/dhs/athletics/swimming-and-diving/", schedule: "https://www.arbiterlive.com/Teams?entityId=5538" },
     staff: [["Head coach", "Meghan Beaulieu", "A Danvers High graduate who swam at Babson College"], ["Assistant coaches", "Graham Beck, Ezra Lombardi & Maddie Butler"]],
@@ -48,7 +48,7 @@ const TEAMS = {
       "Home meets are at St. John's Prep, an eight-lane, 25-yard pool with starting blocks and a diving board. The Falcons swim in the Northeastern Conference against Beverly, Marblehead, Peabody and Swampscott, and swimmers and divers qualify each year for the NEC meet at Salem State University. In the MIAA state tournament, the boys and girls both compete in Division 2 North.",
       "Head coach Meghan Beaulieu played soccer, swam and played softball at Danvers High before swimming at Babson College. She teaches business at the high school. Program information from the school's team page."
     ],
-    rosterNote: "The 2026–27 roster will be posted after practice begins Monday, Nov. 30.",
+    rosterNote: "The 2026–27 roster will be posted once the team is set.",
     schedule: [
       { id: 1, date: "2026-12-17T19:30", opponent: "Peabody", mascot: "Tanners", home: false, league: true, site: "Peabody YMCA, Peabody", result: null },
       { id: 9, date: "2026-12-19T13:00", name: "NEC meet at the Peabody YMCA", opponent: "Gloucester and six more teams", home: false, league: true, site: "Peabody YMCA, Peabody", result: null, notes: ["A seven-team Northeastern Conference meet on the school's ArbiterLive schedule", "Last winter, the seven- and eight-team NEC meets on the schedule were listed as diving meets"] },

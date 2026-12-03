@@ -56,7 +56,16 @@ const TEAMS = {
       { id: 5, date: "2027-01-17T12:00", opponent: "Essex Tech", mascot: "Hawks", home: true, league: false, site: "Yellow Jackets Gymnastics, Peabody", result: null },
       { id: 6, date: "2027-01-31T17:00", opponent: "Bishop Fenwick", mascot: "Crusaders", home: false, league: false, site: "Legends Gymnastics, North Andover", result: null }
     ],
-    players: [],
+    /* the school's 2026–27 roster on Arbiter Live (Dec. 3, 2026): Danvers gymnasts only */
+    players: [
+      { name: "Addison Burke", pos: [], grade: "8th gr.", captain: false },
+      { name: "Sophia Capozzi", pos: [], grade: "8th gr.", captain: false },
+      { name: "Sophia Catinazzo", pos: [], grade: "Sr.", captain: false },
+      { name: "Lily Hines", pos: [], grade: "8th gr.", captain: false },
+      { name: "Charlotte Kinney", pos: [], grade: "Fr.", captain: false },
+      { name: "Delainy Murphy", pos: [], grade: "Sr.", captain: false },
+      { name: "Cali Wiley", pos: [], grade: "8th gr.", captain: false }
+    ],
     pastIntro: "The last three winters, meet by meet, with team scores.",
     past: [
       {

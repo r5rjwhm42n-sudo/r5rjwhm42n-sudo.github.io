@@ -42,7 +42,7 @@ const TEAMS = {
     short: "Varsity",
     headCoach: "Tom Savage",
     heroTitle: "Falcons hit the mat Dec. 16 at Saugus",
-    preview: "Danvers opens its dual-meet season Wednesday, Dec. 16 at Saugus, then hosts Triton, Essex Tech and East Boston in a quad meet on Saturday, Dec. 19. Practice begins Monday, Nov. 30, with a preseason practice meet at Marblehead on Dec. 5.",
+    preview: "Danvers opens its dual-meet season Wednesday, Dec. 16 at Saugus, then hosts Triton, Essex Tech and East Boston in a quad meet on Saturday, Dec. 19. Practice began Monday, Nov. 30, and a preseason practice meet at Marblehead is on Dec. 5.",
     stripTile: ["State champions", 13, "7 wrestlers · 2015 to 2024"],
     scheduleNote: "The 2026–27 meets from the school's ArbiterLive schedule. Tournaments are added as they're announced, and times can change; ArbiterLive has the latest.",
     links: {
@@ -57,19 +57,19 @@ const TEAMS = {
       "Some wrestlers arrive with experience, but many are multi-sport athletes trying the sport for the first time. The team wrestles NEC rivals such as Beverly, Peabody and Salem, faces area prep schools and travels to tournaments through the winter.",
       "Wrestling is an individual sport and a team sport at once: every bout is one-on-one, and every result adds to the team score. Home meets are at Danvers High School, 60 Cabot Road. Program information from the school's team page."
     ],
-    rosterNote: "The 2026–27 lineup will be posted after practice begins Monday, Nov. 30.",
+    rosterNote: "The 2026–27 lineup will be posted once the team is set.",
     schedule: [
       {
         id: 1,
         date: "2026-12-05T09:00",
         name: "Preseason practice meet",
-        opponent: "Triton and three more teams",
+        opponent: "Marblehead/Swampscott and three more teams",
         home: false,
         league: false,
         scrimmage: true,
-        site: "Site to be announced",
+        site: "Marblehead High School, Marblehead",
         result: null,
-        notes: ["A preseason practice meet with Triton and three other teams", "Not counted in the record", "The school's schedule first listed it at Marblehead with five other teams; it now lists Triton, with the site to be announced"]
+        notes: ["A preseason practice meet at Marblehead with the Marblehead/Swampscott co-op and three other teams", "Not counted in the record", "The school's schedule has changed this meet more than once: it was listed at Marblehead, then at Triton, and is back at Marblehead"]
       },
       { id: 2, date: "2026-12-16T17:30", opponent: "Saugus", mascot: "Sachems", home: false, league: true, site: "Saugus High School, Saugus", result: null },
       {

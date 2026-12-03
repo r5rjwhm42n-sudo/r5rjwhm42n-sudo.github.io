@@ -43,7 +43,7 @@ const TEAMS = {
     short: "Boys",
     headCoach: "Jabari Clarke",
     heroTitle: "Falcons open Dec. 11 at Marblehead",
-    preview: "Tryouts begin Monday, Nov. 30, and the season tips off Friday, Dec. 11 against Marblehead at Salem Academy's Read Gymnasium. Jabari Clarke is in his fourth season as coach; Danvers went 9–11 last winter.",
+    preview: "Tryouts began Monday, Nov. 30. After scrimmages against Mystic Valley on Dec. 7 and at Lynn Tech on Dec. 9, the season tips off Friday, Dec. 11 against Marblehead at Salem Academy's Read Gymnasium. Jabari Clarke is in his fourth season as coach; Danvers went 9–11 last winter.",
     stripTile: ["State titles", 3, "2012 · 2013 · 2015"],
     scheduleNote: "Dates, times and gyms are from the school's ArbiterLive schedule for 2026–27 and can change; it has the latest.",
     links: {
@@ -58,23 +58,25 @@ const TEAMS = {
       "The Falcons play their home games in the Danvers High School Field House and face Northeastern Conference rivals Beverly, Peabody, Marblehead, Masconomet, Gloucester, Salem, Saugus, Swampscott and Winthrop.",
       "Coaching staff as listed on the school's team page."
     ],
-    rosterNote: "The 2026–27 roster will be posted after tryouts, which begin Monday, Nov. 30.",
+    rosterNote: "The 2026–27 roster will be posted after tryouts, which began Monday, Nov. 30.",
     schedule: [
       {
         id: 1,
         date: "2026-12-07T16:15",
-        opponent: "Opponent to be announced",
+        opponent: "Mystic Valley",
         home: true,
         league: false,
         scrimmage: true,
         site: "Danvers High School Field House, Danvers",
         result: null,
-        name: "Scrimmage: opponent to be announced",
+        name: "Scrimmage: Mystic Valley",
         notes: ["A preseason scrimmage in the Danvers High field house, a week into practice", "Not counted in the record"]
       },
-      { id: 2, date: "2026-12-11T17:00", opponent: "Marblehead", mascot: "Magicians", home: false, league: false, site: "Salem Academy Charter School (Read Gymnasium), Salem", result: null },
+      { id: 21, date: "2026-12-09T18:30", opponent: "Lynn Tech", home: false, league: false, scrimmage: true, site: "Lynn Tech, Lynn", result: null,
+        name: "Scrimmage at Lynn Tech", notes: ["A second preseason scrimmage, two days before the opener", "Not counted in the record"] },
+      { id: 2, date: "2026-12-11T17:00", opponent: "Marblehead", mascot: "Magicians", home: false, league: true, site: "Salem Academy Charter School (Read Gymnasium), Salem", result: null },
       { id: 3, date: "2026-12-16T18:30", opponent: "Essex Tech", mascot: "Hawks", home: false, league: false, site: "Essex Tech, Hathorne", result: null },
-      { id: 4, date: "2026-12-18T19:00", opponent: "Winthrop", mascot: "Vikings", home: false, league: true, site: "Winthrop High School, Winthrop", result: null },
+      { id: 4, date: "2026-12-18T18:30", opponent: "Winthrop", mascot: "Vikings", home: false, league: true, site: "Winthrop High School, Winthrop", result: null },
       { id: 5, date: "2026-12-28T16:30", opponent: "Excel Academy", home: false, league: false, site: "Gloucester High School Field House, Gloucester", result: null, neutral: true },
       {
         id: 6,
@@ -94,7 +96,7 @@ const TEAMS = {
       { id: 10, date: "2027-01-12T19:00", opponent: "Salem", mascot: "Witches", home: true, league: true, site: "Danvers High School Gym, Danvers", result: null },
       { id: 11, date: "2027-01-15T19:00", opponent: "Beverly", mascot: "Panthers", home: false, league: true, site: "Beverly High School, Beverly", result: null },
       { id: 12, date: "2027-01-19T19:00", opponent: "Peabody", mascot: "Tanners", home: false, league: true, site: "Peabody Veterans Memorial High School, Peabody", result: null },
-      { id: 13, date: "2027-01-22T19:00", opponent: "Gloucester", mascot: "Fishermen", home: false, league: true, site: "Gloucester High School, Gloucester", result: null },
+      { id: 13, date: "2027-01-22T18:30", opponent: "Gloucester", mascot: "Fishermen", home: false, league: true, site: "Gloucester High School, Gloucester", result: null },
       { id: 14, date: "2027-01-29T19:00", opponent: "Masconomet", mascot: "Chieftains", home: true, league: true, site: "Danvers High School Field House, Danvers", result: null },
       { id: 15, date: "2027-02-02T19:00", opponent: "Saugus", mascot: "Sachems", home: true, league: true, site: "Danvers High School Gym, Danvers", result: null },
       { id: 16, date: "2027-02-04T19:00", opponent: "Bishop Fenwick", mascot: "Crusaders", home: true, league: false, site: "Danvers High School Field House, Danvers", result: null },
@@ -513,7 +515,7 @@ const TEAMS = {
     short: "Girls",
     headCoach: "David Chisholm",
     heroTitle: "Falcons open Dec. 11 at Peabody",
-    preview: "Tryouts begin Monday, Nov. 30, with a scrimmage against Somerville on Dec. 7 and the opener Friday, Dec. 11 at Peabody. Last winter Danvers won the Northeastern Conference and set a school record at 19–2.",
+    preview: "Tryouts began Monday, Nov. 30, with a scrimmage against Somerville on Dec. 7 and the opener Friday, Dec. 11 at Peabody. Last winter Danvers won the Northeastern Conference and set a school record at 19–2.",
     stripTile: ["NEC titles", 5, "Latest in 2026"],
     scheduleNote: "Dates, times and gyms are from the school's ArbiterLive schedule for 2026–27 and can change; it has the latest.",
     links: {
@@ -528,7 +530,7 @@ const TEAMS = {
       "The program has won five conference titles in the record book and has four 1,000-point scorers. One of the most anticipated games each winter is the rivalry game with Beverly, when family and friends pack the field house.",
       "Coaching staff as listed on the school's team page."
     ],
-    rosterNote: "The 2026–27 roster will be posted after tryouts, which begin Monday, Nov. 30.",
+    rosterNote: "The 2026–27 roster will be posted after tryouts, which began Monday, Nov. 30.",
     schedule: [
       { id: 1, date: "2026-12-07T18:00", opponent: "Somerville", mascot: "Highlanders", home: true, league: false, scrimmage: true, site: "Danvers High School, Danvers", result: null },
       { id: 2, date: "2026-12-11T19:00", opponent: "Peabody", mascot: "Tanners", home: false, league: true, site: "Peabody Veterans Memorial High School, Peabody", result: null },
@@ -557,7 +559,7 @@ const TEAMS = {
       { id: 15, date: "2027-02-02T18:00", opponent: "Saugus", mascot: "Sachems", home: false, league: true, site: "Saugus High School, Saugus", result: null },
       { id: 16, date: "2027-02-04T17:30", opponent: "Manchester Essex", mascot: "Hornets", home: true, league: false, site: "Danvers High School Field House, Danvers", result: null },
       { id: 17, date: "2027-02-05T18:30", opponent: "Marblehead", mascot: "Magicians", home: true, league: true, site: "Danvers High School Gym, Danvers", result: null },
-      { id: 18, date: "2027-02-08T18:00", opponent: "Beverly", mascot: "Panthers", home: false, league: true, site: "Beverly High School, Beverly", result: null },
+      { id: 18, date: "2027-02-08T19:00", opponent: "Beverly", mascot: "Panthers", home: false, league: true, site: "Beverly High School, Beverly", result: null },
       { id: 19, date: "2027-02-11T18:30", opponent: "Swampscott", mascot: "Big Blue", home: true, league: true, site: "Danvers High School Gym, Danvers", result: null },
       { id: 20, date: "2027-02-14T12:00", opponent: "Beverly", mascot: "Panthers", home: true, league: true, site: "Danvers High School Gym, Danvers", result: null },
       { id: 21, date: "2027-02-16T17:00", opponent: "Greater Lawrence Tech", mascot: "Reggies", home: true, league: false, site: "Danvers High School Field House, Danvers", result: null }
