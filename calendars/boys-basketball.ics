@@ -31,9 +31,19 @@ UID:boys-basketball-1@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261207T161500
 DURATION:PT1H45M
-SUMMARY:Danvers Boys Basketball vs Scrimmage: opponent to be announced (scr
- immage)
+SUMMARY:Danvers Boys Basketball vs Scrimmage: Mystic Valley (scrimmage)
 LOCATION:Danvers High School Field House\, Danvers
+DESCRIPTION:Scrimmage\nSchedule and results: https://danversfalconsathletic
+ s.org/basketball/?team=boys#schedule
+URL:https://danversfalconsathletics.org/basketball/?team=boys#schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:boys-basketball-21@danversfalconsathletics.org
+DTSTAMP:20260801T000000Z
+DTSTART;TZID=America/New_York:20261209T183000
+DURATION:PT1H45M
+SUMMARY:Danvers Boys Basketball at Scrimmage at Lynn Tech (scrimmage)
+LOCATION:Lynn Tech\, Lynn
 DESCRIPTION:Scrimmage\nSchedule and results: https://danversfalconsathletic
  s.org/basketball/?team=boys#schedule
 URL:https://danversfalconsathletics.org/basketball/?team=boys#schedule
@@ -45,8 +55,8 @@ DTSTART;TZID=America/New_York:20261211T170000
 DURATION:PT1H45M
 SUMMARY:Danvers Boys Basketball at Marblehead
 LOCATION:Salem Academy Charter School (Read Gymnasium)\, Salem
-DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
- cs.org/basketball/?team=boys#schedule
+DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
+ alconsathletics.org/basketball/?team=boys#schedule
 URL:https://danversfalconsathletics.org/basketball/?team=boys#schedule
 END:VEVENT
 BEGIN:VEVENT
@@ -63,7 +73,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:boys-basketball-4@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
-DTSTART;TZID=America/New_York:20261218T190000
+DTSTART;TZID=America/New_York:20261218T183000
 DURATION:PT1H45M
 SUMMARY:Danvers Boys Basketball at Winthrop
 LOCATION:Winthrop High School\, Winthrop
@@ -163,7 +173,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:boys-basketball-13@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
-DTSTART;TZID=America/New_York:20270122T190000
+DTSTART;TZID=America/New_York:20270122T183000
 DURATION:PT1H45M
 SUMMARY:Danvers Boys Basketball at Gloucester
 LOCATION:Gloucester High School\, Gloucester

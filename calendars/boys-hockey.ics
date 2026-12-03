@@ -27,6 +27,28 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:boys-hockey-20@danversfalconsathletics.org
+DTSTAMP:20260801T000000Z
+DTSTART;TZID=America/New_York:20261206T120000
+DURATION:PT1H45M
+SUMMARY:Danvers Boys Hockey at Scrimmage at Amherst-Pelham (scrimmage)
+LOCATION:Mullins Center practice rink\, Amherst
+DESCRIPTION:Scrimmage\nSchedule and results: https://danversfalconsathletic
+ s.org/hockey/?team=boys#schedule
+URL:https://danversfalconsathletics.org/hockey/?team=boys#schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:boys-hockey-21@danversfalconsathletics.org
+DTSTAMP:20260801T000000Z
+DTSTART;TZID=America/New_York:20261207T191500
+DURATION:PT1H45M
+SUMMARY:Danvers Boys Hockey at Scrimmage at Bishop Fenwick (scrimmage)
+LOCATION:McVann-O'Keefe Skating Rink\, Peabody
+DESCRIPTION:Scrimmage\nSchedule and results: https://danversfalconsathletic
+ s.org/hockey/?team=boys#schedule
+URL:https://danversfalconsathletics.org/hockey/?team=boys#schedule
+END:VEVENT
+BEGIN:VEVENT
 UID:boys-hockey-1@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261214T193000

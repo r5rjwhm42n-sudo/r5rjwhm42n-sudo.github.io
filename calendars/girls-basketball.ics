@@ -216,7 +216,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:girls-basketball-18@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
-DTSTART;TZID=America/New_York:20270208T180000
+DTSTART;TZID=America/New_York:20270208T190000
 DURATION:PT1H45M
 SUMMARY:Danvers Girls Basketball at Beverly
 LOCATION:Beverly High School\, Beverly
