@@ -350,8 +350,10 @@
     ].map(tile).join("");
     $("#timeline").innerHTML = MILESTONES.map((m) => `<div class="item"><div class="y">${esc(m.year)}</div><p>${esc(m.text)}</p></div>`).join("");
     const cell = (s) => (s ? `${s.w}–${s.l}` : "–");
+    /* "Season in progress" only while meets are still ahead; after the last one the row is the final record */
+    const ahead = MEETS.some((m) => new Date(m.date) > new Date());
     $("#records").innerHTML = [
-      `<tr><td class="yr">${TEAM.season}</td><td class="rec">${rec("boys")}</td><td class="rec">${rec("girls")}</td><td><span class="note-pill">Season in progress</span></td></tr>`,
+      `<tr><td class="yr">${TEAM.season}</td><td class="rec">${rec("boys")}</td><td class="rec">${rec("girls")}</td><td>${ahead ? `<span class="note-pill">Season in progress</span>` : ""}</td></tr>`,
       ...SEASONS.map((s) => `<tr>
         <td class="yr">${s.year}</td>
         <td class="rec">${cell(s.boys)}</td>

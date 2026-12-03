@@ -43,7 +43,7 @@ const TEAMS = {
     stripTile: ["NEC Championship", "Jan 30", "Reggie Lewis Center, Boston"],
     scheduleNote: "The schedule is from the school's ArbiterLive page and the Falcons athletics site, and can change. State divisional and All-State meets follow the conference championship for athletes who qualify.",
     links: { school: "https://danverspublicschools.org/dhs/athletics/winter-track-and-field/", schedule: "https://www.arbiterlive.com/Teams?entityId=5538" },
-    staff: [["Head coach", "Tom Walsh"], ["Assistant coaches", "Pat Hennessey & Jeff Bartlett"]],
+    staff: [["Head coach", "Tom Walsh"], ["Assistant coaches", "Philip Goudie, Annie Rose Carter, Pat Hennessey & Jeff Bartlett"]],
     about: [
       "Danvers runs winter track and field for boys and girls of every experience level. No background is needed, and many Falcons are multi-sport athletes trying the sport for the first time. Athletes are encouraged to try different events through the season.",
       "The Falcons compete in the Northeastern Conference against schools such as Marblehead, Peabody and Saugus, and the meets with Beverly and Swampscott are the most anticipated of the winter. Each year Danvers athletes qualify for the state divisional and All-State meets.",
@@ -247,6 +247,7 @@ const TEAMS = {
       { kind: "Schedule", title: "Official schedule", text: "Every meet, time and change on the school's ArbiterLive page.", url: "https://www.arbiterlive.com/Teams?entityId=5538", go: "ArbiterLive" },
       { kind: "School", title: "Team page", text: "Coaches, program notes and announcements from Danvers High School.", url: "https://danverspublicschools.org/dhs/athletics/winter-track-and-field/", go: "danverspublicschools.org" },
       { kind: "Athletics", title: "Falcons Athletics", text: "The athletic department's site, with schedules for every level.", url: "https://www.danversfalconsathletics.com/", go: "danversfalconsathletics.com" },
+      { kind: "Instagram", title: "@danverstrack", text: "The Danvers track team's own Instagram, linked from the school's team page.", url: "https://www.instagram.com/danverstrack/", go: "Instagram" },
       { kind: "Instagram", title: "@danversfalconsathletics", text: "The Danvers High School athletic department's Instagram: game days, results and photos for every team.", url: "https://www.instagram.com/danversfalconsathletics/", go: "Instagram" }
     ],
     news: [],
@@ -274,7 +275,7 @@ const TEAMS = {
     stripTile: ["NEC Championship", "Jan 30", "Reggie Lewis Center, Boston"],
     scheduleNote: "The schedule is from the school's ArbiterLive page and the Falcons athletics site, and can change. State divisional and All-State meets follow the conference championship for athletes who qualify.",
     links: { school: "https://danverspublicschools.org/dhs/athletics/winter-track-and-field/", schedule: "https://www.arbiterlive.com/Teams?entityId=5538" },
-    staff: [["Head coach", "Erin St. Pierre"], ["Assistant coaches", "Pat Hennessey & Jeff Bartlett"]],
+    staff: [["Head coach", "Erin St. Pierre"], ["Assistant coaches", "Philip Goudie, Annie Rose Carter, Pat Hennessey & Jeff Bartlett"]],
     about: [
       "Danvers runs winter track and field for boys and girls of every experience level. No background is needed, and many Falcons are multi-sport athletes trying the sport for the first time. Athletes are encouraged to try different events through the season.",
       "The Falcons compete in the Northeastern Conference against schools such as Marblehead, Peabody and Saugus, and the meets with Beverly and Swampscott are the most anticipated of the winter. Each year Danvers athletes qualify for the state divisional and All-State meets.",
@@ -473,6 +474,7 @@ const TEAMS = {
       { kind: "Schedule", title: "Official schedule", text: "Every meet, time and change on the school's ArbiterLive page.", url: "https://www.arbiterlive.com/Teams?entityId=5538", go: "ArbiterLive" },
       { kind: "School", title: "Team page", text: "Coaches, program notes and announcements from Danvers High School.", url: "https://danverspublicschools.org/dhs/athletics/winter-track-and-field/", go: "danverspublicschools.org" },
       { kind: "Athletics", title: "Falcons Athletics", text: "The athletic department's site, with schedules for every level.", url: "https://www.danversfalconsathletics.com/", go: "danversfalconsathletics.com" },
+      { kind: "Instagram", title: "@danverstrack", text: "The Danvers track team's own Instagram, linked from the school's team page.", url: "https://www.instagram.com/danverstrack/", go: "Instagram" },
       { kind: "Instagram", title: "@danversfalconsathletics", text: "The Danvers High School athletic department's Instagram: game days, results and photos for every team.", url: "https://www.instagram.com/danversfalconsathletics/", go: "Instagram" }
     ],
     news: [],

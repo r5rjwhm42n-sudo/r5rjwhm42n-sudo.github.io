@@ -524,7 +524,7 @@ const TEAMS = {
       recordBook: "https://docs.google.com/spreadsheets/d/1QoAjMBsgvHdUGnr3C75JJzgyqOdt6L9BBpcLU_QlNJs/edit?gid=1756060361#gid=1756060361",
       watch: "https://www.nfhsnetwork.com/schools/danvers-high-school-danvers-ma"
     },
-    staff: [["Head coach", "David Chisholm", "Fifth season · 2026 NEC Coach of the Year"], ["Assistant coaches", "Dave Anderson & Taylor Cross"], ["JV coach", "Scott Shairs"]],
+    staff: [["Head coach", "David Chisholm", "Fifth season · 2026 NEC Coach of the Year"], ["Assistant coaches", "Cheyenne Nessinger, Scott Shairs & Taylor Cross"], ["JV coach", "Patrick Ziemba"]],
     about: [
       "Danvers girls basketball is coming off the best season in program history: 19–2, a Northeastern Conference championship and the conference's Player of the Year in Angie Djoko, who finished her career with 1,001 points.",
       "The program has won five conference titles in the record book and has four 1,000-point scorers. One of the most anticipated games each winter is the rivalry game with Beverly, when family and friends pack the field house.",
@@ -945,6 +945,8 @@ const TEAMS = {
     ],
     follow: [
       { kind: "X", title: "@GBallDanvers", text: "Danvers girls basketball on X.", url: "https://x.com/GBallDanvers", go: "X" },
+      { kind: "Instagram", title: "@danversgirlsbball", text: "Danvers girls basketball's own Instagram, linked from the school's team page.", url: "https://www.instagram.com/danversgirlsbball/", go: "Instagram" },
+      { kind: "Boosters", title: "Girls Basketball Boosters", text: "The Danvers Girls Basketball Boosters' website, linked from the school's team page.", url: "https://www.danversgirlsbasketball.org/", go: "danversgirlsbasketball.org" },
       { kind: "Schedule", title: "Official schedule", text: "Every level's games, times and changes on the school's ArbiterLive page.", url: "https://www.arbiterlive.com/Teams?entityId=5538", go: "ArbiterLive" },
       { kind: "Watch", title: "Home games on NFHS Network", text: "Danvers High School streams home games on the NFHS Network.", url: "https://www.nfhsnetwork.com/schools/danvers-high-school-danvers-ma", go: "NFHS Network" },
       { kind: "School", title: "Team page", text: "Coaches, program notes and announcements from Danvers High School.", url: "https://danverspublicschools.org/dhs/athletics/94341-2/", go: "danverspublicschools.org" },

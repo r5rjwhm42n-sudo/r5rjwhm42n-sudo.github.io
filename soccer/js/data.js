@@ -564,7 +564,7 @@ const TEAMS = {
        name the book doesn't finish. */
     honors: [
       { year: 2026, captains: "Emma Sutherland, Maddie Hanas, Cassidy Randall, Ali Doucette", allLeague: "Ali Doucette, Mia St. Pierre",
-        allStars: "Emma Sutherland" },
+        allStars: "Emma Sutherland", note: "All-Eastern Mass: Mia St. Pierre (first team), Ali Doucette (second team)" },
       { year: 2025, captains: "Addi McCarty, Lila Doucette, Ashley Freitas, Lily Delafano", allLeague: "Addi McCarty, DeAnna Figueirdo",
         allStars: "Rylee Sullivan, Lilla Doucette" },
       { year: 2024, captains: "Brooke Wynott, Georgia Prouty, Maddie Dembowski", allLeague: "Georgia Prouty (MVP), Ashley Freitas",
