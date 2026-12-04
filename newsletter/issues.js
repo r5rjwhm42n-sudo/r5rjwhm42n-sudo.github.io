@@ -83,6 +83,8 @@ window.NEWSLETTERS = [
        "<ul><li><strong>NEC All-Star:</strong> Mya McNeil</li></ul>",
        "<p>⛳ <strong>GOLF</strong></p>",
        "<ul><li><strong>NEC All-Star:</strong> Wes Maylor</li></ul>",
+       "<p>🏑 <strong>FIELD HOCKEY</strong></p>",
+       "<ul><li><strong>NEC All-Conference:</strong> Kyla Moroney</li><li><strong>NEC All-Stars:</strong> Liv Henry, Addie Moore</li></ul>",
        "<p>🏃 <strong>CROSS COUNTRY</strong></p>",
        "<ul><li><strong>NEC All-Conference:</strong> Grace Conklin</li><li><strong>NEC All-Star:</strong> Maddy Danish</li></ul>",
        "<p>🏐 <strong>GIRLS VOLLEYBALL</strong></p>",
