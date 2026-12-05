@@ -564,7 +564,18 @@ const TEAMS = {
       { id: 20, date: "2027-02-14T12:00", opponent: "Beverly", mascot: "Panthers", home: true, league: true, site: "Danvers High School Gym, Danvers", result: null },
       { id: 21, date: "2027-02-16T17:00", opponent: "Greater Lawrence Tech", mascot: "Reggies", home: true, league: false, site: "Danvers High School Field House, Danvers", result: null }
     ],
-    players: [],
+    players: [
+      { name: "Sienna Lynch", num: 1, grade: "Jr." },
+      { name: "Courtney Godfried", num: 4, grade: "So." },
+      { name: "Sienna Goldberg", num: 5, grade: "Sr." },
+      { name: "Kyla Moroney", num: 10, grade: "Sr." },
+      { name: "Stella Shairs", num: 11, grade: "So." },
+      { name: "Kendall Murphy", num: 12, grade: "Sr." },
+      { name: "Emma DeCristoforo", num: 13, grade: "Fr." },
+      { name: "Cassidy Randall", num: 15, grade: "Jr." },
+      { name: "Annabel Boyd", num: 20, grade: "Sr." },
+      { name: "Rylee Sheppard", grade: "Sr." }
+    ],
     past: [
       {
         season: "2025–26",

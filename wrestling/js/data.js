@@ -162,6 +162,18 @@ const TEAMS = {
         notes: ["A Saturday quad meet at North Reading High School: the Falcons wrestle Lynnfield and two other teams"]
       },
       { id: 13, date: "2027-01-27T19:30", opponent: "Beverly", mascot: "Panthers", home: false, league: true, site: "Beverly High School, Beverly", result: null },
+      {
+        id: 15,
+        date: "2027-01-30T10:00",
+        name: "Tournament at North Reading",
+        opponent: "Nine other teams",
+        home: false,
+        league: false,
+        tag: "Tournament",
+        site: "North Reading High School, North Reading",
+        result: null,
+        notes: ["A Saturday tournament in the North Reading High School gym with nine other teams"]
+      },
       { id: 14, date: "2027-02-02T17:30", opponent: "Pentucket", mascot: "Panthers", home: true, league: false, site: "Danvers High School (Vye Gym), Danvers", result: null }
     ],
     players: [],

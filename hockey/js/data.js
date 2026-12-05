@@ -751,7 +751,7 @@ const TEAMS = {
     noLeague: true,
     headCoach: "Chris LeBlanc",
     heroTitle: "Falcons open Dec. 11 against Gloucester",
-    preview: "Danvers girls skate on a co-op varsity team with Beverly and Ipswich, and the season opens Friday, Dec. 11 against Gloucester at Bourque Arena. Last winter the team went 15–6 and won the Northeast Hockey League.",
+    preview: "Danvers girls skate on a co-op varsity team with Beverly and Ipswich, and after a scrimmage against Masconomet on Dec. 6, the season opens Friday, Dec. 11 against Gloucester at Bourque Arena. Last winter the team went 15–6 and won the Northeast Hockey League.",
     stripTile: ["Co-op since", "2005", "Danvers · Beverly · Ipswich"],
     scheduleNote: "The co-op team's schedule is from MyHockeyLive and can change. Home games are at Bourque Arena.",
     links: { school: "https://danverspublicschools.org/dhs/athletics/girls-hockey/", watch: "https://www.nfhsnetwork.com/schools/danvers-high-school-danvers-ma" },
@@ -763,6 +763,8 @@ const TEAMS = {
     ],
     rosterNote: "The 2026–27 roster will be posted once the team is set.",
     schedule: [
+      { id: 21, date: "2026-12-06T17:30", opponent: "Masconomet", mascot: "Chieftains", home: true, league: false, scrimmage: true, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null,
+        name: "Scrimmage vs. Masconomet", notes: ["A preseason scrimmage at Bourque Arena, five days before the opener", "Not counted in the record"] },
       { id: 1, date: "2026-12-11T18:00", opponent: "Gloucester", mascot: "Fishermen", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },
       { id: 2, date: "2026-12-16T19:00", opponent: "St. Mary's", mascot: "Spartans", home: false, league: false, site: "Connery Memorial Rink, Lynn", result: null },
       {
