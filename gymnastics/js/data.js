@@ -206,7 +206,9 @@ const TEAMS = {
       { kind: "Athletics", title: "Falcons Athletics", text: "The athletic department's site, with schedules for every level.", url: "https://www.danversfalconsathletics.com/", go: "danversfalconsathletics.com" },
       { kind: "Instagram", title: "@danversfalconsathletics", text: "The Danvers High School athletic department's Instagram: game days, results and photos for every team.", url: "https://www.instagram.com/danversfalconsathletics/", go: "Instagram" }
     ],
-    news: [],
+    news: [
+      { date: "Dec. 1, 2026", title: "Kaylee Wescott commits to Arizona", blurb: "The 2025 state all-around champion, a senior, commits to the University of Arizona gymnastics program.", url: "https://danversfalconsathletics.org/newsletter/#fall-signing-day", source: "Athletic Department newsletter" }
+    ],
     photos: [
       { src: "images/action/on-the-beam.jpg", caption: "On the beam", credit: "@danversfalconsathletics" }
     ],

@@ -319,11 +319,11 @@ const MEETS = [
   {
     id: 14, date: "2026-11-21T14:00", name: "MIAA State Championship Meet", short: "STA", postseason: true,
     home: false, league: false, site: "Devens", distance: "5K",
-    summary: "Senior captain Grace Conklin closed the Danvers season at the MIAA State Championship Meet at Devens, racing as an individual qualifier in the Division 2 girls race.",
+    summary: "Senior captain Grace Conklin closed the Danvers season at the MIAA State Championship Meet at Devens, finishing 35th as an individual qualifier.",
     boys: null,
-    girls: { race: "Division 2", finishers: [f("Grace Conklin")] },
+    girls: { race: "Division 2", finishers: [f("Grace Conklin", 35)] },
     notes: ["For teams and runners who qualified at the divisional meets"],
-    sources: [{ label: "State meet program (PDF)", url: "https://www.miaa.net/sites/default/files/2026-11/2026-fall-state-cross-country-program_0.pdf" }, { label: "MIAA cross country schedule (PDF)", url: "https://www.miaa.net/sites/default/files/2026-03/cross-country-2026-schedule.pdf" }]
+    sources: [{ label: "Athletic Department newsletter (her 35th place)", url: "https://danversfalconsathletics.org/newsletter/#fall-sports-recap" }, { label: "State meet program (PDF)", url: "https://www.miaa.net/sites/default/files/2026-11/2026-fall-state-cross-country-program_0.pdf" }, { label: "MIAA cross country schedule (PDF)", url: "https://www.miaa.net/sites/default/files/2026-03/cross-country-2026-schedule.pdf" }]
   }
 ];
 

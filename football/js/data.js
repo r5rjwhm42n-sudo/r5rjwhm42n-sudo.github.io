@@ -806,7 +806,7 @@ const MILESTONES = [
   { year: "2004–05", text: "Back-to-back NEC championships." },
   { year: "2019", text: "A 9–2 season and a perfect 4–0 league record deliver another NEC title." },
   { year: "2023", text: "An 8–4 run carries Danvers to the MIAA Division 5 Final Four." },
-  { year: "2026", text: "A perfect 7–0 regular season and the NEC Dunn Division title, clinched 17–14 at Peabody on Colby Medeiros's 66-yard punt return. Wins over Bedford (30–27) and Tantasqua (40–35) put the Falcons in the Division 4 semifinals, where Tewksbury won 28–7. Gloucester won the Thanksgiving game 7–0, and the Falcons finished 9–2." }
+  { year: "2026", text: "A perfect 7–0 regular season and the NEC Dunn Division title, clinched 17–14 at Peabody on Colby Medeiros's 66-yard punt return. Wins over Bedford (30–27) and Tantasqua (40–35) put the Falcons in the Division 4 semifinals, where Tewksbury won 28–7. Gloucester won the Thanksgiving game 7–0, and the Falcons finished 9–2. The nine wins tie the school record, matching 1927, 1932, 1941, 2016 and 2019." }
 ];
 
 const LEGENDS = [

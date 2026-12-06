@@ -637,7 +637,8 @@ const TEAMS = {
       { year: "2009", text: "An unbeaten 15–0–3 season. Corey Persson scores 42 goals, still the single-season record." },
       { year: "2017", text: "State champions: Danvers beats Medway 3–2 on penalty kicks for the program's first MIAA Division 2 title." },
       { year: "2020", text: "A perfect 11–0–0 in the shortened COVID season, with no state tournament to follow." },
-      { year: "2024", text: "Georgia Prouty finishes her career with a program-record 146 points." }
+      { year: "2024", text: "Georgia Prouty finishes her career with a program-record 146 points." },
+      { year: "2026", text: "An 8–7–4 team makes the state tournament for the 35th straight year before a 1–0 loss at Westwood. Mia St. Pierre is first-team All-Eastern Mass, and senior captain Emma Sutherland commits to Saint Michael's College." }
     ],
 
     legends: [
