@@ -783,7 +783,7 @@ const TEAMS = {
       { id: 6, date: "2026-12-30T14:00", opponent: "Woburn", mascot: "Tanners", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },
       { id: 7, date: "2027-01-02T14:00", opponent: "Wakefield", mascot: "Warriors", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },
       { id: 8, date: "2027-01-06T16:00", opponent: "Gloucester", mascot: "Fishermen", home: false, league: false, site: "Dorothy Talbot Rink, Gloucester", result: null },
-      { id: 9, date: "2027-01-09T18:00", opponent: "Brookline", mascot: "Warriors", home: false, league: false, site: "Walter Brown Arena, Boston", result: null },
+      { id: 9, date: "2027-01-09T16:00", opponent: "Brookline", mascot: "Warriors", home: false, league: false, site: "Walter Brown Arena, Boston", result: null },
       { id: 10, date: "2027-01-11T19:30", opponent: "Melrose", mascot: "Red Hawks", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },
       { id: 11, date: "2027-01-13T16:30", opponent: "Medford/Malden", mascot: "Mustangs", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },
       { id: 12, date: "2027-01-16T18:00", opponent: "Winthrop", mascot: "Vikings", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },

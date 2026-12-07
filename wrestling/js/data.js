@@ -42,7 +42,7 @@ const TEAMS = {
     short: "Varsity",
     headCoach: "Tom Savage",
     heroTitle: "Falcons hit the mat Dec. 16 at Saugus",
-    preview: "Danvers opens its dual-meet season Wednesday, Dec. 16 at Saugus, then hosts Triton, Essex Tech and East Boston in a quad meet on Saturday, Dec. 19. Practice began Monday, Nov. 30, and a preseason practice meet at Marblehead is on Dec. 5.",
+    preview: "Danvers opens Saturday, Dec. 12 with a meet at Barnstable, wrestles its first conference dual Wednesday, Dec. 16 at Saugus, then hosts Triton, Essex Tech and East Boston in a quad meet on Saturday, Dec. 19. Practice began Monday, Nov. 30.",
     stripTile: ["State champions", 13, "7 wrestlers · 2015 to 2024"],
     scheduleNote: "The 2026–27 meets from the school's ArbiterLive schedule. Tournaments are added as they're announced, and times can change; ArbiterLive has the latest.",
     links: {
@@ -71,6 +71,8 @@ const TEAMS = {
         result: null,
         notes: ["A preseason practice meet at Marblehead with the Marblehead/Swampscott co-op and three other teams", "Not counted in the record", "The school's schedule has changed this meet more than once: it was listed at Marblehead, then at Triton, and is back at Marblehead"]
       },
+      { id: 16, date: "2026-12-12T10:00", name: "Meet at Barnstable", opponent: "Barnstable and three more teams", home: false, league: false, site: "Barnstable High School, Hyannis", result: null,
+        notes: ["A Saturday meet at Barnstable High School with Barnstable and three other teams", "Added to the school's schedule on Dec. 7"] },
       { id: 2, date: "2026-12-16T17:30", opponent: "Saugus", mascot: "Sachems", home: false, league: true, site: "Saugus High School, Saugus", result: null },
       {
         id: 3,
