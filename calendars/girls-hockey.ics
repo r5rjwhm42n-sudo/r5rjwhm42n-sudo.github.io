@@ -128,7 +128,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:girls-hockey-9@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
-DTSTART;TZID=America/New_York:20270109T180000
+DTSTART;TZID=America/New_York:20270109T160000
 DURATION:PT1H45M
 SUMMARY:Danvers Girls Hockey at Brookline
 LOCATION:Walter Brown Arena\, Boston

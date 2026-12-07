@@ -38,6 +38,17 @@ DESCRIPTION:Scrimmage\nSchedule and results: https://danversfalconsathletic
 URL:https://danversfalconsathletics.org/wrestling/#schedule
 END:VEVENT
 BEGIN:VEVENT
+UID:wrestling-16@danversfalconsathletics.org
+DTSTAMP:20260801T000000Z
+DTSTART;TZID=America/New_York:20261212T100000
+DURATION:PT2H30M
+SUMMARY:Danvers Wrestling at Meet at Barnstable
+LOCATION:Barnstable High School\, Hyannis
+DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
+ cs.org/wrestling/#schedule
+URL:https://danversfalconsathletics.org/wrestling/#schedule
+END:VEVENT
+BEGIN:VEVENT
 UID:wrestling-2@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261216T173000
