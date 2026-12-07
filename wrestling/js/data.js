@@ -41,7 +41,7 @@ const TEAMS = {
     label: "Wrestling",
     short: "Varsity",
     headCoach: "Tom Savage",
-    heroTitle: "Falcons hit the mat Dec. 16 at Saugus",
+    heroTitle: "Falcons hit the mat Dec. 12 at Barnstable",
     preview: "Danvers opens Saturday, Dec. 12 with a meet at Barnstable, wrestles its first conference dual Wednesday, Dec. 16 at Saugus, then hosts Triton, Essex Tech and East Boston in a quad meet on Saturday, Dec. 19. Practice began Monday, Nov. 30.",
     stripTile: ["State champions", 13, "7 wrestlers · 2015 to 2024"],
     scheduleNote: "The 2026–27 meets from the school's ArbiterLive schedule. Tournaments are added as they're announced, and times can change; ArbiterLive has the latest.",
