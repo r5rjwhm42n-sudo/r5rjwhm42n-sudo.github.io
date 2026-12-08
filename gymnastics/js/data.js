@@ -79,7 +79,7 @@ const TEAMS = {
           ["2025-12-28", 0, "Masconomet", "", "L", 122, 139, ""],
           ["2026-01-08", 0, "Hamilton-Wenham/Manchester Essex", "", "L", 121.95, 133.05, ""],
           ["2026-01-08", 0, "Marblehead/Swampscott", "", "L", 121.95, 123.5, ""],
-          ["2026-01-12", 0, "Beverly", "", "L", 121.75, 132.4, ""],
+          ["2026-01-12", 0, "Beverly", "", "L", 121.75, 132.4, "", "Delainy Murphy won the vault (9.15) and was second in the all-around (35.6) and on bars, beam and floor. Sophia Catinazzo tied for second on vault (9.0)."],
           ["2026-01-17", 1, "Hamilton-Wenham/Manchester Essex", "", "L", 127.8, 136.05, ""],
           ["2026-01-18", 0, "Bishop Fenwick", "", "L", 122.5, 123.15, ""],
           ["2026-02-02", 0, "Beverly", "", "L", 101.5, 133.55, ""],

@@ -211,7 +211,7 @@ const TEAMS = {
             "Stoneham Arena",
             "John Taylor had a goal and two assists and Jack Simoneau, JP Casey, and Eddie Palmer netted one goal apiece en route to a dominant nonleague victory for the Warriors (3-2) at Stoneham Arena."
           ],
-          ["2026-01-03", 1, "Beverly", "NEC", "T", 4, 4, "Bourque Arena"],
+          ["2026-01-03", 1, "Beverly", "NEC", "T", 4, 4, "Bourque Arena", "Cooper Dunham's hat trick put Danvers up 4–3 after two periods, but Beverly tied it 29 seconds into the third, and overtime was scoreless. Aiden Hockney also scored, and Evan Morey made 22 saves."],
           [
             "2026-01-07",
             1,

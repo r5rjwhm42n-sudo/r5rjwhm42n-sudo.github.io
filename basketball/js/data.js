@@ -166,7 +166,7 @@ const TEAMS = {
             "",
             "Senior Connor DiTomaso drilled a late 3-pointer to seal a Northeastern Lynch victory for the Falcons (5-5), their first win over Peabody (2-8) in over five years. Luca Tirella (20 points, 15 rebounds) and Kyle Sillars (23 points, 8 rebounds) were dominant."
           ],
-          ["2026-01-20", 1, "Marblehead", "NEC", "L", 56, 71, ""],
+          ["2026-01-20", 1, "Marblehead", "NEC", "L", 56, 71, "", "Sophomore Miguel Mendez scored 13 off the bench, and seniors Luca Tirella and Bubba Martin had 10 apiece as Danvers fell to 5–6."],
           [
             "2026-01-23",
             1,
@@ -611,8 +611,8 @@ const TEAMS = {
             "",
             "A balanced attack led by captains Angie Djoko (13 points, 10 rebounds, 6 steals) and Kayda Brown (6 points, 6 rebounds, 3 assists) earned the visiting Falcons (3-0) a Northeastern win. Annabel Boyd (9 points, 4 assists), Avery Baril (9 points), Kendall Murphy (9 points), and Stella Shairs (8 points) were among 11 Winthrop scorers."
           ],
-          ["2025-12-29", 1, "Hamilton-Wenham", "Non-league", "L", 21, 26, ""],
-          ["2025-12-30", 1, "Essex Tech", "Non-league", "W", 38, 33, ""],
+          ["2025-12-29", 1, "Hamilton-Wenham", "Non-league", "L", 21, 26, "", "In the first round of the first Danvers Holiday Tournament, Hamilton-Wenham's box-and-one held the Falcons to four second-half points. Annabel Boyd and Angie Djoko had six points each."],
+          ["2025-12-30", 1, "Essex Tech", "Non-league", "W", 38, 33, "", "The Falcons won the consolation game of the first Danvers Holiday Tournament."],
           [
             "2026-01-05",
             0,
@@ -669,7 +669,7 @@ const TEAMS = {
             "",
             "The Falcons (11-1) pulled away with tough second-half defense to earn their seventh-straight win in a nonleague matchup. Angie Djoko (15 points, 14 rebounds), Kayda Brown (13 points, 6 boards), Annabel Boyd (9 points, 5 assists, 3 steals), Sienna Lynch (9 points, 6 rebounds), and Lila Flynn (6 points, 9 boards, 5 steals) all contributed."
           ],
-          ["2026-01-23", 0, "Gloucester", "NEC", "W", 52, 38, ""],
+          ["2026-01-23", 0, "Gloucester", "NEC", "W", 52, 38, "", "Another big second half kept Danvers unbeaten in the NEC at 11–1. Angie Djoko had 23 points and 9 rebounds, Annabel Boyd 12 points, and Sienna Lynch 8 points and 8 assists."],
           [
             "2026-01-28",
             1,

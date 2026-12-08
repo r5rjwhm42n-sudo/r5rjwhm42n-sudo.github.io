@@ -73,7 +73,7 @@ const TEAMS = {
         games: [
           ["2025-12-19", 0, "Masconomet", "NEC", "L", 74, 88, ""],
           ["2025-12-20", 0, "NEC Dive", "NEC", null, null, null, "7 teams"],
-          ["2026-01-06", 1, "Marblehead", "NEC", "L", 81, 92, ""],
+          ["2026-01-06", 1, "Marblehead", "NEC", "L", 81, 92, "", "At the St. John's Prep pool, Marblehead won 92–81, with several Magicians swimming state-qualifying times."],
           ["2026-01-11", 0, "NEC Dive", "NEC", null, null, null, "8 teams"],
           ["2026-01-14", 1, "Swampscott", "NEC", "W", 88, 79, ""],
           ["2026-01-19", 0, "Salem", "NEC", null, null, null, "No score on file"],

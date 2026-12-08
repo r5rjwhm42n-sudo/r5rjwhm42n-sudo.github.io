@@ -173,7 +173,7 @@ const TEAMS = {
         allStars: "Julian Capece",
         games: [
           ["2025-12-12", 0, "Marblehead and eight more teams", "NEC", null, null, null, "Multi-team meet"],
-          ["2025-12-17", 1, "Masconomet", "NEC", "L", 37, 49, ""],
+          ["2025-12-17", 1, "Masconomet", "NEC", "L", 37, 49, "", "Masconomet won the relay and the mile, 300, 600, 1000 and 2-mile."],
           ["2025-12-29", 0, "Swampscott and eight more teams", "NEC", null, null, null, "Multi-team meet"],
           ["2026-01-07", 0, "Gloucester and one more team", "NEC", null, null, null, "Multi-team meet"],
           ["2026-01-14", 0, "Peabody", "NEC", null, null, null, "No score on file"],
