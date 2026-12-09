@@ -42,10 +42,10 @@ UID:boys-hockey-21@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261207T191500
 DURATION:PT1H45M
-SUMMARY:Danvers Boys Hockey at Bishop Fenwick
+SUMMARY:Danvers Boys Hockey at Scrimmage at Bishop Fenwick (scrimmage)
 LOCATION:McVann-O'Keefe Skating Rink\, Peabody
-DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
- cs.org/hockey/?team=boys#schedule
+DESCRIPTION:Scrimmage\nSchedule and results: https://danversfalconsathletic
+ s.org/hockey/?team=boys#schedule
 URL:https://danversfalconsathletics.org/hockey/?team=boys#schedule
 END:VEVENT
 BEGIN:VEVENT
@@ -139,7 +139,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:boys-hockey-9@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
-DTSTART;TZID=America/New_York:20270109T140000
+DTSTART;TZID=America/New_York:20270109T120000
 DURATION:PT1H45M
 SUMMARY:Danvers Boys Hockey vs Newton North
 LOCATION:Walter Brown Arena\, Boston University\, Boston
