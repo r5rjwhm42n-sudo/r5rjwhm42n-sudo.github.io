@@ -151,7 +151,11 @@ const TEAMS = {
         notes: ["The championship or consolation game of the Newburyport Bank Classic", "The opponent, time and rink depend on Monday's result"]
       }
     ],
-    players: [],
+    players: [
+      { name: "Foster Bittner", num: 1, pos: ["G"], grade: "Jr.", captain: false },
+      { name: "Mason Allen", num: 29, pos: ["G"], grade: "Fr.", captain: false },
+      { name: "Cody Standring", num: 30, pos: ["G"], grade: "Sr.", captain: false }
+    ],
     past: [
       {
         season: "2025–26",
