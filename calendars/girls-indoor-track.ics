@@ -31,10 +31,11 @@ UID:girls-indoor-track-1@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261210T163000
 DURATION:PT3H
-SUMMARY:Danvers Girls Indoor Track at NEC meet at Marblehead
+SUMMARY:Danvers Girls Indoor Track at NEC meet at Marblehead (L 15–71)
 LOCATION:Marblehead High School\, Marblehead
-DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
- alconsathletics.org/indoor-track/?team=girls#schedule
+DESCRIPTION:Northeastern Conference\nFinal: Danvers 15\, NEC meet at Marble
+ head 71\nSchedule and results: https://danversfalconsathletics.org/indoor-
+ track/?team=girls#schedule
 URL:https://danversfalconsathletics.org/indoor-track/?team=girls#schedule
 END:VEVENT
 BEGIN:VEVENT
