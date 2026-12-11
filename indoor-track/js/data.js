@@ -61,7 +61,10 @@ const TEAMS = {
         site: "Marblehead High School, Marblehead",
         field: ["Marblehead", "Winthrop"],
         result: "L", us: 22, them: 56,
-        notes: ["The season opener: a conference meet with Marblehead and Winthrop", "The score is the one ArbiterLive lists for the meet; it doesn't say which of the two teams it is against"]
+        summary: "Zachary Dunn won the unified 50 meters in 6.0. Julian Capece cleared 5-10 for second in the high jump, Benjamin Blum threw 38-10 for second in the shot put, Marcus Morais was second in the mile (5:28.1) and Bennett Tenney was second in the 55-meter hurdles (8.2).",
+        notes: ["The season opener: a conference meet with Marblehead and Winthrop",
+          "The score is the one ArbiterLive lists for the meet; it doesn't say which of the two teams it is against",
+          "Also placing: Joshua Theriault (41.5) and Nathan Kounga (41.9) 3rd and 4th in the 300, Cian McCarty 3rd in the hurdles (9.8), Andrew Morse 4th in the 600 (1:34.7) and the high jump (5-04), Grayson Haskell (33-10) and Ryan Moore (33-00) 5th and 6th in the shot put", "Event results from the meet's official results on athletic.net"]
       },
       {
         id: 2,
@@ -294,7 +297,10 @@ const TEAMS = {
         site: "Marblehead High School, Marblehead",
         field: ["Marblehead", "Winthrop"],
         result: "L", us: 15, them: 71,
-        notes: ["The season opener: a conference meet with Marblehead and Winthrop", "The score is the one ArbiterLive lists for the meet; it doesn't say which of the two teams it is against"]
+        summary: "Flavia Locilento (46.5) and Daniella Scarpaci (47.5) went one-two in the 300, and Grace Conklin was second in the mile in 6:07.4. Delia Smith (24-00) and Haley Roberts (23-08) were third and fourth in the shot put, and Ella Stefanek cleared 4-01 for third in the high jump.",
+        notes: ["The season opener: a conference meet with Marblehead and Winthrop",
+          "The score is the one ArbiterLive lists for the meet; it doesn't say which of the two teams it is against",
+          "Also placing: Rylee Sullivan 3rd in the unified 50 (7.1), Madyson Danish 4th in the mile (6:23.2), Margaret Lamar 4th in the 600 (1:59.6), Paige Sherman 4th in the 2-mile (14:48.6) and Amelia Baker 4th in the 55-meter hurdles (14.4)", "Event results from the meet's official results on athletic.net"]
       },
       {
         id: 2,
