@@ -15,7 +15,13 @@
      bouts:  [["113", "Wrestler Name", "W", "Pin, 1:42"], ...]       weight, Falcon, result, how
      stats:  { "Wrestler Name": { w: 1, pin: 1 } }                  adds up into the lineup
      summary: a short recap    notes: ["bullet", ...]    sources: [{ label, url }]
+     watch: the game's own stream page (an NFHS Network event, a Hudl broadcast) · watchNote: a line under
+            its Watch button. It shows as Live stream before and Replay after; replay: (replayBy:) overrides.
+     spotlight: { kicker, blurb, oppRecord } leads the home page and the hub banner for the week before
    A quad or tri-meet is one entry per opponent, so each dual counts in the record.
+
+   A TEAM's videos (Media, Game Film; each played game's replay is added on its own):
+     videos: [{ title, sub, season (the winter, as 2025–26), len: "Replay" or "Highlights", url, by }]
 
    A WRESTLER in the lineup: { name, pos: ["138"], grade: "Sr.", captain: true }
 
@@ -49,7 +55,7 @@ const TEAMS = {
       school: "https://danverspublicschools.org/dhs/athletics/wrestling/",
       schedule: "https://www.arbiterlive.com/Teams?entityId=5538",
       recordBook: "https://docs.google.com/spreadsheets/d/1smxaVhd4j4EcqWxkuHkSh6I80dgGpbHQutp4sVk-qz0/edit?gid=1756060361#gid=1756060361",
-      watch: "https://www.nfhsnetwork.com/schools/danvers-high-school-danvers-ma"
+      watch: "https://www.nfhsnetwork.com/schools/danvers-high-school-danvers-ma/wrestling"
     },
     staff: [["Head coach", "Tom Savage", "Second season"], ["Assistant coach", "Adam Guzofski", "Class of 2024 · Division 3 state champion at 285 pounds"]],
     about: [
@@ -76,7 +82,7 @@ const TEAMS = {
         notes: ["A Saturday meet at Barnstable High School with Barnstable, Carver, Middleboro and Upper Cape Tech", "Added to the school's schedule on Dec. 7"] },
       { id: 2, date: "2026-12-16T17:30", opponent: "Saugus", mascot: "Sachems", home: false, league: true, site: "Saugus High School, Saugus", result: null },
       {
-        id: 3,
+        id: 3, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/game911ba8a20",
         date: "2026-12-19T09:00",
         opponent: "Triton",
         mascot: "Vikings",
@@ -88,7 +94,7 @@ const TEAMS = {
         notes: ["Quad meet at Danvers High: the Falcons wrestle Triton, Essex Tech and East Boston", "Each dual counts in the team record"]
       },
       {
-        id: 4,
+        id: 4, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/game911ba8a20",
         date: "2026-12-19T09:00",
         opponent: "Essex Tech",
         mascot: "Hawks",
@@ -101,7 +107,7 @@ const TEAMS = {
         notes: ["Quad meet at Danvers High: the Falcons wrestle Triton, Essex Tech and East Boston", "Each dual counts in the team record"]
       },
       {
-        id: 5,
+        id: 5, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/game911ba8a20",
         date: "2026-12-19T09:00",
         opponent: "East Boston",
         mascot: "Jets",
@@ -126,7 +132,7 @@ const TEAMS = {
         notes: ["A holiday-week meet at Marshfield High School with Marshfield and four other teams", "Starts at 12:30 PM"]
       },
       {
-        id: 7,
+        id: 7, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gam1cb06311b8",
         date: "2027-01-02T09:00",
         name: "Home quad meet: Foxborough and two more teams",
         opponent: "Foxborough and two more teams",
@@ -137,7 +143,7 @@ const TEAMS = {
         result: null,
         notes: ["A Saturday-morning quad meet in the Vye Gym at Danvers High: the Falcons wrestle Foxborough and two other teams", "The other two teams haven't been listed yet"]
       },
-      { id: 8, date: "2027-01-06T17:30", opponent: "Salem", mascot: "Witches", home: true, league: true, site: "Danvers High School (Vye Gym), Danvers", result: null },
+      { id: 8, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gam1b345ca22c", date: "2027-01-06T17:30", opponent: "Salem", mascot: "Witches", home: true, league: true, site: "Danvers High School (Vye Gym), Danvers", result: null },
       {
         id: 9,
         date: "2027-01-09T09:00",
@@ -150,7 +156,7 @@ const TEAMS = {
         result: null,
         notes: ["A Saturday-morning meet at Wilmington High School with Wilmington and one other team"]
       },
-      { id: 10, date: "2027-01-13T19:00", opponent: "Gloucester", mascot: "Fishermen", home: false, league: true, site: "Gloucester High School, Gloucester", result: null },
+      { id: 10, watch: "https://www.nfhsnetwork.com/events/gloucester-high-school-gloucester-ma/gam4e56305281", date: "2027-01-13T19:00", opponent: "Gloucester", mascot: "Fishermen", home: false, league: true, site: "Gloucester High School, Gloucester", result: null },
       { id: 11, date: "2027-01-20T18:30", opponent: "Marblehead/Swampscott", home: false, league: true, site: "Marblehead High School, Marblehead", result: null, notes: ["Marblehead and Swampscott wrestle as one co-op team"] },
       {
         id: 12,
@@ -189,7 +195,7 @@ const TEAMS = {
       { name: "Jack Malyerck", num: null, pos: [], grade: "Sr.", captain: false },
       { name: "Drew McMahon", num: null, pos: [], grade: "Sr.", captain: false },
       { name: "Ian McMahon", num: null, pos: [], grade: "Sr.", captain: false },
-      { name: "Jack Moreschi", num: null, pos: [], grade: "So.", captain: false },
+      { name: "Jack Moreschi", num: null, pos: [], grade: "Sr.", captain: false },
       { name: "Joseph Moreschi", num: null, pos: [], grade: "Sr.", captain: false },
       { name: "Kyle Norbaka", num: null, pos: [], grade: "So.", captain: false },
       { name: "Parker Parente", num: null, pos: [], grade: "8th gr.", captain: false },
@@ -422,7 +428,7 @@ const TEAMS = {
     ],
     follow: [
       { kind: "Schedule", title: "Official schedule", text: "Every meet, time and change on the school's ArbiterLive page.", url: "https://www.arbiterlive.com/Teams?entityId=5538", go: "ArbiterLive" },
-      { kind: "Watch", title: "Home meets on NFHS Network", text: "Danvers High School streams home events on the NFHS Network.", url: "https://www.nfhsnetwork.com/schools/danvers-high-school-danvers-ma", go: "NFHS Network" },
+      { kind: "Watch", title: "Live on the NFHS Network", text: "Home meets in the Vye Gym stream live, as does the Jan. 13 dual at Gloucester. A subscription is needed.", url: "https://www.nfhsnetwork.com/schools/danvers-high-school-danvers-ma/wrestling", go: "NFHS Network" },
       { kind: "School", title: "Team page", text: "Coaches, program notes and announcements from Danvers High School.", url: "https://danverspublicschools.org/dhs/athletics/wrestling/", go: "danverspublicschools.org" },
       {
         kind: "History",

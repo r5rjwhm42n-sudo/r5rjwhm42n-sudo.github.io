@@ -14,6 +14,12 @@
      line:   { us: [1, 2, 0], them: [0, 1, 1] }   goals by period (a 4th number = overtime)
      stats:  { "Player Name": { g: 2, a: 1 }, "Goalie Name": { sv: 27 } }   adds up into the roster
      summary: a short recap    notes: ["bullet", ...]    sources: [{ label, url }]
+     watch: the game's own stream page (an NFHS Network event, a Hudl broadcast) · watchNote: a line under
+            its Watch button. It shows as Live stream before and Replay after; replay: (replayBy:) overrides.
+     spotlight: { kicker, blurb, oppRecord } leads the home page and the hub banner for the week before
+
+   A TEAM's videos (Media, Game Film; each played game's replay is added on its own):
+     videos: [{ title, sub, season (the winter, as 2025–26), len: "Replay" or "Highlights", url, by }]
 
    A PLAYER on a roster: { name, num, pos: ["F"], grade: "Sr.", captain: true }
 
@@ -51,7 +57,7 @@ const TEAMS = {
       school: "https://danverspublicschools.org/dhs/athletics/boys-hockey/",
       schedule: "https://www.arbiterlive.com/Teams?entityId=5538",
       recordBook: "https://docs.google.com/spreadsheets/d/1vf0NtXTt-mCHhaf4qSfU9y2mp_HIP2uRHK4gkjEYRLA/edit?gid=1756060361#gid=1756060361",
-      watch: "https://www.nfhsnetwork.com/schools/danvers-high-school-danvers-ma"
+      watch: "https://www.nfhsnetwork.com/schools/danvers-high-school-danvers-ma/ice-hockey/boys/varsity"
     },
     staff: [["Head coach", "Bill Sheehan", "Third season"], ["Assistant coaches", "Matt Churchill & Trevor McNeill"], ["JV coach", "Shane Swanton"]],
     about: [
@@ -65,7 +71,7 @@ const TEAMS = {
         name: "Scrimmage at Amherst-Pelham", notes: ["Preseason, a week into practice", "Not counted in the record"] },
       { id: 21, date: "2026-12-07T19:15", opponent: "Bishop Fenwick", mascot: "Crusaders", home: false, league: false, scrimmage: true, site: "McVann-O'Keefe Skating Rink, Peabody", result: null,
         name: "Scrimmage at Bishop Fenwick", notes: ["Preseason, a week before the opener", "Not counted in the record"] },
-      { id: 1, date: "2026-12-14T19:30", opponent: "Somerville", mascot: "Highlanders", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },
+      { id: 1, spotlight: { kicker: "Home opener", blurb: "Danvers opens its regular season at Bourque Arena after preseason scrimmages at Amherst-Pelham and Bishop Fenwick. Last winter the Falcons went 10–10–2 and won a state tournament game." }, date: "2026-12-14T19:30", opponent: "Somerville", mascot: "Highlanders", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },
       { id: 2, date: "2026-12-16T18:30", opponent: "Essex Tech", mascot: "Hawks", home: false, league: false, site: "Essex Sports Center, Middleton", result: null },
       { id: 3, date: "2026-12-19T19:30", opponent: "Saugus", mascot: "Sachems", home: false, league: true, site: "Kasabuski Rink, Saugus", result: null },
       { id: 4, date: "2026-12-23T15:30", opponent: "Winthrop", mascot: "Vikings", home: true, league: true, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },
@@ -99,7 +105,7 @@ const TEAMS = {
         notes: ["The championship or consolation game of the Cape Ann Savings Bank Holiday Tournament", "The opponent, time and rink depend on Saturday's results"]
       },
       { id: 7, date: "2026-12-30T12:00", opponent: "Swampscott", mascot: "Big Blue", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },
-      { id: 8, date: "2027-01-06T18:00", opponent: "Gloucester", mascot: "Fishermen", home: false, league: true, site: "Dorothy Talbot Rink, Gloucester", result: null },
+      { id: 8, watch: "https://www.nfhsnetwork.com/events/gloucester-high-school-gloucester-ma/gama949bc443e", date: "2027-01-06T18:00", opponent: "Gloucester", mascot: "Fishermen", home: false, league: true, site: "Dorothy Talbot Rink, Gloucester", result: null },
       {
         id: 9,
         date: "2027-01-09T12:00",
@@ -736,7 +742,13 @@ const TEAMS = {
       { year: "2018", text: "A 16–5–1 season brings a second straight NEC North championship." },
       { year: "2026", text: "The Falcons win a state tournament game at Westfield and reach the Division 3 Round of 16. Cooper Dunham joins the 100-point club." }
     ],
+    videos: [
+      { title: "Danvers at Gloucester", sub: "Season opener · Dec. 13, 2025 · Win 5–2", season: "2025–26", len: "Replay", url: "https://www.nfhsnetwork.com/events/gloucester-high-school-gloucester-ma/gam3025839a53" },
+      { title: "Danvers vs. Lincoln-Sudbury", sub: "MIAA Division 2 North first round · Feb. 25, 2020 · Loss 5–3", season: "2019–20", len: "Replay", url: "https://www.nfhsnetwork.com/events/mhl/gamd406707000" },
+      { title: "Danvers vs. North Andover", sub: "MIAA Division 2 North quarterfinal · March 2, 2018 · Loss 5–2", season: "2017–18", len: "Replay", url: "https://www.nfhsnetwork.com/events/mhl/gam7b0ce9c2ab" }
+    ],
     follow: [
+      { kind: "Watch", title: "NFHS Network", text: "Gloucester streams its Jan. 6 home game with Danvers live, and the Falcons' 2018 and 2020 playoff games are on demand. A subscription is needed.", url: "https://www.nfhsnetwork.com/schools/danvers-high-school-danvers-ma/ice-hockey/boys/varsity", go: "NFHS Network" },
       { kind: "Instagram", title: "@danversfalconshockey", text: "The official Instagram of DHS Falcons boys hockey: game days, scores and photos.", url: "https://www.instagram.com/danversfalconshockey/", go: "Instagram" },
       { kind: "Schedule", title: "Official schedule", text: "Every level's games, times and changes on the school's ArbiterLive page.", url: "https://www.arbiterlive.com/Teams?entityId=5538", go: "ArbiterLive" },
       { kind: "School", title: "Team page", text: "Coaches, program notes and announcements from Danvers High School.", url: "https://danverspublicschools.org/dhs/athletics/boys-hockey/", go: "danverspublicschools.org" },

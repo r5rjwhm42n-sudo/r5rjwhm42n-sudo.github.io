@@ -153,3 +153,22 @@ table.records.results td.res-note { font-size: 14.5px; color: var(--muted); whit
 
 /* action photos: the fall sports' 4:3 frame (from styles.css), and one big photo per row on phones (the designer panel's pick, Dec. 1, 2026) */
 @media (max-width: 720px) { #photos.g4 { grid-template-columns: 1fr; } }
+
+/* watching, as on the fall sites: stream and replay marks on the schedule, the Watch button in a game's popup,
+   the Watch Live cards on Media, and the big-game (spotlight) hero */
+.tag.watch { background: #d92d27; color: var(--white); }
+/* gold stays a thin accent here: an edge on the big-game label and tag, nothing filled in gold */
+.tag.big { background: var(--navy); color: var(--white); box-shadow: inset 3px 0 0 var(--gold); }
+.hero .spot-eyebrow { box-shadow: inset 4px 0 0 var(--gold); padding-left: 14px; }
+.hero h1 em { font-style: normal; color: #bcd2ff; }
+.btn-watch { background: var(--royal); border-color: var(--royal); color: var(--white); }
+.btn-watch:hover { background: var(--navy); border-color: var(--navy); }
+.watch-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 4px 0 6px; }
+.watch-row small { color: var(--muted); font-size: 13px; }
+.next-game .live-on { color: #bcd2ff; font-weight: 700; margin-top: 2px; }
+.stream { border-top: 4px solid #d92d27; }
+.stream.on { box-shadow: 0 0 0 2px #d92d27, 0 10px 26px rgba(217, 45, 39, .25); }
+.stream .go { color: #b3221d; }
+.dot-live { display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: #d92d27; margin-right: 7px; vertical-align: 1px; animation: dot-live 1.3s ease-out infinite; }
+@keyframes dot-live { 0% { box-shadow: 0 0 0 0 rgba(217, 45, 39, .6); } 100% { box-shadow: 0 0 0 9px rgba(217, 45, 39, 0); } }
+@media (prefers-reduced-motion: reduce) { .dot-live { animation: none; } }

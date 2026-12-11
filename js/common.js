@@ -90,7 +90,8 @@
   const weatherText = (w) => `${w.temp}° · ${w.label}${w.rain >= 20 ? ` · ${w.rain}% rain` : ""}${w.wind >= 12 ? ` · wind ${w.wind} mph` : ""}`;
 
   /* How long each sport's events usually run, for the "live now" window */
-  const LENGTH = { football: 150, soccer: 120, "field-hockey": 120, volleyball: 120, golf: 240, "cross-country": 120, esports: 90 };
+  const LENGTH = { football: 150, soccer: 120, "field-hockey": 120, volleyball: 120, golf: 240, "cross-country": 120, esports: 90,
+    basketball: 105, hockey: 135, wrestling: 180, "indoor-track": 240, "swim-dive": 150, gymnastics: 150 };
   function state(g, sport) {
     if (!g.date || g.timeTbd || g.dateTbd || g.cancelled || g.result || g.finish) return "";
     const start = new Date(g.date).getTime(), now = Date.now();

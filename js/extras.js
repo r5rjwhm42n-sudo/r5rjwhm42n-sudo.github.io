@@ -30,6 +30,7 @@
   const kind = (g) => (g.scrimmage ? "Scrimmage" : g.postseason ? "Postseason" : g.tournament ? (g.league ? "NEC tournament" : "MIAA tournament") : g.league ? "NEC" : "Non-league");
 
   function watchUrl(g) {
+    if (g.watch) return g.watch;   // the game's own stream page (the winter sites set it on every streamed game)
     const own = (g.sources || []).find((s) => s.url && /livestream|watch live/i.test(s.label));
     if (own) return own.url;
     const links = team().links || {};

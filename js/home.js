@@ -40,7 +40,8 @@
     final: !!(g.result || g.finish),
     off: !!(g.cancelled || g.noResult),
     tournament: !!g.tournament,
-    summary: g.summary || null
+    summary: g.summary || null,
+    watch: g.watch || null
   });
   const record = (list, ties) => {
     const n = (r) => list.filter((e) => e.result === r).length;
@@ -193,7 +194,7 @@
     renderTicker(FINALS.slice(0, 16), UPCOMING.slice(0, 12));
     renderToday(UPCOMING);
     renderNext(UPCOMING[0]);
-    renderSpotlight(all[FOLDERS.indexOf("football")]);
+    renderSpotlight(SEASON === "winter" ? winterSpotlight(all) : footballSpotlight(all[FOLDERS.indexOf("football")]));
     renderHeroStats(S, UPCOMING);
     renderCards(S);
     renderWeek(UPCOMING.slice(0, 8));
@@ -263,36 +264,56 @@
   }
 
   let LIVE_POLL = false;   // the banner is checking football/live.json for the score
-  let SPOT_ON = false;   // a football spotlight game is coming up or under way: its Game Day button glows
+  let SPOT_ON = false;   // the sport (folder) whose spotlight game is coming up or under way: its Game Day button glows
 
   /* ---------- Big-game spotlight ----------
-     A football game with spotlight: {...} in its data.js gets a banner across the top of the hub,
-     from a week before kickoff until two days after the final. */
-  function renderSpotlight(d) {
-    const box = $("#spotlight");
-    const g = d?.SCHEDULE?.find((x) => {
-      const t = new Date(x.date).getTime();
-      const until = x.spotlight?.until ? new Date(x.spotlight.until).getTime() : t + (x.result ? 2 * 864e5 : 12 * HOUR);   // until: keep a big result up longer
-      return x.spotlight && !x.cancelled && NOW > t - 7 * 864e5 && NOW < until;
+     A game with spotlight: {...} in its data.js gets a banner across the top of the hub, from a week before the
+     start until two days after the final: football's on the fall page, any winter team's on the winter page
+     (the soonest one when two teams have one). src: { folder, q, label, us, schedule, photos, live } */
+  const inWindow = (x) => {
+    const t = new Date(x.date).getTime();
+    const until = x.spotlight?.until ? new Date(x.spotlight.until).getTime() : t + (x.result ? 2 * 864e5 : 12 * HOUR);   // until: keep a big result up longer
+    return x.spotlight && !x.cancelled && !x.dateTbd && NOW > t - 7 * 864e5 && NOW < until;
+  };
+  const footballSpotlight = (d) => d && { folder: "football", q: "", label: "Football", us: "Danvers", schedule: d.SCHEDULE, photos: d.PHOTOS, live: true };
+  function winterSpotlight(all) {
+    const found = [];
+    FOLDERS.forEach((f, i) => {
+      const d = all[i];
+      if (!d?.TEAMS) return;
+      const keys = Object.keys(d.TEAMS);
+      keys.forEach((k) => {
+        const T = d.TEAMS[k], g = (T.schedule || []).find(inWindow);
+        if (g) found.push({ g, src: { folder: f, q: keys.length > 1 ? `?team=${k}` : "", label: T.label, us: T.teamName || "Danvers", schedule: T.schedule, photos: T.photos, live: false } });
+      });
     });
+    found.sort((a, b) => (!!a.g.result - !!b.g.result) || new Date(a.g.date) - new Date(b.g.date));   // a game still to come before a final
+    return found[0]?.src || null;
+  }
+  function renderSpotlight(src) {
+    const box = $("#spotlight");
+    const g = src?.schedule?.find(inWindow);
     if (!box || !g) return;
+    const F = src.folder;
     const sp = g.spotlight, start = new Date(g.date).getTime(), done = !!g.result;
     const live = !done && g.live && g.live.us != null && Date.now() >= start ? g.live : null;   // live: { us, them, updated, source } while the game is on
-    const games = d.SCHEDULE.filter((x) => x.result && !x.cancelled);
-    const ours = `${games.filter((x) => x.result === "W").length}–${games.filter((x) => x.result === "L").length}`;
-    const photo = d.PHOTOS?.[0]?.src;
-    const page = new URL("football/", location.href).href;
-    const recap = `football/#g=${g.id}`;
+    const games = src.schedule.filter((x) => x.result && !x.cancelled && !x.scrimmage);
+    const n = (r) => games.filter((x) => x.result === r).length;
+    const ours = `${n("W")}–${n("L")}${n("T") ? `–${n("T")}` : ""}`;
+    const photo = src.photos?.[0]?.src;
+    const page = new URL(`${F}/${src.q}`, location.href).href;
+    const recap = `${F}/${src.q}#g=${g.id}`;
+    const watch = sp.watch || g.watch;
     const opp = window.DFA ? DFA.badge(g.opponent, "sp-logo") : "";
     const side = (logo, name, line, pts, win) => `
       <div class="sp-side ${win ? "win" : ""}">${logo}<div class="sp-name"><b>${esc(name)}</b><small>${esc(line)}</small></div>${pts == null ? "" : `<span class="sp-pts">${pts}</span>`}</div>`;
     const today = new Date(g.date).toDateString() === new Date().toDateString();
 
-    if (photo) box.style.setProperty("--sp-photo", `url("${new URL(`football/${photo}`, location.href).href}")`);
+    if (photo) box.style.setProperty("--sp-photo", `url("${new URL(`${F}/${photo}`, location.href).href}")`);
     box.innerHTML = `<div class="wrap sp-in">
-      <div class="sp-label"><span class="sp-flag" id="sp-flag"></span><span>${esc(done ? (g.result === "W" ? sp.won : sp.lost) : sp.kicker)}</span></div>
+      <div class="sp-label"><span class="sp-flag" id="sp-flag"></span><span>${esc(done ? (g.result === "W" ? sp.won || "Final" : sp.lost || "Final") : `${SEASON === "winter" ? `${src.label} · ` : ""}${sp.kicker}`)}</span></div>
       <div class="sp-matchup">
-        ${side(`<span class="sp-logo us"><img src="images/falcons-logo.png" alt=""></span>`, "Danvers", ours, done ? g.us : live ? live.us : null, done && g.result === "W")}
+        ${side(`<span class="sp-logo us"><img src="images/falcons-logo.png" alt=""></span>`, src.us, games.length ? ours : "", done ? g.us : live ? live.us : null, done && g.result === "W")}
         <span class="sp-vs">${vs(g)}</span>
         ${side(opp, g.opponent, sp.oppRecord || "", done ? g.them : live ? live.them : null, done && g.result === "L")}
       </div>
@@ -300,13 +321,13 @@
       ${live ? `<p class="sp-blurb sp-live">Live${live.status ? ` · ${esc(live.status)}` : ""} · updated ${esc(live.updated)}${live.source ? ` · ${esc(live.source)}` : ""}</p>` : ""}
       ${done ? "" : `${live ? "" : `<p class="sp-blurb">${esc(sp.blurb || "")}</p>`}<div class="sp-clock" id="sp-clock" aria-live="off"></div>`}
       <div class="sp-actions">
-        ${done ? `<a class="btn btn-gold" href="${recap}">Game recap</a>` : sp.follow ? `<a class="btn btn-gold" href="${esc(sp.follow.url)}" target="_blank" rel="noopener">${esc(sp.follow.label)}</a>` : sp.watch ? `<a class="btn btn-gold" href="${esc(sp.watch)}" target="_blank" rel="noopener">Watch live</a>` : ""}
-        <a class="btn btn-ghost" href="${done ? "football/" : recap}">${done ? "Football site" : "Game preview"}</a>
+        ${done ? `<a class="btn btn-gold" href="${recap}">Game recap</a>` : sp.follow ? `<a class="btn btn-gold" href="${esc(sp.follow.url)}" target="_blank" rel="noopener">${esc(sp.follow.label)}</a>` : watch ? `<a class="btn ${F === "football" ? "btn-gold" : "btn-primary"}" href="${esc(watch)}" target="_blank" rel="noopener">▶ Watch live</a>` : ""}
+        <a class="btn btn-ghost" href="${done ? `${F}/${src.q}` : recap}">${done ? `${esc(src.label)} site` : "Game preview"}</a>
       </div>
       <div class="sp-links">
         ${!done && window.DFA ? `<a href="${DFA.mapsUrl(g)}" target="_blank" rel="noopener">Directions</a>` : ""}
         ${!done && sp.tickets ? `<a href="${esc(sp.tickets.url)}" target="_blank" rel="noopener" title="${esc(sp.tickets.note || "")}">${esc(sp.tickets.label)}</a>` : ""}
-        ${!done && sp.follow && sp.watch ? `<a href="${esc(sp.watch)}" target="_blank" rel="noopener">${esc(sp.watchLabel || "Watch live")}</a>` : ""}
+        ${!done && sp.follow && watch ? `<a href="${esc(watch)}" target="_blank" rel="noopener">${esc(sp.watchLabel || "Watch live")}</a>` : ""}
         <button type="button" id="sp-share">Share</button>
       </div>
     </div>`;
@@ -322,7 +343,7 @@
       const dd = Math.floor(ms / 864e5), h = Math.floor(ms / HOUR) % 24, m = Math.floor(ms / 6e4) % 60, s = Math.floor(ms / 1e3) % 60;
       const cell = (v, l) => `<span class="cl"><b>${String(v).padStart(2, "0")}</b><small>${l}</small></span>`;
       clock.innerHTML = (dd ? cell(dd, "days") : "") + cell(h, "hrs") + cell(m, "min") + cell(s, "sec");
-      clock.setAttribute("aria-label", `Kickoff in ${dd ? `${dd} days, ` : ""}${h} hours and ${m} minutes`);
+      clock.setAttribute("aria-label", `${F === "football" ? "Kickoff" : "Starts"} in ${dd ? `${dd} days, ` : ""}${h} hours and ${m} minutes`);
       return true;
     };
     if (tick()) { const id = setInterval(() => tick() || clearInterval(id), 1000); }
@@ -333,7 +354,7 @@
       const text = done ? `${g.result === "W" ? sp.won : sp.lost}: Danvers ${g.us}, ${g.opponent} ${g.them}`
         : `${sp.kicker}: Danvers ${vs(g)} ${g.opponent}, ${fmt(g.date, { weekday: "long", month: "short", day: "numeric" })} at ${timeOf(g)}. Go Falcons!`;
       try {
-        if (navigator.share) await navigator.share({ title: "Danvers Falcons Football", text, url: page });
+        if (navigator.share) await navigator.share({ title: `Danvers Falcons ${src.label}`, text, url: page });
         else { await navigator.clipboard.writeText(`${text} ${page}`); btn.textContent = "Link copied"; }
       } catch (e) { /* share sheet closed */ }
     });
@@ -341,15 +362,15 @@
 
     /* until the final, the Football menu link and team card glow gold, and the card carries a tag */
     if (!done) {
-      SPOT_ON = true;
-      $$('.nav a[href="football/"], .team-card[data-sport="football"], #today .td-g[data-sport="football"]').forEach((el) => el.classList.add("sp-glow"));
-      const media = $('.team-card[data-sport="football"] .tc-media');
+      SPOT_ON = F;
+      $$(`.nav a[href="${F}/"], .team-card[data-sport="${F}"], #today .td-g[data-sport="${F}"]`).forEach((el) => el.classList.add("sp-glow"));
+      const media = $(`.team-card[data-sport="${F}"] .tc-media`);
       if (media && !media.querySelector(".tc-ribbon")) media.insertAdjacentHTML("beforeend", `<span class="tc-ribbon">${esc(g.tag || sp.kicker)}${today ? " · tonight" : ""}</span>`);
     }
 
     /* during the game the score comes from football/live.json ({ game, us, them, status, updated, source }),
        checked every 30 seconds, so the banner updates without a reload */
-    if (!done && !LIVE_POLL && Date.now() > start - 15 * 6e4 && Date.now() < start + 5 * HOUR) {
+    if (src.live && !done && !LIVE_POLL && Date.now() > start - 15 * 6e4 && Date.now() < start + 5 * HOUR) {
       LIVE_POLL = true;
       let last = JSON.stringify(g.live || null);
       const poll = async () => {
@@ -358,7 +379,7 @@
           if (!r.ok) return;
           const x = await r.json();
           const k = JSON.stringify(x.game === g.id ? x : null);
-          if (k !== last) { last = k; g.live = x.game === g.id ? x : null; renderSpotlight(d); }
+          if (k !== last) { last = k; g.live = x.game === g.id ? x : null; renderSpotlight(src); }
         } catch (e) { /* offline: keep the last score */ }
       };
       poll(); setInterval(poll, 30000);
@@ -378,10 +399,10 @@
         <span class="td-flag ${live ? "live" : ""}">${live ? "<i></i>Live now" : "Game day"}</span>
         <div class="td-games">${today.map((e) => {
           const on = DFA.state({ ...e, finish: e.final }, e.sport) === "live";
-          const glow = SPOT_ON && e.sport === "football" ? " sp-glow" : "";
+          const glow = SPOT_ON && e.sport === SPOT_ON ? " sp-glow" : "";
           return `<a class="td-g ${on ? "on" : ""}${glow}" data-sport="${esc(e.sport)}" href="${esc(e.href)}">
             <svg aria-hidden="true"><use href="#i-${e.sport}"/></svg>
-            <span><b>${esc(e.team)} ${esc(e.title)}</b><small>${on ? "Under way" : timeOf(e) || "Today"}${e.home ? " · Home" : ""}</small></span></a>`;
+            <span><b>${esc(e.team)} ${esc(e.title)}</b><small>${on ? "Under way" : timeOf(e) || "Today"}${e.home ? " · Home" : ""}</small></span></a>${e.watch && !e.final && !e.off ? `<a class="td-watch ${on ? "on" : ""}" href="${esc(e.watch)}" target="_blank" rel="noopener" aria-label="Watch ${esc(e.team)} ${esc(e.title)} live">▶ ${on ? "Watch live" : "Watch"}</a>` : ""}`;
         }).join("")}</div></div>`;
     };
     draw();

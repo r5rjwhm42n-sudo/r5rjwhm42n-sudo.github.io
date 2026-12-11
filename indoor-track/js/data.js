@@ -12,6 +12,12 @@
      result: "W" / "L" / "T" (null until it's run), us, them     a dual meet's team score
      place: "3rd of 10"                     the finish at a meet with several teams
      summary: a short recap    notes: ["bullet", ...]    sources: [{ label, url }]
+     watch: the game's own stream page (an NFHS Network event, a Hudl broadcast) · watchNote: a line under
+            its Watch button. It shows as Live stream before and Replay after; replay: (replayBy:) overrides.
+     spotlight: { kicker, blurb, oppRecord } leads the home page and the hub banner for the week before
+
+   A TEAM's videos (Media, Game Film; each played game's replay is added on its own):
+     videos: [{ title, sub, season (the winter, as 2025–26), len: "Replay" or "Highlights", url, by }]
 
    An ATHLETE on a roster: { name, pos: ["Sprints"], grade: "Sr.", captain: true }
 

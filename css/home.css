@@ -612,3 +612,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .tc-games .tc-next-big { padding: 8px 10px; border-radius: 6px; background: #eef2fb; }
 .tc-games .tc-next-big dd { color: var(--ink); font-weight: 700; }
 .tc-last { margin: 8px 0 0; font-size: 13px; color: var(--muted); }
+
+/* game-day strip: a Watch link beside a game that streams */
+.td-watch { flex: none; display: inline-flex; align-items: center; padding: 6px 12px; border-radius: 4px; background: var(--white); color: var(--navy); font-family: var(--display); font-weight: 800; font-size: 15px; letter-spacing: .06em; text-transform: uppercase; text-decoration: none; white-space: nowrap; }
+.td-watch.on { background: #d92d27; color: var(--white); }
+.td-watch:hover { filter: brightness(1.08); }

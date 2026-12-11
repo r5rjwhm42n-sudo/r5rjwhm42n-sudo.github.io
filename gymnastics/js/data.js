@@ -11,6 +11,12 @@
      result: "W" / "L" / "T" (null until it's held), us, them    team scores (128.45)
      stats:  { "Gymnast Name": { aa: 34.2 } }                    adds up into the roster
      summary: a short recap    notes: ["bullet", ...]    sources: [{ label, url }]
+     watch: the game's own stream page (an NFHS Network event, a Hudl broadcast) · watchNote: a line under
+            its Watch button. It shows as Live stream before and Replay after; replay: (replayBy:) overrides.
+     spotlight: { kicker, blurb, oppRecord } leads the home page and the hub banner for the week before
+
+   A TEAM's videos (Media, Game Film; each played game's replay is added on its own):
+     videos: [{ title, sub, season (the winter, as 2025–26), len: "Replay" or "Highlights", url, by }]
 
    A GYMNAST on the roster: { name, pos: ["All-around"], grade: "Sr.", captain: true }
 
