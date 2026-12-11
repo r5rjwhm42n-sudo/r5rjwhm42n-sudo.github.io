@@ -315,7 +315,7 @@ const MILESTONES = [
   { year: "2018", text: "NEC Player of the Year Jared Mscisz shares medalist honors with a 1-under 71 as Danvers wins the Division 2 North tournament with a 305, then finishes second in the state, six shots behind Hopkinton." },
   { year: "2021", text: "Ryan Hayes takes over as head coach." },
   { year: "2023", text: "Bobby Fish goes 10–0–2 in the regular season, is named NEC Player of the Year and finishes 11th at the Division 2 state final." },
-  { year: "2026", text: "A 9–8–1 season and a trip to the last MIAA sectional — from 2027 every fall golf match in Massachusetts switches to stroke play and sectionals give way to divisional championships." }
+  { year: "2026", text: "A 9–8–1 season and a trip to the last MIAA sectional — from 2027 every fall golf match in Massachusetts switches to stroke play and sectionals give way to divisional championships. Wes Maylor makes the Salem News all-star team." }
 ];
 
 const LEGENDS = [

@@ -71,8 +71,9 @@ const TEAMS = {
         result: null,
         notes: ["A preseason practice meet at Marblehead with the Marblehead/Swampscott co-op and three other teams", "Not counted in the record", "The school's schedule has changed this meet more than once: it was listed at Marblehead, then at Triton, and is back at Marblehead"]
       },
-      { id: 16, date: "2026-12-12T10:00", name: "Meet at Barnstable", opponent: "Barnstable and three more teams", home: false, league: false, site: "Barnstable High School, Hyannis", result: null,
-        notes: ["A Saturday meet at Barnstable High School with Barnstable and three other teams", "Added to the school's schedule on Dec. 7"] },
+      { id: 16, date: "2026-12-12T10:00", name: "Meet at Barnstable", opponent: "Barnstable, Carver, Middleboro and Upper Cape Tech", home: false, league: false, site: "Barnstable High School, Hyannis", result: null,
+        field: ["Barnstable", "Carver", "Middleboro", "Upper Cape Tech"],
+        notes: ["A Saturday meet at Barnstable High School with Barnstable, Carver, Middleboro and Upper Cape Tech", "Added to the school's schedule on Dec. 7"] },
       { id: 2, date: "2026-12-16T17:30", opponent: "Saugus", mascot: "Sachems", home: false, league: true, site: "Saugus High School, Saugus", result: null },
       {
         id: 3,

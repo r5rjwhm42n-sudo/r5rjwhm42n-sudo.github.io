@@ -38,8 +38,8 @@ const TEAMS = {
     label: "Boys Indoor Track",
     short: "Boys",
     headCoach: "Tom Walsh",
-    heroTitle: "Falcons open Dec. 10 at Marblehead",
-    preview: "The indoor season starts Thursday, Dec. 10 with a conference meet at Marblehead, then Swampscott on Dec. 17. The Falcons host two meets in the field house in January, and the NEC Championship is Saturday, Jan. 30 at the Reggie Lewis Center. Practice begins Monday, Nov. 30.",
+    heroTitle: "Falcons head to Swampscott Dec. 17",
+    preview: "The indoor season opened Thursday, Dec. 10 with a conference meet at Marblehead against Marblehead and Winthrop. Next is Swampscott on Dec. 17. The Falcons host two meets in the field house in January, and the NEC Championship is Saturday, Jan. 30 at the Reggie Lewis Center. Practice began Monday, Nov. 30.",
     stripTile: ["NEC Championship", "Jan 30", "Reggie Lewis Center, Boston"],
     scheduleNote: "The schedule is from the school's ArbiterLive page and the Falcons athletics site, and can change. State divisional and All-State meets follow the conference championship for athletes who qualify.",
     links: { school: "https://danverspublicschools.org/dhs/athletics/winter-track-and-field/", schedule: "https://www.arbiterlive.com/Teams?entityId=5538" },
@@ -55,12 +55,13 @@ const TEAMS = {
         id: 1,
         date: "2026-12-10T16:30",
         name: "NEC meet at Marblehead",
-        opponent: "Marblehead and one more team",
+        opponent: "Marblehead and Winthrop",
         home: false,
         league: true,
         site: "Marblehead High School, Marblehead",
+        field: ["Marblehead", "Winthrop"],
         result: null,
-        notes: ["The season opener: a conference meet with Marblehead and one other team", "The school's schedule lists it at Marblehead"]
+        notes: ["The season opener: a conference meet with Marblehead and Winthrop"]
       },
       {
         id: 2,
@@ -72,7 +73,7 @@ const TEAMS = {
         site: "Swampscott High School, Swampscott",
         field: ["Swampscott", "Masconomet", "Salem"],
         result: null,
-        notes: ["The season opener: a conference meet with Swampscott, Masconomet and Salem"]
+        notes: ["A conference meet with Swampscott, Masconomet and Salem"]
       },
       {
         id: 3,
@@ -270,8 +271,8 @@ const TEAMS = {
     label: "Girls Indoor Track",
     short: "Girls",
     headCoach: "Erin St. Pierre",
-    heroTitle: "Falcons open Dec. 10 at Marblehead",
-    preview: "The indoor season starts Thursday, Dec. 10 with a conference meet at Marblehead, then Swampscott on Dec. 17. The Falcons host two meets in the field house in January, and the NEC Championship is Saturday, Jan. 30 at the Reggie Lewis Center. Practice begins Monday, Nov. 30.",
+    heroTitle: "Falcons head to Swampscott Dec. 17",
+    preview: "The indoor season opened Thursday, Dec. 10 with a conference meet at Marblehead against Marblehead and Winthrop. Next is Swampscott on Dec. 17. The Falcons host two meets in the field house in January, and the NEC Championship is Saturday, Jan. 30 at the Reggie Lewis Center. Practice began Monday, Nov. 30.",
     stripTile: ["NEC Championship", "Jan 30", "Reggie Lewis Center, Boston"],
     scheduleNote: "The schedule is from the school's ArbiterLive page and the Falcons athletics site, and can change. State divisional and All-State meets follow the conference championship for athletes who qualify.",
     links: { school: "https://danverspublicschools.org/dhs/athletics/winter-track-and-field/", schedule: "https://www.arbiterlive.com/Teams?entityId=5538" },
@@ -287,16 +288,13 @@ const TEAMS = {
         id: 1,
         date: "2026-12-10T16:30",
         name: "NEC meet at Marblehead",
-        opponent: "Marblehead and one more team",
+        opponent: "Marblehead and Winthrop",
         home: false,
         league: true,
-        site: "Site to be announced",
+        site: "Marblehead High School, Marblehead",
+        field: ["Marblehead", "Winthrop"],
         result: null,
-        notes: [
-          "The season opener: a conference meet with Marblehead and one other team",
-          "The school's schedule lists it at Marblehead; the girls' site is still to be announced",
-          "The Boston Globe's schedule lists the girls' opener as a home meet against Winthrop instead"
-        ]
+        notes: ["The season opener: a conference meet with Marblehead and Winthrop"]
       },
       {
         id: 2,
@@ -308,7 +306,7 @@ const TEAMS = {
         site: "Swampscott High School, Swampscott",
         field: ["Swampscott", "Masconomet", "Salem"],
         result: null,
-        notes: ["The season opener: a conference meet with Swampscott, Masconomet and Salem"]
+        notes: ["A conference meet with Swampscott, Masconomet and Salem"]
       },
       {
         id: 3,

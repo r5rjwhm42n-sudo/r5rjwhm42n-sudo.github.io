@@ -646,7 +646,8 @@ const MILESTONES = [
   { year: "2000", text: "An unbeaten 14–0–2 season with 55 goals, the most the program had scored to that point." },
   { year: "2019", text: "Emma Thibodeau is the conference Player of the Year as Danvers goes 15–1–2 and 11–0–1 in the league." },
   { year: "2022", text: "A 16–3–3 team reaches the MIAA Division 2 Final Four." },
-  { year: "2023", text: "The most recent conference title: 14–3–3 overall and 13–0–1 in the NEC." }
+  { year: "2023", text: "The most recent conference title: 14–3–3 overall and 13–0–1 in the NEC." },
+  { year: "2026", text: "Senior captain Kyla Moroney is the Salem News Player of the Year, and fellow captains Olivia Henry and Addie Moore join her on the paper's all-star team." }
 ];
 
 const LEGENDS = [

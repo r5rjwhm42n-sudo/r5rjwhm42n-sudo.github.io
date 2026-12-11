@@ -105,7 +105,20 @@ const TEAMS = {
       { id: 19, date: "2027-02-14T10:00", opponent: "Salem Academy", home: true, league: false, site: "Danvers High School Field House, Danvers", result: null },
       { id: 20, date: "2027-02-16T19:00", opponent: "Wakefield", mascot: "Warriors", home: true, league: false, site: "Danvers High School Field House, Danvers", result: null }
     ],
-    players: [],
+    players: [
+      { name: "Andrew Dos Santos", num: 1, pos: ["SG", "SF"], grade: "Sr.", captain: false },
+      { name: "Matthew McCrea", num: 2, pos: [], grade: "Jr.", captain: false },
+      { name: "Jordan Fernandez", num: 3, pos: [], grade: "Sr.", captain: false },
+      { name: "Cole Andrews", num: 4, pos: ["SG"], grade: "Sr.", captain: false },
+      { name: "Max Burke", num: 10, pos: [], grade: "So.", captain: false },
+      { name: "Miguelangel Mendez Moreno", num: 11, pos: [], grade: "Jr.", captain: false },
+      { name: "Adrian Shehu", num: 12, pos: [], grade: "So.", captain: false },
+      { name: "Camden Sillars", num: 15, pos: [], grade: "Fr.", captain: false },
+      { name: "Reece Leshin", num: 20, pos: [], grade: "So.", captain: false },
+      { name: "Maher Bourote", num: 21, pos: [], grade: "Jr.", captain: false },
+      { name: "Elliot Esslinger", num: 23, pos: [], grade: "Sr.", captain: false },
+      { name: "Darrian Harris", num: 24, pos: [], grade: "Jr.", captain: false }
+    ],
     past: [
       {
         season: "2025–26",
@@ -566,6 +579,7 @@ const TEAMS = {
     ],
     players: [
       { name: "Sienna Lynch", num: 1, grade: "Jr." },
+      { name: "Avery Baril", num: 2, grade: "So." },
       { name: "Courtney Godfried", num: 4, grade: "So." },
       { name: "Sienna Goldberg", num: 5, grade: "Sr." },
       { name: "Kyla Moroney", num: 10, grade: "Sr." },
