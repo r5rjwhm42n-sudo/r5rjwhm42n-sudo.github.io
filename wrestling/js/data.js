@@ -179,7 +179,25 @@ const TEAMS = {
       },
       { id: 14, date: "2027-02-02T17:30", opponent: "Pentucket", mascot: "Panthers", home: true, league: false, site: "Danvers High School (Vye Gym), Danvers", result: null }
     ],
-    players: [],
+    players: [
+      { name: "Joseph Analoro", num: null, pos: [], grade: "Sr.", captain: false },
+      { name: "Sabatino Bozzella", num: null, pos: [], grade: "Sr.", captain: false },
+      { name: "Hassan Elessawy", num: null, pos: [], grade: "So.", captain: false },
+      { name: "Timothy Flewelling", num: null, pos: [], grade: "Sr.", captain: false },
+      { name: "Dylan Kinney", num: null, pos: [], grade: "Sr.", captain: false },
+      { name: "Colby Lessard", num: null, pos: [], grade: "So.", captain: false },
+      { name: "Jack Malyerck", num: null, pos: [], grade: "Sr.", captain: false },
+      { name: "Drew McMahon", num: null, pos: [], grade: "Sr.", captain: false },
+      { name: "Ian McMahon", num: null, pos: [], grade: "Sr.", captain: false },
+      { name: "Jack Moreschi", num: null, pos: [], grade: "So.", captain: false },
+      { name: "Joseph Moreschi", num: null, pos: [], grade: "Sr.", captain: false },
+      { name: "Kyle Norbaka", num: null, pos: [], grade: "So.", captain: false },
+      { name: "Parker Parente", num: null, pos: [], grade: "8th gr.", captain: false },
+      { name: "Odin Prudente", num: null, pos: [], grade: "Fr.", captain: false },
+      { name: "Heudys Ruiz Del Jesus", num: null, pos: [], grade: "Jr.", captain: false },
+      { name: "Evan Sewyck", num: null, pos: [], grade: "Jr.", captain: false },
+      { name: "Cameron Stewart", num: null, pos: [], grade: "Jr.", captain: false }
+    ],
     pastIntro: "The last three winters: each season's record, coach, captains and honors.",
     past: [
       {

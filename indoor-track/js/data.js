@@ -60,8 +60,8 @@ const TEAMS = {
         league: true,
         site: "Marblehead High School, Marblehead",
         field: ["Marblehead", "Winthrop"],
-        result: null,
-        notes: ["The season opener: a conference meet with Marblehead and Winthrop"]
+        result: "L", us: 22, them: 56,
+        notes: ["The season opener: a conference meet with Marblehead and Winthrop", "The score is the one ArbiterLive lists for the meet; it doesn't say which of the two teams it is against"]
       },
       {
         id: 2,
@@ -293,8 +293,8 @@ const TEAMS = {
         league: true,
         site: "Marblehead High School, Marblehead",
         field: ["Marblehead", "Winthrop"],
-        result: null,
-        notes: ["The season opener: a conference meet with Marblehead and Winthrop"]
+        result: "L", us: 15, them: 71,
+        notes: ["The season opener: a conference meet with Marblehead and Winthrop", "The score is the one ArbiterLive lists for the meet; it doesn't say which of the two teams it is against"]
       },
       {
         id: 2,

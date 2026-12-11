@@ -586,6 +586,7 @@ const TEAMS = {
       { name: "Stella Shairs", num: 11, pos: ["SG", "PF"], grade: "So." },
       { name: "Kendall Murphy", num: 12, pos: ["SG", "PF"], grade: "Sr." },
       { name: "Emma DeCristoforo", num: 13, pos: ["PG"], grade: "Fr." },
+      { name: "Raegan Cassidy", num: 15, pos: ["PF", "PG"], grade: "So." },
       { name: "Cassidy Randall", num: 15, pos: ["PF"], grade: "Jr." },
       { name: "Annabel Boyd", num: 20, pos: ["PG"], grade: "Sr." },
       { name: "Rylee Sheppard", pos: ["Manager"], grade: "Sr." }
