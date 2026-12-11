@@ -724,7 +724,7 @@ const MILESTONES = [
   { year: "2020", text: "A perfect 15–0 in the shortened COVID season, with no state tournament to play. Lily Eldridge is NEC Player of the Year again." },
   { year: "2023", text: "George LeVasseur's 11th and final season ends in the Round of 16." },
   { year: "2024", text: "11–11 and a tournament win under coach John Gehan." },
-  { year: "2026", text: "Sarah Griffin takes over a team that went 4–16. Her Falcons win 10 matches in a row and are back in the state tournament by mid-October." }
+  { year: "2026", text: "Sarah Griffin takes over a team that went 4–16. Her Falcons win 10 matches in a row and are back in the state tournament by mid-October. Lauren Garofalo makes the Salem News all-star team." }
 ];
 
 const LEGENDS = [
