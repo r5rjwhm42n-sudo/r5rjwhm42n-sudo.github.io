@@ -578,17 +578,17 @@ const TEAMS = {
       { id: 21, date: "2027-02-16T17:00", opponent: "Greater Lawrence Tech", mascot: "Reggies", home: true, league: false, site: "Danvers High School Field House, Danvers", result: null }
     ],
     players: [
-      { name: "Sienna Lynch", num: 1, grade: "Jr." },
-      { name: "Avery Baril", num: 2, grade: "So." },
-      { name: "Courtney Godfried", num: 4, grade: "So." },
-      { name: "Sienna Goldberg", num: 5, grade: "Sr." },
-      { name: "Kyla Moroney", num: 10, grade: "Sr." },
-      { name: "Stella Shairs", num: 11, grade: "So." },
-      { name: "Kendall Murphy", num: 12, grade: "Sr." },
-      { name: "Emma DeCristoforo", num: 13, grade: "Fr." },
-      { name: "Cassidy Randall", num: 15, grade: "Jr." },
-      { name: "Annabel Boyd", num: 20, grade: "Sr." },
-      { name: "Rylee Sheppard", grade: "Sr." }
+      { name: "Sienna Lynch", num: 1, pos: ["PF", "PG"], grade: "Jr." },
+      { name: "Avery Baril", num: 2, pos: ["PG"], grade: "So." },
+      { name: "Courtney Godfried", num: 4, pos: ["PG"], grade: "So." },
+      { name: "Sienna Goldberg", num: 5, pos: ["SG", "PF"], grade: "Sr." },
+      { name: "Kyla Moroney", num: 10, pos: ["PF", "C"], grade: "Sr." },
+      { name: "Stella Shairs", num: 11, pos: ["SG", "PF"], grade: "So." },
+      { name: "Kendall Murphy", num: 12, pos: ["SG", "PF"], grade: "Sr." },
+      { name: "Emma DeCristoforo", num: 13, pos: ["PG"], grade: "Fr." },
+      { name: "Cassidy Randall", num: 15, pos: ["PF"], grade: "Jr." },
+      { name: "Annabel Boyd", num: 20, pos: ["PG"], grade: "Sr." },
+      { name: "Rylee Sheppard", pos: ["Manager"], grade: "Sr." }
     ],
     past: [
       {
