@@ -785,8 +785,8 @@ const TEAMS = {
     league: "Northeast Hockey League",
     noLeague: true,
     headCoach: "Chris LeBlanc",
-    heroTitle: "Falcons open Dec. 11 against Gloucester",
-    preview: "Danvers girls skate on a co-op varsity team with Beverly and Ipswich, and after a scrimmage against Masconomet on Dec. 6, the season opens Friday, Dec. 11 against Gloucester at Bourque Arena. Last winter the team went 15–6 and won the Northeast Hockey League.",
+    heroTitle: "Falcons open with a 2–1 win over Gloucester",
+    preview: "Danvers girls skate on a co-op varsity team with Beverly and Ipswich, and after a scrimmage against Masconomet on Dec. 6, the season opened Friday, Dec. 11 with a 2–1 win over Gloucester at Bourque Arena. Next up is St. Mary's on Dec. 16 in Lynn. Last winter the team went 15–6 and won the Northeast Hockey League.",
     stripTile: ["Co-op since", "2005", "Danvers · Beverly · Ipswich"],
     scheduleNote: "The co-op team's schedule is from MyHockeyLive and can change. Home games are at Bourque Arena.",
     links: { school: "https://danverspublicschools.org/dhs/athletics/girls-hockey/", watch: "https://www.nfhsnetwork.com/schools/danvers-high-school-danvers-ma" },
@@ -800,7 +800,8 @@ const TEAMS = {
     schedule: [
       { id: 21, date: "2026-12-06T17:30", opponent: "Masconomet", mascot: "Chieftains", home: true, league: false, scrimmage: true, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null,
         name: "Scrimmage vs. Masconomet", notes: ["A preseason scrimmage at Bourque Arena, five days before the opener", "Not counted in the record"] },
-      { id: 1, date: "2026-12-11T18:00", opponent: "Gloucester", mascot: "Fishermen", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: "W", us: 2, them: 1 },
+      { id: 1, date: "2026-12-11T18:00", opponent: "Gloucester", mascot: "Fishermen", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: "W", us: 2, them: 1,
+        summary: "The Danvers–Beverly–Ipswich co-op opened its season with a 2–1 win over Gloucester at Bourque Arena." },
       { id: 2, date: "2026-12-16T19:00", opponent: "St. Mary's", mascot: "Spartans", home: false, league: false, site: "Connery Memorial Rink, Lynn", result: null },
       {
         id: 3,
