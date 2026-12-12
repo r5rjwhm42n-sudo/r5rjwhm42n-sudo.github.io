@@ -137,7 +137,7 @@
           const parts = [["Boys", g.boys], ["Girls", g.girls]].filter(([, r]) => r && (r.result || r.place));
           right = parts.map(([k, r]) => (r.result ? `${k[0]} ${r.result}` : `${k[0]} ${ord(r.place)}`)).join(" · ");
           cls = parts.length ? "done" : "";
-        } else if (g.result) { right = `${g.result} ${g.us}–${g.them}`; cls = g.result; }
+        } else if (g.result) { right = g.us != null && g.them != null ? `${g.result} ${g.us}–${g.them}` : g.result; cls = g.result; }
         else if (g.place) { right = g.place; cls = "done"; }
         else if (g.finish) { right = `${g.finish}${g.fieldSize ? ` of ${g.fieldSize}` : ""}`; cls = "done"; }
         else if (g.cancelled || g.off || g.noResult) right = "Off";

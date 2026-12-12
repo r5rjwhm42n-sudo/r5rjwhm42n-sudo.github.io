@@ -37,7 +37,8 @@
     const list = WIN ? WIN.team.schedule || [] : SPORT === "soccer" ? TEAMS[squad].schedule : SCHEDULE;
     const real = list.filter((g) => !g.scrimmage && !g.cancelled && !g.noResult && !(g.tournament && !g.result));
     const games = real.filter((g) => g.result).map((g) => ({ id: g.id, date: g.date, abbr: abbr(g.opponent), title: vs(g), result: g.result,
-      score: `${g.us}–${g.them}`, us: g.us, them: g.them, margin: g.us - g.them, home: g.home, sets: g.sets, raw: g }));
+      score: g.us != null && g.them != null ? `${g.us}–${g.them}` : "", us: g.us, them: g.them,
+      margin: g.us != null && g.them != null ? g.us - g.them : null, home: g.home, sets: g.sets, raw: g }));   // a result can come before its score
     const ahead = real.filter((g) => !g.result && !g.dateTbd && new Date(g.date) > Date.now() - 3 * 36e5).slice(0, 4)
       .map((g) => ({ id: g.id, date: g.date, abbr: abbr(g.opponent), title: vs(g) }));
     return { lines: [{ label: null, games }], attr: "data-game", unit: WIN ? WIN.sport.game : SPORT === "volleyball" || SPORT === "golf" ? "match" : "game", ahead };
@@ -87,6 +88,7 @@
     }
     const g = S.lines[0].games;
     if (!g.length) return out;
+    const gs = g.filter((x) => x.margin != null);   // the results with a posted score
     /* longest winning streak */
     let best = [0, 0], run = 0;
     g.forEach((x, i) => { run = x.result === "W" ? run + 1 : 0; if (run > best[0]) best = [run, i]; });
@@ -99,13 +101,13 @@
       const sw = g.reduce((n, x) => n + (x.us || 0), 0), sl = g.reduce((n, x) => n + (x.them || 0), 0);
       out.push(["Sets won", `${sw}–${sl}`, `Across ${g.length} matches`]);
     } else {
-      const big = [...wins].sort((a, b) => b.margin - a.margin)[0];
+      const big = wins.filter((x) => x.margin != null).sort((a, b) => b.margin - a.margin)[0];
       if (big) out.push([wins.length > 1 ? "Biggest win" : "Signature win", `+${+big.margin.toFixed(1)}`, `${big.score} ${big.title}`]);
     }
     if (SPORT !== "volleyball") {
       if (SPORT !== "golf") {
-        const pf = g.reduce((n, x) => n + x.us, 0), pa = g.reduce((n, x) => n + x.them, 0);
-        if (pf >= pa) out.push([WIN ? WIN.sport.scoreWord : SPORT === "football" ? "Points" : "Goals", `${+pf.toFixed(2)}–${+pa.toFixed(2)}`, `Scored and allowed in ${g.length} ${S.unit}s`]);
+        const pf = gs.reduce((n, x) => n + x.us, 0), pa = gs.reduce((n, x) => n + x.them, 0);
+        if (gs.length && pf >= pa) out.push([WIN ? WIN.sport.scoreWord : SPORT === "football" ? "Points" : "Goals", `${+pf.toFixed(2)}–${+pa.toFixed(2)}`, `Scored and allowed in ${gs.length} ${S.unit}s`]);
         const so = g.filter((x) => x.them === 0).length;
         if (so) out.push(["Shutouts", `${so}`, WIN ? `${S.unit[0].toUpperCase() + S.unit.slice(1)}s the other team didn't score` : `Games the defense didn't allow a ${SPORT === "football" ? "point" : "goal"}`]);
       }
@@ -114,12 +116,12 @@
     const [hr, hGood] = rec((x) => x.home), [ar, aGood] = rec((x) => !x.home);
     if (hGood || aGood) out.push(hGood ? ["At home", hr, `${ar} on the road`] : ["On the road", ar, `${hr} at home`]);
     /* a short or losing season still gets tiles: its closest finish and best score */
-    if (out.length < 3 && g.length && SPORT !== "volleyball") {
-      const close = [...g].sort((a, b) => Math.abs(a.margin) - Math.abs(b.margin))[0];
+    if (out.length < 3 && gs.length && SPORT !== "volleyball") {
+      const close = [...gs].sort((a, b) => Math.abs(a.margin) - Math.abs(b.margin))[0];
       out.push([close.result === "W" ? "Closest win" : "Closest finish", close.score, `${md(close.date)} ${close.title}`]);
     }
-    if (out.length < 3 && WIN && g.length > 1) {
-      const best = [...g].sort((a, b) => b.us - a.us)[0];
+    if (out.length < 3 && WIN && gs.length > 1) {
+      const best = [...gs].sort((a, b) => b.us - a.us)[0];
       out.push([`${/score/i.test(WIN.sport.scoreWord) ? "Best" : "Most"} ${WIN.sport.scoreWord.toLowerCase()}`, `${+best.us.toFixed(2)}`, `${md(best.date)} ${best.title}`]);
     }
     /* a thin season still gets four tiles: add the team's leader */
@@ -164,8 +166,8 @@
       <path class="st-line" d="${d}" stroke="${COLORS[li]}" style="stroke-dasharray:${cum[cum.length - 1]};stroke-dashoffset:${cum[cum.length - 1]}" data-len="${cum[cum.length - 1]}"/>
       ${l.games.map((x, i) => {
         const [cx, cy] = pts[i], up = x.result !== "L";
-        return `<g class="st-node ${x.result}" ${S.attr}="${x.id}" data-step="${i}" style="--x:${cx}px;--y:${cy}px" tabindex="0" role="button" aria-label="${esc(`${md(x.date)} ${x.title}, ${x.result} ${x.score}`)}">
-          <title>${esc(`${md(x.date)} · ${x.title} · ${x.result} ${x.score}`)}</title>
+        return `<g class="st-node ${x.result}" ${S.attr}="${x.id}" data-step="${i}" style="--x:${cx}px;--y:${cy}px" tabindex="0" role="button" aria-label="${esc(`${md(x.date)} ${x.title}, ${x.result} ${x.score}`.trim())}">
+          <title>${esc(`${md(x.date)} · ${x.title} · ${x.result} ${x.score}`.trim())}</title>
           <circle cx="${cx}" cy="${cy}" r="15" ${S.lines.length > 1 ? `stroke="${COLORS[li]}"` : ""}/>
           <text class="st-r" x="${cx}" y="${cy + 5}">${x.result}</text>
           ${S.lines.length === 1 ? `<text class="st-score" x="${cx}" y="${up ? cy - 24 : cy + 34}">${esc(x.score)}</text>` : ""}

@@ -36,7 +36,7 @@
     opponent: g.opponent, mascot: g.mascot,
     title: g.tournament ? g.opponent : `${vs(g)} ${g.opponent}`,
     result: g.result || null,
-    score: g.result ? `${g.us}–${g.them}` : g.finish ? `${g.finish}${g.fieldSize ? ` of ${g.fieldSize}` : ""}` : null,
+    score: g.result ? (g.us != null && g.them != null ? `${g.us}–${g.them}` : "") : g.finish ? `${g.finish}${g.fieldSize ? ` of ${g.fieldSize}` : ""}` : null,
     final: !!(g.result || g.finish),
     off: !!(g.cancelled || g.noResult),
     tournament: !!g.tournament,
@@ -161,7 +161,7 @@
     .sort((a, b) => new Date(a.date) - new Date(b.date));
   const finalsOf = (ev) => ev.filter((e) => e.final).sort((a, b) => new Date(b.date) - new Date(a.date));
   const resClass = (r) => (r === "W" || r === "L" || r === "T" ? r : "F");
-  const resText = (e) => (e.result ? `${e.result} ${e.score}` : e.score || "Final");
+  const resText = (e) => (e.result ? `${e.result} ${e.score}`.trim() : e.score || "Final");
 
   rotatePhotos();
   lightbox();

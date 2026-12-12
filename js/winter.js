@@ -60,8 +60,12 @@
   const wlt = (w, l, t) => `${w}–${l}${TIES || t ? `–${t}` : ""}`;
   const rec = (f = () => true) => { const g = played.filter(f); return wlt(count(g, "W"), count(g, "L"), count(g, "T")); };
   const record = rec();
-  const pf = played.reduce((n, g) => n + g.us, 0);
-  const pa = played.reduce((n, g) => n + g.them, 0);
+  /* a result can be known before its score is posted (us/them left null): it counts in the record, not the totals */
+  const scored = (g) => typeof g.us === "number" && typeof g.them === "number";
+  const scoreOf = (g) => (scored(g) ? `${g.us}–${g.them}` : "");
+  const withScore = played.filter(scored);
+  const pf = withScore.reduce((n, g) => n + g.us, 0);
+  const pa = withScore.reduce((n, g) => n + g.them, 0);
 
   const fmt = (iso, opts) => new Date(iso).toLocaleString("en-US", opts);
   const dateLong = (iso) => fmt(iso, { weekday: "long", month: "long", day: "numeric" });
@@ -70,7 +74,7 @@
   const dayOf = (g, f) => (g.dateTbd ? g.dates : f(g.date));
   const startOf = (g) => (g.dateTbd || g.timeTbd ? "" : timeOf(g.date));
   const multi = (g) => !!g.name;   // a tournament or multi-team meet goes by its own name
-  const vs = (g) => (multi(g) ? "" : g.home ? "vs" : "at");
+  const vs = (g) => (multi(g) ? "" : g.home || g.neutral ? "vs" : "at");
   /* headlines keep a date on one line ("Dec. 10", not "Dec." at the end of one line and "10" on the next) */
   const keepDate = (s) => s.replace(/\b(Jan|Feb|Mar|Apr|May|June|July|Aug|Sept?|Oct|Nov|Dec)\. (\d)/g, "$1.\u00a0$2");
   /* the schedule strip has room for a few words: "Game at Gloucester: opponent to be announced" reads "at Gloucester · TBA" */
@@ -157,7 +161,7 @@
           <button class="sc ${g === next ? "next" : ""}" data-game="${g.id}">
             <div class="when">${esc(dayOf(g, dateShort))}${g.result ? " · Final" : ""}</div>
             <div class="who">${vs(g)} ${esc(stripWho(g))}</div>
-            <div class="res ${g.cancelled ? "cx" : g.result || (g.place ? "pl" : awaiting(g) ? "cx" : "up")}">${g.cancelled ? "Cancelled" : g.result ? `${g.result} ${g.us}–${g.them}` : g.place ? esc(placing(g)) : awaiting(g) ? esc(g.resultNote || "") : startOf(g) || esc(g.round || "Time TBA")}</div>
+            <div class="res ${g.cancelled ? "cx" : g.result || (g.place ? "pl" : awaiting(g) ? "cx" : "up")}">${g.cancelled ? "Cancelled" : g.result ? `${g.result} ${scoreOf(g)}`.trim() : g.place ? esc(placing(g)) : awaiting(g) ? esc(g.resultNote || "") : startOf(g) || esc(g.round || "Time TBA")}</div>
           </button>`).join("")}</div>
       </div></div>`);
     const track = $(".scores-track"), focus = $(".sc.next", track) || $(".sc:last-child", track);
@@ -179,7 +183,7 @@
     const res = g.cancelled
       ? `<div class="result cancelled">Cancelled</div>`
       : g.result
-      ? `<div class="result"><span class="wl ${g.result}">${g.result}</span>${g.us}–${g.them}</div>`
+      ? `<div class="result"><span class="wl ${g.result}">${g.result}</span>${scoreOf(g)}</div>`
       : g.place ? `<div class="result placed">${esc(g.place)}${g.score != null ? `<small>${esc(g.score)}</small>` : ""}</div>`
       : awaiting(g) ? `<div class="result cancelled">${esc(g.resultNote || (g.scrimmage ? "Scrimmage" : ""))}</div>`
       : `<div class="result upcoming">${startOf(g) || "Time TBA"}</div>`;
@@ -207,7 +211,7 @@
   }
 
   function gameModal(g) {
-    const head = g.result
+    const head = g.result && scored(g)
       ? `<div class="scoreline">
            <div class="team"><img src="${LOGO}" alt="">${esc(US)}</div>
            <div class="nums">${g.us}<i>–</i>${g.them}</div>
@@ -215,6 +219,7 @@
          </div>`
       : `<h2>${vs(g)} ${esc(who(g))} ${esc(multi(g) ? "" : g.mascot || "")}</h2>`;
     let body = "";
+    if (g.result && !scored(g)) body += `<h4>Result</h4><p>${outcome[g.result]}${g.resultNote ? ` · ${esc(g.resultNote)}` : ""}</p>`;
     if (g.summary) body += `<h4>Recap</h4><p>${esc(g.summary)}</p>`;
     if (g.cancelled) body += `<h4>Cancelled</h4><p>Originally scheduled for ${dateLong(g.date)} at ${timeOf(g.date)}${g.site ? `, ${esc(g.site)}` : ""}.</p>`;
     else if (!g.place && g.resultNote && awaiting(g)) body += `<h4>Result</h4><p>${esc(g.resultNote)}${g.site ? `<br>${esc(g.site)}` : ""}</p>`;
@@ -338,9 +343,9 @@
       }
     } else if (prev) {
       const headline = {
-        W: `Falcons beat ${esc(prev.opponent)} ${prev.us}–${prev.them}, move to ${record}`,
-        L: `Falcons fall to ${esc(prev.opponent)}, ${prev.them}–${prev.us}`,
-        T: `Falcons and ${esc(prev.opponent)} skate to a ${prev.us}–${prev.them} tie`
+        W: `Falcons beat ${esc(prev.opponent)}${scored(prev) ? ` ${prev.us}–${prev.them}` : ""}, move to ${record}`,
+        L: `Falcons fall to ${esc(prev.opponent)}${scored(prev) ? `, ${prev.them}–${prev.us}` : ""}`,
+        T: `Falcons and ${esc(prev.opponent)} ${scored(prev) ? `skate to a ${prev.us}–${prev.them} tie` : "tie"}`
       }[prev.result];
       $("#hero-story").innerHTML = `
         <div class="eyebrow">Final · ${dateShort(prev.date)}</div>
@@ -351,11 +356,13 @@
           <button class="btn btn-primary" data-game="${prev.id}">${cap(S.game)} recap</button>
           ${replayOf(prev) && !todayStream ? `<a class="btn btn-ghost" href="${esc(replayOf(prev).url)}" target="_blank" rel="noopener">▶ Replay</a>` : `<a class="btn btn-ghost" href="#schedule">Full schedule</a>`}
         </div>`;
-      const dan = row(US, prev.us, prev.us >= prev.them, true);
-      const opp = row(prev.opponent, prev.them, prev.them >= prev.us, false);
+      /* a result posted before its score shows W / L in place of the points */
+      const mark = (r) => ({ W: "W", L: "L", T: "T" }[r] || "");
+      const dan = scored(prev) ? row(US, prev.us, prev.us >= prev.them, true) : row(US, mark(prev.result), prev.result !== "L", true);
+      const opp = scored(prev) ? row(prev.opponent, prev.them, prev.them >= prev.us, false) : row(prev.opponent, mark({ W: "L", L: "W", T: "T" }[prev.result]), prev.result !== "W", false);
       $("#scoreboard").innerHTML = `
         <button class="card scoreboard" data-game="${prev.id}" aria-label="Last ${S.game} details">
-          <div class="sb-top"><span>Final</span><span>${prev.home ? "Home" : "Away"} · ${kind(prev)}</span></div>
+          <div class="sb-top"><span>Final${scored(prev) ? "" : " · Score not posted"}</span><span>${prev.home ? "Home" : prev.neutral ? "Neutral site" : "Away"} · ${kind(prev)}</span></div>
           ${prev.home ? opp + dan : dan + opp}
           <div class="sb-foot"><span>${esc(prev.site || "")}</span><b>${cap(S.game)} details ›</b></div>
         </button>`;
@@ -385,7 +392,7 @@
       }
     }
 
-    const n = played.length || 1;
+    const n = withScore.length || 1;
     const live = (g) => !g.cancelled && !g.result && !g.place && new Date(g.date) > NOW - 3 * 36e5;
     const firstHome = GAMES.find((g) => g.home && live(g));
     const count = (f) => GAMES.filter((g) => !g.cancelled && f(g)).length;
@@ -406,7 +413,7 @@
         </div>
         <div class="countdown" id="countdown"></div>
       </button>` : GAMES.length ? `<div class="card next-game"><div><div class="k">Regular season complete</div><h3>Final record ${record}</h3></div></div>` : "") +
-      (played.length && !COMPETE ? tile([S.scoreWord, `${pf}–${pa}`, `${(pf / n).toFixed(1)} scored · ${(pa / n).toFixed(1)} allowed per ${S.game}`])
+      (withScore.length && !COMPETE ? tile([S.scoreWord, `${pf}–${pa}`, `${(pf / n).toFixed(1)} scored · ${(pa / n).toFixed(1)} allowed per ${S.game}`])
         : T.stripTile ? tile(T.stripTile) : "");
 
     if (next && startOf(next) && $("#countdown")) {   // (no countdown box when the big-game board already counts down to it)
@@ -433,7 +440,7 @@
       ["Overall", record, played.length ? `Home ${rec((g) => g.home)} · Away ${rec((g) => !g.home)}` : `Opens ${next ? esc(dayOf(next, dateShort)) : "soon"}`],
       ...(T.noLeague ? [] : [["NEC", rec((g) => g.league), `${GAMES.filter((g) => g.league).length} conference ${S.games}`]]),
       [cap(S.games), GAMES.length, `${homeN} home · ${GAMES.length - homeN} away${T.scheduleNote ? "" : ""}`],
-      ...(played.length ? [[S.scoreWord, `${pf}–${pa}`, `${plural(played.length, S.game)} played`]]
+      ...(played.length ? [[S.scoreWord, `${pf}–${pa}`, `${plural(played.length, S.game)} played${withScore.length < played.length ? ` · ${withScore.length} with a posted score` : ""}`]]
         : next ? [["Opener", fmt(next.date, { month: "short", day: "numeric" }), esc(`${vs(next)} ${who(next)}${startOf(next) ? ` · ${startOf(next)}` : ""}`.trim())]] : [])
     ]).map(tile).join("");
     $("#sched-tiles").hidden = !T.schedule.length;   // nothing to count until the schedule is posted
@@ -787,7 +794,7 @@
     const film = [
       ...all.filter((g) => replayOf(g) && !g.cancelled).sort((a, b) => new Date(b.date) - new Date(a.date)).map((g) => ({
         title: multi(g) ? who(g) : `${US} ${vs(g)} ${g.opponent}`, season: S.season, len: "Replay", url: replayOf(g).url, by: replayOf(g).by,
-        sub: `${g.scrimmage ? "Scrimmage" : `Full ${S.game}`} replay · ${dayOf(g, dateShort)}${g.result ? ` · ${outcome[g.result]} ${g.us}–${g.them}` : ""}` })),
+        sub: `${g.scrimmage ? "Scrimmage" : `Full ${S.game}`} replay · ${dayOf(g, dateShort)}${g.result ? ` · ${outcome[g.result]} ${scoreOf(g)}`.trimEnd() : ""}` })),
       ...(T.videos || [])
     ];
     const watchHtml = `

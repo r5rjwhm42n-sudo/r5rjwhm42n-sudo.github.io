@@ -165,8 +165,9 @@
       rows.forEach(([name, score, lead], i) => {
         const top = y + i * 230;
         x.globalAlpha = lead ? 1 : .5;
-        x.fillStyle = "#fff"; font(800, 230); x.textAlign = "right"; x.fillText(String(score), W - P, top + 205); x.textAlign = "left";
-        const room = W - P * 2 - x.measureText(String(score)).width - 40;
+        const shown = score == null ? "" : String(score);   // a result whose score isn't posted yet shows names only
+        x.fillStyle = "#fff"; font(800, 230); x.textAlign = "right"; x.fillText(shown, W - P, top + 205); x.textAlign = "left";
+        const room = W - P * 2 - x.measureText(shown).width - 40;
         x.fillStyle = "#fff"; spaced(.01); fit(name, room, 104); x.fillText(name, P, top + 175); spaced(0);
         x.globalAlpha = 1;
       });
@@ -248,7 +249,8 @@
       const blob = await new Promise((ok) => canvas.toBlob(ok, "image/png"));
       const name = `danvers-${slug(m.sport)}-${slug(m.opponent || m.matchup)}-${g.date.slice(0, 10)}.png`;
       const file = new File([blob], name, { type: "image/png" });
-      const text = `${m.sport}: ${m.kind === "score" ? `Danvers ${m.us}, ${m.opponent} ${m.them}` : m.matchup} · ${SITE}`;
+      const text = `${m.sport}: ${m.kind === "score" ? (m.us != null && m.them != null ? `Danvers ${m.us}, ${m.opponent} ${m.them}`
+        : `Danvers ${{ W: "beat", L: "fell to", T: "tied" }[m.result] || "vs"} ${m.opponent}`) : m.matchup} · ${SITE}`;
       if (matchMedia("(pointer: coarse)").matches && navigator.canShare?.({ files: [file] })) {
         try { await navigator.share({ files: [file], title: `Danvers ${m.sport}`, text }); return; }
         catch (e) { if (e.name === "AbortError") return; }
