@@ -181,3 +181,4 @@ dialog.modal > .modal-close.pinned:hover { background: var(--navy, #0b1f4d); }
 .modal-body .modal-results { margin-top: 2px; }
 .modal-body .modal-results + .fine { margin-top: 8px; font-size: 14px; color: var(--muted); }
 
+.modal-body p.unofficial { margin-top: 10px; }

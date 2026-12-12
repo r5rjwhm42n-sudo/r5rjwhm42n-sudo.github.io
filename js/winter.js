@@ -219,7 +219,7 @@
          </div>`
       : `<h2>${vs(g)} ${esc(who(g))} ${esc(multi(g) ? "" : g.mascot || "")}</h2>`;
     let body = "";
-    if (g.result && !scored(g)) body += `<h4>Result</h4><p>${outcome[g.result]}${g.resultNote ? ` · ${esc(g.resultNote)}` : ""}</p>`;
+    if (g.result && !scored(g)) body += `<h4>Result</h4><p>${outcome[g.result]}${g.resultNote ? ` · ${esc(g.resultNote)}` : ""}</p>${g.unofficial ? `<p class="unofficial">${esc(g.unofficial)}</p>` : ""}`;
     if (g.summary) body += `<h4>Recap</h4><p>${esc(g.summary)}</p>`;
     if (g.cancelled) body += `<h4>Cancelled</h4><p>Originally scheduled for ${dateLong(g.date)} at ${timeOf(g.date)}${g.site ? `, ${esc(g.site)}` : ""}.</p>`;
     else if (!g.place && g.resultNote && awaiting(g)) body += `<h4>Result</h4><p>${esc(g.resultNote)}${g.site ? `<br>${esc(g.site)}` : ""}</p>`;

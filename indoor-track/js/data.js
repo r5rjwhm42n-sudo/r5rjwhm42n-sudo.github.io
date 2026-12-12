@@ -15,6 +15,7 @@
      results: [[event, athlete, place, mark], ...]   the Falcons' event results, a table in the meet's popup · resultsNote: a line under it
      us/them: null with a result     a result posted before its score (resultNote: "Score not posted yet")
      headline: the home page's headline for the latest meet, when the usual "Falcons beat …" doesn't fit
+     unofficial: a line under a scoreless result, e.g. a partial count from the posted event results
      watch: the game's own stream page (an NFHS Network event, a Hudl broadcast) · watchNote: a line under
             its Watch button. It shows as Live stream before and Replay after; replay: (replayBy:) overrides.
      spotlight: { kicker, blurb, oppRecord } leads the home page and the hub banner for the week before
@@ -108,6 +109,7 @@ const TEAMS = {
         result: "W", us: null, them: null,
         resultNote: "Score not posted yet",
         headline: "Falcons split opening tri-meet, move to 1–1",
+        unofficial: "Partial, unofficial count: Danvers 48, Winthrop 15 in the 7 individual events with posted results (dual-meet scoring: 5-3-1). Relays and the other events aren't counted yet, so this isn't the final score.",
         summary: "The Falcons lost to Marblehead and beat Winthrop in the season-opening tri-meet at Marblehead, for a 1–1 start. Their event-by-event results are with the Marblehead meet.",
         notes: ["ArbiterLive posts only each team's score against Marblehead (Danvers 22–56, Winthrop 8–56); the Danvers–Winthrop score will be added once it's posted"],
         sources: [{ label: "Winthrop's score vs. Marblehead (ArbiterLive)", url: "https://www.arbiterlive.com/Teams/Schedule/9558152?activeEntityId=26112" }]
@@ -384,6 +386,7 @@ const TEAMS = {
         result: "W", us: null, them: null,
         resultNote: "Score not posted yet",
         headline: "Falcons split opening tri-meet, move to 1–1",
+        unofficial: "Partial, unofficial count: Danvers 60, Winthrop 11 in the 8 individual events with posted results (dual-meet scoring: 5-3-1). Relays and the other events aren't counted yet, so this isn't the final score.",
         summary: "The Falcons lost to Marblehead and beat Winthrop in the season-opening tri-meet at Marblehead, for a 1–1 start. Their event-by-event results are with the Marblehead meet.",
         notes: ["ArbiterLive posts only each team's score against Marblehead (Danvers 15–71, Winthrop 2–71); the Danvers–Winthrop score will be added once it's posted"],
         sources: [{ label: "Winthrop's score vs. Marblehead (ArbiterLive)", url: "https://www.arbiterlive.com/Teams/Schedule/9563463?activeEntityId=26112" }]
