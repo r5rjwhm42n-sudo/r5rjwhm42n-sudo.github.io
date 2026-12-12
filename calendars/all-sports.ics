@@ -2209,10 +2209,11 @@ UID:boys-basketball-2@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261211T170000
 DURATION:PT1H45M
-SUMMARY:Danvers Boys Basketball at Marblehead
+SUMMARY:Danvers Boys Basketball at Marblehead (L 36–58)
 LOCATION:Salem Academy Charter School (Read Gymnasium)\, Salem
-DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
- alconsathletics.org/basketball/?team=boys#schedule
+DESCRIPTION:Northeastern Conference\nFinal: Danvers 36\, Marblehead 58\nSch
+ edule and results: https://danversfalconsathletics.org/basketball/?team=bo
+ ys#schedule
 URL:https://danversfalconsathletics.org/basketball/?team=boys#schedule
 END:VEVENT
 BEGIN:VEVENT
@@ -2220,10 +2221,11 @@ UID:girls-hockey-1@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261211T180000
 DURATION:PT1H45M
-SUMMARY:Danvers Girls Hockey vs Gloucester
+SUMMARY:Danvers Girls Hockey vs Gloucester (W 2–1)
 LOCATION:Raymond J. Bourque Arena\, Endicott College\, Beverly
-DESCRIPTION:Northeast Hockey League\nSchedule and results: https://danversf
- alconsathletics.org/hockey/?team=girls#schedule
+DESCRIPTION:Northeast Hockey League\nFinal: Danvers 2\, Gloucester 1\nSched
+ ule and results: https://danversfalconsathletics.org/hockey/?team=girls#sc
+ hedule
 URL:https://danversfalconsathletics.org/hockey/?team=girls#schedule
 END:VEVENT
 BEGIN:VEVENT
@@ -2231,10 +2233,11 @@ UID:girls-basketball-2@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261211T190000
 DURATION:PT1H45M
-SUMMARY:Danvers Girls Basketball at Peabody
+SUMMARY:Danvers Girls Basketball at Peabody (W 52–34)
 LOCATION:Peabody Veterans Memorial High School\, Peabody
-DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
- alconsathletics.org/basketball/?team=girls#schedule
+DESCRIPTION:Northeastern Conference\nFinal: Danvers 52\, Peabody 34\nSchedu
+ le and results: https://danversfalconsathletics.org/basketball/?team=girls
+ #schedule
 URL:https://danversfalconsathletics.org/basketball/?team=girls#schedule
 END:VEVENT
 BEGIN:VEVENT
@@ -2251,11 +2254,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:boys-basketball-22@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Danvers Boys Basketball at Tournament game: opponent to be announce
- d
-LOCATION:Site to be announced
+DTSTART;TZID=America/New_York:20261212T110000
+DURATION:PT1H45M
+SUMMARY:Danvers Boys Basketball at Salem Academy
+LOCATION:Salem Academy Charter School (Read Gymnasium)\, Salem
 DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
  cs.org/basketball/?team=boys#schedule
 URL:https://danversfalconsathletics.org/basketball/?team=boys#schedule

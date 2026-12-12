@@ -42,10 +42,11 @@ UID:girls-hockey-1@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261211T180000
 DURATION:PT1H45M
-SUMMARY:Danvers Girls Hockey vs Gloucester
+SUMMARY:Danvers Girls Hockey vs Gloucester (W 2–1)
 LOCATION:Raymond J. Bourque Arena\, Endicott College\, Beverly
-DESCRIPTION:Northeast Hockey League\nSchedule and results: https://danversf
- alconsathletics.org/hockey/?team=girls#schedule
+DESCRIPTION:Northeast Hockey League\nFinal: Danvers 2\, Gloucester 1\nSched
+ ule and results: https://danversfalconsathletics.org/hockey/?team=girls#sc
+ hedule
 URL:https://danversfalconsathletics.org/hockey/?team=girls#schedule
 END:VEVENT
 BEGIN:VEVENT
