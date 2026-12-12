@@ -2275,10 +2275,56 @@ UID:wrestling-16@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261212T100000
 DURATION:PT2H30M
-SUMMARY:Danvers Wrestling at Meet at Barnstable
+SUMMARY:Danvers Wrestling at Barnstable (L 36–48)
 LOCATION:Barnstable High School\, Hyannis
-DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
- cs.org/wrestling/#schedule
+DESCRIPTION:Non-league\nFinal: Danvers 36\, Barnstable 48\nHost Barnstable 
+ beat the Falcons 48–36. Junior captain Cameron Stewart went 4–0 at 132
+  pounds on the day\, and brothers Ian and Drew McMahon were also unbeaten.
+ \nSchedule and results: https://danversfalconsathletics.org/wrestling/#sch
+ edule
+URL:https://danversfalconsathletics.org/wrestling/#schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:wrestling-17@danversfalconsathletics.org
+DTSTAMP:20260801T000000Z
+DTSTART;TZID=America/New_York:20261212T100000
+DURATION:PT2H30M
+SUMMARY:Danvers Wrestling vs Upper Cape Tech (L 35–48)
+LOCATION:Barnstable High School\, Hyannis
+DESCRIPTION:Non-league\nFinal: Danvers 35\, Upper Cape Tech 48\nUpper Cape 
+ Tech beat the Falcons 48–35 at Barnstable. Junior captain Cameron Stewar
+ t went 4–0 at 132 pounds on the day\, and brothers Ian and Drew McMahon 
+ were also unbeaten.\nSchedule and results: https://danversfalconsathletics
+ .org/wrestling/#schedule
+URL:https://danversfalconsathletics.org/wrestling/#schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:wrestling-18@danversfalconsathletics.org
+DTSTAMP:20260801T000000Z
+DTSTART;TZID=America/New_York:20261212T100000
+DURATION:PT2H30M
+SUMMARY:Danvers Wrestling vs Carver (L 35–36)
+LOCATION:Barnstable High School\, Hyannis
+DESCRIPTION:Non-league\nFinal: Danvers 35\, Carver 36\nCarver edged the Fal
+ cons 36–35\, the closest of their four duals at Barnstable. Junior capta
+ in Cameron Stewart went 4–0 at 132 pounds on the day\, and brothers Ian 
+ and Drew McMahon were also unbeaten.\nSchedule and results: https://danver
+ sfalconsathletics.org/wrestling/#schedule
+URL:https://danversfalconsathletics.org/wrestling/#schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:wrestling-19@danversfalconsathletics.org
+DTSTAMP:20260801T000000Z
+DTSTART;TZID=America/New_York:20261212T100000
+DURATION:PT2H30M
+SUMMARY:Danvers Wrestling vs Middleboro (L 24–56)
+LOCATION:Barnstable High School\, Hyannis
+DESCRIPTION:Non-league\nFinal: Danvers 24\, Middleboro 56\nMiddleboro beat 
+ the Falcons 56–24 at Barnstable. Danvers went 0–4 at the meet\, also l
+ osing 36–35 to Carver\, 48–35 to Upper Cape Tech and 48–36 to Barnst
+ able. Junior captain Cameron Stewart went 4–0 at 132 pounds on the day\,
+  and brothers Ian and Drew McMahon were also unbeaten.\nSchedule and resul
+ ts: https://danversfalconsathletics.org/wrestling/#schedule
 URL:https://danversfalconsathletics.org/wrestling/#schedule
 END:VEVENT
 BEGIN:VEVENT
