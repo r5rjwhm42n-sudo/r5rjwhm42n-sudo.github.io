@@ -249,6 +249,13 @@
       body += `<h4>Bout by Bout</h4><div class="plays">${g.bouts.map(([weight, name, res, how]) =>
         `<div class="row"><span class="q">${esc(weight)}</span><span>${esc(name)}${how ? ` · ${esc(how)}` : ""}</span><span class="sc">${esc(res)}</span></div>`).join("")}</div>`;
     }
+    /* results: [[event, athlete, place, mark], ...] a meet's Falcons results, in the History section's results table */
+    if (g.results?.length) {
+      body += `<h4>${esc(US)} ${esc(S.boxTitle || "Results")}</h4><div class="table-scroll modal-results"><table class="records results">
+          <thead><tr>${["Event", "Athlete", "Place", "Mark"].map((h) => `<th>${h}</th>`).join("")}</tr></thead>
+          <tbody>${g.results.map(([e, a, p, mk]) => `<tr><td>${esc(e)}</td><td>${esc(a)}</td><td class="yr">${esc(p)}</td><td class="yr">${esc(mk)}</td></tr>`).join("")}</tbody>
+        </table></div>${g.resultsNote ? `<p class="fine">${esc(g.resultsNote)}</p>` : ""}`;
+    }
     if (g.notes?.length) body += `<h4>Notes</h4><ul>${g.notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>`;
     const srcs = [
       ...(streams(g) ? [{ label: `Watch live on ${watchBy(g)}`, url: g.watch }] : []),
@@ -259,8 +266,8 @@
     if (srcs.length) body += `<h4>Links &amp; Sources</h4><div class="srcs">${srcs.map((s) => `<a href="${s.url}" target="_blank" rel="noopener">${esc(s.label)} ↗</a>`).join("")}</div>`;
 
     return `
+      <button class="modal-close pinned" aria-label="Close">✕</button>
       <div class="modal-head">
-        <button class="modal-close" aria-label="Close">✕</button>
         <div class="eyebrow">${esc(dayOf(g, dateLong))} · ${COMPETE ? "" : `${g.home ? "Home" : g.neutral ? "Neutral site" : "Away"} · `}${kind(g)}${g.cancelled ? " · Cancelled" : g.result ? ` · ${outcome[g.result]}` : ""}</div>
         ${head}
       </div>
@@ -342,7 +349,7 @@
         setInterval(spotTick, 30000);
       }
     } else if (prev) {
-      const headline = {
+      const headline = prev.headline ? esc(prev.headline) : {   // headline: a game's own, for a result the formula can't word
         W: `Falcons beat ${esc(prev.opponent)}${scored(prev) ? ` ${prev.us}–${prev.them}` : ""}, move to ${record}`,
         L: `Falcons fall to ${esc(prev.opponent)}${scored(prev) ? `, ${prev.them}–${prev.us}` : ""}`,
         T: `Falcons and ${esc(prev.opponent)} ${scored(prev) ? `skate to a ${prev.us}–${prev.them} tie` : "tie"}`

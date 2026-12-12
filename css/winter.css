@@ -172,3 +172,12 @@ table.records.results td.res-note { font-size: 14.5px; color: var(--muted); whit
 .dot-live { display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: #d92d27; margin-right: 7px; vertical-align: 1px; animation: dot-live 1.3s ease-out infinite; }
 @keyframes dot-live { 0% { box-shadow: 0 0 0 0 rgba(217, 45, 39, .6); } 100% { box-shadow: 0 0 0 9px rgba(217, 45, 39, 0); } }
 @media (prefers-reduced-motion: reduce) { .dot-live { animation: none; } }
+
+/* a long game popup (a meet's results table) keeps its close button in reach: the button sits ahead of the
+   header and sticks to the top of the popup as it scrolls, navy so it shows on the white body too */
+dialog.modal > .modal-close.pinned { position: sticky; top: 14px; float: right; margin: 14px 14px -50px 0; z-index: 3;
+  background: rgba(11, 31, 77, .88); box-shadow: 0 0 0 1px rgba(255, 255, 255, .35); }
+dialog.modal > .modal-close.pinned:hover { background: var(--navy, #0b1f4d); }
+.modal-body .modal-results { margin-top: 2px; }
+.modal-body .modal-results + .fine { margin-top: 8px; font-size: 14px; color: var(--muted); }
+

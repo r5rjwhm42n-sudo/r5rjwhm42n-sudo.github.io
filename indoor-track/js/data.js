@@ -12,6 +12,9 @@
      result: "W" / "L" / "T" (null until it's run), us, them     a dual meet's team score
      place: "3rd of 10"                     the finish at a meet with several teams
      summary: a short recap    notes: ["bullet", ...]    sources: [{ label, url }]
+     results: [[event, athlete, place, mark], ...]   the Falcons' event results, a table in the meet's popup · resultsNote: a line under it
+     us/them: null with a result     a result posted before its score (resultNote: "Score not posted yet")
+     headline: the home page's headline for the latest meet, when the usual "Falcons beat …" doesn't fit
      watch: the game's own stream page (an NFHS Network event, a Hudl broadcast) · watchNote: a line under
             its Watch button. It shows as Live stream before and Replay after; replay: (replayBy:) overrides.
      spotlight: { kicker, blurb, oppRecord } leads the home page and the hub banner for the week before
@@ -30,7 +33,7 @@ const SPORT = {
   game: "meet", games: "meets", players: "athletes", start: "Start Time",
   scoreWord: "Points", lineTitle: "", periods: [], boxTitle: "Results",
   stats: [],
-  ties: true, spanYears: true
+  ties: false, spanYears: true
 };
 
 const SCHOOL = {
@@ -68,7 +71,28 @@ const TEAMS = {
         result: "L", us: 22, them: 56,
         summary: "Zachary Dunn won the unified 50 meters in 6.0. Julian Capece cleared 5-10 for second in the high jump, Benjamin Blum threw 38-10 for second in the shot put, Marcus Morais was second in the mile (5:28.1) and Bennett Tenney was second in the 55-meter hurdles (8.2).",
         notes: ["The season opener: a three-team conference meet at Marblehead, scored as two dual meets. The Falcons lost to Marblehead and beat Winthrop to start 1–1",
-          "Also placing: Joshua Theriault (41.5) and Nathan Kounga (41.9) 3rd and 4th in the 300, Cian McCarty 3rd in the hurdles (9.8), Andrew Morse 4th in the 600 (1:34.7) and the high jump (5-04), Grayson Haskell (33-10) and Ryan Moore (33-00) 5th and 6th in the shot put", "Event results from the meet's official results on athletic.net"],
+          "Event results from the meet's official results on athletic.net"],
+        results: [
+          ["50 meters (unified)", "Zachary Dunn", "1st of 8", "6.0"],
+          ["50 meters (unified)", "Calvin Bucco", "6th of 8", "6.6"],
+          ["50 meters (unified)", "Keshav Patel", "7th of 8", "6.8"],
+          ["55 hurdles", "Bennett Tenney", "2nd of 6", "8.2"],
+          ["55 hurdles", "Cian McCarty", "3rd of 6", "9.8"],
+          ["55 hurdles", "Stephan Makhlouta", "6th of 6", "12.9"],
+          ["300 meters", "Joshua Theriault", "3rd of 7", "41.5"],
+          ["300 meters", "Nathan Kounga", "4th of 7", "41.9"],
+          ["300 meters", "Brayden Eason", "6th of 7", "44.0"],
+          ["600 meters", "Andrew Morse", "4th of 7", "1:34.7"],
+          ["600 meters", "Colin Wilhelm", "7th of 7", "2:03.1"],
+          ["Mile", "Marcus Morais", "2nd of 7", "5:28.1"],
+          ["High jump", "Julian Capece", "2nd of 9", "5-10"],
+          ["High jump", "Andrew Morse", "4th of 9", "5-04"],
+          ["Shot put", "Benjamin Blum", "2nd of 12", "38-10.00"],
+          ["Shot put", "Grayson Haskell", "5th of 12", "33-10.00"],
+          ["Shot put", "Ryan Moore", "6th of 12", "33-00.00"],
+          ["Shot put", "Mason Agganis", "8th of 12", "29-07.50"]
+        ],
+        resultsNote: "Relays not included: the 4x400 results will be added once they're confirmed. Places are out of the athletes who finished or cleared a height.",
         sources: [{ label: "Danvers' score (ArbiterLive)", url: "https://www.arbiterlive.com/Teams/Schedule/9558142?activeEntityId=5538" },
           { label: "Marblehead's score (ArbiterLive)", url: "https://www.arbiterlive.com/Teams/Schedule/9558150?activeEntityId=13789" }]
       },
@@ -83,7 +107,8 @@ const TEAMS = {
         site: "Marblehead High School, Marblehead",
         result: "W", us: null, them: null,
         resultNote: "Score not posted yet",
-        summary: "The Falcons beat Winthrop in the other half of the season-opening tri-meet at Marblehead, for a 1–1 start. Their event results are with the Marblehead meet.",
+        headline: "Falcons split opening tri-meet, move to 1–1",
+        summary: "The Falcons lost to Marblehead and beat Winthrop in the season-opening tri-meet at Marblehead, for a 1–1 start. Their event-by-event results are with the Marblehead meet.",
         notes: ["ArbiterLive posts only each team's score against Marblehead (Danvers 22–56, Winthrop 8–56); the Danvers–Winthrop score will be added once it's posted"],
         sources: [{ label: "Winthrop's score vs. Marblehead (ArbiterLive)", url: "https://www.arbiterlive.com/Teams/Schedule/9558152?activeEntityId=26112" }]
       },
@@ -319,7 +344,31 @@ const TEAMS = {
         result: "L", us: 15, them: 71,
         summary: "Flavia Locilento (46.5) and Daniella Scarpaci (47.5) went one-two in the 300, and Grace Conklin was second in the mile in 6:07.4. Delia Smith (24-00) and Haley Roberts (23-08) were third and fourth in the shot put, and Ella Stefanek cleared 4-01 for third in the high jump.",
         notes: ["The season opener: a three-team conference meet at Marblehead, scored as two dual meets. The Falcons lost to Marblehead and beat Winthrop to start 1–1",
-          "Also placing: Rylee Sullivan 3rd in the unified 50 (7.1), Madyson Danish 4th in the mile (6:23.2), Margaret Lamar 4th in the 600 (1:59.6), Paige Sherman 4th in the 2-mile (14:48.6) and Amelia Baker 4th in the 55-meter hurdles (14.4)", "Event results from the meet's official results on athletic.net"],
+          "Event results from the meet's official results on athletic.net"],
+        results: [
+          ["50 meters (unified)", "Rylee Sullivan", "3rd of 10", "7.1"],
+          ["50 meters (unified)", "Mary Margaret Andrews", "5th of 10", "7.4"],
+          ["50 meters (unified)", "Shileigh Carpenter", "7th of 10", "8.1"],
+          ["55 hurdles", "Amelia Baker", "4th of 6", "14.4"],
+          ["55 hurdles", "Ella Stefanek", "6th of 6", "19.9"],
+          ["300 meters", "Flavia Locilento", "1st of 7", "46.5"],
+          ["300 meters", "Daniella Scarpaci", "2nd of 7", "47.5"],
+          ["300 meters", "Brynn Sherman", "6th of 7", "51.2"],
+          ["600 meters", "Margaret Lamar", "4th of 7", "1:59.6"],
+          ["600 meters", "Olivia Henry", "6th of 7", "2:00.3"],
+          ["600 meters", "Addison Moore", "7th of 7", "2:01.6"],
+          ["Mile", "Grace Conklin", "2nd of 9", "6:07.4"],
+          ["Mile", "Madyson Danish", "4th of 9", "6:23.2"],
+          ["Mile", "Emily Sullivan", "5th of 9", "6:25.1"],
+          ["2 miles", "Paige Sherman", "4th of 5", "14:48.6"],
+          ["2 miles", "Kylie Walsh", "5th of 5", "14:48.9"],
+          ["High jump", "Ella Stefanek", "3rd of 6", "4-01"],
+          ["High jump", "Daniella Scarpaci", "6th of 6", "3-10"],
+          ["Shot put", "Delia Smith", "3rd of 9", "24-00.00"],
+          ["Shot put", "Haley Roberts", "4th of 9", "23-08.00"],
+          ["Shot put", "Lydia Peabody", "8th of 9", "19-05.00"]
+        ],
+        resultsNote: "Relays not included: the 4x400 results will be added once they're confirmed. Places are out of the athletes who finished or cleared a height.",
         sources: [{ label: "Danvers' score (ArbiterLive)", url: "https://www.arbiterlive.com/Teams/Schedule/9558145?activeEntityId=5538" },
           { label: "Marblehead's score (ArbiterLive)", url: "https://www.arbiterlive.com/Teams/Schedule/9563461?activeEntityId=13789" }]
       },
@@ -334,7 +383,8 @@ const TEAMS = {
         site: "Marblehead High School, Marblehead",
         result: "W", us: null, them: null,
         resultNote: "Score not posted yet",
-        summary: "The Falcons beat Winthrop in the other half of the season-opening tri-meet at Marblehead, for a 1–1 start. Their event results are with the Marblehead meet.",
+        headline: "Falcons split opening tri-meet, move to 1–1",
+        summary: "The Falcons lost to Marblehead and beat Winthrop in the season-opening tri-meet at Marblehead, for a 1–1 start. Their event-by-event results are with the Marblehead meet.",
         notes: ["ArbiterLive posts only each team's score against Marblehead (Danvers 15–71, Winthrop 2–71); the Danvers–Winthrop score will be added once it's posted"],
         sources: [{ label: "Winthrop's score vs. Marblehead (ArbiterLive)", url: "https://www.arbiterlive.com/Teams/Schedule/9563463?activeEntityId=26112" }]
       },
