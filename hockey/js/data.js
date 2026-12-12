@@ -800,7 +800,7 @@ const TEAMS = {
     schedule: [
       { id: 21, date: "2026-12-06T17:30", opponent: "Masconomet", mascot: "Chieftains", home: true, league: false, scrimmage: true, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null,
         name: "Scrimmage vs. Masconomet", notes: ["A preseason scrimmage at Bourque Arena, five days before the opener", "Not counted in the record"] },
-      { id: 1, date: "2026-12-11T18:00", opponent: "Gloucester", mascot: "Fishermen", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },
+      { id: 1, date: "2026-12-11T18:00", opponent: "Gloucester", mascot: "Fishermen", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: "W", us: 2, them: 1 },
       { id: 2, date: "2026-12-16T19:00", opponent: "St. Mary's", mascot: "Spartans", home: false, league: false, site: "Connery Memorial Rink, Lynn", result: null },
       {
         id: 3,

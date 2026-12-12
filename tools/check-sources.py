@@ -225,7 +225,9 @@ def check(folder, key, tid, slug, si_path, y0):
     if a["roster"]:
         names = [p["name"] for p in s["players"]]
         for p in a["roster"]:
-            m = next((x for x in s["players"] if norm(x["name"]) == norm(p["name"]) or same_person(x["name"], p["name"])), None)
+            # an exact name first, so two players with one last name and first initial (Jack and Joseph Moreschi) don't trade places
+            m = next((x for x in s["players"] if norm(x["name"]) == norm(p["name"])), None) or \
+                next((x for x in s["players"] if same_person(x["name"], p["name"]) and not any(norm(x["name"]) == norm(q["name"]) for q in a["roster"])), None)
             if not m:
                 print(f"  ROSTER ADD   {p['num'] or '-':>3} {p['name']} ({p['grade']}{', ' + p['pos'] if p['pos'] else ''})")
             elif (p["num"] and str(m.get("num")) != p["num"]) or (p["grade"] and m.get("grade") != p["grade"]):

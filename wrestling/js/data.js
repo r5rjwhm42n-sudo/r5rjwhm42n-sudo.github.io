@@ -195,7 +195,7 @@ const TEAMS = {
       { name: "Jack Malyerck", num: null, pos: [], grade: "Sr.", captain: false },
       { name: "Drew McMahon", num: null, pos: [], grade: "Sr.", captain: false },
       { name: "Ian McMahon", num: null, pos: [], grade: "Sr.", captain: false },
-      { name: "Jack Moreschi", num: null, pos: [], grade: "Sr.", captain: false },
+      { name: "Jack Moreschi", num: null, pos: [], grade: "So.", captain: false },
       { name: "Joseph Moreschi", num: null, pos: [], grade: "Sr.", captain: false },
       { name: "Kyle Norbaka", num: null, pos: [], grade: "So.", captain: false },
       { name: "Parker Parente", num: null, pos: [], grade: "8th gr.", captain: false },
