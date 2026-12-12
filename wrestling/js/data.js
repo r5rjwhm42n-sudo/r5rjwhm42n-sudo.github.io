@@ -48,7 +48,7 @@ const TEAMS = {
     short: "Varsity",
     headCoach: "Tom Savage",
     heroTitle: "Falcons hit the mat Dec. 12 at Barnstable",
-    preview: "Danvers opens Saturday, Dec. 12 with a meet at Barnstable, wrestles its first conference dual Wednesday, Dec. 16 at Saugus, then hosts Triton, Essex Tech and East Boston in a quad meet on Saturday, Dec. 19. Practice began Monday, Nov. 30.",
+    preview: "The Falcons opened 0–4 at Barnstable on Dec. 12, falling 36–35 to Carver in their closest dual. Next is the first conference dual, Wednesday, Dec. 16 at Saugus, then a home quad meet with Triton, Essex Tech and East Boston on Saturday, Dec. 19.",
     stripTile: ["State champions", 13, "7 wrestlers · 2015 to 2024"],
     scheduleNote: "The 2026–27 meets from the school's ArbiterLive schedule. Tournaments are added as they're announced, and times can change; ArbiterLive has the latest.",
     links: {
@@ -77,9 +77,23 @@ const TEAMS = {
         result: null,
         notes: ["A preseason practice meet at Marblehead with the Marblehead/Swampscott co-op and three other teams", "Not counted in the record", "The school's schedule has changed this meet more than once: it was listed at Marblehead, then at Triton, and is back at Marblehead"]
       },
-      { id: 16, date: "2026-12-12T10:00", name: "Meet at Barnstable", opponent: "Barnstable, Carver, Middleboro and Upper Cape Tech", home: false, league: false, site: "Barnstable High School, Hyannis", result: null,
-        field: ["Barnstable", "Carver", "Middleboro", "Upper Cape Tech"],
-        notes: ["A Saturday meet at Barnstable High School with Barnstable, Carver, Middleboro and Upper Cape Tech", "Added to the school's schedule on Dec. 7"] },
+      { id: 17, date: "2026-12-12T10:00", opponent: "Upper Cape Tech", home: false, neutral: true, league: false, site: "Barnstable High School, Hyannis",
+        result: "L", us: 35, them: 48,
+        summary: "Upper Cape Tech beat the Falcons 48–35 at Barnstable. Junior captain Cameron Stewart went 4–0 at 132 pounds on the day, and brothers Ian and Drew McMahon were also unbeaten.",
+        notes: ["One of four duals at a Saturday meet at Barnstable High School with Barnstable, Carver, Middleboro and Upper Cape Tech; each counts in the record", "Scores and highlights from head coach Tom Savage's results email"] },
+      { id: 18, date: "2026-12-12T10:00", opponent: "Carver", home: false, neutral: true, league: false, site: "Barnstable High School, Hyannis",
+        result: "L", us: 35, them: 36,
+        summary: "Carver edged the Falcons 36–35, the closest of their four duals at Barnstable. Junior captain Cameron Stewart went 4–0 at 132 pounds on the day, and brothers Ian and Drew McMahon were also unbeaten.",
+        notes: ["One of four duals at a Saturday meet at Barnstable High School with Barnstable, Carver, Middleboro and Upper Cape Tech; each counts in the record", "Scores and highlights from head coach Tom Savage's results email"] },
+      { id: 16, date: "2026-12-12T10:00", opponent: "Barnstable", home: false, league: false, site: "Barnstable High School, Hyannis",
+        result: "L", us: 36, them: 48,
+        summary: "Host Barnstable beat the Falcons 48–36. Junior captain Cameron Stewart went 4–0 at 132 pounds on the day, and brothers Ian and Drew McMahon were also unbeaten.",
+        notes: ["One of four duals at a Saturday meet at Barnstable High School with Barnstable, Carver, Middleboro and Upper Cape Tech; each counts in the record", "Scores and highlights from head coach Tom Savage's results email"] },
+      { id: 19, date: "2026-12-12T10:00", opponent: "Middleboro", home: false, neutral: true, league: false, site: "Barnstable High School, Hyannis",
+        result: "L", us: 24, them: 56,
+        headline: "Stewart wins all four bouts as Falcons open 0–4 at Barnstable",
+        summary: "Middleboro beat the Falcons 56–24 at Barnstable. Danvers went 0–4 at the meet, also losing 36–35 to Carver, 48–35 to Upper Cape Tech and 48–36 to Barnstable. Junior captain Cameron Stewart went 4–0 at 132 pounds on the day, and brothers Ian and Drew McMahon were also unbeaten.",
+        notes: ["One of four duals at a Saturday meet at Barnstable High School with Barnstable, Carver, Middleboro and Upper Cape Tech; each counts in the record", "Scores and highlights from head coach Tom Savage's results email"] },
       { id: 2, date: "2026-12-16T17:30", opponent: "Saugus", mascot: "Sachems", home: false, league: true, site: "Saugus High School, Saugus", result: null },
       {
         id: 3, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/game911ba8a20",
@@ -202,7 +216,7 @@ const TEAMS = {
       { name: "Odin Prudente", num: null, pos: [], grade: "Fr.", captain: false },
       { name: "Heudys Ruiz Del Jesus", num: null, pos: [], grade: "Jr.", captain: false },
       { name: "Evan Sewyck", num: null, pos: [], grade: "Jr.", captain: false },
-      { name: "Cameron Stewart", num: null, pos: [], grade: "Jr.", captain: false }
+      { name: "Cameron Stewart", num: null, pos: ["132"], grade: "Jr.", captain: true }
     ],
     pastIntro: "The last three winters: each season's record, coach, captains and honors.",
     past: [
