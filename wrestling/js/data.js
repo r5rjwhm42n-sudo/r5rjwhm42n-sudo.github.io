@@ -24,6 +24,8 @@
      videos: [{ title, sub, season (the winter, as 2025–26), len: "Replay" or "Highlights", url, by }]
 
    A WRESTLER in the lineup: { name, pos: ["138"], grade: "Sr.", captain: true }
+     totals: { w: 3 }   wins from meets with no bout-by-bout results (a team recap with records only);
+                        added to the wins in the meets' stats
 
    Sources: the school's record book and team page, and the Falcons
    athletics site (schedule).
@@ -79,21 +81,21 @@ const TEAMS = {
       },
       { id: 17, date: "2026-12-12T10:00", opponent: "Upper Cape Tech", home: false, neutral: true, league: false, site: "Barnstable High School, Hyannis",
         result: "L", us: 35, them: 48,
-        summary: "Upper Cape Tech beat the Falcons 48–35 at Barnstable. Junior captain Cameron Stewart went 4–0 at 132 pounds on the day, and brothers Ian and Drew McMahon were also unbeaten.",
-        notes: ["One of four duals at a Saturday meet at Barnstable High School with Barnstable, Carver, Middleboro and Upper Cape Tech; each counts in the record", "Scores and highlights from head coach Tom Savage's results email"] },
+        summary: "Upper Cape Tech beat the Falcons 48–35 at Barnstable. On the day, junior captain Cameron Stewart (132) and brothers Ian (190) and Drew McMahon (215) went 4–0, Odin Prudente (106) and Dylan Kinney (285) went 3–1, and Joseph Moreschi (126) went 2–2.",
+        notes: ["One of four duals at a Saturday meet at Barnstable High School with Barnstable, Carver, Middleboro and Upper Cape Tech; each counts in the record", "Scores and highlights from head coach Tom Savage's results email", "Individual records from the team's Instagram recap"] },
       { id: 18, date: "2026-12-12T10:00", opponent: "Carver", home: false, neutral: true, league: false, site: "Barnstable High School, Hyannis",
         result: "L", us: 35, them: 36,
-        summary: "Carver edged the Falcons 36–35, the closest of their four duals at Barnstable. Junior captain Cameron Stewart went 4–0 at 132 pounds on the day, and brothers Ian and Drew McMahon were also unbeaten.",
-        notes: ["One of four duals at a Saturday meet at Barnstable High School with Barnstable, Carver, Middleboro and Upper Cape Tech; each counts in the record", "Scores and highlights from head coach Tom Savage's results email"] },
+        summary: "Carver edged the Falcons 36–35, the closest of their four duals at Barnstable. On the day, junior captain Cameron Stewart (132) and brothers Ian (190) and Drew McMahon (215) went 4–0, Odin Prudente (106) and Dylan Kinney (285) went 3–1, and Joseph Moreschi (126) went 2–2.",
+        notes: ["One of four duals at a Saturday meet at Barnstable High School with Barnstable, Carver, Middleboro and Upper Cape Tech; each counts in the record", "Scores and highlights from head coach Tom Savage's results email", "Individual records from the team's Instagram recap"] },
       { id: 16, date: "2026-12-12T10:00", opponent: "Barnstable", home: false, league: false, site: "Barnstable High School, Hyannis",
         result: "L", us: 36, them: 48,
-        summary: "Host Barnstable beat the Falcons 48–36. Junior captain Cameron Stewart went 4–0 at 132 pounds on the day, and brothers Ian and Drew McMahon were also unbeaten.",
-        notes: ["One of four duals at a Saturday meet at Barnstable High School with Barnstable, Carver, Middleboro and Upper Cape Tech; each counts in the record", "Scores and highlights from head coach Tom Savage's results email"] },
+        summary: "Host Barnstable beat the Falcons 48–36. On the day, junior captain Cameron Stewart (132) and brothers Ian (190) and Drew McMahon (215) went 4–0, Odin Prudente (106) and Dylan Kinney (285) went 3–1, and Joseph Moreschi (126) went 2–2.",
+        notes: ["One of four duals at a Saturday meet at Barnstable High School with Barnstable, Carver, Middleboro and Upper Cape Tech; each counts in the record", "Scores and highlights from head coach Tom Savage's results email", "Individual records from the team's Instagram recap"] },
       { id: 19, date: "2026-12-12T10:00", opponent: "Middleboro", home: false, neutral: true, league: false, site: "Barnstable High School, Hyannis",
         result: "L", us: 24, them: 56,
-        headline: "Stewart wins all four bouts as Falcons open 0–4 at Barnstable",
-        summary: "Middleboro beat the Falcons 56–24 at Barnstable. Danvers went 0–4 at the meet, also losing 36–35 to Carver, 48–35 to Upper Cape Tech and 48–36 to Barnstable. Junior captain Cameron Stewart went 4–0 at 132 pounds on the day, and brothers Ian and Drew McMahon were also unbeaten.",
-        notes: ["One of four duals at a Saturday meet at Barnstable High School with Barnstable, Carver, Middleboro and Upper Cape Tech; each counts in the record", "Scores and highlights from head coach Tom Savage's results email"] },
+        headline: "Stewart, McMahons unbeaten as Falcons open 0–4 at Barnstable",
+        summary: "Middleboro beat the Falcons 56–24 at Barnstable. Danvers went 0–4 at the meet, also losing 36–35 to Carver, 48–35 to Upper Cape Tech and 48–36 to Barnstable. On the day, junior captain Cameron Stewart (132) and brothers Ian (190) and Drew McMahon (215) went 4–0, Odin Prudente (106) and Dylan Kinney (285) went 3–1, and Joseph Moreschi (126) went 2–2.",
+        notes: ["One of four duals at a Saturday meet at Barnstable High School with Barnstable, Carver, Middleboro and Upper Cape Tech; each counts in the record", "Scores and highlights from head coach Tom Savage's results email", "Individual records from the team's Instagram recap"] },
       { id: 2, date: "2026-12-16T17:30", opponent: "Saugus", mascot: "Sachems", home: false, league: true, site: "Saugus High School, Saugus", result: null },
       {
         id: 3, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/game911ba8a20",
@@ -204,19 +206,19 @@ const TEAMS = {
       { name: "Sabatino Bozzella", num: null, pos: [], grade: "Sr.", captain: false },
       { name: "Hassan Elessawy", num: null, pos: [], grade: "So.", captain: false },
       { name: "Timothy Flewelling", num: null, pos: [], grade: "Sr.", captain: false },
-      { name: "Dylan Kinney", num: null, pos: [], grade: "Sr.", captain: false },
+      { name: "Dylan Kinney", num: null, pos: ["285"], grade: "Sr.", captain: false, totals: { w: 3 } },
       { name: "Colby Lessard", num: null, pos: [], grade: "So.", captain: false },
       { name: "Jack Malyerck", num: null, pos: [], grade: "Sr.", captain: false },
-      { name: "Drew McMahon", num: null, pos: [], grade: "Sr.", captain: false },
-      { name: "Ian McMahon", num: null, pos: [], grade: "Sr.", captain: false },
+      { name: "Drew McMahon", num: null, pos: ["215"], grade: "Sr.", captain: false, totals: { w: 4 } },
+      { name: "Ian McMahon", num: null, pos: ["190"], grade: "Sr.", captain: false, totals: { w: 4 } },
       { name: "Jack Moreschi", num: null, pos: [], grade: "So.", captain: false },
-      { name: "Joseph Moreschi", num: null, pos: [], grade: "Sr.", captain: false },
+      { name: "Joseph Moreschi", num: null, pos: ["126"], grade: "Sr.", captain: false, totals: { w: 2 } },
       { name: "Kyle Norbaka", num: null, pos: [], grade: "So.", captain: false },
       { name: "Parker Parente", num: null, pos: [], grade: "8th gr.", captain: false },
-      { name: "Odin Prudente", num: null, pos: [], grade: "Fr.", captain: false },
+      { name: "Odin Prudente", num: null, pos: ["106"], grade: "Fr.", captain: false, totals: { w: 3 } },
       { name: "Heudys Ruiz Del Jesus", num: null, pos: [], grade: "Jr.", captain: false },
       { name: "Evan Sewyck", num: null, pos: [], grade: "Jr.", captain: false },
-      { name: "Cameron Stewart", num: null, pos: ["132"], grade: "Jr.", captain: true }
+      { name: "Cameron Stewart", num: null, pos: ["132"], grade: "Jr.", captain: true, totals: { w: 4 } }
     ],
     pastIntro: "The last three winters: each season's record, coach, captains and honors.",
     past: [

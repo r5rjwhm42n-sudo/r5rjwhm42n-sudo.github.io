@@ -125,7 +125,9 @@
   }));
   const PLAYERS = (T.players || []).map((p) => {
     const t = tally[p.name] || { totals: {}, games: {} };
-    return { ...p, pos: p.pos || [], totals: { ...t.totals, ...(p.totals || {}) }, games: t.games };
+    const totals = { ...t.totals };   // a player's own totals (from games without a box score) add to the games' numbers
+    Object.entries(p.totals || {}).forEach(([key, n]) => { totals[key] = (totals[key] || 0) + n; });
+    return { ...p, pos: p.pos || [], totals, games: t.games };
   });
   const logLine = (line) => STATS.filter(([key]) => line[key]).map(([key, , word]) => plural(line[key], word)).join(", ");
   const hasStats = PLAYERS.some((p) => Object.keys(p.totals).length);
@@ -287,11 +289,24 @@
     dlg.showModal();
   });
 
+  /* a tie for a lead, by last name so it fits on a phone: captains first, players who share a last name grouped
+     ("Stewart, D. & I. McMahon"), and "& 2 more" only past three names */
+  const lastName = (n) => n.trim().split(/\s+/).pop();
+  const shortName = (n) => (PLAYERS.filter((p) => lastName(p.name) === lastName(n)).length > 1 ? `${n.trim()[0]}.\u00a0${lastName(n)}` : lastName(n));
+  const tied = (list) => {
+    if (list.length === 1) return list[0].name;
+    const names = [...list].sort((a, b) => !!b.captain - !!a.captain).map((p) => p.name);
+    if (names.length > 3) return `${names.slice(0, 2).map(shortName).join(", ")} &\u00a0${names.length - 2}\u00a0more`;
+    const groups = [];
+    names.forEach((n) => { const g = groups.find(([l]) => l === lastName(n)); g ? g[1].push(n) : groups.push([lastName(n), [n]]); });
+    const parts = groups.map(([l, ns]) => (ns.length > 1 ? `${ns.map((n) => `${n.trim()[0]}.`).join("\u00a0&\u00a0")}\u00a0${l}` : shortName(ns[0])));
+    return groups.some(([, ns]) => ns.length > 1) ? parts.join(", ") : `${parts.slice(0, -1).join(", ")} & ${parts[parts.length - 1]}`;
+  };
   function leaders() {
-    return STATS.slice(0, 3).map(([key, title]) => {
+    return STATS.filter(([key]) => PLAYERS.some((p) => p.totals[key])).slice(0, 3).map(([key, title]) => {   // categories nobody has yet stay off
       const best = Math.max(...PLAYERS.map((p) => p.totals[key] || 0), 0);
-      const names = PLAYERS.filter((p) => best && p.totals[key] === best).map((p) => p.name);
-      const shown = names.slice(0, 2).join(" & ") + (names.length > 2 ? ` +${names.length - 2}` : "");
+      const top = PLAYERS.filter((p) => best && p.totals[key] === best);
+      const shown = top.length ? tied(top) : "";
       return `<div class="card leader"><div class="big count">${best}</div><div><div class="cat">${title}</div><div class="who">${esc(shown) || "—"}</div></div></div>`;
     }).join("");
   }
