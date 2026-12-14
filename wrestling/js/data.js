@@ -50,7 +50,7 @@ const TEAMS = {
     short: "Varsity",
     headCoach: "Tom Savage",
     heroTitle: "Falcons hit the mat Dec. 12 at Barnstable",
-    preview: "The Falcons opened 0–4 at Barnstable on Dec. 12, falling 36–35 to Carver in their closest dual. Next is the first conference dual, Wednesday, Dec. 16 at Saugus, then a home quad meet with Triton, Essex Tech and East Boston on Saturday, Dec. 19.",
+    preview: "The Falcons opened 0–4 at Barnstable on Dec. 12, falling 36–35 to Carver in their closest dual. Next is the first conference dual, against the Saugus/Peabody co-op at Saugus on Wednesday, Dec. 16, then a home quad meet with Triton, Essex Tech/Masconomet and East Boston on Saturday, Dec. 19.",
     stripTile: ["State champions", 13, "7 wrestlers · 2015 to 2024"],
     scheduleNote: "The 2026–27 meets from the school's ArbiterLive schedule. Tournaments are added as they're announced, and times can change; ArbiterLive has the latest.",
     links: {
@@ -82,21 +82,22 @@ const TEAMS = {
       { id: 17, date: "2026-12-12T10:00", opponent: "Upper Cape Tech", home: false, neutral: true, league: false, site: "Barnstable High School, Hyannis",
         result: "L", us: 35, them: 48,
         summary: "Upper Cape Tech beat the Falcons 48–35 at Barnstable. On the day, junior captain Cameron Stewart (132) and brothers Ian (190) and Drew McMahon (215) went 4–0, Odin Prudente (106) and Dylan Kinney (285) went 3–1, and Joseph Moreschi (126) went 2–2.",
-        notes: ["One of four duals at a Saturday meet at Barnstable High School with Barnstable, Carver, Middleboro and Upper Cape Tech; each counts in the record", "Scores and highlights from head coach Tom Savage's results email", "Individual records from the team's Instagram recap"] },
+        notes: ["One of four duals at a Saturday meet at Barnstable High School with Barnstable, Carver, Middleboro and Upper Cape Tech; each counts in the record", "Scores and highlights from head coach Tom Savage's results email; the Boston Globe's scoreboard lists the same scores", "Individual records from the team's Instagram recap"] },
       { id: 18, date: "2026-12-12T10:00", opponent: "Carver", home: false, neutral: true, league: false, site: "Barnstable High School, Hyannis",
         result: "L", us: 35, them: 36,
         summary: "Carver edged the Falcons 36–35, the closest of their four duals at Barnstable. On the day, junior captain Cameron Stewart (132) and brothers Ian (190) and Drew McMahon (215) went 4–0, Odin Prudente (106) and Dylan Kinney (285) went 3–1, and Joseph Moreschi (126) went 2–2.",
-        notes: ["One of four duals at a Saturday meet at Barnstable High School with Barnstable, Carver, Middleboro and Upper Cape Tech; each counts in the record", "Scores and highlights from head coach Tom Savage's results email", "Individual records from the team's Instagram recap"] },
+        notes: ["One of four duals at a Saturday meet at Barnstable High School with Barnstable, Carver, Middleboro and Upper Cape Tech; each counts in the record", "Scores and highlights from head coach Tom Savage's results email; the Boston Globe's scoreboard lists the same scores", "Individual records from the team's Instagram recap"] },
       { id: 16, date: "2026-12-12T10:00", opponent: "Barnstable", home: false, league: false, site: "Barnstable High School, Hyannis",
         result: "L", us: 36, them: 48,
         summary: "Host Barnstable beat the Falcons 48–36. On the day, junior captain Cameron Stewart (132) and brothers Ian (190) and Drew McMahon (215) went 4–0, Odin Prudente (106) and Dylan Kinney (285) went 3–1, and Joseph Moreschi (126) went 2–2.",
-        notes: ["One of four duals at a Saturday meet at Barnstable High School with Barnstable, Carver, Middleboro and Upper Cape Tech; each counts in the record", "Scores and highlights from head coach Tom Savage's results email", "Individual records from the team's Instagram recap"] },
+        notes: ["One of four duals at a Saturday meet at Barnstable High School with Barnstable, Carver, Middleboro and Upper Cape Tech; each counts in the record", "Scores and highlights from head coach Tom Savage's results email; the Boston Globe's scoreboard lists the same scores", "Individual records from the team's Instagram recap"] },
       { id: 19, date: "2026-12-12T10:00", opponent: "Middleboro", home: false, neutral: true, league: false, site: "Barnstable High School, Hyannis",
         result: "L", us: 24, them: 56,
         headline: "Stewart, McMahons unbeaten as Falcons open 0–4 at Barnstable",
         summary: "Middleboro beat the Falcons 56–24 at Barnstable. Danvers went 0–4 at the meet, also losing 36–35 to Carver, 48–35 to Upper Cape Tech and 48–36 to Barnstable. On the day, junior captain Cameron Stewart (132) and brothers Ian (190) and Drew McMahon (215) went 4–0, Odin Prudente (106) and Dylan Kinney (285) went 3–1, and Joseph Moreschi (126) went 2–2.",
-        notes: ["One of four duals at a Saturday meet at Barnstable High School with Barnstable, Carver, Middleboro and Upper Cape Tech; each counts in the record", "Scores and highlights from head coach Tom Savage's results email", "Individual records from the team's Instagram recap"] },
-      { id: 2, date: "2026-12-16T17:30", opponent: "Saugus", mascot: "Sachems", home: false, league: true, site: "Saugus High School, Saugus", result: null },
+        notes: ["One of four duals at a Saturday meet at Barnstable High School with Barnstable, Carver, Middleboro and Upper Cape Tech; each counts in the record", "Scores and highlights from head coach Tom Savage's results email; the Boston Globe's scoreboard lists the same scores", "Individual records from the team's Instagram recap"] },
+      { id: 2, date: "2026-12-16T17:30", opponent: "Saugus/Peabody", home: false, league: true, site: "Saugus High School, Saugus", result: null,
+        notes: ["Saugus and Peabody wrestle as one co-op team; Saugus hosts", "Co-op from ArbiterLive's Saugus–Peabody team listing and the Boston Globe's schedule; the MIAA lists Saugus as a co-op program for 2025–26 and 2026–27"] },
       {
         id: 3, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/game911ba8a20",
         date: "2026-12-19T09:00",
@@ -107,20 +108,19 @@ const TEAMS = {
         site: "Danvers High School (Vye Gym), Danvers",
         result: null,
         tag: "Home quad",
-        notes: ["Quad meet at Danvers High: the Falcons wrestle Triton, Essex Tech and East Boston", "Each dual counts in the team record"]
+        notes: ["Quad meet at Danvers High: the Falcons wrestle Triton, Essex Tech/Masconomet and East Boston", "Each dual counts in the team record"]
       },
       {
         id: 4, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/game911ba8a20",
         date: "2026-12-19T09:00",
-        opponent: "Essex Tech",
-        mascot: "Hawks",
+        opponent: "Essex Tech/Masconomet",
         home: true,
         league: false,
         site: "Danvers High School (Vye Gym), Danvers",
         result: null,
         tag: "Home quad",
         timeTbd: true,
-        notes: ["Quad meet at Danvers High: the Falcons wrestle Triton, Essex Tech and East Boston", "Each dual counts in the team record"]
+        notes: ["Quad meet at Danvers High: the Falcons wrestle Triton, Essex Tech/Masconomet and East Boston", "Each dual counts in the team record", "Essex Tech and Masconomet wrestle as one co-op team: the MIAA lists Essex Tech as a co-op program for 2025–26 and 2026–27, and the Boston Globe's schedule names the team Essex Tech/Masco"]
       },
       {
         id: 5, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/game911ba8a20",
@@ -133,7 +133,7 @@ const TEAMS = {
         result: null,
         tag: "Home quad",
         timeTbd: true,
-        notes: ["Quad meet at Danvers High: the Falcons wrestle Triton, Essex Tech and East Boston", "Each dual counts in the team record"]
+        notes: ["Quad meet at Danvers High: the Falcons wrestle Triton, Essex Tech/Masconomet and East Boston", "Each dual counts in the team record"]
       },
       {
         id: 6,
