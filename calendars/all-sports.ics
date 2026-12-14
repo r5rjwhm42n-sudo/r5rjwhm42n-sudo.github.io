@@ -2240,8 +2240,9 @@ SUMMARY:Danvers Boys Basketball at Marblehead (L 36–58)
 LOCATION:Salem Academy Charter School (Read Gymnasium)\, Salem
 DESCRIPTION:Northeastern Conference\nFinal: Danvers 36\, Marblehead 58\nDan
  vers opened the season with a 58–36 Northeastern Conference loss to Marb
- lehead at Salem Academy's Read Gymnasium.\nSchedule and results: https://d
- anversfalconsathletics.org/basketball/?team=boys#schedule
+ lehead in the semifinals of the Zach Markowitz Memorial Tournament at Sale
+ m Academy's Read Gymnasium.\nSchedule and results: https://danversfalconsa
+ thletics.org/basketball/?team=boys#schedule
 URL:https://danversfalconsathletics.org/basketball/?team=boys#schedule
 END:VEVENT
 BEGIN:VEVENT
@@ -2339,9 +2340,9 @@ DURATION:PT1H45M
 SUMMARY:Danvers Boys Basketball at Salem Academy (L 49–53)
 LOCATION:Salem Academy Charter School (Read Gymnasium)\, Salem
 DESCRIPTION:Non-league\nFinal: Danvers 49\, Salem Academy 53\nHost Salem Ac
- ademy beat the Falcons 53–49 on the second day of its tournament\, a day
-  after Danvers lost to Marblehead.\nSchedule and results: https://danversf
- alconsathletics.org/basketball/?team=boys#schedule
+ ademy beat the Falcons 53–49 on the second day of the Zach Markowitz Mem
+ orial Tournament\, a day after Danvers lost to Marblehead.\nSchedule and r
+ esults: https://danversfalconsathletics.org/basketball/?team=boys#schedule
 URL:https://danversfalconsathletics.org/basketball/?team=boys#schedule
 END:VEVENT
 BEGIN:VEVENT
@@ -2371,7 +2372,7 @@ UID:wrestling-2@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261216T173000
 DURATION:PT2H30M
-SUMMARY:Danvers Wrestling at Saugus
+SUMMARY:Danvers Wrestling at Saugus/Peabody
 LOCATION:Saugus High School\, Saugus
 DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
  alconsathletics.org/wrestling/#schedule
@@ -2492,7 +2493,7 @@ UID:wrestling-4@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:Danvers Wrestling vs Essex Tech
+SUMMARY:Danvers Wrestling vs Essex Tech/Masconomet
 LOCATION:Danvers High School (Vye Gym)\, Danvers
 DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
  cs.org/wrestling/#schedule

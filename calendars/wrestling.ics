@@ -103,7 +103,7 @@ UID:wrestling-2@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261216T173000
 DURATION:PT2H30M
-SUMMARY:Danvers Wrestling at Saugus
+SUMMARY:Danvers Wrestling at Saugus/Peabody
 LOCATION:Saugus High School\, Saugus
 DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
  alconsathletics.org/wrestling/#schedule
@@ -125,7 +125,7 @@ UID:wrestling-4@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:Danvers Wrestling vs Essex Tech
+SUMMARY:Danvers Wrestling vs Essex Tech/Masconomet
 LOCATION:Danvers High School (Vye Gym)\, Danvers
 DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
  cs.org/wrestling/#schedule
