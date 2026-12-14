@@ -87,7 +87,7 @@ const TEAMS = {
         sources: [{ label: "Roundup (The Daily Item)", url: "https://itemlive.com/2026/12/11/roundup-clutch-moments-help-saugus-earn-win/" }] },
       { id: 22, date: "2026-12-12T11:00", opponent: "Salem Academy", mascot: "Navigators", home: false, league: false, tournament: true, tag: "Markowitz Memorial", site: "Salem Academy Charter School (Read Gymnasium), Salem", result: "L", us: 49, them: 53,
         summary: "Host Salem Academy beat the Falcons 53–49 on the second day of the Zach Markowitz Memorial Tournament, a day after Danvers lost to Marblehead.",
-        notes: ["The second day of the Zach Markowitz Memorial Tournament at Salem Academy, after the Dec. 11 semifinal with Marblehead", "Final score from Salem Academy athletics; ArbiterLive hasn't posted it yet"] },
+        notes: ["The second day of the Zach Markowitz Memorial Tournament at Salem Academy, after the Dec. 11 semifinal with Marblehead", "Final score from Salem Academy athletics and High School on SI; ArbiterLive has since dropped the game from its schedule"] },
       { id: 3, date: "2026-12-16T18:30", opponent: "Essex Tech", mascot: "Hawks", home: false, league: false, site: "Essex Tech, Hathorne", result: null },
       { id: 4, date: "2026-12-18T18:30", opponent: "Winthrop", mascot: "Vikings", home: false, league: true, site: "Winthrop High School, Winthrop", result: null },
       { id: 5, date: "2026-12-28T16:30", opponent: "Excel Academy", home: false, league: false, site: "Gloucester High School Field House, Gloucester", result: null, neutral: true },
@@ -594,7 +594,7 @@ const TEAMS = {
       { id: 17, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gamfdf1588de9", date: "2027-02-05T18:30", opponent: "Marblehead", mascot: "Magicians", home: true, league: true, site: "Danvers High School Gym, Danvers", result: null },
       { id: 18, date: "2027-02-08T19:00", opponent: "Beverly", mascot: "Panthers", home: false, league: true, site: "Beverly High School, Beverly", result: null },
       { id: 19, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gam4bc419cbde", date: "2027-02-11T18:30", opponent: "Swampscott", mascot: "Big Blue", home: true, league: true, site: "Danvers High School Gym, Danvers", result: null },
-      { id: 20, spotlight: { kicker: "Rivalry game", blurb: "Beverly at Danvers, one of the most anticipated games of the girls basketball winter." }, date: "2027-02-14T12:00", opponent: "Beverly", mascot: "Panthers", home: true, league: true, site: "Danvers High School Gym, Danvers", result: null },
+      { id: 20, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gamd508dfe5d2", spotlight: { kicker: "Rivalry game", blurb: "Beverly at Danvers, one of the most anticipated games of the girls basketball winter." }, date: "2027-02-14T12:00", opponent: "Beverly", mascot: "Panthers", home: true, league: true, site: "Danvers High School Gym, Danvers", result: null },
       { id: 21, date: "2027-02-16T17:00", opponent: "Greater Lawrence Tech", mascot: "Reggies", home: true, league: false, site: "Danvers High School Field House, Danvers", result: null }
     ],
     players: [

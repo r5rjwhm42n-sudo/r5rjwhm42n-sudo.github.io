@@ -40,9 +40,11 @@ TEAMS = [
 # Differences the site keeps on purpose, so they aren't reported every day:
 #   "league": ArbiterLive tags this team's games "L" more broadly than the site's NEC flag
 #             (the girls co-op plays in the Northeast Hockey League; out-of-league gymnastics and wrestling meets)
-#   dates:    games the site has from another source (MyHockeyLive) that ArbiterLive doesn't list
+#   dates:    games the site has from another source (MyHockeyLive; for boys basketball, the Dec. 12
+#             Markowitz consolation game, played but since dropped from ArbiterLive) that ArbiterLive doesn't list
 KNOWN = {
     ("hockey", "girls"): {"league", "2026-12-19"},
+    ("basketball", "boys"): {"2026-12-12"},
     ("wrestling", "varsity"): {"league"},
     ("gymnastics", "varsity"): {"league"},
 }
