@@ -66,10 +66,12 @@ UID:boys-basketball-22@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261212T110000
 DURATION:PT1H45M
-SUMMARY:Danvers Boys Basketball at Salem Academy
+SUMMARY:Danvers Boys Basketball at Salem Academy (L 49–53)
 LOCATION:Salem Academy Charter School (Read Gymnasium)\, Salem
-DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
- cs.org/basketball/?team=boys#schedule
+DESCRIPTION:Non-league\nFinal: Danvers 49\, Salem Academy 53\nHost Salem Ac
+ ademy beat the Falcons 53–49 on the second day of its tournament\, a day
+  after Danvers lost to Marblehead.\nSchedule and results: https://danversf
+ alconsathletics.org/basketball/?team=boys#schedule
 URL:https://danversfalconsathletics.org/basketball/?team=boys#schedule
 END:VEVENT
 BEGIN:VEVENT
