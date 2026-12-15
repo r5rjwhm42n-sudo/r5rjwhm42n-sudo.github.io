@@ -1,14 +1,18 @@
 /* =====================================================================
-   Sport transitions on the hub. Clicking any link into a team site plays
-   a short full-screen animation themed to that sport, then opens the
-   site, where js/arrive.js lifts the matching cover off the page.
+   Sport transitions on the hubs (fall and winter). Clicking any link into
+   a team site plays a short full-screen animation themed to that sport,
+   then opens the site, where js/arrive.js lifts the matching cover off the page.
    Scenes are drawn for the screen's own shape (900 units tall, as wide as
    the screen's aspect ratio), so phones and wide monitors both fit.
    Styles: css/transitions.css.
    ===================================================================== */
 (function () {
   const SPORTS = { football: "Football", soccer: "Soccer", "field-hockey": "Field Hockey", volleyball: "Volleyball",
-                   "cross-country": "Cross Country", golf: "Golf", esports: "Esports" };
+                   "cross-country": "Cross Country", golf: "Golf", esports: "Esports",
+                   basketball: "Basketball", hockey: "Hockey", wrestling: "Wrestling", "indoor-track": "Indoor Track",
+                   "swim-dive": "Swim & Dive", gymnastics: "Gymnastics" };
+  /* sites with a boys and a girls team: ?team= picks the name shown */
+  const SQUADS = ["soccer", "basketball", "hockey", "indoor-track"];
   const DURATION = 1450;   // ms until the team site opens
   const R = (n) => Math.round(n * 10) / 10;
   const reduce = matchMedia("(prefers-reduced-motion: reduce)");
@@ -22,6 +26,22 @@
       <animateMotion path="${path}" begin="${begin}s" dur="${dur}s" fill="freeze" calcMode="spline" keyTimes="0;1" keyPoints="0;1" ${opts}/>
       ${inner}
     </g>`;
+
+  /* Bits that fly out from one point (spray, splash, dust), spread over the angles `from` to `to` */
+  const burst = (x, y, n, { seed = 3, from = 0, to = 360, min = 40, max = 150, size = [4, 9], k = 1, d = .5 } = {}) => {
+    const rnd = () => ((seed = (seed * 16807) % 2147483647) - 1) / 2147483646;
+    let out = "";
+    for (let i = 0; i < n; i++) {
+      const a = (from + (to - from) * (i + rnd()) / n) * Math.PI / 180, dist = min + rnd() * (max - min);
+      out += `<circle class="burst fx" cx="${R(x)}" cy="${R(y)}" r="${R(size[0] + rnd() * (size[1] - size[0]))}" fill="#fff"`
+           + ` style="--tx:${R(Math.cos(a) * dist)}px;--ty:${R(Math.sin(a) * dist * k)}px;--d:${R(d + rnd() * .08)}s"/>`;
+    }
+    return out;
+  };
+
+  /* An ellipse as a path, so it can draw itself (starts at the left, runs clockwise) */
+  const oval = (cx, cy, rx, ry) =>
+    `M${R(cx - rx)} ${R(cy)}A${R(rx)} ${R(ry)} 0 1 1 ${R(cx + rx)} ${R(cy)}A${R(rx)} ${R(ry)} 0 1 1 ${R(cx - rx)} ${R(cy)}`;
 
   const SCENES = {
     /* Down the field: yard lines rush past while the ball spirals deep */
@@ -206,22 +226,243 @@
           <circle class="pop fx" style="--d:.86s" cx="43" cy="30" r="2.6" fill="#f0b429"/>
           <circle class="pop fx" style="--d:.92s" cx="49" cy="36" r="2.6" fill="#f0b429"/>
         </g>`;
+    },
+
+    /* Nothing but net: the shot arcs in, drops through and the net snaps */
+    basketball(W) {
+      const s = Math.min(1, W / 700), wide = W > 900;
+      const hx = wide ? W * .68 : W * .56, hy = wide ? 330 : 300;   // rim center
+      const rw = 84 * s, rh = 17 * s, nb = 50 * s, nh = 130 * s;    // rim radii, net bottom half-width, net depth
+      const bw = 340 * s, bh = 220 * s, bb = hy - 14 * s;          // backboard width, height, bottom edge
+      let mesh = "";
+      for (let i = 0, n = 8; i <= n; i++) {
+        const top = hx - rw + (2 * rw * i) / n, bot = (j) => R(hx - nb + (2 * nb * j) / n);
+        if (i < n) mesh += `M${R(top)} ${R(hy)}L${bot(i + 1)} ${R(hy + nh)}`;
+        if (i > 0) mesh += `M${R(top)} ${R(hy)}L${bot(i - 1)} ${R(hy + nh)}`;
+      }
+      for (const f of [.45, 1]) {
+        const w = rw + (nb - rw) * f, y = hy + nh * f;
+        mesh += `M${R(hx - w)} ${R(y)}A${R(w)} ${R(rh * (1 - f * .4))} 0 0 0 ${R(hx + w)} ${R(y)}`;
+      }
+      const arc = `M-90 ${wide ? 780 : 700}C${R(W * .16)} -40 ${R(hx - 70 * s)} ${R(hy - 470 * s)} ${R(hx)} ${R(hy - 46 * s)}`;
+      const rim = (sweep) => `M${R(hx - rw)} ${R(hy)}A${R(rw)} ${R(rh)} 0 0 ${sweep} ${R(hx + rw)} ${R(hy)}`;
+      return `
+        <path class="fade" style="--d:.1s;--o:.16" d="M${R(hx - W * .62)} 900A${R(W * .62)} 250 0 0 1 ${R(hx + W * .62)} 900" fill="none" stroke="#fff" stroke-width="6"/>
+        <path class="draw" style="--d:.05s;--t:.5s" pathLength="1" d="M${R(hx - bw / 2)} ${R(bb - bh)}h${R(bw)}v${R(bh)}h${R(-bw)}z" fill="#fff" fill-opacity=".06" stroke="#fff" stroke-width="${R(10 * s)}" stroke-linejoin="round"/>
+        <path class="draw" style="--d:.2s;--t:.4s" pathLength="1" d="M${R(hx - 62 * s)} ${R(bb)}v${R(-92 * s)}h${R(124 * s)}v${R(92 * s)}" fill="none" stroke="#fff" stroke-width="${R(7 * s)}"/>
+        <path class="fade" style="--d:.2s" d="M${R(hx)} ${R(bb)}V${R(hy - rh)}" stroke="#fff" stroke-width="${R(12 * s)}"/>
+        <path d="${rim(1)}" fill="none" stroke="#f0b429" stroke-opacity=".6" stroke-width="${R(9 * s)}"/>
+        <path class="bb-trail" pathLength="1" d="${arc}" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="${R(8 * s)}" stroke-linecap="round"/>
+        <path class="split-part" d="${arc}" fill="none" stroke="none"/>
+        ${mover(`${arc}L${R(hx)} ${R(hy + 260 * s)}`, .12, .98, `
+          <g transform="scale(${R(s)})"><g class="spin fx" style="--t:.6s">
+            <circle r="46" fill="#fff"/>
+            <path d="M-46 0H46M0 -46V46M-32 -33C-15 -14 -15 14 -32 33M32 -33C15 -14 15 14 32 33" stroke="#18479f" stroke-width="4" fill="none"/>
+          </g></g>`, `keySplines=".3 .2 .5 1" class="split-motion"`)}
+        <g class="net-sw fx"><path d="${mesh}" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="${R(3.2 * s)}" stroke-linecap="round"/></g>
+        <path d="${rim(0)}" fill="none" stroke="#f0b429" stroke-width="${R(9 * s)}" stroke-linecap="round"/>
+        <ellipse class="ring fx" style="--d:.86s" cx="${R(hx)}" cy="${R(hy)}" rx="${R(rw * 1.1)}" ry="${R(rh * 1.8)}" fill="none" stroke="#f0b429" stroke-width="5"/>
+        <ellipse class="ring fx" style="--d:.96s" cx="${R(hx)}" cy="${R(hy)}" rx="${R(rw * 1.1)}" ry="${R(rh * 1.8)}" fill="none" stroke="#fff" stroke-width="4"/>`;
+    },
+
+    /* Top shelf: a slapshot rips in under the crossbar and the goal light goes on */
+    hockey(W) {
+      const s = Math.min(1, W / 700), wide = W > 900;
+      const ice = wide ? 660 : 560, boardH = 180 * s, glassH = 330 * s;
+      const gx = wide ? W * .7 : W - 240 * s, gh = 190 * s, gd = 210 * s, gy = ice - gh;   // front post, net height, depth
+      const px = wide ? W * .26 : W * .36, py = ice - 11 * s;                              // the puck before the shot
+      const pivX = px - 339 * s, pivY = ice - 505 * s;                                      // top hand on the stick
+      const net = `M${R(gx)} ${ice}V${R(gy)}H${R(gx + 70 * s)}C${R(gx + 150 * s)} ${R(gy)} ${R(gx + gd)} ${R(ice - 80 * s)} ${R(gx + gd)} ${ice}`;
+      let mesh = "", glass = "", shine = "";
+      for (let d = -gh; d < gd; d += 24 * s) mesh += `M${R(gx + d)} ${R(gy)}l${R(gh)} ${R(gh)}M${R(gx + d + gh)} ${R(gy)}l${R(-gh)} ${R(gh)}`;
+      for (let x = 120; x < W; x += 260) glass += `M${x} ${R(ice - boardH)}v${R(-glassH)}`;
+      for (let x = -200; x < W + 700; x += 210) shine += `M${x} ${ice}h46l-120 ${900 - ice}h-46z`;
+      const ex = gx + 90 * s, ey = gy + 60 * s, lx = gx + gd * .55, ly = ice - boardH - glassH - 28 * s;
+      const id = `tx-goal-${Date.now()}`;
+      return `
+        <rect x="0" y="${ice}" width="${W}" height="${900 - ice}" fill="#fff" fill-opacity=".06"/>
+        <path class="ice-shine" d="${shine}" fill="#fff" fill-opacity=".035"/>
+        <g class="fade" style="--d:.05s">
+          <rect x="0" y="${R(ice - boardH)}" width="${W}" height="${R(boardH)}" fill="#fff" fill-opacity=".05"/>
+          <path d="M0 ${R(ice - boardH)}H${W}" stroke="#fff" stroke-opacity=".35" stroke-width="7"/>
+          <path d="${glass}" stroke="#fff" stroke-opacity=".12" stroke-width="4"/>
+        </g>
+        <path d="M0 ${ice}H${W}" stroke="#fff" stroke-opacity=".5" stroke-width="5"/>
+        <circle class="glow fx" cx="${R(lx)}" cy="${R(ly)}" r="${R(75 * s)}" fill="#ff4b3e"/>
+        <g class="fade" style="--d:.1s">
+          <rect x="${R(lx - 30 * s)}" y="${R(ly - 30 * s)}" width="${R(60 * s)}" height="${R(60 * s)}" rx="${R(10 * s)}" fill="#0b1f4d" stroke="#fff" stroke-opacity=".4" stroke-width="4"/>
+          <circle class="lamp" cx="${R(lx)}" cy="${R(ly)}" r="${R(20 * s)}" fill="#ff4b3e"/>
+        </g>
+        <defs><clipPath id="${id}"><path d="${net}Z"/></clipPath></defs>
+        <g class="hk-net fx"><path clip-path="url(#${id})" d="${mesh}" stroke="#fff" stroke-opacity=".3" stroke-width="2.2"/></g>
+        <path class="draw" style="--d:.08s;--t:.45s" pathLength="1" d="${net}" fill="none" stroke="#fff" stroke-width="${R(12 * s)}" stroke-linejoin="round"/>
+        <path d="M${R(gx)} ${ice}H${R(gx + gd)}" stroke="#fff" stroke-opacity=".5" stroke-width="${R(6 * s)}"/>
+        <g class="stick" style="transform-box:view-box;transform-origin:${R(pivX)}px ${R(pivY)}px">
+          <g transform="translate(${R(pivX)} ${R(pivY)}) scale(${R(s)})">
+            <path d="M0 0L200 482" stroke="#fff" stroke-width="20" stroke-linecap="round"/>
+            <path d="M196 470Q204 494 238 494H300" fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+        </g>
+        ${burst(px - 30 * s, ice - 4, 14, { seed: 11, from: -175, to: -95, min: 40 * s, max: 150 * s, size: [3 * s, 8 * s], d: .3 })}
+        <ellipse class="ring fx" style="--d:.8s" cx="${R(ex)}" cy="${R(ey)}" rx="${R(60 * s)}" ry="${R(60 * s)}" fill="none" stroke="#f0b429" stroke-width="6"/>
+        <ellipse class="ring fx" style="--d:.9s" cx="${R(ex)}" cy="${R(ey)}" rx="${R(60 * s)}" ry="${R(60 * s)}" fill="none" stroke="#fff" stroke-width="4"/>
+        <g transform="translate(${R(px)} ${R(py)})">
+          <animateMotion path="M0 0Q${R((gx - px) / 2)} ${R(gy - 40 * s - py)} ${R(ex - px)} ${R(ey - py)}" begin="0.31s" dur="0.48s" fill="freeze" calcMode="spline" keyTimes="0;1" keyPoints="0;1" keySplines=".1 .6 .3 1"/>
+          <g transform="scale(${R(s)})">
+            <path class="puck-streak" d="M-44 0H-170" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+            <rect x="-35" y="-11" width="70" height="22" rx="7" fill="#fff"/>
+          </g>
+        </g>`;
+    },
+
+    /* The mat: the circles draw in, two shots meet in the middle, and the takedown lands */
+    wrestling(W) {
+      const s = Math.min(1, W / 700), wide = W > 900;
+      const cx = wide ? W * .62 : W * .5, cy = wide ? 400 : 380, k = wide ? .42 : .62;   // k: how flat the floor looks
+      const Ro = Math.min(W * (wide ? .34 : .44), 480), Ri = Ro * .36;
+      const sl = 50 * s, gap = 22 * s * k;
+      return `
+        <g class="mat" style="transform-box:view-box;transform-origin:${R(cx)}px ${R(cy)}px">
+          <path class="fade" style="--d:.05s" d="M${R(cx - Ro * 1.25)} ${R(cy - Ro * k * 1.45)}H${R(cx + Ro * 1.25)}L${R(cx + Ro * 1.6)} ${R(cy + Ro * k * 1.45)}H${R(cx - Ro * 1.6)}Z" fill="#fff" fill-opacity=".05"/>
+          <path class="draw" style="--d:.08s;--t:.6s" pathLength="1" d="${oval(cx, cy, Ro, Ro * k)}" fill="none" stroke="#fff" stroke-width="${R(26 * s)}"/>
+          <path class="draw" style="--d:.16s;--t:.6s" pathLength="1" d="${oval(cx, cy, Ro + 34 * s, (Ro + 34 * s) * k)}" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="4"/>
+          <path class="draw" style="--d:.28s;--t:.5s" pathLength="1" d="${oval(cx, cy, Ri, Ri * k)}" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="${R(8 * s)}"/>
+          <path class="pop fx" style="--d:.5s" d="M${R(cx - sl)} ${R(cy - gap)}h${R(sl * 2)}" stroke="#fff" stroke-width="${R(9 * s)}" stroke-linecap="round"/>
+          <path class="pop fx" style="--d:.56s" d="M${R(cx - sl)} ${R(cy + gap)}h${R(sl * 2)}" stroke="#f0b429" stroke-width="${R(9 * s)}" stroke-linecap="round"/>
+          <ellipse class="flash" cx="${R(cx)}" cy="${R(cy)}" rx="${R(Ri)}" ry="${R(Ri * k)}" fill="#fff"/>
+        </g>
+        <path class="draw shot" style="--d:.46s;--t:.36s;--e:cubic-bezier(.5,0,.9,.6)" pathLength="1" d="M${R(cx - Ro * .95)} ${R(cy - Ro * k * .3)}Q${R(cx - Ro * .35)} ${R(cy - Ro * k * 1.1)} ${R(cx - 12 * s)} ${R(cy)}" fill="none" stroke="#fff" stroke-width="${R(10 * s)}" stroke-linecap="round"/>
+        <path class="draw shot" style="--d:.46s;--t:.36s;--e:cubic-bezier(.5,0,.9,.6)" pathLength="1" d="M${R(cx + Ro * .95)} ${R(cy + Ro * k * .3)}Q${R(cx + Ro * .35)} ${R(cy + Ro * k * 1.1)} ${R(cx + 12 * s)} ${R(cy)}" fill="none" stroke="#8fb0ff" stroke-width="${R(10 * s)}" stroke-linecap="round"/>
+        ${burst(cx, cy, 18, { seed: 5, min: Ri * .6, max: Ri * 1.5, size: [3 * s, 7 * s], k, d: .82 })}
+        <ellipse class="ring fx" style="--d:.84s" cx="${R(cx)}" cy="${R(cy)}" rx="${R(Ri * .9)}" ry="${R(Ri * k * .9)}" fill="none" stroke="#f0b429" stroke-width="6"/>
+        <ellipse class="ring fx" style="--d:.94s" cx="${R(cx)}" cy="${R(cy)}" rx="${R(Ri * .9)}" ry="${R(Ri * k * .9)}" fill="none" stroke="#fff" stroke-width="4"/>`;
+    },
+
+    /* The bank: the lanes sweep around the oval and a runner breaks the tape */
+    "indoor-track"(W) {
+      const s = Math.min(1, W / 700), wide = W > 900;
+      const cx = wide ? W * .58 : W * .5, cy = wide ? 380 : 360, k = wide ? .5 : .78;
+      const half = Math.min(W * (wide ? .38 : .45), 560), Ro = half * .55, L = 2 * (half - Ro);   // half the oval's width, outer radius, straights
+      const lw = Ro * (wide ? .4 : .5) / 6, r0 = Ro - 6 * lw;
+      const track = (r) => {
+        const ry = r * k;
+        return `M${R(cx + L / 2)} ${R(cy - ry)}H${R(cx - L / 2)}A${R(r)} ${R(ry)} 0 0 0 ${R(cx - L / 2)} ${R(cy + ry)}`
+             + `H${R(cx + L / 2)}A${R(r)} ${R(ry)} 0 0 0 ${R(cx + L / 2)} ${R(cy - ry)}Z`;
+      };
+      let lanes = "";
+      for (let i = 0; i <= 6; i++) {
+        const edge = i === 0 || i === 6;
+        lanes += `<path class="draw" style="--d:${R(.08 + i * .035)}s;--t:.7s" pathLength="1" d="${track(r0 + i * lw)}" fill="none" stroke="#fff" stroke-opacity="${edge ? .75 : .35}" stroke-width="${edge ? 5 : 3}"/>`;
+      }
+      const r = r0 + 2.5 * lw, rk = r * k, fx = cx + L * .25;                         // the runner's lane; the finish line
+      const yA = cy + r0 * k - 16 * s, yB = cy + Ro * k + 16 * s, yR = cy + rk;
+      const run = `M${R(cx + L * .3)} ${R(cy - rk)}H${R(cx - L / 2)}A${R(r)} ${R(rk)} 0 0 0 ${R(cx - L / 2)} ${R(cy + rk)}H${R(fx + 40 * s)}`;
+      return `
+        <path class="fade" style="--d:.05s" d="${track(Ro)}${track(r0)}" fill="#fff" fill-opacity=".07" fill-rule="evenodd"/>
+        <path class="fade" style="--d:.05s;--o:.35" d="${track(r0)}" fill="#06143a"/>
+        ${lanes}
+        <path class="fade" style="--d:.3s" d="M${R(fx)} ${R(cy + r0 * k)}V${R(cy + Ro * k)}" stroke="#fff" stroke-width="${R(6 * s)}"/>
+        <g class="fade" style="--d:.35s">
+          <path class="tape-a fx" d="M${R(fx)} ${R(yA)}V${R(yR)}" stroke="#f0b429" stroke-width="${R(5 * s)}" stroke-linecap="round"/>
+          <path class="tape-b fx" d="M${R(fx)} ${R(yR)}V${R(yB)}" stroke="#f0b429" stroke-width="${R(5 * s)}" stroke-linecap="round"/>
+        </g>
+        ${mover(run, .12, .86, `
+          <g transform="scale(${R(s)})">
+            <path d="M-12 0H-90" stroke="#fff" stroke-opacity=".4" stroke-width="12" stroke-linecap="round"/>
+            <circle class="runner-ring fx" r="26" fill="none" stroke="#fff" stroke-width="4"/>
+            <circle r="14" fill="#fff"/>
+          </g>`, `keySplines=".45 .05 .4 1" rotate="auto"`)}`;
+    },
+
+    /* Dive in, race down the lane, touch the wall */
+    "swim-dive"(W) {
+      const s = Math.min(1, W / 700), wide = W > 900;
+      const wall = W - 70 * s, lane = 150 * Math.max(.75, s), mid = 450, start = W * .1;
+      let ropes = "", floor = "", ripple = "";
+      for (let i = 0; i < 6; i++) {
+        const y = R(mid + (i - 2.5) * lane);
+        ropes += `<g class="rope" style="animation-delay:-${R(i * .23)}s">
+            <path d="M0 ${y}H${R(wall - 160 * s)}" stroke="#fff" stroke-opacity=".8" stroke-width="${R(12 * s)}" stroke-linecap="round" stroke-dasharray="0 ${R(22 * s)}"/>
+            <path d="M${R(wall - 160 * s)} ${y}H${R(wall)}" stroke="#f0b429" stroke-width="${R(12 * s)}" stroke-linecap="round" stroke-dasharray="0 ${R(22 * s)}"/>
+          </g>`;
+      }
+      for (let i = -2; i <= 2; i++) {
+        const y = mid + i * lane;
+        floor += `M${R(W * .04)} ${R(y)}H${R(wall - 110 * s)}M${R(wall - 110 * s)} ${R(y - 40 * s)}V${R(y + 40 * s)}`;
+      }
+      for (let y = 30; y < 900; y += 64) {
+        ripple += `M-60 ${y}`;
+        for (let x = -60; x < W + 200; x += 180) ripple += `q45 -12 90 0t90 0`;
+      }
+      return `
+        <path d="${floor}" stroke="#06143a" stroke-opacity=".45" stroke-width="${R(22 * s)}"/>
+        <path class="ripple" d="${ripple}" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="3"/>
+        <g class="fade" style="--d:.05s">${ropes}</g>
+        <rect x="${R(wall)}" y="0" width="${R(W - wall)}" height="900" fill="#fff" fill-opacity=".12"/>
+        <path d="M${R(wall)} 0V900" stroke="#fff" stroke-width="${R(16 * s)}"/>
+        <rect class="pad" x="${R(wall - 14 * s)}" y="${R(mid - lane * .4)}" width="${R(14 * s)}" height="${R(lane * .8)}" fill="#f0b429"/>
+        ${burst(start, mid, 16, { seed: 9, min: 30 * s, max: 120 * s, size: [3 * s, 8 * s], d: .1 })}
+        <ellipse class="ring fx" style="--d:.1s" cx="${R(start)}" cy="${mid}" rx="${R(56 * s)}" ry="${R(56 * s)}" fill="none" stroke="#fff" stroke-width="4"/>
+        ${burst(wall - 8 * s, mid, 12, { seed: 4, from: 100, to: 260, min: 30 * s, max: 110 * s, size: [3 * s, 7 * s], d: .93 })}
+        <ellipse class="ring fx" style="--d:.94s" cx="${R(wall)}" cy="${mid}" rx="${R(60 * s)}" ry="${R(60 * s)}" fill="none" stroke="#f0b429" stroke-width="6"/>
+        <ellipse class="ring fx" style="--d:1.02s" cx="${R(wall)}" cy="${mid}" rx="${R(60 * s)}" ry="${R(60 * s)}" fill="none" stroke="#fff" stroke-width="4"/>
+        ${mover(`M${R(start)} ${mid}H${R(wall - 60 * s)}`, .12, .82, `
+          <g transform="scale(${R(s)})">
+            <path d="M-50 -10L-260 -64M-50 10L-260 64" stroke="#fff" stroke-opacity=".3" stroke-width="5" fill="none"/>
+            <ellipse cx="-80" rx="60" ry="12" fill="#fff" fill-opacity=".22"/>
+            <g class="kick"><circle cx="-58" cy="-8" r="6" fill="#fff"/><circle cx="-70" cy="7" r="5" fill="#fff"/><circle cx="-84" cy="-3" r="4" fill="#fff"/></g>
+            <ellipse rx="40" ry="13" fill="#fff"/>
+            <g class="arms fx"><path d="M10 -42Q-14 0 10 42" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/></g>
+            <circle cx="46" r="14" fill="#fff"/>
+          </g>`, `keySplines=".25 .4 .4 1"`)}`;
+    },
+
+    /* The tumbling pass: a ribbon of flips across the floor, then a stuck landing */
+    gymnastics(W) {
+      const s = Math.min(1, W / 700), wide = W > 900;
+      const fy = wide ? 560 : 520, x1 = W * (wide ? .22 : .14);
+      const d1 = W * .1, d2 = W * .1, d3 = W * .18, h = 250 * s, H = 430 * s;
+      const loop = (x, d, ht) => `C${R(x + 1.6 * d)} ${R(fy - ht * 1.33)} ${R(x - .6 * d)} ${R(fy - ht * 1.33)} ${R(x + d)} ${fy}`;
+      const land = x1 + d1 + d2 + d3;
+      const pass = `M-40 ${fy}H${R(x1)}${loop(x1, d1, h)}${loop(x1 + d1, d2, h)}${loop(x1 + d1 + d2, d3, H)}H${R(land + 24 * s)}`;
+      const time = "--d:.12s;--t:.82s;--e:cubic-bezier(.35,0,.45,1)";
+      return `
+        <path class="fade" style="--d:.05s" d="M${R(W * .02)} ${R(fy + 150 * s)}L${R(W * .1)} ${R(fy - 50 * s)}H${R(W * .9)}L${R(W * .98)} ${R(fy + 150 * s)}Z" fill="#fff" fill-opacity=".05"/>
+        <path class="draw" style="--d:.08s;--t:.6s" pathLength="1" d="M${R(W * .05)} ${R(fy + 128 * s)}L${R(W * .12)} ${R(fy - 32 * s)}H${R(W * .88)}L${R(W * .95)} ${R(fy + 128 * s)}Z" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="4"/>
+        <path class="draw" style="${time}" pathLength="1" d="${pass}" fill="none" stroke="#fff" stroke-opacity=".14" stroke-width="${R(26 * s)}" stroke-linecap="round" stroke-linejoin="round"/>
+        <path class="draw" style="${time}" pathLength="1" d="${pass}" fill="none" stroke="#fff" stroke-width="${R(6 * s)}" stroke-linecap="round" stroke-linejoin="round"/>
+        ${burst(land, fy, 14, { seed: 7, from: -180, to: 0, min: 30 * s, max: 110 * s, size: [3 * s, 7 * s], k: .5, d: .9 })}
+        <ellipse class="ring fx" style="--d:.92s" cx="${R(land)}" cy="${fy}" rx="${R(70 * s)}" ry="${R(18 * s)}" fill="none" stroke="#f0b429" stroke-width="5"/>
+        <ellipse class="ring fx" style="--d:1s" cx="${R(land)}" cy="${fy}" rx="${R(70 * s)}" ry="${R(18 * s)}" fill="none" stroke="#fff" stroke-width="4"/>
+        ${mover(pass, .12, .82, `
+          <g transform="scale(${R(s)})"><g class="spin fx" style="--t:.35s">
+            <path d="M0 -24L6 -6L24 0L6 6L0 24L-6 6L-24 0L-6 -6Z" fill="#fff"/>
+          </g></g>`, `keySplines=".35 0 .45 1"`)}`;
     }
   };
+
+  /* A flight in two parts: the first part (drawn hidden as `part`) gets `kt` of the time,
+     however long it is next to the second */
+  function split(svg, part, motion, kt, splines) {
+    const whole = document.createElementNS("http://www.w3.org/2000/svg", "path");
+    whole.setAttribute("d", motion.getAttribute("path"));
+    svg.appendChild(whole);
+    const f = Math.min(.9, part.getTotalLength() / whole.getTotalLength());
+    whole.remove();
+    motion.setAttribute("keyTimes", `0;${kt};1`);
+    motion.setAttribute("keyPoints", `0;${f.toFixed(3)};1`);
+    motion.setAttribute("keySplines", splines);
+  }
 
   /* Touch-ups that need the scene in the page to measure it */
   const AFTER = {
     /* The set takes longer than the spike, so split the timing by the two parts' lengths */
     volleyball(svg) {
-      const curve = svg.querySelector(".vb-curve"), motion = svg.querySelector(".vb-motion");
-      const whole = document.createElementNS("http://www.w3.org/2000/svg", "path");
-      whole.setAttribute("d", motion.getAttribute("path"));
-      svg.appendChild(whole);
-      const split = Math.min(.9, curve.getTotalLength() / whole.getTotalLength());
-      whole.remove();
-      motion.setAttribute("keyTimes", "0;0.72;1");
-      motion.setAttribute("keyPoints", `0;${split.toFixed(3)};1`);
-      motion.setAttribute("keySplines", ".25 .7 .45 1;.7 0 .95 .5");
+      split(svg, svg.querySelector(".vb-curve"), svg.querySelector(".vb-motion"), .72, ".25 .7 .45 1;.7 0 .95 .5");
+    },
+    /* The shot's arc takes most of the time; the drop through the net is quick */
+    basketball(svg) {
+      split(svg, svg.querySelector(".split-part"), svg.querySelector(".split-motion"), .74, ".3 .2 .5 1;.5 0 .8 .6");
     },
     /* Mile flags pop up where the runner reaches them */
     "cross-country"(svg, W) {
@@ -282,8 +523,8 @@
     const sport = url.pathname.slice(base.length).split("/")[0];
     if (!SPORTS[sport] || reduce.matches) return;
     e.preventDefault();
-    const squad = sport === "soccer" && url.searchParams.get("team");
-    const label = squad === "boys" ? "Boys Soccer" : squad === "girls" ? "Girls Soccer" : SPORTS[sport];
+    const squad = SQUADS.includes(sport) && url.searchParams.get("team");
+    const label = squad === "boys" ? `Boys ${SPORTS[sport]}` : squad === "girls" ? `Girls ${SPORTS[sport]}` : SPORTS[sport];
     /* keyboard clicks have no pointer position: grow from the middle of the link */
     let x = e.clientX, y = e.clientY;
     if (!x && !y) { const r = a.getBoundingClientRect(); x = r.left + r.width / 2; y = r.top + r.height / 2; }

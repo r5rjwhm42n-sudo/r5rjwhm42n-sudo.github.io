@@ -115,4 +115,54 @@
 .tx-esports .scan { animation: es-scan .9s .2s linear forwards; }
 @keyframes es-scan { from { transform: translateY(-40px); } to { transform: translateY(960px); } }
 
+/* ---------- winter ---------- */
+/* bits that fly out from one point: spray, splash, dust */
+.tx .burst { opacity: 0; animation: tx-burst .6s var(--d, .5s) cubic-bezier(.2, .8, .3, 1) forwards; }
+@keyframes tx-burst { 0% { opacity: 1; transform: translate(0, 0) scale(.4); } 70% { opacity: .9; } 100% { opacity: 0; transform: translate(var(--tx), var(--ty)) scale(1); } }
+
+/* Basketball: the arc trails the shot, the net snaps when it drops through */
+.tx-basketball .bb-trail { stroke-dasharray: 1; stroke-dashoffset: 1; animation: tx-draw .725s .12s cubic-bezier(.3, .2, .5, 1) forwards, tx-out .3s .9s ease-in forwards; }
+.tx-basketball .net-sw { transform-origin: 50% 0; animation: bb-swish .5s .85s cubic-bezier(.2, .8, .3, 1); }
+@keyframes bb-swish { 30% { transform: scale(.86, 1.24); } 65% { transform: scale(1.03, .95); } }
+
+/* Hockey: the stick winds up and swings through, the net ripples, the goal light flashes */
+.tx-hockey .ice-shine { animation: fh-turf 1.35s cubic-bezier(.25, .7, .3, 1) forwards; }
+.tx-hockey .stick { transform: rotate(55deg); animation: hk-swing .3s .1s cubic-bezier(.5, 0, .7, 1) forwards; }
+@keyframes hk-swing { 70% { transform: rotate(0deg); } 100% { transform: rotate(-28deg); } }
+.tx-hockey .hk-net { animation: hk-bulge .55s .79s cubic-bezier(.2, .8, .3, 1); }
+@keyframes hk-bulge { 30% { transform: translateX(16px) scale(1.06, .98); } 60% { transform: translateX(-4px); } }
+.tx-hockey .lamp { opacity: .25; animation: hk-lamp .5s .82s steps(1) forwards; }
+@keyframes hk-lamp { 0% { opacity: 1; } 25% { opacity: .55; } 50%, 100% { opacity: 1; } }
+.tx-hockey .glow { opacity: 0; animation: hk-glow .25s .82s ease-out infinite alternate; }
+@keyframes hk-glow { from { opacity: .08; transform: scale(.7); } to { opacity: .3; transform: scale(1.1); } }
+.tx-hockey .puck-streak { opacity: 0; animation: hk-streak .5s .31s ease-out forwards; }
+@keyframes hk-streak { 10% { opacity: .4; } 100% { opacity: 0; } }
+
+/* Wrestling: the mat swings in under the camera and shakes on the takedown */
+.tx-wrestling .mat { transform: scale(1.3) rotate(-8deg); animation: wr-in .75s .05s cubic-bezier(.2, .8, .3, 1) forwards, wr-slam .35s .82s ease-out; }
+@keyframes wr-in { to { transform: none; } }
+@keyframes wr-slam { 30% { transform: translateY(8px) scale(.97); } 65% { transform: scale(1.01); } }
+.tx-wrestling .flash { opacity: 0; animation: wr-flash .45s .82s ease-out forwards; }
+@keyframes wr-flash { 20% { opacity: .35; } 100% { opacity: 0; } }
+.tx-wrestling .shot { animation: tx-draw var(--t) var(--d) var(--e) forwards, tx-out .25s .84s ease-in forwards; }
+
+/* Indoor track: the runner pulses, the finish tape snaps apart */
+.tx-indoor-track .runner-ring { animation: xc-pulse .5s ease-out infinite; }
+.tx-indoor-track .tape-a { transform-origin: 50% 0; animation: it-snap-a .45s .85s cubic-bezier(.2, .8, .3, 1) forwards; }
+.tx-indoor-track .tape-b { transform-origin: 50% 100%; animation: it-snap-b .45s .85s cubic-bezier(.2, .8, .3, 1) forwards; }
+@keyframes it-snap-a { to { transform: rotate(-70deg); opacity: 0; } }
+@keyframes it-snap-b { to { transform: rotate(70deg); opacity: 0; } }
+
+/* Swim & dive: the water moves, the ropes bob, the swimmer kicks, the touch pad lights */
+.tx-swim-dive .ripple { animation: sw-drift 1.4s linear forwards; }
+@keyframes sw-drift { to { transform: translateX(-150px); } }
+.tx-swim-dive .rope { animation: sw-bob .7s ease-in-out infinite alternate; }
+@keyframes sw-bob { to { transform: translateY(5px); } }
+.tx-swim-dive .arms { animation: sw-arms .28s ease-in-out infinite alternate; }
+@keyframes sw-arms { to { transform: scaleX(-1); } }
+.tx-swim-dive .kick { animation: sw-kick .12s steps(2) infinite; }
+@keyframes sw-kick { 50% { opacity: .35; } }
+.tx-swim-dive .pad { opacity: .3; animation: sw-pad .45s .93s ease-out forwards; }
+@keyframes sw-pad { 25% { opacity: 1; } 100% { opacity: .85; } }
+
 @media (prefers-reduced-motion: reduce) { .tx { display: none; } }
