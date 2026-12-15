@@ -567,7 +567,8 @@ const TEAMS = {
       { id: 1, date: "2026-12-07T18:00", opponent: "Somerville", mascot: "Highlanders", home: true, league: false, scrimmage: true, site: "Danvers High School, Danvers", result: null },
       { id: 2, date: "2026-12-11T19:00", opponent: "Peabody", mascot: "Tanners", home: false, league: true, site: "Peabody Veterans Memorial High School, Peabody", result: "W", us: 52, them: 34,
         summary: "The defending Northeastern Conference champions opened the season with a 52–34 league win at Peabody." },
-      { id: 3, date: "2026-12-14T18:00", opponent: "Melrose", mascot: "Red Hawks", home: false, league: false, site: "Melrose Middle School, Melrose", result: null },
+      { id: 3, date: "2026-12-14T18:00", opponent: "Melrose", mascot: "Red Hawks", home: false, league: false, site: "Melrose Middle School, Melrose", result: "L", us: 46, them: 48,
+        summary: "Danvers lost a 48–46 nonleague game at Melrose, its first loss of the season." },
       { id: 4, spotlight: { kicker: "Home opener", blurb: "The defending Northeastern Conference champions play their first regular-season home game since a 19–2 season, the best in program history." }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gam45575bd1dc", date: "2026-12-18T18:30", opponent: "Winthrop", mascot: "Vikings", home: true, league: true, site: "Danvers High School Gym, Danvers", result: null },
       { id: 5, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gam80b8b571d4", date: "2026-12-28T17:00", opponent: "Hamilton-Wenham", mascot: "Generals", home: true, league: false, site: "Danvers High School Gym, Danvers", result: null },
       {

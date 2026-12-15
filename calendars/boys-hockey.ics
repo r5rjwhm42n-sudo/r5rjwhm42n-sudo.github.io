@@ -53,10 +53,12 @@ UID:boys-hockey-1@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261214T193000
 DURATION:PT1H45M
-SUMMARY:Danvers Boys Hockey vs Somerville
+SUMMARY:Danvers Boys Hockey vs Somerville (T 2–2)
 LOCATION:Raymond J. Bourque Arena\, Endicott College\, Beverly
-DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
- cs.org/hockey/?team=boys#schedule
+DESCRIPTION:Non-league\nFinal: Danvers 2\, Somerville 2\nDanvers opened its
+  regular season with a 2–2 tie against Somerville at Bourque Arena.\nSch
+ edule and results: https://danversfalconsathletics.org/hockey/?team=boys#s
+ chedule
 URL:https://danversfalconsathletics.org/hockey/?team=boys#schedule
 END:VEVENT
 BEGIN:VEVENT

@@ -55,10 +55,12 @@ UID:girls-basketball-3@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261214T180000
 DURATION:PT1H45M
-SUMMARY:Danvers Girls Basketball at Melrose
+SUMMARY:Danvers Girls Basketball at Melrose (L 46–48)
 LOCATION:Melrose Middle School\, Melrose
-DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
- cs.org/basketball/?team=girls#schedule
+DESCRIPTION:Non-league\nFinal: Danvers 46\, Melrose 48\nDanvers lost a 48
+ –46 nonleague game at Melrose\, its first loss of the season.\nSchedule 
+ and results: https://danversfalconsathletics.org/basketball/?team=girls#sc
+ hedule
 URL:https://danversfalconsathletics.org/basketball/?team=girls#schedule
 END:VEVENT
 BEGIN:VEVENT
