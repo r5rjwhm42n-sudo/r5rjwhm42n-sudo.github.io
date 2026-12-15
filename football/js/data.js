@@ -218,6 +218,7 @@ const SCHEDULE = [
       "91st meeting. Beverly leads the series 60–29–2, but Danvers has won nine of the meetings since 2015"
     ],
     sources: [
+      { label: "Full-game replay on DCAT (YouTube)", url: "https://www.youtube.com/watch?v=oPuOQaoCMaw" },
       { label: "Full-game replay on Hudl", url: REPLAY + "QnJvYWRjYXN0NDU5MTI0Mw%3D%3D" },
       { label: "Salem News recap", url: "https://www.salemnews.com/sports/back-in-black-danvers-opens-up-its-offense-rolls-all-over-beverly/article_f184c7c4-6046-4bb5-a29d-ffe49f8eb165.html" },
       { label: "Boston Globe roundup", url: "https://www.bostonglobe.com/2026/10/09/sports/miaa-high-school-football-roundup-october-9/" },
@@ -285,6 +286,7 @@ const SCHEDULE = [
       { label: "Salem News recap", url: "https://www.salemnews.com/sports/unbeaten-danvers-football-pitches-third-straight-shutout-hammers-salem/article_c6f8caf9-e058-4b62-8e4b-de3e94a209ac.html" },
       { label: "Boston Globe roundup", url: "https://www.bostonglobe.com/2026/10/23/sports/eastern-mass-football-st-johns-shrewsbury/" },
       { label: "Full-game replay on Hudl", url: REPLAY + "QnJvYWRjYXN0NDUwNzQ3NQ%3D%3D" },
+      { label: "Full-game replay on DCAT (YouTube)", url: "https://www.youtube.com/watch?v=cmhsONsWyNk" },
       { label: "Danvers Falcons final score on X", url: "https://x.com/WeAreDanvers/status/2113792959753900212" },
       { label: "Danvers Falcons halftime update on X", url: "https://x.com/WeAreDanvers/status/2113776620670517517" },
       { label: "MaxPreps box score", url: "https://www.maxpreps.com/ma/football/game/danvers-vs-salem/10-23-2026/?c=26259630-cdea-40b0-ba76-b8203791a81c" }
@@ -367,6 +369,7 @@ const SCHEDULE = [
     notes: ["A 30–27 win in the MIAA Division 4 Round of 16 keeps Danvers unbeaten at 8–0", "Bedford's 27 points were the most Danvers allowed this season", "Bedford came in 5–3 on a two-game win streak: 55–30 over Wayland and 44–34 over Acton-Boxborough", "Danvers came in No. 16 in the Globe Top 20 (Nov. 2)", "Danvers hosts No. 6 Tantasqua Regional, a 27–21 winner over No. 11 Wayland, in the quarterfinals on Fri., Nov. 13", "Zach Fultz was named one of the Boston Globe's players of the week"],
     sources: [
       { label: "Full-game replay on Hudl", url: REPLAY + "QnJvYWRjYXN0NDczNjA0NA%3D%3D" },
+      { label: "Full-game replay on DCAT (YouTube)", url: "https://www.youtube.com/watch?v=-Vyq5snBILM" },
       { label: "MaxPreps box score", url: "https://www.maxpreps.com/ma/football/game/bedford-vs-danvers/11-6-2026/?c=48b36cbd-abb6-4f44-9163-fe865e696ac7" },
       { label: "Danvers Falcons final score on X", url: "https://x.com/WeAreDanvers/status/2118892918195007890" },
       { label: "Danvers Falcons fourth-quarter updates on X", url: "https://x.com/WeAreDanvers/status/2118884101331566614" },
@@ -398,6 +401,7 @@ const SCHEDULE = [
     tag: "State Tournament",
     notes: ["A 40–35 win over No. 6 Tantasqua sends Danvers to the MIAA Division 4 semifinals at 9–0", "Wise to Fultz for 53 yards with 38 seconds left won it; Houston's interception on the last play sealed it", "Danvers is one win from the first state final (Super Bowl) appearance in school history", "Danvers was flagged 8 times for 80 yards", "Tantasqua's 35 points are the most Danvers has allowed this season, topping Bedford's 27 a week earlier", "The win ended Tantasqua's three-game winning streak; the Warriors finish their season against Shepherd Hill on Thanksgiving", "Next: No. 2 Tewksbury (9–1), a 49–14 winner over Shepherd Hill, in the semifinals"],
     sources: [
+      { label: "Full-game replay on DCAT (YouTube)", url: "https://www.youtube.com/watch?v=nC8YkSKaY7Y" },
       { label: "Salem News recap and photos", url: "https://www.salemnews.com/sports/wise-to-fultz-td-with-under-a-minute-to-go-keeps-danvers-unbeaten-and-moving/article_6905e8b1-ff1d-49d2-9d39-71f73d6eada2.html" },
       { label: "MaxPreps final", url: "https://www.maxpreps.com/ma/football/game/danvers-vs-tantasqua-regional-fiskdale/11-13-2026/?c=40762c35-8a74-435e-ad4e-2d92f6fca15e" },
       { label: "MaxPreps recap", url: "https://www.maxpreps.com/news/v1g6ZTiuFkaIIXniaoingw/football-recap-tantasqua-regionals-three-game-winning-streak-comes-to-an-end.htm" },
@@ -839,6 +843,7 @@ const LEGENDS = [
    --------------------------------------------------------------------- */
 const HL = HUDL_TEAM + "/boys-varsity-football/watch?ot=TEAM&oi=33811&hr=";
 const VIDEOS = [
+  { title: "Danvers vs. Tantasqua", sub: "Division 4 Quarterfinal Replay · Nov. 13", season: 2026, len: "Replay", by: "DCAT (YouTube)", url: "https://www.youtube.com/watch?v=nC8YkSKaY7Y" },
   { title: "Danvers vs. Bedford", sub: "Full-Game Replay · Nov. 6", season: 2026, len: "Replay", url: REPLAY + "QnJvYWRjYXN0NDczNjA0NA%3D%3D" },
   { title: "Danvers at Peabody", sub: "Full-Game Replay · Oct. 30", season: 2026, len: "Replay", by: "Peabody TV (YouTube)", url: "https://www.youtube.com/watch?v=JtIVvNMIin8" },
   { title: "Danvers vs. Salem", sub: "Full-Game Replay · Oct. 23", season: 2026, len: "Replay", url: REPLAY + "QnJvYWRjYXN0NDUwNzQ3NQ%3D%3D" },

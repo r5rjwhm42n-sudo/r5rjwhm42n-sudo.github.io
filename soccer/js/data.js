@@ -228,6 +228,7 @@ const TEAMS = {
         video: GIRLS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YWIwNDJhZmIyNjk2MThmNzk3NWRhZjc%3D",
         replay: GIRLS_REPLAY + "QnJvYWRjYXN0NDQ2MjIzMA%3D%3D",
         sources: [
+          { label: "Full-game replay on DCAT (YouTube)", url: "https://www.youtube.com/watch?v=bhQR4vFNPQ8" },
           { label: "Salem News roundup", url: "https://www.salemnews.com/sports/fridays-area-roundup-sutherland-nets-the-game-winner-for-danvers-girls-soccer/article_c44299e5-4c84-4466-8763-1a39f5668cb5.html" },
           { label: "Danvers Girls Soccer on X", url: X + "2101104164214653233" },
           { label: "MaxPreps box score", url: "https://www.maxpreps.com/ma/soccer/girls/match/danvers-vs-north-reading/9-18-2026/?c=eb038759-92c2-41af-8598-df1887b3cd33" }
@@ -259,6 +260,7 @@ const TEAMS = {
         video: GIRLS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YWI4MGRkZDU2NWUyYzcxNzIzMjhiZDg%3D",
         replay: GIRLS_REPLAY + "QnJvYWRjYXN0NDQ5MjE2NA%3D%3D",
         sources: [
+          { label: "Full-game replay on DCAT (YouTube)", url: "https://www.youtube.com/watch?v=R-3GeJAP7DM" },
           { label: "Salem News roundup, Sept. 23", url: null },
           { label: "Danvers Girls Soccer on X", url: X + "2102910796091015403" },
           { label: "MaxPreps box score", url: "https://www.maxpreps.com/ma/soccer/girls/match/danvers-vs-saugus/9-23-2026/?c=2d1e5f1b-b447-4004-a031-2bd7eb7b79bc" }
@@ -276,6 +278,7 @@ const TEAMS = {
         video: GIRLS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YWJhMjE1NDRjMzdiZDk4OTFkMmVmMGI%3D",
         replay: GIRLS_REPLAY + "QnJvYWRjYXN0NDUwNzQ0OA%3D%3D",
         sources: [
+          { label: "Full-game replay on DCAT (YouTube)", url: "https://www.youtube.com/watch?v=iGa30ebj2pI" },
           { label: "Salem News roundup, Sept. 25", url: null },
           { label: "Danvers Girls Soccer on X", url: X + "2103616918863454313" },
           { label: "MaxPreps box score", url: "https://www.maxpreps.com/ma/soccer/girls/match/danvers-vs-melrose-red-hawks/9-25-2026/?c=8aac035f-eba0-4dfe-b882-0b824e5775a6" }
@@ -375,7 +378,7 @@ const TEAMS = {
         notes: [],
         video: GIRLS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YWQwYzg0YjkyMTNhY2YxMDlmN2RlNDU%3D",
         replay: GIRLS_REPLAY + "QnJvYWRjYXN0NDYxOTA0Ng%3D%3D",
-        sources: [{ label: "Salem News roundup, Oct. 13", url: null }, { label: "Danvers Girls Soccer on X", url: X + "2110173343882342743" }, { label: "MaxPreps box score", url: "https://www.maxpreps.com/ma/soccer/girls/match/beverly-vs-danvers/10-13-2026/?c=4bf97627-a495-4524-9478-f7862595213a" }] },
+        sources: [{ label: "Full-game replay on DCAT (YouTube)", url: "https://www.youtube.com/watch?v=SZZCZjfoMy0" }, { label: "Salem News roundup, Oct. 13", url: null }, { label: "Danvers Girls Soccer on X", url: X + "2110173343882342743" }, { label: "MaxPreps box score", url: "https://www.maxpreps.com/ma/soccer/girls/match/beverly-vs-danvers/10-13-2026/?c=4bf97627-a495-4524-9478-f7862595213a" }] },
 
       { id: 14, date: "2026-10-17T15:00", opponent: "Andover", mascot: "Golden Warriors", home: false, league: false, site: "Lovely Stadium, Andover",
         result: "T", us: 1, them: 1,
@@ -415,6 +418,7 @@ const TEAMS = {
         ],
         replay: GIRLS_REPLAY + "QnJvYWRjYXN0NDY1OTc2NA%3D%3D",
         sources: [
+          { label: "Full-game replay on DCAT (YouTube)", url: "https://www.youtube.com/watch?v=ZvpHphV7LLA" },
           { label: "Danvers Girls Soccer on X", url: X + "2113068827408056577" },
           { label: "MaxPreps box score", url: "https://www.maxpreps.com/ma/soccer/girls/match/danvers-vs-masconomet-regional-boxford/10-21-2026/?c=b30f279d-1ca6-4537-9dd2-26ca53204cbf" }
         ] },
@@ -429,6 +433,7 @@ const TEAMS = {
         ],
         replay: GIRLS_REPLAY + "QnJvYWRjYXN0NDY5NTc2NA%3D%3D",
         sources: [
+          { label: "Full-game replay on DCAT (YouTube)", url: "https://www.youtube.com/watch?v=qR3Z3p4PuAA" },
           { label: "Danvers Girls Soccer on X", url: X + "2114354518167343340" },
           { label: "MaxPreps box score", url: "https://www.maxpreps.com/ma/soccer/girls/match/danvers-vs-peabody-veterans-memorial/10-26-2026/?c=9b4b43b7-c2bb-4c44-9a98-e3cee50db060" }
         ] },
@@ -766,7 +771,7 @@ const TEAMS = {
         notes: ["Five Danvers players left the game early in the second half with cramps"],
         video: BOYS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YWFlOWRlNGE3NmY1YzlhMGIyZjhiYzE%3D",
         replay: BOYS_REPLAY + "QnJvYWRjYXN0NDQ1Mzc3Ng%3D%3D",
-        sources: [{ label: "Salem News roundup, Sept. 16", url: null }, { label: "MaxPreps box score", url: "https://www.maxpreps.com/ma/soccer/match/beverly-vs-danvers/9-16-2026/?c=b309f7ec-5e7d-46e5-9cba-c635d26de734" }] },
+        sources: [{ label: "Full-game replay on DCAT (YouTube)", url: "https://www.youtube.com/watch?v=-OySNUhhUxQ" }, { label: "Salem News roundup, Sept. 16", url: null }, { label: "MaxPreps box score", url: "https://www.maxpreps.com/ma/soccer/match/beverly-vs-danvers/9-16-2026/?c=b309f7ec-5e7d-46e5-9cba-c635d26de734" }] },
 
       { id: 4, date: "2026-09-18T16:00", opponent: "Pioneer Charter", mascot: "", home: true, league: false, site: MORSE,
         result: "L", us: 0, them: 4,
@@ -776,7 +781,7 @@ const TEAMS = {
         notes: ["Opponent: Pioneer Charter School of Science (Everett)"],
         video: BOYS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YWI1MDAyNzk5NTc1MDYwMzM3MGNhYjY%3D",
         replay: BOYS_REPLAY + "QnJvYWRjYXN0NDQ2MjI0OQ%3D%3D",
-        sources: [{ label: "Salem News roundup, Sept. 18", url: null }, { label: "MaxPreps box score", url: "https://www.maxpreps.com/ma/soccer/match/danvers-vs-pioneer-charter-school-of-science-everett/9-18-2026/?c=8f4f221e-814b-4ebd-8907-c3c7cc5e7621" }] },
+        sources: [{ label: "Full-game replay on DCAT (YouTube)", url: "https://www.youtube.com/watch?v=2N-uEpYT0fs" }, { label: "Salem News roundup, Sept. 18", url: null }, { label: "MaxPreps box score", url: "https://www.maxpreps.com/ma/soccer/match/danvers-vs-pioneer-charter-school-of-science-everett/9-18-2026/?c=8f4f221e-814b-4ebd-8907-c3c7cc5e7621" }] },
 
       { id: 5, date: "2026-09-21T16:00", opponent: "Masconomet", mascot: "Chieftains", home: true, league: true, site: HOME,
         result: "L", us: 0, them: 7,
@@ -785,7 +790,7 @@ const TEAMS = {
         notes: ["Masconomet came in unbeaten"],
         video: BOYS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YWI1MDFmNDk5NTc1MDYwMzM3MGQzNjU%3D",
         replay: BOYS_REPLAY + "QnJvYWRjYXN0NDQ4NDQ1Mg%3D%3D",
-        sources: [{ label: "Salem News roundup, Sept. 21", url: null }, { label: "MaxPreps box score", url: "https://www.maxpreps.com/ma/soccer/match/danvers-vs-masconomet-regional-boxford/9-21-2026/?c=c40fa034-938e-402b-919b-75fcb25ffbe0" }] },
+        sources: [{ label: "Full-game replay on DCAT (YouTube)", url: "https://www.youtube.com/watch?v=M4GqB3m6tPo" }, { label: "Salem News roundup, Sept. 21", url: null }, { label: "MaxPreps box score", url: "https://www.maxpreps.com/ma/soccer/match/danvers-vs-masconomet-regional-boxford/9-21-2026/?c=c40fa034-938e-402b-919b-75fcb25ffbe0" }] },
 
       { id: 6, date: "2026-09-23T16:30", opponent: "Saugus", mascot: "Sachems", home: false, league: true, site: "Serino Field, Saugus",
         result: "W", us: 2, them: 1,
@@ -810,7 +815,7 @@ const TEAMS = {
         notes: [],
         video: BOYS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YWJkNjhhZDI5MmYxMDIzODVhZmI0YWE%3D",
         replay: BOYS_REPLAY + "QnJvYWRjYXN0NDUyOTI4NA%3D%3D",
-        sources: [{ label: "Salem News roundup, Sept. 28", url: null }, { label: "MaxPreps box score", url: "https://www.maxpreps.com/ma/soccer/match/danvers-vs-peabody-veterans-memorial/9-28-2026/?c=3425d68f-bfe6-4097-a5af-188752707a09" }] },
+        sources: [{ label: "Full-game replay on DCAT (YouTube)", url: "https://www.youtube.com/watch?v=pLj1Wjmv1jA" }, { label: "Salem News roundup, Sept. 28", url: null }, { label: "MaxPreps box score", url: "https://www.maxpreps.com/ma/soccer/match/danvers-vs-peabody-veterans-memorial/9-28-2026/?c=3425d68f-bfe6-4097-a5af-188752707a09" }] },
 
       { id: 8, date: "2026-09-30T18:00", opponent: "Marblehead", mascot: "Magicians", home: true, league: true, site: HOME,
         result: "L", us: 0, them: 7,
@@ -821,7 +826,7 @@ const TEAMS = {
         notes: ["Three starters out injured"],
         video: BOYS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YWMwMDRmNGM0NGFmNDUyMWFkYzgzNTk%3D",
         replay: BOYS_REPLAY + "QnJvYWRjYXN0NDU0MDY4MA%3D%3D",
-        sources: [{ label: "Salem News roundup, Sept. 30", url: null }, { label: "MaxPreps box score", url: "https://www.maxpreps.com/ma/soccer/match/danvers-vs-marblehead/9-30-2026/?c=e0b34b4d-c3ad-46f6-9516-1e75d936b589" }] },
+        sources: [{ label: "Full-game replay on DCAT (YouTube)", url: "https://www.youtube.com/watch?v=fG9yuGqVkKk" }, { label: "Salem News roundup, Sept. 30", url: null }, { label: "MaxPreps box score", url: "https://www.maxpreps.com/ma/soccer/match/danvers-vs-marblehead/9-30-2026/?c=e0b34b4d-c3ad-46f6-9516-1e75d936b589" }] },
 
       { id: 9, date: "2026-10-05T18:30", opponent: "Swampscott", mascot: "Big Blue", home: true, league: true, site: HOME,
         result: "L", us: 0, them: 3,
@@ -830,7 +835,7 @@ const TEAMS = {
         notes: [],
         video: BOYS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YWM2YzNjZjA5M2Y3MjQ1NGUxZDc1MTk%3D",
         replay: BOYS_REPLAY + "QnJvYWRjYXN0NDU3NzcxOA%3D%3D",
-        sources: [{ label: "MaxPreps box score", url: "https://www.maxpreps.com/ma/soccer/match/danvers-vs-swampscott/10-5-2026/?c=477c3af4-6bdc-4842-bbe6-90643a06c925" }] },
+        sources: [{ label: "Full-game replay on DCAT (YouTube)", url: "https://www.youtube.com/watch?v=98ktkMbVFjY" }, { label: "MaxPreps box score", url: "https://www.maxpreps.com/ma/soccer/match/danvers-vs-swampscott/10-5-2026/?c=477c3af4-6bdc-4842-bbe6-90643a06c925" }] },
 
       { id: 10, date: "2026-10-10T12:00", opponent: "Bishop Fenwick", mascot: "Crusaders", home: false, league: false, site: "Donaldson Field, Peabody",
         result: "L", us: 0, them: 2,
