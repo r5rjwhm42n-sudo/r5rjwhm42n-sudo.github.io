@@ -174,6 +174,19 @@ const TEAMS = {
         notes: ["A Saturday-morning meet at Wilmington High School with Wilmington and one other team"]
       },
       { id: 10, watch: "https://www.nfhsnetwork.com/events/gloucester-high-school-gloucester-ma/gam4e56305281", date: "2027-01-13T19:00", opponent: "Gloucester", mascot: "Fishermen", home: false, league: true, site: "Gloucester High School, Gloucester", result: null },
+      {
+        id: 20,
+        date: "2027-01-16T09:00",
+        timeTbd: true,
+        name: "Quad meet at King Philip",
+        opponent: "King Philip and three more teams",
+        home: false,
+        league: false,
+        tag: "Quad meet",
+        site: "King Philip Regional High School, Wrentham",
+        result: null,
+        notes: ["A Saturday meet in the King Philip Regional gym with King Philip and three other teams", "Added to ArbiterLive Dec. 16; the time hasn't been set"]
+      },
       { id: 11, date: "2027-01-20T18:30", opponent: "Marblehead/Swampscott", home: false, league: true, site: "Marblehead High School, Marblehead", result: null, notes: ["Marblehead and Swampscott wrestle as one co-op team"] },
       {
         id: 12,

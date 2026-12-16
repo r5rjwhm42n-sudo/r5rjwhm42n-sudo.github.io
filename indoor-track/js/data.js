@@ -214,7 +214,26 @@ const TEAMS = {
         notes: ["The Northeastern Conference championship"]
       }
     ],
-    players: [],
+    players: [
+      { name: "Benjamin Blum", pos: ["Throws"], grade: "Sr.", captain: false },
+      { name: "Joshua Theriault", pos: ["Sprints"], grade: "Sr.", captain: false },
+      { name: "Marcus Morais", pos: ["Distance"], grade: "Sr.", captain: false },
+      { name: "Mason Agganis", pos: ["Throws"], grade: "Sr.", captain: false },
+      { name: "Nathan Kounga", pos: ["Sprints"], grade: "Sr.", captain: false },
+      { name: "Ryan Moore", pos: ["Throws"], grade: "Sr.", captain: false },
+      { name: "Zachary Dunn", pos: ["Sprints"], grade: "Sr.", captain: false },
+      { name: "Bennett Tenney", pos: ["Hurdles"], grade: "Jr.", captain: false },
+      { name: "Calvin Bucco", pos: ["Sprints"], grade: "Jr.", captain: false },
+      { name: "Cian McCarty", pos: ["Hurdles"], grade: "Jr.", captain: false },
+      { name: "Colin Wilhelm", pos: ["Middle distance"], grade: "Jr.", captain: false },
+      { name: "Grayson Haskell", pos: ["Throws"], grade: "Jr.", captain: false },
+      { name: "Julian Capece", pos: ["Jumps"], grade: "Jr.", captain: false },
+      { name: "Keshav Patel", pos: ["Sprints"], grade: "Jr.", captain: false },
+      { name: "Stephan Makhlouta", pos: ["Hurdles"], grade: "Jr.", captain: false },
+      { name: "Andrew Morse", pos: ["Middle distance", "Jumps"], grade: "So.", captain: false },
+      { name: "Brayden Eason", pos: ["Sprints"], grade: "So.", captain: false },
+      { name: "David Trueira", pos: ["Jumps"], grade: null, captain: false }
+    ],
     pastIntro: "The last three winters: every meet on the school's schedule, the MIAA Division 4 championship and the athletes who scored there.",
     past: [
       {
@@ -491,7 +510,28 @@ const TEAMS = {
         notes: ["The Northeastern Conference championship"]
       }
     ],
-    players: [],
+    players: [
+      { name: "Addison Moore", pos: ["Middle distance"], grade: "Sr.", captain: false },
+      { name: "Delia Smith", pos: ["Throws"], grade: "Sr.", captain: false },
+      { name: "Emily Sullivan", pos: ["Distance"], grade: "Sr.", captain: false },
+      { name: "Grace Conklin", pos: ["Distance"], grade: "Sr.", captain: false },
+      { name: "Olivia Henry", pos: ["Middle distance"], grade: "Sr.", captain: false },
+      { name: "Tess Ryan", pos: ["Sprints"], grade: "Sr.", captain: false },
+      { name: "Amelia Baker", pos: ["Hurdles"], grade: "Jr.", captain: false },
+      { name: "Daniella Scarpaci", pos: ["Sprints", "Jumps"], grade: "Jr.", captain: false },
+      { name: "Ella Stefanek", pos: ["Hurdles", "Jumps"], grade: "Jr.", captain: false },
+      { name: "Flavia Locilento", pos: ["Sprints"], grade: "Jr.", captain: false },
+      { name: "Haley Roberts", pos: ["Throws"], grade: "Jr.", captain: false },
+      { name: "Madyson Danish", pos: ["Distance"], grade: "Jr.", captain: false },
+      { name: "Paige Sherman", pos: ["Distance"], grade: "Jr.", captain: false },
+      { name: "Kylie Walsh", pos: ["Distance"], grade: "So.", captain: false },
+      { name: "Margaret Lamar", pos: ["Middle distance", "Jumps"], grade: "So.", captain: false },
+      { name: "Rylee Sullivan", pos: ["Sprints"], grade: "So.", captain: false },
+      { name: "Shileigh Carpenter", pos: ["Sprints"], grade: "So.", captain: false },
+      { name: "Brynn Sherman", pos: ["Sprints"], grade: null, captain: false },
+      { name: "Lydia Peabody", pos: ["Throws"], grade: null, captain: false },
+      { name: "Mary Margaret Andrews", pos: ["Sprints"], grade: null, captain: false }
+    ],
     pastIntro: "The last three winters: every meet on the school's schedule, the MIAA Division 4 championship and the athletes who scored there.",
     past: [
       {

@@ -145,22 +145,22 @@ const TEAMS = {
         result: null,
         tournament: true,
         tag: "Newburyport Bank Classic",
-        notes: ["First round of the Newburyport Bank Classic, against Triton at Graf Rink", "A championship or consolation game follows on Wednesday, Feb. 17"]
+        notes: ["First round of the Newburyport Bank Classic, against Triton at Graf Rink", "ArbiterLive lists the championship or consolation game the same day, time to be announced"]
       },
       {
         id: 19,
-        date: "2027-02-17T12:00",
+        date: "2027-02-15T18:00",
         opponent: "Opponent to be announced",
         home: false,
         league: false,
         timeTbd: true,
-        site: "Site to be announced",
+        site: "Graf Rink, Newburyport",
         result: null,
         name: "Newburyport Bank Classic: final round",
         tournament: true,
         neutral: true,
         tag: "Newburyport Bank Classic",
-        notes: ["The championship or consolation game of the Newburyport Bank Classic", "The opponent, time and rink depend on Monday's result"]
+        notes: ["The championship or consolation game of the Newburyport Bank Classic, at Graf Rink", "ArbiterLive moved it from Wednesday, Feb. 17 to Monday, Feb. 15; the opponent and time depend on the first-round result"]
       }
     ],
     players: [
