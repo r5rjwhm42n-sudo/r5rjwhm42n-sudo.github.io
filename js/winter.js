@@ -236,6 +236,8 @@
       body += `<h4>Watch</h4><p class="watch-row"><a class="btn btn-watch" href="${esc(g.watch)}" target="_blank" rel="noopener">▶ Watch live on ${esc(watchBy(g))}</a><small>${esc(note)}</small></p>`;
     }
     else if (rp && !g.cancelled) body += `<h4>Watch</h4><p class="watch-row"><a class="btn btn-watch" href="${esc(rp.url)}" target="_blank" rel="noopener">▶ Full replay on ${esc(rp.by)}</a></p>`;
+    /* tickets: { label, note, url } on a game that sells them */
+    if (g.tickets && !isOver(g) && !g.cancelled) body += `<h4>Tickets</h4><p class="watch-row"><a class="btn btn-watch" href="${esc(g.tickets.url)}" target="_blank" rel="noopener">${esc(g.tickets.label || "Buy tickets")}</a>${g.tickets.note ? `<small>${esc(g.tickets.note)}</small>` : ""}</p>`;
     if (g.field?.length) body += `<h4>The Field</h4><div class="srcs">${g.field.map((n) => `<span class="tag">${esc(n)}</span>`).join("")}</div>`;
     if (g.result && g.line) {
       body += `<h4>${esc(S.lineTitle)}</h4><table class="line"><tr><th></th>${g.line.us.map((_, i) => `<th>${S.periods[i] || "OT"}</th>`).join("")}<th>F</th></tr>
@@ -342,7 +344,7 @@
         <div class="btn-row">
           ${watchBtn(big)}
           <button class="btn ${streams(big) ? "btn-ghost" : "btn-primary"}" data-game="${big.id}">${cap(S.game)} preview</button>
-          <a class="btn btn-ghost" href="#schedule">Full schedule</a>
+          ${big.tickets ? `<a class="btn btn-ghost" href="${esc(big.tickets.url)}" target="_blank" rel="noopener">${esc(big.tickets.label || "Tickets")}</a>` : `<a class="btn btn-ghost" href="#schedule">Full schedule</a>`}
         </div>`;
       const dan = row(US, played.length ? record : "", false, true);
       const opp = row(who(big), esc(sp.oppRecord || ""), false, false);

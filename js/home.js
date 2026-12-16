@@ -41,6 +41,7 @@
     off: !!(g.cancelled || g.noResult),
     tournament: !!g.tournament,
     summary: g.summary || null,
+    tickets: g.tickets || null,
     watch: g.watch || null
   });
   const record = (list, ties) => {
@@ -304,7 +305,7 @@
     const photo = src.photos?.[0]?.src;
     const page = new URL(`${F}/${src.q}`, location.href).href;
     const recap = `${F}/${src.q}#g=${g.id}`;
-    const watch = sp.watch || g.watch;
+    const watch = sp.watch || g.watch, tix = sp.tickets || g.tickets;
     const opp = window.DFA ? DFA.badge(g.opponent, "sp-logo") : "";
     const side = (logo, name, line, pts, win) => `
       <div class="sp-side ${win ? "win" : ""}">${logo}<div class="sp-name"><b>${esc(name)}</b><small>${esc(line)}</small></div>${pts == null ? "" : `<span class="sp-pts">${pts}</span>`}</div>`;
@@ -327,7 +328,7 @@
       </div>
       <div class="sp-links">
         ${!done && window.DFA ? `<a href="${DFA.mapsUrl(g)}" target="_blank" rel="noopener">Directions</a>` : ""}
-        ${!done && sp.tickets ? `<a href="${esc(sp.tickets.url)}" target="_blank" rel="noopener" title="${esc(sp.tickets.note || "")}">${esc(sp.tickets.label)}</a>` : ""}
+        ${!done && tix ? `<a href="${esc(tix.url)}" target="_blank" rel="noopener" title="${esc(tix.note || "")}">${esc(tix.label || "Tickets")}</a>` : ""}
         ${!done && sp.follow && watch ? `<a href="${esc(watch)}" target="_blank" rel="noopener">${esc(sp.watchLabel || "Watch live")}</a>` : ""}
         <button type="button" id="sp-share">Share</button>
       </div>

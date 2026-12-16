@@ -17,6 +17,7 @@
      watch: the game's own stream page (an NFHS Network event, a Hudl broadcast) · watchNote: a line under
             its Watch button. It shows as Live stream before and Replay after; replay: (replayBy:) overrides.
      spotlight: { kicker, blurb, oppRecord } leads the home page and the hub banner for the week before
+     tickets: { label, note, url } for a game sold online (the host school's GoFan event)
 
    A TEAM's videos (Media, Game Film; each played game's replay is added on its own):
      videos: [{ title, sub, season (the winter, as 2025–26), len: "Replay" or "Highlights", url, by }]
@@ -89,7 +90,7 @@ const TEAMS = {
         summary: "Host Salem Academy beat the Falcons 53–49 on the second day of the Zach Markowitz Memorial Tournament, a day after Danvers lost to Marblehead.",
         notes: ["The second day of the Zach Markowitz Memorial Tournament at Salem Academy, after the Dec. 11 semifinal with Marblehead", "Final score from Salem Academy athletics and High School on SI; ArbiterLive has since dropped the game from its schedule"] },
       { id: 3, date: "2026-12-16T18:30", opponent: "Essex Tech", mascot: "Hawks", home: false, league: false, site: "Essex Tech, Hathorne", result: null },
-      { id: 4, date: "2026-12-18T18:30", opponent: "Winthrop", mascot: "Vikings", home: false, league: true, site: "Winthrop High School, Winthrop", result: null },
+      { id: 4, tickets: { label: "Buy tickets", note: "Winthrop sells tickets online on GoFan.", url: "https://gofan.co/event/7146891?schoolId=MA14553" }, date: "2026-12-18T18:30", opponent: "Winthrop", mascot: "Vikings", home: false, league: true, site: "Winthrop High School, Winthrop", result: null },
       { id: 5, date: "2026-12-28T16:30", opponent: "Excel Academy", home: false, league: false, site: "Gloucester High School Field House, Gloucester", result: null, neutral: true },
       {
         id: 6,
@@ -107,7 +108,7 @@ const TEAMS = {
       { id: 8, spotlight: { kicker: "Home opener", blurb: "The Falcons' first regular-season game at Danvers High this winter, a Northeastern Conference rematch of the Dec. 11 opener with Marblehead." }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gamd8bba79071", date: "2027-01-07T19:00", opponent: "Marblehead", mascot: "Magicians", home: true, league: true, site: "Danvers High School Gym, Danvers", result: null },
       { id: 9, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gama398c40a0c", watchNote: "The stream opens a few minutes before the start. The NFHS Network's page for this time slot names Salem Academy; the school's schedule has Peabody.", date: "2027-01-10T13:00", opponent: "Peabody", mascot: "Tanners", home: true, league: true, site: "Danvers High School Gym, Danvers", result: null },
       { id: 10, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gam1e02327c87", date: "2027-01-12T19:00", opponent: "Salem", mascot: "Witches", home: true, league: true, site: "Danvers High School Gym, Danvers", result: null },
-      { id: 11, date: "2027-01-15T19:00", opponent: "Beverly", mascot: "Panthers", home: false, league: true, site: "Beverly High School, Beverly", result: null },
+      { id: 11, tickets: { label: "Buy tickets", note: "Beverly sells tickets online on GoFan.", url: "https://gofan.co/event/7099368?schoolId=MA14553" }, date: "2027-01-15T19:00", opponent: "Beverly", mascot: "Panthers", home: false, league: true, site: "Beverly High School, Beverly", result: null },
       { id: 12, date: "2027-01-19T19:00", opponent: "Peabody", mascot: "Tanners", home: false, league: true, site: "Peabody Veterans Memorial High School, Peabody", result: null },
       { id: 13, watch: "https://www.nfhsnetwork.com/events/gloucester-high-school-gloucester-ma/game45df6f7eb", date: "2027-01-22T18:30", opponent: "Gloucester", mascot: "Fishermen", home: false, league: true, site: "Gloucester High School, Gloucester", result: null },
       { id: 14, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gam5630f50cc9", date: "2027-01-29T19:00", opponent: "Masconomet", mascot: "Chieftains", home: true, league: true, site: "Danvers High School Field House, Danvers", result: null },
@@ -584,16 +585,16 @@ const TEAMS = {
       },
       { id: 7, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/game6e0c9e927", date: "2027-01-04T18:30", opponent: "Masconomet", mascot: "Chieftains", home: true, league: true, site: "Danvers High School Field House, Danvers", result: null },
       { id: 8, date: "2027-01-07T18:00", opponent: "Marblehead", mascot: "Magicians", home: false, league: true, site: "Marblehead High School, Marblehead", result: null },
-      { id: 9, date: "2027-01-11T18:30", opponent: "Wakefield", mascot: "Warriors", home: false, league: false, site: "Wakefield Memorial High School, Wakefield", result: null },
+      { id: 9, tickets: { label: "Buy tickets", note: "Wakefield sells tickets online on GoFan.", url: "https://gofan.co/event/7160985?schoolId=MA14553" }, date: "2027-01-11T18:30", opponent: "Wakefield", mascot: "Warriors", home: false, league: false, site: "Wakefield Memorial High School, Wakefield", result: null },
       { id: 10, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gam37d0abff1f", date: "2027-01-13T18:30", opponent: "Melrose", mascot: "Red Hawks", home: true, league: false, site: "Danvers High School, Danvers", result: null },
       { id: 11, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gam4847f06fe4", date: "2027-01-19T18:30", opponent: "Peabody", mascot: "Tanners", home: true, league: true, site: "Danvers High School, Danvers", result: null },
       { id: 12, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gamcf286c86ee", date: "2027-01-22T18:30", opponent: "Gloucester", mascot: "Fishermen", home: true, league: true, site: "Danvers High School Gym, Danvers", result: null },
       { id: 13, date: "2027-01-27T18:30", opponent: "Manchester Essex", mascot: "Hornets", home: false, league: false, site: "Manchester Essex Regional High School, Manchester", result: null },
       { id: 14, date: "2027-01-29T18:15", opponent: "Masconomet", mascot: "Chieftains", home: false, league: true, site: "Masconomet Regional High School, Boxford", result: null },
-      { id: 15, date: "2027-02-02T18:00", opponent: "Saugus", mascot: "Sachems", home: false, league: true, site: "Saugus High School, Saugus", result: null },
+      { id: 15, tickets: { label: "Buy tickets", note: "Saugus sells tickets online on GoFan.", url: "https://gofan.co/event/7142631?schoolId=MA14553" }, date: "2027-02-02T18:00", opponent: "Saugus", mascot: "Sachems", home: false, league: true, site: "Saugus High School, Saugus", result: null },
       { id: 16, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gamb452f65312", watchNote: "The NFHS Network lists this stream at 6:30, an hour after the 5:30 start on the school's schedule.", date: "2027-02-04T17:30", opponent: "Manchester Essex", mascot: "Hornets", home: true, league: false, site: "Danvers High School Field House, Danvers", result: null },
       { id: 17, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gamfdf1588de9", date: "2027-02-05T18:30", opponent: "Marblehead", mascot: "Magicians", home: true, league: true, site: "Danvers High School Gym, Danvers", result: null },
-      { id: 18, date: "2027-02-08T19:00", opponent: "Beverly", mascot: "Panthers", home: false, league: true, site: "Beverly High School, Beverly", result: null },
+      { id: 18, tickets: { label: "Buy tickets", note: "Beverly sells tickets online on GoFan.", url: "https://gofan.co/event/7099382?schoolId=MA14553" }, date: "2027-02-08T19:00", opponent: "Beverly", mascot: "Panthers", home: false, league: true, site: "Beverly High School, Beverly", result: null },
       { id: 19, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gam4bc419cbde", date: "2027-02-11T18:30", opponent: "Swampscott", mascot: "Big Blue", home: true, league: true, site: "Danvers High School Gym, Danvers", result: null },
       { id: 20, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gamd508dfe5d2", spotlight: { kicker: "Rivalry game", blurb: "Beverly at Danvers, one of the most anticipated games of the girls basketball winter." }, date: "2027-02-14T12:00", opponent: "Beverly", mascot: "Panthers", home: true, league: true, site: "Danvers High School Gym, Danvers", result: null },
       { id: 21, date: "2027-02-16T17:00", opponent: "Greater Lawrence Tech", mascot: "Reggies", home: true, league: false, site: "Danvers High School Field House, Danvers", result: null }

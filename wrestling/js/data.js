@@ -18,6 +18,7 @@
      watch: the game's own stream page (an NFHS Network event, a Hudl broadcast) · watchNote: a line under
             its Watch button. It shows as Live stream before and Replay after; replay: (replayBy:) overrides.
      spotlight: { kicker, blurb, oppRecord } leads the home page and the hub banner for the week before
+     tickets: { label, note, url } for a game sold online (the host school's GoFan event)
    A quad or tri-meet is one entry per opponent, so each dual counts in the record.
 
    A TEAM's videos (Media, Game Film; each played game's replay is added on its own):

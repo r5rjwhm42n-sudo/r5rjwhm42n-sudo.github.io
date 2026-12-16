@@ -116,7 +116,7 @@
     "Wilmington": ["#022C66", "#FFFFFF"], "Winthrop": ["#022C66", "#C8880A"]
   };
   /* Schools with their logo in images/opponents/<name>.png (from the school's MaxPreps page) */
-  const LOGOS = new Set(["andover", "arlington", "barnstable", "bedford", "beverly", "bishop-fenwick", "concord-carlisle", "east-longmeadow", "gloucester",
+  const LOGOS = new Set(["andover", "arlington", "barnstable", "bedford", "beverly", "bishop-fenwick", "concord-carlisle", "east-longmeadow", "essex-tech", "gloucester",
     "hamilton-wenham", "lynn-classical", "lynnfield", "malden-catholic", "marblehead", "masconomet", "medford", "melrose",
     "mystic-valley", "north-reading", "peabody", "pingree", "pioneer-charter", "reading", "rockport", "salem", "saugus",
     "st-johns-prep", "stoneham", "tantasqua", "triton", "wakefield", "weston", "wilmington", "winthrop"]);
