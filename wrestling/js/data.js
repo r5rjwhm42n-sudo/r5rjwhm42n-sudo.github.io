@@ -100,7 +100,7 @@ const TEAMS = {
       { id: 2, date: "2026-12-16T17:30", opponent: "Saugus/Peabody", home: false, league: true, site: "Saugus High School, Saugus", result: null,
         notes: ["Saugus and Peabody wrestle as one co-op team; Saugus hosts", "Co-op from ArbiterLive's Saugus–Peabody team listing and the Boston Globe's schedule; the MIAA lists Saugus as a co-op program for 2025–26 and 2026–27"] },
       {
-        id: 3, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/game911ba8a20",
+        id: 3, tickets: { label: "Falcon Pass", note: "Danvers sells no single-game tickets online. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/game911ba8a20",
         date: "2026-12-19T09:00",
         opponent: "Triton",
         mascot: "Vikings",
@@ -112,7 +112,7 @@ const TEAMS = {
         notes: ["Quad meet at Danvers High: the Falcons wrestle Triton, Essex Tech/Masconomet and East Boston", "Each dual counts in the team record"]
       },
       {
-        id: 4, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/game911ba8a20",
+        id: 4, tickets: { label: "Falcon Pass", note: "Danvers sells no single-game tickets online. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/game911ba8a20",
         date: "2026-12-19T09:00",
         opponent: "Essex Tech/Masconomet",
         home: true,
@@ -124,7 +124,7 @@ const TEAMS = {
         notes: ["Quad meet at Danvers High: the Falcons wrestle Triton, Essex Tech/Masconomet and East Boston", "Each dual counts in the team record", "Essex Tech and Masconomet wrestle as one co-op team: the MIAA lists Essex Tech as a co-op program for 2025–26 and 2026–27, and the Boston Globe's schedule names the team Essex Tech/Masco"]
       },
       {
-        id: 5, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/game911ba8a20",
+        id: 5, tickets: { label: "Falcon Pass", note: "Danvers sells no single-game tickets online. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/game911ba8a20",
         date: "2026-12-19T09:00",
         opponent: "East Boston",
         mascot: "Jets",
@@ -149,7 +149,7 @@ const TEAMS = {
         notes: ["A holiday-week meet at Marshfield High School with Marshfield and four other teams", "Starts at 12:30 PM"]
       },
       {
-        id: 7, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gam1cb06311b8",
+        id: 7, tickets: { label: "Falcon Pass", note: "Danvers sells no single-game tickets online. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gam1cb06311b8",
         date: "2027-01-02T09:00",
         name: "Home quad meet: Foxborough and two more teams",
         opponent: "Foxborough and two more teams",
@@ -160,7 +160,7 @@ const TEAMS = {
         result: null,
         notes: ["A Saturday-morning quad meet in the Vye Gym at Danvers High: the Falcons wrestle Foxborough and two other teams", "The other two teams haven't been listed yet"]
       },
-      { id: 8, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gam1b345ca22c", date: "2027-01-06T17:30", opponent: "Salem", mascot: "Witches", home: true, league: true, site: "Danvers High School (Vye Gym), Danvers", result: null },
+      { id: 8, tickets: { label: "Falcon Pass", note: "Danvers sells no single-game tickets online. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gam1b345ca22c", date: "2027-01-06T17:30", opponent: "Salem", mascot: "Witches", home: true, league: true, site: "Danvers High School (Vye Gym), Danvers", result: null },
       {
         id: 9,
         date: "2027-01-09T09:00",
@@ -199,7 +199,7 @@ const TEAMS = {
         result: null,
         notes: ["A Saturday tournament in the North Reading High School gym with nine other teams"]
       },
-      { id: 14, date: "2027-02-02T17:30", opponent: "Pentucket", mascot: "Panthers", home: true, league: false, site: "Danvers High School (Vye Gym), Danvers", result: null }
+      { id: 14, tickets: { label: "Falcon Pass", note: "Danvers sells no single-game tickets online. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, date: "2027-02-02T17:30", opponent: "Pentucket", mascot: "Panthers", home: true, league: false, site: "Danvers High School (Vye Gym), Danvers", result: null }
     ],
     players: [
       { name: "Joseph Analoro", num: null, pos: [], grade: "Sr.", captain: false },
