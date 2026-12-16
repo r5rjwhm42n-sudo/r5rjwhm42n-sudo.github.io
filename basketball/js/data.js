@@ -569,6 +569,7 @@ const TEAMS = {
       "The program has won five conference titles in the record book and has four 1,000-point scorers. One of the most anticipated games each winter is the rivalry game with Beverly, when family and friends pack the field house.",
       "Coaching staff as listed on the school's team page."
     ],
+    statsAsOf: "Only the players named in MaxPreps' game recaps of the team's own stats are on file so far.",
     rosterNote: "The 2026–27 roster will be posted after tryouts, which began Monday, Nov. 30.",
     schedule: [
       { id: 1, date: "2026-12-07T18:00", opponent: "Somerville", mascot: "Highlanders", home: true, league: false, scrimmage: true, site: "Danvers High School, Danvers", result: null },
@@ -576,7 +577,9 @@ const TEAMS = {
         summary: "The defending Northeastern Conference champions opened the season with a 52–34 league win at Peabody.",
         sources: [{ label: "Peabody Weekly News roundup", url: "https://peabodyweeklynews.com/2026/12/15/roundup-nunes-in-no-time/" }] },
       { id: 3, date: "2026-12-14T18:00", opponent: "Melrose", mascot: "Red Hawks", home: false, league: false, site: "Melrose Middle School, Melrose", result: "L", us: 46, them: 48,
-        summary: "Danvers lost a 48–46 nonleague game at Melrose, its first loss of the season." },
+        summary: "Danvers lost a 48–46 nonleague game at Melrose, its first loss of the season. Annabel Boyd had 9 points and four steals.",
+        stats: { "Annabel Boyd": { pts: 9 } },
+        sources: [{ label: "MaxPreps game report (team stats)", url: "https://www.maxpreps.com/news/bHd2ENiBo0OPNZrvWuFG8A/annabel-boyd-game-report-@-melrose.htm" }] },
       { id: 4, tickets: { label: "Falcon Pass", note: "Danvers sells no single-game tickets online. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, spotlight: { kicker: "Home opener", blurb: "The defending Northeastern Conference champions play their first regular-season home game since a 19–2 season, the best in program history." }, watch: "https://www.youtube.com/watch?v=gJqEj8l7y1o", watchBy: "DCAT (YouTube)", watchNote: "Danvers Community Access Television streams the game free on YouTube. The NFHS Network carries it too, with a subscription.", date: "2026-12-18T18:30", opponent: "Winthrop", mascot: "Vikings", home: true, league: true, site: "Danvers High School Gym, Danvers", result: null },
       { id: 5, tickets: { label: "Falcon Pass", note: "Danvers sells no single-game tickets online. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gam80b8b571d4", date: "2026-12-28T17:00", opponent: "Hamilton-Wenham", mascot: "Generals", home: true, league: false, site: "Danvers High School Gym, Danvers", result: null },
       {
