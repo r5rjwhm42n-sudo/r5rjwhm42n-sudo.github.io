@@ -77,7 +77,7 @@ const TEAMS = {
         sources: [{ label: "Salem News game story", url: "https://www.salemnews.com/sports/danvers-hockey-forced-to-settle-for-opening-night-tie-with-somerville/article_0fc0d051-8a7e-49ed-9f46-ea650f685d3c.html" }],
         watch: "https://www.youtube.com/watch?v=y8Sjg31ztoA", watchBy: "DCAT (YouTube)",
         watchNote: "Danvers Community Access Television streams the game live on YouTube; the same video is the replay afterward." },
-      { id: 2, date: "2026-12-16T18:30", opponent: "Essex Tech", mascot: "Hawks", home: false, league: false, site: "Essex Sports Center, Middleton", result: null },
+      { id: 2, spotlight: { kicker: "Crosstown game", blurb: "After Monday's 2–2 overtime tie with Somerville, the Falcons look for their first win against Essex Tech, whose campus is also in Danvers." }, date: "2026-12-16T18:30", opponent: "Essex Tech", mascot: "Hawks", home: false, league: false, site: "Essex Sports Center, Middleton", result: null },
       { id: 3, date: "2026-12-19T19:30", opponent: "Saugus", mascot: "Sachems", home: false, league: true, site: "Kasabuski Rink, Saugus", result: null },
       { id: 4, date: "2026-12-23T15:30", opponent: "Winthrop", mascot: "Vikings", home: true, league: true, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },
       {

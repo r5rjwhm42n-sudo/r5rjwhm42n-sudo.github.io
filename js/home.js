@@ -283,8 +283,9 @@
       if (!d?.TEAMS) return;
       const keys = Object.keys(d.TEAMS);
       keys.forEach((k) => {
-        const T = d.TEAMS[k], g = (T.schedule || []).find(inWindow);
-        if (g) found.push({ g, src: { folder: f, q: keys.length > 1 ? `?team=${k}` : "", label: T.label, us: T.teamName || "Danvers", schedule: T.schedule, photos: T.photos, live: false } });
+        const T = d.TEAMS[k], on = (T.schedule || []).filter(inWindow);
+        const g = on.find((x) => !x.result) || on[0];   // a game still to come before a recent final
+        if (g) found.push({ g, src: { folder: f, q: keys.length > 1 ? `?team=${k}` : "", label: T.label, us: T.teamName || "Danvers", schedule: T.schedule, photos: T.photos, live: false, game: g } });
       });
     });
     found.sort((a, b) => (!!a.g.result - !!b.g.result) || new Date(a.g.date) - new Date(b.g.date));   // a game still to come before a final
@@ -292,7 +293,7 @@
   }
   function renderSpotlight(src) {
     const box = $("#spotlight");
-    const g = src?.schedule?.find(inWindow);
+    const g = src?.game || src?.schedule?.find(inWindow);
     if (!box || !g) return;
     const F = src.folder;
     const sp = g.spotlight, start = new Date(g.date).getTime(), done = !!g.result;
