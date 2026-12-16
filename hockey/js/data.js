@@ -833,10 +833,10 @@ const TEAMS = {
       { id: 14, date: "2027-01-23T12:10", opponent: "Bishop Fenwick", mascot: "Crusaders", home: false, league: false, site: "Essex Sports Center, Middleton", result: null },
       { id: 15, date: "2027-01-27T19:00", opponent: "Medford/Malden", mascot: "Mustangs", home: false, league: false, site: "LoConte Rink, Medford", result: null },
       { id: 16, date: "2027-02-03T19:30", opponent: "Marblehead", mascot: "Magicians", home: false, league: false, site: "O'Keefe Center, Salem State University, Salem", result: null },
-      { id: 17, date: "2027-02-06T13:00", opponent: "Winthrop", mascot: "Vikings", home: false, league: false, site: "Larsen Rink, Winthrop", result: null },
+      { id: 17, tickets: { label: "Buy tickets", note: "Winthrop sells tickets online on GoFan, where it lists the co-op as Beverly.", url: "https://gofan.co/event/7147943?schoolId=MA14784" }, date: "2027-02-06T13:00", opponent: "Winthrop", mascot: "Vikings", home: false, league: false, site: "Larsen Rink, Winthrop", result: null },
       { id: 18, date: "2027-02-10T19:30", opponent: "Newburyport", mascot: "Clippers", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },
       { id: 19, date: "2027-02-13T18:00", opponent: "Peabody/Lynnfield/North Reading", mascot: "Tanners", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },
-      { id: 20, date: "2027-02-17T14:45", opponent: "Andover", mascot: "Golden Warriors", home: false, league: false, site: "Breakaway Ice Center, Tewksbury", result: null }
+      { id: 20, tickets: { label: "Buy tickets", note: "Andover sells tickets online on GoFan.", url: "https://gofan.co/event/7161628?schoolId=MA14486" }, date: "2027-02-17T14:45", opponent: "Andover", mascot: "Golden Warriors", home: false, league: false, site: "Breakaway Ice Center, Tewksbury", result: null }
     ],
     players: [],
     past: [
