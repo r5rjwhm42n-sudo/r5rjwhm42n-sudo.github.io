@@ -66,6 +66,7 @@ const TEAMS = {
       "The Falcons play their home games in the Danvers High School Field House and face Northeastern Conference rivals Beverly, Peabody, Marblehead, Masconomet, Gloucester, Salem, Saugus, Swampscott and Winthrop.",
       "Coaching staff as listed on the school's team page."
     ],
+    statsAsOf: "Only each game's top scorers are on file so far, from MaxPreps' game recaps of the team's own stats.",
     rosterNote: "The 2026–27 roster will be posted after tryouts, which began Monday, Nov. 30.",
     schedule: [
       {
@@ -83,12 +84,16 @@ const TEAMS = {
       { id: 21, date: "2026-12-09T18:30", opponent: "Lynn Tech", home: false, league: false, scrimmage: true, site: "Lynn Tech, Lynn", result: null,
         name: "Scrimmage at Lynn Tech", notes: ["A second preseason scrimmage, two days before the opener", "Not counted in the record"] },
       { id: 2, date: "2026-12-11T17:00", opponent: "Marblehead", mascot: "Magicians", home: false, league: true, tag: "Markowitz Memorial", site: "Salem Academy Charter School (Read Gymnasium), Salem", result: "L", us: 36, them: 58,
-        summary: "Danvers opened the season with a 58–36 Northeastern Conference loss to Marblehead in the semifinals of the Zach Markowitz Memorial Tournament at Salem Academy's Read Gymnasium.",
+        summary: "Danvers opened the season with a 58–36 Northeastern Conference loss to Marblehead in the semifinals of the Zach Markowitz Memorial Tournament at Salem Academy's Read Gymnasium. Cole Andrews led the Falcons with 11 points and six rebounds, and Matthew McCrea added 8 points and three steals.",
+        stats: { "Cole Andrews": { pts: 11, reb: 6 }, "Matthew McCrea": { pts: 8 } },
         notes: ["A semifinal of the fifth annual Zach Markowitz Memorial Tournament, hosted by Salem Academy; it also counts as a Northeastern Conference game", "Marblehead won the tournament the next day, beating Bishop Fenwick 57–39 in the final", "Tournament name and round from the Boston Globe's scoreboard and The Daily Item"],
         sources: [{ label: "Roundup (The Daily Item)", url: "https://itemlive.com/2026/12/11/roundup-clutch-moments-help-saugus-earn-win/" },
-          { label: "Marblehead Current", url: "https://marbleheadcurrent.org/2026/12/15/mhs-basketball-magicians-secure-salem-academys-zach-markowitz-memorial-tournament-title-to-begin-new-season/" }] },
+          { label: "Marblehead Current", url: "https://marbleheadcurrent.org/2026/12/15/mhs-basketball-magicians-secure-salem-academys-zach-markowitz-memorial-tournament-title-to-begin-new-season/" },
+          { label: "MaxPreps recap (team stats)", url: "https://www.maxpreps.com/news/pKP-shqf1kS8uDAUHt28NA/basketball-recap-tough-loss-for-danvers.htm" }] },
       { id: 22, date: "2026-12-12T11:00", opponent: "Salem Academy", mascot: "Navigators", home: false, league: false, tournament: true, tag: "Markowitz Memorial", site: "Salem Academy Charter School (Read Gymnasium), Salem", result: "L", us: 49, them: 53,
-        summary: "Host Salem Academy beat the Falcons 53–49 on the second day of the Zach Markowitz Memorial Tournament, a day after Danvers lost to Marblehead.",
+        summary: "Host Salem Academy beat the Falcons 53–49 on the second day of the Zach Markowitz Memorial Tournament, a day after Danvers lost to Marblehead. Cole Andrews had 14 points and six rebounds and freshman Camden Sillars added 12, and Danvers grabbed 12 offensive rebounds.",
+        stats: { "Cole Andrews": { pts: 14, reb: 6 }, "Camden Sillars": { pts: 12 } },
+        sources: [{ label: "MaxPreps recap (team stats)", url: "https://www.maxpreps.com/news/8_sOzemdf0GRRTeA13G3Dw/basketball-recap-danvers-comes-up-short-against-salem-academy-charter.htm" }],
         notes: ["The second day of the Zach Markowitz Memorial Tournament at Salem Academy, after the Dec. 11 semifinal with Marblehead", "Final score from Salem Academy athletics and High School on SI; ArbiterLive has since dropped the game from its schedule"] },
       { id: 3, date: "2026-12-16T18:30", opponent: "Essex Tech", mascot: "Hawks", home: false, league: false, site: "Essex Tech, Hathorne", result: null },
       { id: 4, tickets: { label: "Buy tickets", note: "Winthrop sells tickets online on GoFan.", url: "https://gofan.co/event/7146891?schoolId=MA14553" }, date: "2026-12-18T18:30", opponent: "Winthrop", mascot: "Vikings", home: false, league: true, site: "Winthrop High School, Winthrop", result: null },
