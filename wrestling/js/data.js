@@ -186,7 +186,6 @@ const TEAMS = {
         result: null,
         notes: ["A Saturday quad meet at North Reading High School: the Falcons wrestle Lynnfield and two other teams"]
       },
-      { id: 13, date: "2027-01-27T19:30", opponent: "Beverly", mascot: "Panthers", home: false, league: true, site: "Beverly High School, Beverly", result: null },
       {
         id: 15,
         date: "2027-01-30T10:00",

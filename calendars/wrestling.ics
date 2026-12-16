@@ -220,17 +220,6 @@ DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
 URL:https://danversfalconsathletics.org/wrestling/#schedule
 END:VEVENT
 BEGIN:VEVENT
-UID:wrestling-13@danversfalconsathletics.org
-DTSTAMP:20260801T000000Z
-DTSTART;TZID=America/New_York:20270127T193000
-DURATION:PT2H30M
-SUMMARY:Danvers Wrestling at Beverly
-LOCATION:Beverly High School\, Beverly
-DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
- alconsathletics.org/wrestling/#schedule
-URL:https://danversfalconsathletics.org/wrestling/#schedule
-END:VEVENT
-BEGIN:VEVENT
 UID:wrestling-15@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20270130T100000
