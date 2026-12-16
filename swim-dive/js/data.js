@@ -58,7 +58,7 @@ const TEAMS = {
     rosterNote: "The 2026–27 roster will be posted once the team is set.",
     schedule: [
       { id: 1, date: "2026-12-17T19:30", opponent: "Peabody", mascot: "Tanners", home: false, league: true, site: "Peabody YMCA, Peabody", result: null },
-      { id: 9, date: "2026-12-19T13:00", name: "NEC meet at the Peabody YMCA", opponent: "Gloucester and six more teams", home: false, league: true, site: "Peabody YMCA, Peabody", result: null, notes: ["A seven-team Northeastern Conference meet on the school's ArbiterLive schedule", "Last winter, the seven- and eight-team NEC meets on the schedule were listed as diving meets"] },
+      { id: 9, date: "2026-12-19T13:00", name: "NEC diving meet", opponent: "Gloucester and six more teams", home: false, league: true, site: "Peabody YMCA, Peabody", result: null, notes: ["The Northeastern Conference diving meet at the Torigian Family YMCA in Peabody, with seven teams", "Listed as the NEC diving meet in the Peabody Weekly News schedule; ArbiterLive lists it as a seven-team meet"] },
       { id: 2, date: "2026-12-23T16:00", opponent: "Marblehead", mascot: "Magicians", home: false, league: true, site: "Lynch/van Otterloo YMCA, Marblehead", result: null },
       { id: 3, date: "2027-01-06T19:00", opponent: "Swampscott", mascot: "Big Blue", home: false, league: true, site: "Jewish Community Center, Marblehead", result: null },
       { id: 4, date: "2027-01-07T20:00", opponent: "Hamilton-Wenham", mascot: "Generals", home: false, league: true, site: "Gordon College, Wenham", result: null },

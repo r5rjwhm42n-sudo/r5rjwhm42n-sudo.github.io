@@ -67,10 +67,10 @@ const TEAMS = {
     players: [
       { name: "Addison Burke", pos: [], grade: "8th gr.", captain: false },
       { name: "Sophia Capozzi", pos: [], grade: "8th gr.", captain: false },
-      { name: "Sophia Catinazzo", pos: [], grade: "Sr.", captain: false },
+      { name: "Sophia Catinazzo", pos: ["Vault", "Floor"], grade: "Sr.", captain: false },
       { name: "Lily Hines", pos: [], grade: "8th gr.", captain: false },
       { name: "Charlotte Kinney", pos: [], grade: "Fr.", captain: false },
-      { name: "Delainy Murphy", pos: [], grade: "Sr.", captain: false },
+      { name: "Delainy Murphy", pos: ["All-around"], grade: "Sr.", captain: false },
       { name: "Cali Wiley", pos: [], grade: "8th gr.", captain: false }
     ],
     pastIntro: "The last three winters, meet by meet, with team scores.",
