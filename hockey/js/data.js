@@ -810,7 +810,9 @@ const TEAMS = {
       { id: 1, date: "2026-12-11T18:00", opponent: "Gloucester", mascot: "Fishermen", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: "W", us: 2, them: 1,
         summary: "The Danvers–Beverly–Ipswich co-op opened its season with a 2–1 win over Gloucester at Bourque Arena." },
       { id: 2, date: "2026-12-16T19:00", opponent: "St. Mary's", mascot: "Spartans", home: false, league: false, site: "Connery Memorial Rink, Lynn", result: "L", us: 2, them: 5,
-        summary: "St. Mary's beat the Danvers–Beverly–Ipswich co-op 5–2 at Connery Memorial Rink in Lynn, the co-op's first loss after a season-opening win over Gloucester." },
+        summary: "St. Mary's beat the Danvers–Beverly–Ipswich co-op 5–2 at Connery Memorial Rink in Lynn, the co-op's first loss after a season-opening win over Gloucester.",
+        notes: ["Score from ArbiterLive, The Daily Item and the Boston Globe's scoreboard"],
+        sources: [{ label: "Roundup (The Daily Item)", url: "https://itemlive.com/2026/12/16/roundup-lynn-english-is-on-the-board/" }] },
       {
         id: 3,
         date: "2026-12-19T16:00",
@@ -820,7 +822,7 @@ const TEAMS = {
         league: false,
         site: "McVann-O'Keefe Rink, Peabody",
         result: null,
-        notes: ["Listed on MyHockeyLive; it isn't on the school's ArbiterLive schedule yet, so check before you go"]
+        notes: ["Listed on MyHockeyLive and the Boston Globe's schedule; it isn't on the school's ArbiterLive schedule yet, so check before you go"]
       },
       { id: 4, date: "2026-12-23T16:00", opponent: "Grafton", home: false, league: false, site: "Buffone Arena, Worcester", result: null },
       { id: 5, date: "2026-12-26T16:40", opponent: "Masconomet", mascot: "Chieftains", home: false, league: false, site: "Valley Forum, Haverhill", result: null },
