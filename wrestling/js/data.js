@@ -100,7 +100,7 @@ const TEAMS = {
       { id: 2, date: "2026-12-16T17:30", opponent: "Saugus/Peabody", home: false, league: true, site: "Saugus High School, Saugus", result: "L", us: 12, them: 69,
         headline: "Ian McMahon pins at 215 as Falcons fall to Saugus/Peabody",
         summary: "The Saugus/Peabody co-op beat the Falcons 69–12 at Saugus High School in Danvers' Northeastern Conference opener. Senior Ian McMahon bumped up to the 215-pound class and pinned his opponent to improve to 5–0 on the season.",
-        notes: ["Final score from ArbiterLive, which both teams' pages show, and the Boston Globe's scoreboard. Head coach Tom Savage's results email that night had 63–12", "Ian McMahon's pin and record from the coach's email", "Saugus and Peabody wrestle as one co-op team; Saugus hosts", "Co-op from ArbiterLive's Saugus–Peabody team listing and the Boston Globe's schedule; the MIAA lists Saugus as a co-op program for 2025–26 and 2026–27"] },
+        notes: ["Final score from ArbiterLive and the Boston Globe (first reported as 63–12)", "Ian McMahon's pin and record from head coach Tom Savage's results email", "Saugus and Peabody wrestle as one co-op team; Saugus hosts", "Co-op from ArbiterLive's Saugus–Peabody team listing and the Boston Globe's schedule; the MIAA lists Saugus as a co-op program for 2025–26 and 2026–27"] },
       {
         id: 3, tickets: { label: "Falcon Pass", note: "Danvers sells no single-game tickets online. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/game911ba8a20",
         date: "2026-12-19T09:00",
