@@ -103,10 +103,12 @@ UID:wrestling-2@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261216T173000
 DURATION:PT2H30M
-SUMMARY:Danvers Wrestling at Saugus/Peabody
+SUMMARY:Danvers Wrestling at Saugus/Peabody (L 12–63)
 LOCATION:Saugus High School\, Saugus
-DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
- alconsathletics.org/wrestling/#schedule
+DESCRIPTION:Northeastern Conference\nFinal: Danvers 12\, Saugus/Peabody 63\
+ nThe Saugus/Peabody co-op beat the Falcons 63–12 at Saugus High School i
+ n Danvers' Northeastern Conference opener.\nSchedule and results: https://
+ danversfalconsathletics.org/wrestling/#schedule
 URL:https://danversfalconsathletics.org/wrestling/#schedule
 END:VEVENT
 BEGIN:VEVENT

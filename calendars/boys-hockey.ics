@@ -67,10 +67,12 @@ UID:boys-hockey-2@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261216T183000
 DURATION:PT1H45M
-SUMMARY:Danvers Boys Hockey at Essex Tech
+SUMMARY:Danvers Boys Hockey at Essex Tech (L 0–8)
 LOCATION:Essex Sports Center\, Middleton
-DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
- cs.org/hockey/?team=boys#schedule
+DESCRIPTION:Non-league\nFinal: Danvers 0\, Essex Tech 8\nEssex Tech beat th
+ e Falcons 8–0 at the Essex Sports Center in Middleton\, two days after D
+ anvers opened with a 2–2 tie against Somerville.\nSchedule and results: 
+ https://danversfalconsathletics.org/hockey/?team=boys#schedule
 URL:https://danversfalconsathletics.org/hockey/?team=boys#schedule
 END:VEVENT
 BEGIN:VEVENT

@@ -95,7 +95,8 @@ const TEAMS = {
         stats: { "Cole Andrews": { pts: 14, reb: 6 } },
         sources: [{ label: "MaxPreps recap (team stats)", url: "https://www.maxpreps.com/news/8_sOzemdf0GRRTeA13G3Dw/basketball-recap-danvers-comes-up-short-against-salem-academy-charter.htm" }],
         notes: ["The second day of the Zach Markowitz Memorial Tournament at Salem Academy, after the Dec. 11 semifinal with Marblehead", "Final score from Salem Academy athletics and High School on SI; ArbiterLive has since dropped the game from its schedule"] },
-      { id: 3, date: "2026-12-16T18:30", opponent: "Essex Tech", mascot: "Hawks", home: false, league: false, site: "Essex Tech, Hathorne", result: null },
+      { id: 3, date: "2026-12-16T18:30", opponent: "Essex Tech", mascot: "Hawks", home: false, league: false, site: "Essex Tech, Hathorne", result: "W", us: 50, them: 45,
+        summary: "Danvers earned its first win of the season, beating crosstown Essex Tech 50–45 in Hathorne." },
       { id: 4, tickets: { label: "Buy tickets", note: "Winthrop sells tickets online on GoFan.", url: "https://gofan.co/event/7146891?schoolId=MA14553" }, date: "2026-12-18T18:30", opponent: "Winthrop", mascot: "Vikings", home: false, league: true, site: "Winthrop High School, Winthrop", result: null },
       { id: 5, date: "2026-12-28T16:30", opponent: "Excel Academy", home: false, league: false, site: "Gloucester High School Field House, Gloucester", result: null, neutral: true },
       {

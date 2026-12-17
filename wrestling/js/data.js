@@ -97,7 +97,8 @@ const TEAMS = {
         headline: "Stewart, McMahons unbeaten as Falcons open 0–4 at Barnstable",
         summary: "Middleboro beat the Falcons 56–24 at Barnstable. Danvers went 0–4 at the meet, also losing 36–35 to Carver, 48–35 to Upper Cape Tech and 48–36 to Barnstable. On the day, junior captain Cameron Stewart (132) and brothers Ian (190) and Drew McMahon (215) went 4–0, Odin Prudente (106) and Dylan Kinney (285) went 3–1, and Joseph Moreschi (126) went 2–2.",
         notes: ["One of four duals at a Saturday meet at Barnstable High School with Barnstable, Carver, Middleboro and Upper Cape Tech; each counts in the record", "Scores and highlights from head coach Tom Savage's results email; the Boston Globe's scoreboard lists the same scores", "Individual records from the team's Instagram recap"] },
-      { id: 2, date: "2026-12-16T17:30", opponent: "Saugus/Peabody", home: false, league: true, site: "Saugus High School, Saugus", result: null,
+      { id: 2, date: "2026-12-16T17:30", opponent: "Saugus/Peabody", home: false, league: true, site: "Saugus High School, Saugus", result: "L", us: 12, them: 63,
+        summary: "The Saugus/Peabody co-op beat the Falcons 63–12 at Saugus High School in Danvers' Northeastern Conference opener.",
         notes: ["Saugus and Peabody wrestle as one co-op team; Saugus hosts", "Co-op from ArbiterLive's Saugus–Peabody team listing and the Boston Globe's schedule; the MIAA lists Saugus as a co-op program for 2025–26 and 2026–27"] },
       {
         id: 3, tickets: { label: "Falcon Pass", note: "Danvers sells no single-game tickets online. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/game911ba8a20",

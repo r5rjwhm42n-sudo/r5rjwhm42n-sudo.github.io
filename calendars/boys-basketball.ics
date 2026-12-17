@@ -84,10 +84,12 @@ UID:boys-basketball-3@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261216T183000
 DURATION:PT1H45M
-SUMMARY:Danvers Boys Basketball at Essex Tech
+SUMMARY:Danvers Boys Basketball at Essex Tech (W 50–45)
 LOCATION:Essex Tech\, Hathorne
-DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
- cs.org/basketball/?team=boys#schedule
+DESCRIPTION:Non-league\nFinal: Danvers 50\, Essex Tech 45\nDanvers earned i
+ ts first win of the season\, beating crosstown Essex Tech 50–45 in Hatho
+ rne.\nSchedule and results: https://danversfalconsathletics.org/basketball
+ /?team=boys#schedule
 URL:https://danversfalconsathletics.org/basketball/?team=boys#schedule
 END:VEVENT
 BEGIN:VEVENT

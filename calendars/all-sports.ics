@@ -2381,10 +2381,12 @@ UID:wrestling-2@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261216T173000
 DURATION:PT2H30M
-SUMMARY:Danvers Wrestling at Saugus/Peabody
+SUMMARY:Danvers Wrestling at Saugus/Peabody (L 12–63)
 LOCATION:Saugus High School\, Saugus
-DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
- alconsathletics.org/wrestling/#schedule
+DESCRIPTION:Northeastern Conference\nFinal: Danvers 12\, Saugus/Peabody 63\
+ nThe Saugus/Peabody co-op beat the Falcons 63–12 at Saugus High School i
+ n Danvers' Northeastern Conference opener.\nSchedule and results: https://
+ danversfalconsathletics.org/wrestling/#schedule
 URL:https://danversfalconsathletics.org/wrestling/#schedule
 END:VEVENT
 BEGIN:VEVENT
@@ -2392,10 +2394,12 @@ UID:boys-basketball-3@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261216T183000
 DURATION:PT1H45M
-SUMMARY:Danvers Boys Basketball at Essex Tech
+SUMMARY:Danvers Boys Basketball at Essex Tech (W 50–45)
 LOCATION:Essex Tech\, Hathorne
-DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
- cs.org/basketball/?team=boys#schedule
+DESCRIPTION:Non-league\nFinal: Danvers 50\, Essex Tech 45\nDanvers earned i
+ ts first win of the season\, beating crosstown Essex Tech 50–45 in Hatho
+ rne.\nSchedule and results: https://danversfalconsathletics.org/basketball
+ /?team=boys#schedule
 URL:https://danversfalconsathletics.org/basketball/?team=boys#schedule
 END:VEVENT
 BEGIN:VEVENT
@@ -2403,10 +2407,12 @@ UID:boys-hockey-2@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261216T183000
 DURATION:PT1H45M
-SUMMARY:Danvers Boys Hockey at Essex Tech
+SUMMARY:Danvers Boys Hockey at Essex Tech (L 0–8)
 LOCATION:Essex Sports Center\, Middleton
-DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
- cs.org/hockey/?team=boys#schedule
+DESCRIPTION:Non-league\nFinal: Danvers 0\, Essex Tech 8\nEssex Tech beat th
+ e Falcons 8–0 at the Essex Sports Center in Middleton\, two days after D
+ anvers opened with a 2–2 tie against Somerville.\nSchedule and results: 
+ https://danversfalconsathletics.org/hockey/?team=boys#schedule
 URL:https://danversfalconsathletics.org/hockey/?team=boys#schedule
 END:VEVENT
 BEGIN:VEVENT
@@ -2414,10 +2420,13 @@ UID:girls-hockey-2@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261216T190000
 DURATION:PT1H45M
-SUMMARY:Danvers Girls Hockey at St. Mary's
+SUMMARY:Danvers Girls Hockey at St. Mary's (L 2–5)
 LOCATION:Connery Memorial Rink\, Lynn
-DESCRIPTION:Northeast Hockey League\nSchedule and results: https://danversf
- alconsathletics.org/hockey/?team=girls#schedule
+DESCRIPTION:Northeast Hockey League\nFinal: Danvers 2\, St. Mary's 5\nSt. M
+ ary's beat the Danvers–Beverly–Ipswich co-op 5–2 at Connery Memorial
+  Rink in Lynn\, the co-op's first loss after a season-opening win over Glo
+ ucester.\nSchedule and results: https://danversfalconsathletics.org/hockey
+ /?team=girls#schedule
 URL:https://danversfalconsathletics.org/hockey/?team=girls#schedule
 END:VEVENT
 BEGIN:VEVENT
