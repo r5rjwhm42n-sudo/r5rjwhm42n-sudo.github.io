@@ -50,8 +50,8 @@ const TEAMS = {
     label: "Wrestling",
     short: "Varsity",
     headCoach: "Tom Savage",
-    heroTitle: "Falcons hit the mat Dec. 12 at Barnstable",
-    preview: "The Falcons opened 0–4 at Barnstable on Dec. 12, falling 36–35 to Carver in their closest dual. Next is the first conference dual, against the Saugus/Peabody co-op at Saugus on Wednesday, Dec. 16, then a home quad meet with Triton, Essex Tech/Masconomet and East Boston on Saturday, Dec. 19.",
+    heroTitle: "Home quad meet Saturday",
+    preview: "The Falcons are 0–5 after four duals at Barnstable on Dec. 12, where they fell 36–35 to Carver in the closest, and a 63–12 conference loss to the Saugus/Peabody co-op on Dec. 16. Next is a home quad meet with Triton, Essex Tech/Masconomet and East Boston on Saturday, Dec. 19.",
     stripTile: ["State champions", 13, "7 wrestlers · 2015 to 2024"],
     scheduleNote: "The 2026–27 meets from the school's ArbiterLive schedule. Tournaments are added as they're announced, and times can change; ArbiterLive has the latest.",
     links: {

@@ -49,8 +49,8 @@ const TEAMS = {
     label: "Boys Basketball",
     short: "Boys",
     headCoach: "Jabari Clarke",
-    heroTitle: "Falcons fall to Marblehead in the opener",
-    preview: "Tryouts began Monday, Nov. 30. After scrimmages against Mystic Valley on Dec. 7 and at Lynn Tech on Dec. 9, the season opened at Salem Academy's Zach Markowitz Memorial Tournament with a 58–36 loss to Marblehead on Dec. 11 and a 53–49 loss to the host Navigators on Dec. 12. Next is Essex Tech on Wednesday, Dec. 16. Jabari Clarke is in his fourth season as coach; Danvers went 9–11 last winter.",
+    heroTitle: "Falcons get their first win at Essex Tech",
+    preview: "Tryouts began Monday, Nov. 30. After scrimmages against Mystic Valley on Dec. 7 and at Lynn Tech on Dec. 9, the season opened at Salem Academy's Zach Markowitz Memorial Tournament with losses to Marblehead (58–36) and the host Navigators (53–49). The Falcons got their first win, 50–45 at Essex Tech, on Dec. 16. Next is a Northeastern Conference game at Winthrop on Friday, Dec. 18. Jabari Clarke is in his fourth season as coach; Danvers went 9–11 last winter.",
     stripTile: ["State titles", 3, "2012 · 2013 · 2015"],
     scheduleNote: "Dates, times and gyms are from the school's ArbiterLive schedule for 2026–27 and can change; it has the latest.",
     links: {
@@ -553,8 +553,8 @@ const TEAMS = {
     label: "Girls Basketball",
     short: "Girls",
     headCoach: "David Chisholm",
-    heroTitle: "Falcons open 1–0 with a win at Peabody",
-    preview: "Tryouts began Monday, Nov. 30, with a scrimmage against Somerville on Dec. 7 and a 52–34 win at Peabody in the opener Friday, Dec. 11. Next up is Melrose on Dec. 14. Last winter Danvers won the Northeastern Conference and set a school record at 19–2.",
+    heroTitle: "Home opener Friday against Winthrop",
+    preview: "The Falcons are 1–1 after a 52–34 win at Peabody on Dec. 11 and a 48–46 loss at Melrose on Dec. 14. Next is the home opener against Winthrop on Friday, Dec. 18. Last winter Danvers won the Northeastern Conference and set a school record at 19–2.",
     stripTile: ["NEC titles", 5, "Latest in 2026"],
     scheduleNote: "Dates, times and gyms are from the school's ArbiterLive schedule for 2026–27 and can change; it has the latest.",
     links: {
