@@ -153,10 +153,10 @@ UID:boys-basketball-9@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20270110T130000
 DURATION:PT1H45M
-SUMMARY:Danvers Boys Basketball vs Peabody
+SUMMARY:Danvers Boys Basketball vs Salem Academy
 LOCATION:Danvers High School Gym\, Danvers
-DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
- alconsathletics.org/basketball/?team=boys#schedule
+DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
+ cs.org/basketball/?team=boys#schedule
 URL:https://danversfalconsathletics.org/basketball/?team=boys#schedule
 END:VEVENT
 BEGIN:VEVENT
@@ -263,7 +263,7 @@ UID:boys-basketball-19@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20270214T100000
 DURATION:PT1H45M
-SUMMARY:Danvers Boys Basketball vs Salem Academy
+SUMMARY:Danvers Boys Basketball vs Peabody
 LOCATION:Danvers High School Field House\, Danvers
 DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
  cs.org/basketball/?team=boys#schedule
