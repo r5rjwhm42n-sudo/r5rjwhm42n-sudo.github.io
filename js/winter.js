@@ -77,7 +77,8 @@
   const vs = (g) => (multi(g) ? "" : g.home || g.neutral ? "vs" : "at");
   /* headlines keep a date on one line ("Dec. 10", not "Dec." at the end of one line and "10" on the next) */
   const keepDate = (s) => s.replace(/\b(Jan|Feb|Mar|Apr|May|June|July|Aug|Sept?|Oct|Nov|Dec)\. (\d)/g, "$1.\u00a0$2")
-    .replace(/(\d)–(\d)/g, "$1\u2060–\u2060$2");   // and a score or record ("0–4") too
+    .replace(/(\d)–(\d)/g, "$1\u2060–\u2060$2")    // and a score or record ("0–4") too
+    .replace(/\b([A-Za-z]+)\/([A-Za-z]+)\b/g, (m, a, b) => (m.length <= 14 ? `${a}\u2060/\u2060${b}` : m));   // and a short co-op name ("Saugus/Peabody"); longer ones may still wrap at the slash so they fit a phone
   /* the schedule strip has room for a few words: "Game at Gloucester: opponent to be announced" reads "at Gloucester · TBA" */
   const stripWho = (g) => {
     const w = who(g) || "", m = w.match(/^(home game|game (?:at|vs) [^:]+):\s*opponent to be announced$/i);
