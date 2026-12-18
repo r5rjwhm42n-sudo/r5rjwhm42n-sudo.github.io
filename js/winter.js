@@ -351,38 +351,11 @@
         <span class="nm">${esc(name).replace(/\//g, "/<wbr>")}</span><span class="${typeof right === "number" ? "pts" : "rec"}">${right}</span>
       </div>`;
 
-    /* a game with spotlight: { kicker, blurb, oppRecord } leads the page from a week out until it's played, as the big
-       games do on the fall sites; watch: on the game puts a Watch live button beside it */
-    const big = GAMES.find((g) => {
-      const t = new Date(g.date).getTime();
-      return g.spotlight && !g.cancelled && !isOver(g) && !g.dateTbd && NOW > t - 7 * 864e5 && NOW < t + 12 * 36e5;
-    });
     /* today's game, if it streams: its Watch button goes in the hero whatever else is there */
     const todayStream = GAMES.concat(PRESEASON).find((g) => streams(g) && sameDay(g));
     const watchBtn = (g, cls = "btn-primary") => (g && streams(g) ? `<a class="btn ${cls}" href="${esc(g.watch)}" target="_blank" rel="noopener">▶ Watch live</a>` : "");
 
-    if (big) {
-      const sp = big.spotlight;
-      const when = sameDay(big) ? (new Date(big.date).getHours() >= 17 ? "Tonight" : "Today") : dayOf(big, dateShort);
-      $(".hero-home").classList.add("spot");
-      $("#hero-story").innerHTML = `
-        <div class="eyebrow spot-eyebrow">${esc(sp.kicker || kind(big))} · ${esc(when)}${startOf(big) ? ` ${esc(startOf(big))}` : ""}</div>
-        <h1>${multi(big) ? esc(big.name) : `${esc(US)} ${vs(big)} <em>${esc(big.opponent)}</em>`}</h1>
-        <p>${esc(sp.blurb || "")}</p>
-        <div class="btn-row">
-          ${watchBtn(big, "btn-gold")}
-          <button class="btn btn-ghost" data-game="${big.id}">${cap(S.game)} preview</button>
-          ${big.tickets ? `<a class="btn btn-ghost" href="${esc(big.tickets.url)}" target="_blank" rel="noopener">${esc(big.tickets.label || "Tickets")}</a>` : ""}
-        </div>`;
-      const dan = row(US, played.length ? record : "", false, true);
-      const opp = row(who(big), esc(sp.oppRecord || ""), false, false);
-      $("#scoreboard").innerHTML = `
-        <button class="card scoreboard spot-board big-board" data-game="${big.id}" aria-label="${esc(sp.kicker || "Big game")} details">
-          <div class="sb-top"><span>${esc(sp.kicker || kind(big))}</span><span>${esc(when)}</span></div>
-          ${dan + opp}
-          <div class="sb-foot"><span>${esc([big.site, startOf(big), streams(big) ? `Live on ${watchBy(big)}` : ""].filter(Boolean).join(" · "))}</span><b>Preview ›</b></div>
-        </button>`;
-    } else if (prev) {
+    if (prev) {
       const headline = prev.headline ? esc(prev.headline) : {   // headline: a game's own, for a result the formula can't word
         W: `Falcons beat ${esc(prev.opponent)}${scored(prev) ? ` ${prev.us}–${prev.them}` : ""}, move to ${record}`,
         L: `Falcons fall to ${esc(prev.opponent)}${scored(prev) ? `, ${prev.them}–${prev.us}` : ""}`,
@@ -394,8 +367,8 @@
         <p>${esc(prev.summary || `The Falcons are ${record} through ${plural(played.length, S.game)}.`)}</p>
         <div class="btn-row">
           ${watchBtn(todayStream)}
-          <button class="btn btn-primary" data-game="${prev.id}">${cap(S.game)} recap</button>
-          ${replayOf(prev) && !todayStream ? `<a class="btn btn-ghost" href="${esc(replayOf(prev).url)}" target="_blank" rel="noopener">▶ Replay</a>` : `<a class="btn btn-ghost" href="#schedule">Full schedule</a>`}
+          <button class="btn ${todayStream ? "btn-ghost" : "btn-primary"}" data-game="${prev.id}">${cap(S.game)} recap</button>
+          ${todayStream ? "" : replayOf(prev) ? `<a class="btn btn-ghost" href="${esc(replayOf(prev).url)}" target="_blank" rel="noopener">▶ Replay</a>` : `<a class="btn btn-ghost" href="#schedule">Full schedule</a>`}
         </div>`;
       /* a result posted before its score shows W / L in place of the points */
       const mark = (r) => ({ W: "W", L: "L", T: "T" }[r] || "");

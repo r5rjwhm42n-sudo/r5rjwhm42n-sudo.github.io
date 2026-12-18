@@ -393,45 +393,6 @@
   }
 
   /* =================================================================
-     GAME-DAY BAR
-     ================================================================= */
-  function gameDay() {
-    const today = games().filter((g) => DFA.state(g, SPORT));
-    let bar = document.querySelector(".dfa-gameday");
-    if (!today.length) { bar?.remove(); return; }
-    const g = today[0], live = DFA.state(g, SPORT) === "live";
-    const tickets = team().tickets && g.home ? team().tickets : g.tickets || null;
-    const watch = watchUrl(g);
-    const html = `
-      <div class="wrap">
-        <span class="dfa-state ${live ? "live" : ""}">${live ? "<i></i>Live now" : "Game day"}</span>
-        <div class="dfa-what">
-          <div class="dfa-match">${esc(label())} ${esc(matchup(g))}</div>
-          <div class="dfa-meta">
-            <span>${g.timeTbd ? "" : `${live ? "Started" : "Today"} ${fmt(g.date, { hour: "numeric", minute: "2-digit" })}`}${g.site ? ` · ${esc(g.site)}` : ""}</span>
-            <span class="dfa-wx-slot"></span>
-          </div>
-        </div>
-        <div class="dfa-actions">
-          ${watch ? `<a class="dfa-btn solid" href="${watch}" target="_blank" rel="noopener">${PLAY_ICON}${live ? "Watch live" : "Where to watch"}</a>` : ""}
-          ${SPORT !== "esports" ? `<a class="dfa-btn" href="${DFA.mapsUrl(g)}" target="_blank" rel="noopener">${PIN_ICON}Directions</a>` : ""}
-          ${tickets ? `<a class="dfa-btn" href="${esc(tickets.url)}" target="_blank" rel="noopener">${TICKET_ICON}Tickets</a>` : ""}
-          <button class="dfa-btn" ${SPORT === "cross-country" ? "data-meet" : "data-game"}="${g.id}">Details</button>
-        </div>
-      </div>`;
-    if (!bar) {
-      bar = document.createElement("div");
-      bar.className = "dfa-gameday";
-      document.querySelector("main")?.prepend(bar);
-    }
-    if (bar.dataset.key !== `${g.id}-${live}`) {
-      bar.dataset.key = `${g.id}-${live}`;
-      bar.innerHTML = html;
-      DFA.weather(g).then((w) => { const s = bar.querySelector(".dfa-wx-slot"); if (w && s) s.innerHTML = `<span class="dfa-wx">${w.icon}${esc(DFA.weatherText(w))}</span>`; });
-    }
-  }
-
-  /* =================================================================
      SEARCH DEEP LINKS: #p=Player Name (stats/runners) · #g=id (schedule)
      ================================================================= */
   const unhash = () => history.replaceState(null, "", location.pathname + location.search);
@@ -499,26 +460,9 @@
     .dfa-sheet .row { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
     @keyframes dfa-rise { from { opacity: 0; transform: translateY(24px) scale(.96); } }
 
-    .dfa-gameday { position: relative; overflow: hidden; color: #fff; border-bottom: 3px solid #f0b429;
-      background: linear-gradient(90deg, #0b1f4d, #18479f 55%, #0b1f4d); }
-    .dfa-gameday::before { content: ""; position: absolute; inset: 0; pointer-events: none;
-      background: linear-gradient(100deg, transparent 35%, rgba(255,255,255,.13) 48%, transparent 60%);
-      transform: translateX(-100%); animation: dfa-sheen 4s ease-in-out infinite; }
-    .dfa-gameday .wrap { position: relative; display: flex; align-items: center; gap: 12px 20px; flex-wrap: wrap; padding-top: 14px; padding-bottom: 14px; }
-    .dfa-state { display: inline-flex; align-items: center; gap: 8px; font: 800 15px/1 var(--display); letter-spacing: .16em; text-transform: uppercase;
-      padding: 8px 12px 7px; border-radius: 4px; background: #f0b429; color: #0b1f4d; }
-    .dfa-state.live { background: #d92d27; color: #fff; }
-    .dfa-state.live i { width: 9px; height: 9px; border-radius: 50%; background: #fff; animation: dfa-pulse 1.3s ease-out infinite; }
-    .dfa-match { font: 800 24px/1.05 var(--display); text-transform: uppercase; letter-spacing: .01em; }
-    .dfa-meta { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 3px; font-size: 15px; color: #dbe5fb; }
-    .dfa-actions { margin-left: auto; display: flex; flex-wrap: wrap; gap: 8px; }
-    @keyframes dfa-sheen { 60%, 100% { transform: translateX(100%); } }
-    @keyframes dfa-pulse { 0% { box-shadow: 0 0 0 0 rgba(255,255,255,.8); } 100% { box-shadow: 0 0 0 10px rgba(255,255,255,0); } }
-
     .dfa-found { outline: 4px solid #f0b429; outline-offset: 4px; animation: dfa-glow 1.1s ease-in-out 3; }
     @keyframes dfa-glow { 50% { outline-color: rgba(240,180,41,.25); transform: translateY(-3px); } }
-    @media (prefers-reduced-motion: reduce) { .dfa-gameday::before, .dfa-state.live i, .dfa-found { animation: none; } }
-    @media (max-width: 640px) { .dfa-actions { margin-left: 0; } .dfa-match { font-size: 21px; } }`;
+    @media (prefers-reduced-motion: reduce) { .dfa-found { animation: none; } }`;
   document.head.appendChild(css);
 
   /* Fetch a page of this site when a link to it is hovered or pressed, so the page change is instant */
@@ -533,8 +477,6 @@
   badges();
   const main = document.querySelector("main");
   if (main) new MutationObserver(() => badges()).observe(main, { childList: true, subtree: true });
-  gameDay();
-  setInterval(gameDay, 60000);
   deepLink();
   addEventListener("hashchange", () => deepLink());
 })();
