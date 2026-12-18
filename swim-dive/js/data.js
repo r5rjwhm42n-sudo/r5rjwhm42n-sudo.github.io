@@ -84,6 +84,7 @@ const TEAMS = {
           ["400 freestyle relay", "Spencer McLlarky, Max Scott, Taylor Landry, Lia DeMato", "1st", ""]
         ],
         resultsNote: "Places from coach Meghan Beaulieu's meet recap, which doesn't include times.",
+        notes: ["Score from coach Meghan Beaulieu's recap; the Boston Globe's scoreboard has the same score"],
         sources: [{ label: "Coach Meghan Beaulieu's meet recap", url: null }] },
       { id: 9, date: "2026-12-19T13:00", name: "NEC diving meet", opponent: "Gloucester and six more teams", home: false, league: true, site: "Peabody YMCA, Peabody", result: null, notes: ["The Northeastern Conference diving meet at the Torigian Family YMCA in Peabody, with seven teams", "Listed as the NEC diving meet in the Peabody Weekly News schedule; ArbiterLive lists it as a seven-team meet"] },
       { id: 2, date: "2026-12-23T16:00", opponent: "Marblehead", mascot: "Magicians", home: false, league: true, site: "Lynch/van Otterloo YMCA, Marblehead", result: null },
