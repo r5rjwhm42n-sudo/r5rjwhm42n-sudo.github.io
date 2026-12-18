@@ -353,7 +353,8 @@
 
     /* today's game, if it streams: its Watch button goes in the hero whatever else is there */
     const todayStream = GAMES.concat(PRESEASON).find((g) => streams(g) && sameDay(g));
-    const watchBtn = (g, cls = "btn-primary") => (g && streams(g) ? `<a class="btn ${cls}" href="${esc(g.watch)}" target="_blank" rel="noopener">▶ Watch live</a>` : "");
+    /* the button names its game ("Watch live vs Winthrop"), since the hero above it is about another one */
+    const watchBtn = (g, cls = "btn-primary") => (g && streams(g) ? `<a class="btn ${cls}" href="${esc(g.watch)}" target="_blank" rel="noopener">▶ Watch live ${esc(`${vs(g)} ${stripWho(g)}`.trim())}</a>` : "");
 
     if (prev) {
       const headline = prev.headline ? esc(prev.headline) : {   // headline: a game's own, for a result the formula can't word
@@ -367,7 +368,7 @@
         <p>${esc(prev.summary || `The Falcons are ${record} through ${plural(played.length, S.game)}.`)}</p>
         <div class="btn-row">
           ${watchBtn(todayStream)}
-          <button class="btn ${todayStream ? "btn-ghost" : "btn-primary"}" data-game="${prev.id}">${cap(S.game)} recap</button>
+          <button class="btn ${todayStream ? "btn-ghost" : "btn-primary"}" data-game="${prev.id}">${todayStream ? `Last ${S.game} recap` : `${cap(S.game)} recap`}</button>
           ${todayStream ? "" : replayOf(prev) ? `<a class="btn btn-ghost" href="${esc(replayOf(prev).url)}" target="_blank" rel="noopener">▶ Replay</a>` : `<a class="btn btn-ghost" href="#schedule">Full schedule</a>`}
         </div>`;
       /* a result posted before its score shows W / L in place of the points */
