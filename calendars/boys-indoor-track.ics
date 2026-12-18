@@ -60,10 +60,14 @@ UID:boys-indoor-track-2@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261217T163000
 DURATION:PT3H
-SUMMARY:Danvers Boys Indoor Track at NEC meet at Swampscott
+SUMMARY:Danvers Boys Indoor Track vs Masconomet
 LOCATION:Swampscott High School\, Swampscott
-DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
- alconsathletics.org/indoor-track/?team=boys#schedule
+DESCRIPTION:Northeastern Conference\nZachary Dunn won the 55 meters in 6.80
+ \, Bennett Tenney won the 55-meter hurdles in a personal-best 8.39\, and J
+ ulian Capece tied for first in the high jump at 5-6. Andrew Morse ran a pe
+ rsonal-best 1:33.60 for second in the 600\, and Benjamin Blum threw a pers
+ onal-best 41-6.5 for second in the shot put.\nSchedule and results: https:
+ //danversfalconsathletics.org/indoor-track/?team=boys#schedule
 URL:https://danversfalconsathletics.org/indoor-track/?team=boys#schedule
 END:VEVENT
 BEGIN:VEVENT

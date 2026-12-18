@@ -60,10 +60,14 @@ UID:girls-indoor-track-2@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261217T163000
 DURATION:PT3H
-SUMMARY:Danvers Girls Indoor Track at NEC meet at Swampscott
+SUMMARY:Danvers Girls Indoor Track vs Masconomet
 LOCATION:Swampscott High School\, Swampscott
-DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
- alconsathletics.org/indoor-track/?team=girls#schedule
+DESCRIPTION:Northeastern Conference\nTess Ryan won the 55 meters in 7.49\, 
+ Flavia Locilento won the 300 in 46.13\, and Ella Stefanek won the 55-meter
+  hurdles in a personal-best 9.78. Grace Conklin was second in the two-mile
+  (12:44.67)\, Emily Sullivan was second in the mile (6:20.50)\, and the 4x
+ 400 relay took second in 4:56.15.\nSchedule and results: https://danversfa
+ lconsathletics.org/indoor-track/?team=girls#schedule
 URL:https://danversfalconsathletics.org/indoor-track/?team=girls#schedule
 END:VEVENT
 BEGIN:VEVENT
