@@ -667,7 +667,9 @@
     const MON = ["Jan.", "Feb.", "March", "April", "May", "June", "July", "Aug.", "Sept.", "Oct.", "Nov.", "Dec."];
     const DAY = ["Sun.", "Mon.", "Tue.", "Wed.", "Thu.", "Fri.", "Sat."];
     const when = (iso) => { const d = new Date(`${iso}T12:00`); return `<span class="pg-dow">${DAY[d.getDay()]} </span>${MON[d.getMonth()]} ${d.getDate()}`; };
+    let storyN = 0;
     const pastRow = ([date, isHome, opp, type, result, us, them, note, recap]) => {
+      const sid = recap ? `pg-story-${++storyN}` : "";
       const res = ["W", "L", "T"].includes(result) ? `<b class="pg-res pg-${result.toLowerCase()}">${result}</b> ${us}–${them}`
         : result ? `<b class="pg-res">${esc(result)}</b>${us != null ? ` ${esc(us)}` : ""}`   // a placing, with its score
         : '<span class="pg-none">—</span>';
@@ -675,8 +677,8 @@
       return `<tr>
         <td>${when(date)}</td>
         <td>${res}</td>
-        <td>${COMPETE ? "" : `<span class="pg-va">${isHome ? "vs" : "at"}</span> `}${esc(opp)}${tag ? ` <span class="pg-tag">${esc(tag)}</span>` : ""}${note && note.toLowerCase() !== String(type || "").toLowerCase() ? `<span class="pg-note">${esc(note)}</span>` : ""}${recap ? `<details class="recap"><summary>Game story</summary><p>${esc(recap)}</p></details>` : ""}</td>
-      </tr>`;
+        <td>${COMPETE ? "" : `<span class="pg-va">${isHome ? "vs" : "at"}</span> `}${esc(opp)}${tag ? ` <span class="pg-tag">${esc(tag)}</span>` : ""}${note && note.toLowerCase() !== String(type || "").toLowerCase() ? `<span class="pg-note">${esc(note)}</span>` : ""}${recap ? `<button class="pg-story-btn" type="button" aria-expanded="false" aria-controls="${sid}">Game story</button>` : ""}</td>
+      </tr>${recap ? `<tr class="pg-story" id="${sid}" hidden><td colspan="3"><p>${esc(recap)}</p></td></tr>` : ""}`;
     };
     const draw = () => {
       const s = past[active];
@@ -698,7 +700,11 @@
       keys.innerHTML = (s.keyPlayers || []).length ? `<h3 class="keys-h">Key players</h3><div class="grid g3">${s.keyPlayers.map((p) => `
         <article class="card kp"><h4>${esc(p.name)}${p.grade ? ` <span>${esc(p.grade)}</span>` : ""}</h4><p>${esc(p.note)}</p></article>`).join("")}</div>` : "";
       keys.hidden = !(s.keyPlayers || []).length;
-      $("#season-sum").innerHTML = games.length ? `<b>${esc(s.season)}</b> · ${plural(games.length, S.game)} on file${s.record ? ` · results ${esc(s.record)}` : ""}` : "";
+      /* when the rows and the record don't add up, say why: cancelled games, meets scored as placings, games with no score */
+      const other = games.filter((g) => !["W", "L", "T"].includes(g[4]));
+      const cx = other.filter((g) => !g[4] && /cancel/i.test(g[7] || "")).length, placed = other.filter((g) => g[4]).length;
+      const why = [cx && `${cx} cancelled`, placed && plural(placed, "team placing"), other.length - cx - placed && `${other.length - cx - placed} without a score`].filter(Boolean).join(" · ");
+      $("#season-sum").innerHTML = games.length ? `<b>${esc(s.season)}</b> · ${plural(games.length, S.game)} on file${s.record ? ` · results ${esc(s.record)}` : ""}${why ? ` · ${why}` : ""}` : "";
       $("#season-sum").hidden = !games.length;
       $("#season-games").innerHTML = games.length ? games.map(pastRow).join("") : `<tr><td colspan="3" class="pg-none">${esc(s.gamesNote || "Game-by-game results for this season aren't on file.")}</td></tr>`;
       /* results (optional): a season's state meets, athlete by athlete —
@@ -719,6 +725,13 @@
       $("#season-photo").innerHTML = s.photo ? `<img src="${esc(s.photo.src)}" alt="${esc(s.photo.caption)}" loading="lazy"><figcaption>${esc(s.photo.caption)}</figcaption>` : "";
       $("#season-photo").hidden = !s.photo;
     };
+    $("#season-games").addEventListener("click", (e) => {
+      const btn = e.target.closest(".pg-story-btn");
+      if (!btn) return;
+      const open = btn.getAttribute("aria-expanded") !== "true";
+      btn.setAttribute("aria-expanded", String(open));
+      document.getElementById(btn.getAttribute("aria-controls")).hidden = !open;
+    });
     $("#season-tabs").addEventListener("click", (e) => {
       const chip = e.target.closest(".chip");
       if (!chip) return;
@@ -1034,7 +1047,7 @@
     el.style.fontSize = "";
     if (words) el.style.overflowWrap = "normal";
     for (let n = parseFloat(getComputedStyle(el).fontSize); el.clientWidth && el.scrollWidth > el.clientWidth && n > (words ? 14 : 16); n -= 1) el.style.fontSize = `${n - 1}px`;
-    if (words) el.style.overflowWrap = "";
+    if (words) { el.style.hyphens = el.scrollWidth > el.clientWidth ? "auto" : ""; el.style.overflowWrap = ""; }
   }); }
   /* a hero scoreboard too wide for a phone ("MASCONOMET" beside "24.5"): the team names shrink first, all rows alike,
      down to 20px; then the scores, since the score is the main number; then the names again as a last resort */

@@ -78,12 +78,12 @@
 @media (max-width: 720px) { .result.placed { align-items: flex-start; font-size: 24px; } }
 
 /* past games: a game story under the row */
-.game.past details.recap, .pg-table details.recap { margin-top: 6px; font-size: 14px; line-height: 1.5; color: var(--muted); }
-.game.past details.recap summary, .pg-table details.recap summary { cursor: pointer; font-weight: 700; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--royal); list-style: none; display: inline-flex; align-items: center; gap: 6px; }
-.game.past details.recap summary::-webkit-details-marker, .pg-table details.recap summary::-webkit-details-marker { display: none; }
-.game.past details.recap summary::after, .pg-table details.recap summary::after { content: "+"; font-size: 15px; line-height: 1; }
-.game.past details.recap[open] summary::after, .pg-table details.recap[open] summary::after { content: "–"; }
-.game.past details.recap p, .pg-table details.recap p { margin: 6px 0 2px; max-width: 64ch; }
+.game.past details.recap { margin-top: 6px; font-size: 14px; line-height: 1.5; color: var(--muted); }
+.game.past details.recap summary { cursor: pointer; font-weight: 700; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--royal); list-style: none; display: inline-flex; align-items: center; gap: 6px; }
+.game.past details.recap summary::-webkit-details-marker { display: none; }
+.game.past details.recap summary::after { content: "+"; font-size: 15px; line-height: 1; }
+.game.past details.recap[open] summary::after { content: "–"; }
+.game.past details.recap p { margin: 6px 0 2px; max-width: 64ch; }
 /* key players of a past season, and returning players on the Team chapter */
 .season-keys[hidden] { display: none; }
 .season-keys, .returning { margin: 18px 0 8px; }
@@ -136,6 +136,15 @@ table.records.results td.res-note { font-size: 14.5px; color: var(--muted); whit
 
 /* the game-by-game list under a past season's honors */
 #season-sum { margin-top: 22px; }
+/* Game by Game: a game story opens in its own full-width row under the game (readable on a phone), from a
+   44px-tall button; the zebra stripes count game rows only, and a story row takes its game's stripe */
+.pg-story-btn { display: flex; width: max-content; align-items: center; gap: 6px; min-height: 44px; margin: -8px 0 -12px; padding: 0; border: 0; background: none; cursor: pointer; font: inherit; font-weight: 700; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--royal); }
+.pg-story-btn::after { content: "+"; font-size: 15px; line-height: 1; }
+.pg-story-btn[aria-expanded="true"]::after { content: "–"; }
+table.pg-table tr:nth-child(even) td { background: transparent; }
+table.pg-table tr:nth-child(even of :not(.pg-story)) td, table.pg-table tr:nth-child(even of :not(.pg-story)) + .pg-story td { background: #f8f9fc; }
+table.pg-table tr.pg-story td { border-top: 0; padding-top: 2px; padding-bottom: 14px; white-space: normal; font-size: 14.5px; line-height: 1.55; color: var(--muted); }
+table.pg-table tr.pg-story p { margin: 0; max-width: 72ch; }
 #season-sum[hidden] + #season-table { margin-top: 22px; }
 
 /* record books: "Show all" under an event's top five, or one event at a time picked from a row of buttons */
