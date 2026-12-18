@@ -230,7 +230,7 @@
             <span class="tag">${kind(g)}</span>
             ${g.tag ? `<span class="tag">${esc(g.tag)}</span>` : ""}
             ${g.spotlight && !isOver(g) && !g.cancelled ? `<span class="tag big">${esc(g.spotlight.kicker || "Big game")}</span>` : ""}
-            ${streams(g) ? `<span class="tag watch" title="Live on ${esc(watchBy(g))}">▶ Live stream</span>` : replayOf(g) ? `<span class="tag watch" title="Replay on ${esc(replayOf(g).by)}">▶ Replay</span>` : ""}
+            ${streams(g) ? `<span class="tag watch" title="Live on ${esc(watchBy(g))}"><span aria-hidden="true">▶</span> Live stream</span>` : replayOf(g) ? `<span class="tag watch" title="Replay on ${esc(replayOf(g).by)}"><span aria-hidden="true">▶</span> Replay</span>` : ""}
             <span>${esc(g.site || "")}</span>
           </div>
         </div>
@@ -259,9 +259,9 @@
     const rp = replayOf(g);
     if (streams(g)) {
       const note = g.watchNote || `The stream opens a few minutes before the start.${/nfhsnetwork/.test(g.watch) ? " The NFHS Network needs a subscription." : ""}`;
-      body += `<h4>Watch</h4><p class="watch-row"><a class="btn btn-watch" href="${esc(g.watch)}" target="_blank" rel="noopener">▶ Watch live on ${esc(watchBy(g))}</a><small>${esc(note)}</small></p>`;
+      body += `<h4>Watch</h4><p class="watch-row"><a class="btn btn-watch" href="${esc(g.watch)}" target="_blank" rel="noopener"><span aria-hidden="true">▶</span> Watch live on ${esc(watchBy(g))}</a><small>${esc(note)}</small></p>`;
     }
-    else if (rp && !g.cancelled) body += `<h4>Watch</h4><p class="watch-row"><a class="btn btn-watch" href="${esc(rp.url)}" target="_blank" rel="noopener">▶ Full replay on ${esc(rp.by)}</a></p>`;
+    else if (rp && !g.cancelled) body += `<h4>Watch</h4><p class="watch-row"><a class="btn btn-watch" href="${esc(rp.url)}" target="_blank" rel="noopener"><span aria-hidden="true">▶</span> Full replay on ${esc(rp.by)}</a></p>`;
     /* tickets: { label, note, url } on a game that sells them */
     if (g.tickets && !isOver(g) && !g.cancelled) body += `<h4>Tickets</h4><p class="watch-row"><a class="btn btn-watch" href="${esc(g.tickets.url)}" target="_blank" rel="noopener">${esc(g.tickets.label || "Buy tickets")}</a>${g.tickets.note ? `<small>${esc(g.tickets.note)}</small>` : ""}</p>`;
     if (g.field?.length) body += `<h4>The Field</h4><div class="srcs">${g.field.map((n) => `<span class="tag">${esc(n)}</span>`).join("")}</div>`;
@@ -354,7 +354,7 @@
     /* today's game, if it streams: its Watch button goes in the hero whatever else is there */
     const todayStream = GAMES.concat(PRESEASON).find((g) => streams(g) && sameDay(g));
     /* the button names its game ("Watch live vs Winthrop"), since the hero above it is about another one */
-    const watchBtn = (g, cls = "btn-primary") => (g && streams(g) ? `<a class="btn ${cls}" href="${esc(g.watch)}" target="_blank" rel="noopener">▶ Watch live ${esc(`${vs(g)} ${stripWho(g)}`.trim())}</a>` : "");
+    const watchBtn = (g, cls = "btn-primary") => (g && streams(g) ? `<a class="btn ${cls}" href="${esc(g.watch)}" target="_blank" rel="noopener"><span aria-hidden="true">▶</span> Watch live ${esc(`${vs(g)} ${stripWho(g)}`.trim())}</a>` : "");
 
     if (prev) {
       const headline = prev.headline ? esc(prev.headline) : {   // headline: a game's own, for a result the formula can't word
@@ -369,7 +369,7 @@
         <div class="btn-row">
           ${watchBtn(todayStream)}
           <button class="btn ${todayStream ? "btn-ghost" : "btn-primary"}" data-game="${prev.id}">${todayStream ? `Last ${S.game} recap` : `${cap(S.game)} recap`}</button>
-          ${todayStream ? "" : replayOf(prev) ? `<a class="btn btn-ghost" href="${esc(replayOf(prev).url)}" target="_blank" rel="noopener">▶ Replay</a>` : `<a class="btn btn-ghost" href="#schedule">Full schedule</a>`}
+          ${todayStream ? "" : replayOf(prev) ? `<a class="btn btn-ghost" href="${esc(replayOf(prev).url)}" target="_blank" rel="noopener"><span aria-hidden="true">▶</span> Replay</a>` : `<a class="btn btn-ghost" href="#schedule">Full schedule</a>`}
         </div>`;
       /* a result posted before its score shows W / L in place of the points */
       const mark = (r) => ({ W: "W", L: "L", T: "T" }[r] || "");
@@ -424,7 +424,7 @@
           <div class="k">${played.length ? `Next ${S.game}` : "Season opener"}</div>
           <h3>${vs(next)} ${esc(who(next)).replace(/\//g, "/<wbr>")}</h3>
           <div class="meta">${esc([dayOf(next, dateLong), startOf(next), next.site].filter(Boolean).join(" · "))}</div>
-          ${streams(next) ? `<div class="meta live-on">▶ Live on ${esc(watchBy(next))}</div>` : ""}
+          ${streams(next) ? `<div class="meta live-on"><span aria-hidden="true">▶</span> Live on ${esc(watchBy(next))}</div>` : ""}
         </div>
         <div class="countdown" id="countdown"></div>
       </button>` : GAMES.length ? `<div class="card next-game"><div><div class="k">Regular season complete</div><h3>Final record ${record}</h3></div></div>` : "") +
@@ -927,7 +927,7 @@
             <span class="when">${onNow(g) ? `<i class="dot-live"></i>Live now` : esc([dayOf(g, dateShort), startOf(g)].filter(Boolean).join(" · "))}</span>
             <h3>${multi(g) ? esc(who(g)) : `${vs(g)} ${esc(g.opponent)}`}</h3>
             <p>${esc([COMPETE ? "" : g.home ? "Home" : "Away", kind(g), g.site].filter(Boolean).join(" · "))}</p>
-            <span class="go">▶ Watch on ${esc(watchBy(g))} ↗</span>
+            <span class="go"><span aria-hidden="true">▶</span> Watch on ${esc(watchBy(g))} ↗</span>
           </a>`).join("")}</div>
       </div></section>
       <section class="block" id="game-film"><div class="wrap">
