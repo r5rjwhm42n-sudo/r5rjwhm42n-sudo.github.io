@@ -2,3 +2,5 @@
 .DS_Store
 # claude.ai preview copies, not part of the live sites
 preview-home.html
+# Python bytecode left by running tools/check-sources.py
+__pycache__/
