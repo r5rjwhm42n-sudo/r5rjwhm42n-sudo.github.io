@@ -129,6 +129,7 @@ const TEAMS = {
       },
       {
         id: 3,
+        tickets: { label: "Buy tickets", note: "The NEC sells tickets on GoFan for $10.", url: "https://gofan.co/event/7166607?schoolId=MA14553" },
         date: "2026-12-28T14:00",
         name: "NEC Invitational",
         opponent: "NEC Invitational",
@@ -425,6 +426,7 @@ const TEAMS = {
       },
       {
         id: 3,
+        tickets: { label: "Buy tickets", note: "The NEC sells tickets on GoFan for $10.", url: "https://gofan.co/event/7166607?schoolId=MA14553" },
         date: "2026-12-28T14:00",
         name: "NEC Invitational",
         opponent: "NEC Invitational",
