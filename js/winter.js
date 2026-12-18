@@ -39,7 +39,9 @@
     document.head.appendChild(c);
   }
   if (MANY) document.title = document.title.replace(S.name, T.label);
-  $$("[data-t]").forEach((el) => { el.textContent = { label: T.label, season: S.season, intro: T.historyIntro || "", bygame: `${S.game} by ${S.game}`.replace(/\b[a-z]/g, (c) => c.toUpperCase()).replace(" By ", " by "), past: T.pastIntro || "The last three winters, game by game, with each season's record, captains and honors." }[el.dataset.t]; });
+  $$("[data-t]").forEach((el) => { el.textContent = { label: T.label, season: S.season, intro: T.historyIntro || "", bygame: `${S.game} by ${S.game}`.replace(/\b[a-z]/g, (c) => c.toUpperCase()).replace(" By ", " by "), past: T.pastIntro || "The last three winters, game by game, with each season's record, captains and honors.",
+    statsH1: S.players === "players" ? "Player Stats" : S.players[0].toUpperCase() + S.players.slice(1),   // as fall names it ("Runners" on cross country)
+    players: S.players === "players" ? "Players" : "Roster" }[el.dataset.t]; });
   const US = T.teamName || "Danvers";   // a co-op team plays under its own name
 
   /* the shared scripts (share image, forecast, game-day bar) read these */
@@ -151,7 +153,7 @@
   const hasStats = PLAYERS.some((p) => Object.keys(p.totals).length);
 
   /* ---------- Top bar, header, schedule strip ---------- */
-  const NAV = [["index.html", "Home"], ["schedule.html", "Schedule"], ["stats.html", "Team"],
+  const NAV = [["index.html", "Home"], ["schedule.html", "Schedule"], ["stats.html", "Stats"],
                ["history.html", "History"], ["media.html", "Media"]]   // past seasons are a section of History, as on the fall sites
     .filter(([href]) => href !== "history.html" || (T.seasons || []).length || (T.banners || []).length || (T.milestones || []).length);   // no History link for a team with none on file
   const header = $("#site-header");
@@ -188,9 +190,15 @@
     const track = $(".scores-track"), focus = $(".sc.next", track) || $(".sc:last-child", track);
     /* bring the next game into view, with the last result peeking in on its left (on a phone the strip is narrow,
        so this matters: measured from the strip itself, not from the page) */
-    if (focus) {
-      const x = focus.getBoundingClientRect().left - track.getBoundingClientRect().left + track.scrollLeft;
-      track.scrollLeft = Math.max(0, Math.min(x, Math.max(x - track.clientWidth * .3, x + focus.offsetWidth - track.clientWidth)));
+    if (focus) {   /* whole games only, so none is cut in half at the strip's left edge */
+      const at = (el) => el.getBoundingClientRect().left - track.getBoundingClientRect().left + track.scrollLeft;
+      const prev = focus.previousElementSibling;
+      let moved = false;
+      const snap = () => { if (!moved) track.scrollLeft = prev && at(focus) + focus.offsetWidth - at(prev) <= track.clientWidth ? at(prev) : at(focus); };
+      snap();
+      /* the web font changes every game's width once it loads, so snap again then (unless the reader has scrolled) */
+      ["pointerdown", "wheel", "keydown"].forEach((ev) => track.addEventListener(ev, () => (moved = true), { once: true, passive: true }));
+      if (document.fonts?.ready) document.fonts.ready.then(snap);
     }
   }
   $(".nav-toggle").addEventListener("click", (e) => {
@@ -362,30 +370,18 @@
         <h1>${multi(big) ? esc(big.name) : `${esc(US)} ${vs(big)} <em>${esc(big.opponent)}</em>`}</h1>
         <p>${esc(sp.blurb || "")}</p>
         <div class="btn-row">
-          ${watchBtn(big)}
-          <button class="btn ${streams(big) ? "btn-ghost" : "btn-primary"}" data-game="${big.id}">${cap(S.game)} preview</button>
-          ${big.tickets ? `<a class="btn btn-ghost" href="${esc(big.tickets.url)}" target="_blank" rel="noopener">${esc(big.tickets.label || "Tickets")}</a>` : `<a class="btn btn-ghost" href="#schedule">Full schedule</a>`}
+          ${watchBtn(big, "btn-gold")}
+          <button class="btn btn-ghost" data-game="${big.id}">${cap(S.game)} preview</button>
+          ${big.tickets ? `<a class="btn btn-ghost" href="${esc(big.tickets.url)}" target="_blank" rel="noopener">${esc(big.tickets.label || "Tickets")}</a>` : ""}
         </div>`;
       const dan = row(US, played.length ? record : "", false, true);
       const opp = row(who(big), esc(sp.oppRecord || ""), false, false);
       $("#scoreboard").innerHTML = `
         <button class="card scoreboard spot-board big-board" data-game="${big.id}" aria-label="${esc(sp.kicker || "Big game")} details">
           <div class="sb-top"><span>${esc(sp.kicker || kind(big))}</span><span>${esc(when)}</span></div>
-          ${big.home ? opp + dan : dan + opp}
-          ${startOf(big) ? `<div class="countdown sb-count" id="spot-count"></div>` : ""}
+          ${dan + opp}
           <div class="sb-foot"><span>${esc([big.site, startOf(big), streams(big) ? `Live on ${watchBy(big)}` : ""].filter(Boolean).join(" · "))}</span><b>Preview ›</b></div>
         </button>`;
-      if (startOf(big)) {
-        const spotTick = () => {
-          const ms = Math.max(0, new Date(big.date) - new Date());
-          const parts = [["Days", ms / 864e5], ["Hrs", (ms / 36e5) % 24], ["Min", (ms / 6e4) % 60]];
-          $("#spot-count").innerHTML = ms
-            ? parts.map(([l, v]) => `<div><b>${String(Math.floor(v)).padStart(2, "0")}</b><span>${l}</span></div>`).join("")
-            : `<div><b>${streams(big) ? "Live now" : `${cap(S.game)} day`}</b><span>Go Falcons</span></div>`;
-        };
-        spotTick();
-        setInterval(spotTick, 30000);
-      }
     } else if (prev) {
       const headline = prev.headline ? esc(prev.headline) : {   // headline: a game's own, for a result the formula can't word
         W: `Falcons beat ${esc(prev.opponent)}${scored(prev) ? ` ${prev.us}–${prev.them}` : ""}, move to ${record}`,
@@ -441,13 +437,13 @@
     const live = (g) => !g.cancelled && !g.result && !g.place && new Date(g.date) > NOW - 3 * 36e5;
     const firstHome = GAMES.find((g) => g.home && live(g));
     const count = (f) => GAMES.filter((g) => !g.cancelled && f(g)).length;
-    $("#scorestrip").innerHTML = !played.length && next && ($("#countdown") || (big === next && $("#spot-count")))   // the opener's countdown is already on the board
+    $("#scorestrip").innerHTML = !played.length && next && $("#countdown")   // the opener's countdown is already on the board
       ? tile([`${cap(S.games)} this winter`, count(() => true), `${count((g) => g.home)} at home · ${count((g) => !g.home)} away`]) +
         (firstHome ? tile([firstHome === next ? "Opener at home" : "Home opener", esc(dayOf(firstHome, (iso) => fmt(iso, { month: "short", day: "numeric" }))), `${vs(firstHome)} ${esc(stripWho(firstHome))}${startOf(firstHome) ? ` · ${esc(startOf(firstHome))}` : ""}`])
           : T.stripTile ? tile(T.stripTile) : "") +
         (lastYear ? tile(["Last winter", esc(lastYear.record), esc(finishLine(lastYear.finish) || lastYear.post || "")]) : "")
       : (COMPETE && played.length ? tile(["Latest", esc(played[played.length - 1].place), esc(who(played[played.length - 1]))])
-        : played.length ? tile(["Record", record, T.noLeague ? esc(T.league || "") : `NEC ${rec((g) => g.league)}`])
+        : played.length ? tile(["Record", record, `${T.noLeague ? esc(T.league || "") : `NEC ${rec((g) => g.league)}`}${played.some((g) => g.home) && played.some((g) => !g.home) ? `${T.noLeague && !T.league ? "" : " · "}Home ${rec((g) => g.home)} · Away ${rec((g) => !g.home)}` : ""}`])
         : lastYear ? tile(["Last season", esc(lastYear.record), esc(finishLine(lastYear.finish) || lastYear.post || "")]) : "") +
       (next ? `<button class="card next-game" data-game="${next.id}">
         <div>
@@ -493,6 +489,7 @@
     const ahead = GAMES.filter((g) => !done.includes(g));
     $("#upcoming").innerHTML = ahead.length ? ahead.map(gameRow).join("") : `<div class="empty">${GAMES.length ? "Regular season complete." : esc(T.noScheduleNote || "The schedule hasn't been posted yet.")}</div>`;
     $("#results").innerHTML = [...done].reverse().map(gameRow).join("");
+    $("#results").dataset.cap = "3";   // fx.js shows the latest three, then "Show all"
     hide($("#results"), !done.length);
     $("#preseason").innerHTML = PRESEASON.map(gameRow).join("");
     hide($("#preseason"), !PRESEASON.length);
@@ -503,9 +500,18 @@
 
   /* ---------- TEAM ---------- */
   function team() {
-    $("#staff").innerHTML = (T.staff || []).map(([role, name, note]) => `
-      <div class="card staffer"><div class="k">${esc(role)}</div><h3>${esc(name)}</h3>${note ? `<p>${esc(note)}</p>` : ""}</div>`).join("");
-    hide($("#staff"), !(T.staff || []).length);
+    /* the coaches in one line under the Team tiles, as on the fall sites: "Head coach X (fourth season). Assistants: A, B (JV)." */
+    const staff = T.staff || [], lower = (s) => s.charAt(0).toLowerCase() + s.slice(1);
+    const headCoach = staff.find(([role]) => /^head/i.test(role));
+    const helpers = staff.filter((x) => x !== headCoach).flatMap(([role, names, note]) => {
+      const r = role.replace(/\s*coach(es)?$/i, "").trim(), what = /^assistant/i.test(r) || !r ? "" : /^jv$/i.test(r) ? "JV" : lower(r);
+      const tag = [what, note && lower(note)].filter(Boolean).join(" · ");
+      return names.split(/\s*(?:,|&|\band\b)\s*/).filter(Boolean).map((n) => `${n}${tag ? ` (${tag})` : ""}`);
+    });
+    const coachLine = [headCoach && `Head coach ${headCoach[1]}${headCoach[2] ? ` (${lower(headCoach[2])})` : ""}.`,
+      helpers.length && `${helpers.length > 1 ? "Assistants" : "Assistant"}: ${helpers.join(", ")}.`].filter(Boolean).join(" ");
+    const coachP = $("#coach-line");
+    if (coachP) { coachP.textContent = coachLine; coachP.hidden = !coachLine; }
     $("#about").innerHTML = (T.about || []).map((p) => `<p>${esc(p)}</p>`).join("");
     hide($("#about"), !(T.about || []).length);
 
@@ -559,11 +565,11 @@
         $("#chart-title").textContent = spec.title;
         $("#chart-pill").textContent = spec.pill;
         chart.innerHTML = list.length ? `
-          <div class="legend-row">${spec.parts.map(([label], i) => `<span><i class="${i ? "s3" : "s1"}"></i>${esc(label)}</span>`).join("")}</div>
+          <div class="legend-row">${spec.parts.map(([label], i) => `<span><i class="${i ? "s4" : "s2"}"></i>${esc(label)}</span>`).join("")}</div>
           ${list.map((p) => `<div class="bar-row">
             <div class="nm">${esc(p.name)}<small>${esc([p.pos.join(" / "), p.grade].filter(Boolean).join(" · "))}</small></div>
             <div class="bar-track"><div class="bar-fill" style="--w:${(spec.total(p) / max * 100).toFixed(1)}%">
-              ${spec.parts.map(([label, f], i) => (f(p) > 0 ? `<span class="${i ? "s3" : "s1"}" style="flex:${f(p)}" title="${esc(`${label}: ${f(p)}`)}">${f(p)}</span>` : "")).join("")}
+              ${spec.parts.map(([label, f], i) => (f(p) > 0 ? `<span class="${i ? "s4" : "s2"}" style="flex:${f(p)}" title="${esc(`${label}: ${f(p)}`)}">${f(p)}</span>` : "")).join("")}
             </div></div>
             <div class="tot">${spec.total(p)}<small>${esc(spec.small(p))}</small></div>
           </div>`).join("")}` : `<div class="empty">${esc(spec.empty)}</div>`;
@@ -656,36 +662,28 @@
     if (!past.length) { chapter.hidden = true; return; }
     let active = 0;
     $("#season-tabs").innerHTML = past.map((s, i) => `<button class="chip" role="tab" aria-selected="${!i}" data-i="${i}">${esc(s.season)}</button>`).join("");
+    /* the same table as the fall sites' Game by Game (js/pastgames.js): league games carry no tag there,
+       so only tournament and state games are tagged here */
+    const MON = ["Jan.", "Feb.", "March", "April", "May", "June", "July", "Aug.", "Sept.", "Oct.", "Nov.", "Dec."];
+    const DAY = ["Sun.", "Mon.", "Tue.", "Wed.", "Thu.", "Fri.", "Sat."];
+    const when = (iso) => { const d = new Date(`${iso}T12:00`); return `<span class="pg-dow">${DAY[d.getDay()]} </span>${MON[d.getMonth()]} ${d.getDate()}`; };
     const pastRow = ([date, isHome, opp, type, result, us, them, note, recap]) => {
-      const d = new Date(`${date}T12:00`);
-      const res = ["W", "L", "T"].includes(result) ? `<div class="result"><span class="wl ${result}">${result}</span>${us}–${them}</div>`
-        : result ? `<div class="result placed">${esc(result)}${us != null ? `<small>${esc(us)}</small>` : ""}</div>`   // a placing, with its score
-        : `<div class="result cancelled">${esc(note || "No score")}</div>`;
-      return `
-        <div class="game past ${result ? "" : /cancel|postpon/i.test(note || "") ? "is-cancelled" : "no-score"}">
-          <div class="datebox">
-            <div class="m">${fmt(d, { month: "short" })}</div>
-            <div class="d">${d.getDate()}</div>
-            <div class="w">${fmt(d, { weekday: "short" })}</div>
-          </div>
-          <div>
-            <div class="opp">${COMPETE ? "" : `<small>${isHome ? "VS" : "AT"}</small>`}${esc(opp)}</div>
-            <div class="meta">
-              ${COMPETE ? "" : `<span class="tag ${isHome ? "home" : ""}">${isHome ? "Home" : "Away"}</span>`}
-              ${type ? `<span class="tag">${esc(type)}</span>` : ""}
-              ${result && note ? `<span>${esc(note)}</span>` : ""}
-            </div>
-            ${recap ? `<details class="recap"><summary>Game story</summary><p>${esc(recap)}</p></details>` : ""}
-          </div>
-          ${res}
-        </div>`;
+      const res = ["W", "L", "T"].includes(result) ? `<b class="pg-res pg-${result.toLowerCase()}">${result}</b> ${us}–${them}`
+        : result ? `<b class="pg-res">${esc(result)}</b>${us != null ? ` ${esc(us)}` : ""}`   // a placing, with its score
+        : '<span class="pg-none">—</span>';
+      const tag = type && !/^(NEC|Non-league|League)$/i.test(type) ? type : "";
+      return `<tr>
+        <td>${when(date)}</td>
+        <td>${res}</td>
+        <td>${COMPETE ? "" : `<span class="pg-va">${isHome ? "vs" : "at"}</span> `}${esc(opp)}${tag ? ` <span class="pg-tag">${esc(tag)}</span>` : ""}${note && note.toLowerCase() !== String(type || "").toLowerCase() ? `<span class="pg-note">${esc(note)}</span>` : ""}${recap ? `<details class="recap"><summary>Game story</summary><p>${esc(recap)}</p></details>` : ""}</td>
+      </tr>`;
     };
     const draw = () => {
       const s = past[active];
       const games = s.games || [];
       const done = games.filter((g) => ["W", "L", "T"].includes(g[4]));
       const us = done.reduce((n, g) => n + g[5], 0), them = done.reduce((n, g) => n + g[6], 0);
-      $("#season-tiles").innerHTML = (s.tiles ? s.tiles.map(([k, v, d]) => [esc(k), esc(v), esc(d || "")]) : [
+      $("#season-tiles").innerHTML = (s.tiles ? s.tiles.map(([k, v, d]) => [esc(k), /^[A-Za-z][A-Za-z ]{5,}$/.test(v) ? `<span class="words">${esc(v)}</span>` : esc(v), esc(d || "")]) : [
         ["Record", esc(s.record), esc(s.coach ? `Coach ${s.coach}` : "")],
         ...(s.finish ? [["Conference", finishOf(s.finish)[0].length > 5 ? `<span class="words">${esc(finishOf(s.finish)[0])}</span>` : esc(finishOf(s.finish)[0]), esc(finishOf(s.finish)[1] || T.league || SCHOOL.conference)]] : []),
         ...(s.post ? [["Postseason", `<span class="words">${esc(s.post)}</span>`, "MIAA state tournament"]] : []),
@@ -700,12 +698,14 @@
       keys.innerHTML = (s.keyPlayers || []).length ? `<h3 class="keys-h">Key players</h3><div class="grid g3">${s.keyPlayers.map((p) => `
         <article class="card kp"><h4>${esc(p.name)}${p.grade ? ` <span>${esc(p.grade)}</span>` : ""}</h4><p>${esc(p.note)}</p></article>`).join("")}</div>` : "";
       keys.hidden = !(s.keyPlayers || []).length;
-      $("#season-games").innerHTML = games.length ? games.map(pastRow).join("") : `<div class="empty">${esc(s.gamesNote || "Game-by-game results for this season aren't on file.")}</div>`;
+      $("#season-sum").innerHTML = games.length ? `<b>${esc(s.season)}</b> · ${plural(games.length, S.game)} on file${s.record ? ` · results ${esc(s.record)}` : ""}` : "";
+      $("#season-sum").hidden = !games.length;
+      $("#season-games").innerHTML = games.length ? games.map(pastRow).join("") : `<tr><td colspan="3" class="pg-none">${esc(s.gamesNote || "Game-by-game results for this season aren't on file.")}</td></tr>`;
       /* results (optional): a season's state meets, athlete by athlete —
          [{ meet, date, team, rows: [[event, athlete, place, mark]] }]
          head: other column names (wrestling: Weight, Wrestler, Place, Note); notes: true when the last column is text */
       let res = $("#season-results");
-      if (!res) { $("#season-games").insertAdjacentHTML("afterend", '<div class="season-results" id="season-results"></div>'); res = $("#season-results"); }
+      if (!res) { $("#season-table").insertAdjacentHTML("afterend", '<div class="season-results" id="season-results"></div>'); res = $("#season-results"); }
       res.innerHTML = (s.results || []).map((m) => `
         <h3 class="keys-h">${esc(m.meet)}${m.date ? ` <span>${esc(m.date)}</span>` : ""}</h3>
         ${m.team ? `<p class="sub fine">${esc(m.team)}</p>` : ""}
@@ -725,6 +725,7 @@
       active = +chip.dataset.i;
       $$("#season-tabs .chip").forEach((c) => c.setAttribute("aria-selected", c === chip));
       draw();
+      fitTiles();
     });
     draw();
   }
@@ -943,12 +944,17 @@
           </a>`).join("")}</div>
       </div></section>
       <section class="block" id="game-film"><div class="wrap">
-        <div class="section-head"><h2>Game Film</h2></div>
+        <div class="section-head"><h2>Highlights</h2></div>
         <p class="sub">Full-${esc(S.game)} replays and highlights. Each card opens the video where it lives; NFHS Network replays need a subscription.</p>
         <div class="filters" id="video-filters"></div>
         <div class="grid g3" id="videos"></div>
       </div></section>`;
     $("#follow").closest("section").insertAdjacentHTML("beforebegin", watchHtml);
+    /* basketball and hockey use fall's Game Film banner, and promise film only where there is some */
+    if ($("#media-h1")) {
+      $("#media-h1").textContent = film.length ? "Game Film" : "Highlights";
+      $("#media-intro").textContent = film.length ? "Recaps, highlights and full-game replays." : "Recaps, highlights and live streams.";
+    }
     $("#watch-live").hidden = !ahead.length;
     $("#game-film").hidden = !film.length;
     if (film.length) {
@@ -1021,12 +1027,15 @@
   }
 
   /* a long number in a tile ("619–410–125") shrinks until it fits on one line, instead of running past its tile or
-     splitting after a dash on a narrow phone; tiles written out in words wrap as before */
-  const fitTiles = () => $$(".strip > .tile .v.long").forEach((v) => {
-    if (v.querySelector(".words")) return;
-    v.style.fontSize = "";
-    for (let n = parseFloat(getComputedStyle(v).fontSize); v.clientWidth && v.scrollWidth > v.clientWidth && n > 16; n -= 1) v.style.fontSize = `${n - 1}px`;
-  });
+     splitting after a dash on a narrow phone; a tile written out in words still wraps, but shrinks until its longest
+     word fits ("CHAMPIONS", "SHAWSHEEN" on a 320px phone) rather than splitting it */
+  function fitTiles() { $$(".strip > .tile .v").forEach((v) => {
+    const el = v.querySelector(".words") || v, words = el !== v;
+    el.style.fontSize = "";
+    if (words) el.style.overflowWrap = "normal";
+    for (let n = parseFloat(getComputedStyle(el).fontSize); el.clientWidth && el.scrollWidth > el.clientWidth && n > (words ? 14 : 16); n -= 1) el.style.fontSize = `${n - 1}px`;
+    if (words) el.style.overflowWrap = "";
+  }); }
   /* a hero scoreboard too wide for a phone ("MASCONOMET" beside "24.5"): the team names shrink first, all rows alike,
      down to 20px; then the scores, since the score is the main number; then the names again as a last resort */
   const fitBoard = () => {

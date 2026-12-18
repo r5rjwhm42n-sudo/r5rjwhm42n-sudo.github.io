@@ -100,7 +100,7 @@
   const SPORT = TEAMS.find(([dir]) => here.split("/")[0] === dir);
   /* the sport's own pages, in this order, with the names visitors know them by */
   const PAGE_ORDER = ["index.html", "schedule.html", "stats.html", "runners.html", "seasons.html", "history.html", "media.html"];
-  const FILM = ["football", "soccer", "field-hockey", "volleyball"];   // their media pages are game film and highlights
+  const FILM = ["football", "soccer", "field-hockey", "volleyball", "basketball", "hockey"];   // their media pages are game film and highlights
   const pageName = (file, label, dir) =>
     file === "stats.html" && label === "Stats" ? "Roster & stats" : file === "media.html" ? (FILM.includes(dir) ? "Highlights" : "Media") : label;
   /* each team site is one long page; the old pages are its sections */
@@ -559,11 +559,11 @@
     document.addEventListener("click", () => setTimeout(check, 60));
   })();
 
-  /* ---------- Long lists: the first few, then "Show all" (player cards, highlight videos, the schedule, a past
-     season game by game), so a team's page isn't fifty screens long on a phone. A search link to a player or a
+  /* ---------- Long lists: the first few, then "Show all" (player cards, highlight videos, the schedule),
+     so a team's page isn't fifty screens long on a phone. A search link to a player or a
      game opens its list first (extras.js sends fx:show). ---------- */
   (function longLists() {
-    const LISTS = [["#players", 6, "players"], ["#videos", 3, "videos"], ["#upcoming", 6, null], ["#season-games", 10, null]];
+    const LISTS = [["#players", 6, "players"], ["#videos", 3, "videos"], ["#upcoming", 6, null], ["#results[data-cap]", 3, null]];
     const deep = /^#(p|g)=/.test(location.hash);
     const boxes = [];
     for (const [sel, n, word] of LISTS) {

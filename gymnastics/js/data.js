@@ -219,7 +219,7 @@ const TEAMS = {
     photos: [
       { src: "images/action/on-the-beam.jpg", caption: "On the beam", credit: "@danversfalconsathletics" }
     ],
-    historyNote: "State and sectional titles from the MIAA's all-time gymnastics champions list. State and North sectional finishes since 2015 from the MIAA's official results (Danvers didn't reach the state meet in 2017, 2018, 2022 or 2026); captains and honors from Salem News and Boston Globe stories reprinted on Masconomet gymnastics' site. Every Danvers gymnast's scores at the sectional and state meets since 2022–23 are under Past Seasons, and the Record Book lists the best Danvers scores at those meets since 2016.",
+    historyNote: "State and sectional titles from the MIAA's all-time gymnastics champions list. State and North sectional finishes since 2015 from the MIAA's official results (Danvers didn't reach the state meet in 2017, 2018, 2022 or 2026); captains and honors from Salem News and Boston Globe stories reprinted on Masconomet gymnastics' site. Every Danvers gymnast's scores at the sectional and state meets since 2022–23 are under Meet by Meet, and the Record Book lists the best Danvers scores at those meets since 2016.",
     titlesLabel: "MIAA state championships",
     titlesShort: "State titles",
     titleYear: "State title year",

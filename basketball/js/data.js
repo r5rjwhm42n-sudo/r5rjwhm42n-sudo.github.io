@@ -65,8 +65,7 @@ const TEAMS = {
     staff: [["Head coach", "Jabari Clarke", "Fourth season"], ["Assistant coach", "Jared McCarron"], ["JV coach", "Jani Mired"], ["Freshman coach", "Peter Spiros"]],
     about: [
       "Danvers boys basketball has won seven Northeastern Conference titles and three state championships. All three state titles came in a four-year run under coach John Walsh: Division 3 in 2012 and 2013, then Division 2 in 2015, when the Falcons went 27–0.",
-      "The Falcons play their home games in the Danvers High School Field House and face Northeastern Conference rivals Beverly, Peabody, Marblehead, Masconomet, Gloucester, Salem, Saugus, Swampscott and Winthrop.",
-      "Coaching staff as listed on the school's team page."
+      "The Falcons play their home games in the Danvers High School Field House and face Northeastern Conference rivals Beverly, Peabody, Marblehead, Masconomet, Gloucester, Salem, Saugus, Swampscott and Winthrop."
     ],
     statsNote: "Box scores from the stats the team posts on MaxPreps.",
     rosterNote: "The 2026–27 roster will be posted after tryouts, which began Monday, Nov. 30.",
@@ -576,8 +575,7 @@ const TEAMS = {
     staff: [["Head coach", "David Chisholm", "Fifth season · 2026 NEC Coach of the Year"], ["Assistant coaches", "Cheyenne Nessinger, Scott Shairs & Taylor Cross"], ["JV coach", "Patrick Ziemba"]],
     about: [
       "Danvers girls basketball is coming off the best season in program history: 19–2, a Northeastern Conference championship and the conference's Player of the Year in Angie Djoko, who finished her career with 1,001 points.",
-      "The program has won five conference titles in the record book and has four 1,000-point scorers. One of the most anticipated games each winter is the rivalry game with Beverly, when family and friends pack the field house.",
-      "Coaching staff as listed on the school's team page."
+      "The program has won five conference titles in the record book and has four 1,000-point scorers. One of the most anticipated games each winter is the rivalry game with Beverly, when family and friends pack the field house."
     ],
     statsNote: "Box scores from the stats the team posts on MaxPreps.",
     rosterNote: "The 2026–27 roster will be posted after tryouts, which began Monday, Nov. 30.",

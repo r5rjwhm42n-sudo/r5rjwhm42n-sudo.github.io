@@ -57,13 +57,13 @@
 </div></section>
 
 <section class="block"><div class="wrap">
-  <div class="section-head"><h2>Upcoming</h2></div>
-  <div class="card gamelist" id="upcoming"></div>
+  <div class="section-head"><h2>Results</h2></div>
+  <div class="card gamelist" id="results"></div>
 </div></section>
 
 <section class="block"><div class="wrap">
-  <div class="section-head"><h2>Results</h2></div>
-  <div class="card gamelist" id="results"></div>
+  <div class="section-head"><h2>Upcoming</h2></div>
+  <div class="card gamelist" id="upcoming"></div>
 </div></section>
 
 <section class="block"><div class="wrap">
@@ -75,14 +75,15 @@
 <div class="fx-chapter" id="stats">
 <div class="hero page-banner"><div class="wrap">
   <div class="eyebrow"><span data-t="season"></span> Season · <span data-t="label">Swim & Dive</span></div>
-  <h2 class="h1">The Team</h2>
-  <p>This winter's numbers, the roster and the coaches. Filter by event or search for an athlete; each card shows season totals and a meet-by-meet log.</p>
+  <h2 class="h1" data-t="statsH1">Player Stats</h2>
+  <p>Filter by event or search for an athlete. Each card shows season totals and a meet-by-meet log.</p>
 </div></div>
 
 <section class="block"><div class="wrap">
   <div class="section-head"><h2>Team</h2><span class="pill" id="stats-asof" hidden></span></div>
   <div class="strip" id="team-tiles"></div>
   <p class="sub fine" id="stats-note" hidden></p>
+  <p class="sub coach-line" id="coach-line" hidden></p>
 </div></section>
 
 <section class="block"><div class="wrap">
@@ -96,19 +97,9 @@
 </div></section>
 
 <section class="block"><div class="wrap">
-  <div class="section-head"><h2>Roster</h2></div>
+  <div class="section-head"><h2 data-t="players">Players</h2></div>
   <div class="filters" id="filters"></div>
   <div class="grid g3" id="players"></div>
-</div></section>
-
-<section class="block"><div class="wrap">
-  <div class="section-head"><h2>Coaching Staff</h2></div>
-  <div class="grid g4 staff" id="staff"></div>
-</div></section>
-
-<section class="block"><div class="wrap">
-  <div class="section-head"><h2>About the Program</h2></div>
-  <div class="card prose" id="about"></div>
 </div></section>
 </div>
 
@@ -118,6 +109,11 @@
   <h2 class="h1">Falcons History</h2>
   <p data-t="intro"></p>
 </div></div>
+
+<section class="block"><div class="wrap">
+  <div class="section-head"><h2>About the Program</h2></div>
+  <div class="card prose" id="about"></div>
+</div></section>
 
 <section class="block"><div class="wrap">
   <div class="section-head"><h2>Banners</h2></div>
@@ -165,13 +161,16 @@
 </div></section>
 
 <section class="block" id="seasons"><div class="wrap">
-  <div class="section-head"><h2>Past Seasons</h2></div>
+  <div class="section-head"><h2 data-t="bygame">Game by Game</h2></div>
   <p class="sub" data-t="past">Last winter's record and honors.</p>
   <div class="filters season-tabs" id="season-tabs" role="tablist" aria-label="Choose a season"></div>
   <div class="strip" id="season-tiles"></div>
   <dl class="card season-honors" id="season-honors"></dl>
-  <h3 class="keys-h bygame-h" data-t="bygame">Game by Game</h3>
-  <div class="card gamelist" id="season-games"></div>
+  <p class="pg-sum" id="season-sum"></p>
+  <div class="card table-scroll" id="season-table"><table class="records pg-table">
+    <thead><tr><th>Date</th><th>Result</th><th>Opponent</th></tr></thead>
+    <tbody id="season-games"></tbody>
+  </table></div>
   <p class="sub fine" id="season-note" hidden></p>
   <figure class="season-photo" id="season-photo" hidden></figure>
 </div></section>

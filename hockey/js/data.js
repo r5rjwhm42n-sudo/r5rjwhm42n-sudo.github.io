@@ -65,7 +65,7 @@ const TEAMS = {
     about: [
       "Danvers boys hockey has two state championships, in 1994 and 2001, and 11 Northeastern Conference titles. The Falcons play their home games at the Raymond J. Bourque Arena at Endicott College in Beverly.",
       "The Falcons skate in the Northeastern Conference against Gloucester, Marblehead, Masconomet, Saugus and Winthrop. The most anticipated games each winter are against rivals Beverly and Peabody.",
-      "The Danvers Hockey Boosters support the program at danversfalconshockey.com. Coaching staff as listed on the school's team page."
+      "The Danvers Hockey Boosters support the program at danversfalconshockey.com."
     ],
     rosterNote: "The 2026–27 roster will be posted after tryouts, which began Monday, Nov. 30.",
     schedule: [
