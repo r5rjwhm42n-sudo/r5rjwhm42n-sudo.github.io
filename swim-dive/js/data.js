@@ -22,7 +22,7 @@
 
    An ATHLETE on the roster: { name, pos: ["Freestyle"], grade: "Sr.", captain: true }
 
-   Sources: the school's team page.
+   Sources: the school's team page, ArbiterLive (schedule, scores) and the coach's meet recaps (results).
    ===================================================================== */
 
 const SPORT = {
@@ -43,8 +43,8 @@ const TEAMS = {
     label: "Swim & Dive",
     short: "Varsity",
     headCoach: "Meghan Beaulieu",
-    heroTitle: "Next up: the NEC diving meet Saturday",
-    preview: "The co-ed swimming and diving team opened at Peabody on Thursday, Dec. 17; the score will be added once it's posted. Next is the NEC diving meet at the Peabody YMCA on Saturday, Dec. 19, then a dual at Marblehead on Wednesday, Dec. 23. Three home meets at St. John's Prep follow in January.",
+    heroTitle: "Falcons open with a 99–85 win at Peabody",
+    preview: "The co-ed swimming and diving team opened with a 99–85 win at Peabody on Thursday, Dec. 17. Next is the NEC diving meet at the Peabody YMCA on Saturday, Dec. 19, then a dual at Marblehead on Wednesday, Dec. 23. Three home meets at St. John's Prep follow in January.",
     stripTile: ["State tournament", "D2 North", "Boys and girls · MIAA"],
     noScheduleNote: "This winter's meets haven't been posted yet. Practice began Monday, Nov. 30 at St. John's Prep.",
     scheduleNote: "The schedule is from the school's ArbiterLive page and can change. The NEC meet and the MIAA state meets follow for swimmers and divers who qualify.",
@@ -57,7 +57,34 @@ const TEAMS = {
     ],
     rosterNote: "The 2026–27 roster will be posted once the team is set.",
     schedule: [
-      { id: 1, date: "2026-12-17T19:30", opponent: "Peabody", mascot: "Tanners", home: false, league: true, site: "Peabody YMCA, Peabody", result: null },
+      { id: 1, date: "2026-12-17T19:30", opponent: "Peabody", mascot: "Tanners", home: false, league: true, site: "Peabody YMCA, Peabody", result: "W", us: 99, them: 85,
+        summary: "The Falcons opened with a 99–85 win at Peabody. Sophomore Max Scott won the 200 IM and 500 free, eighth-grader Spencer McLlarky the 100 butterfly and 100 backstroke and eighth-grader Andrew Calabrese the 200 free, and Danvers won the 200 medley and 400 free relays.",
+        results: [
+          ["200 medley relay", "Spencer McLlarky, Max Scott, Ben Hoctor, Caleb Clark", "1st", ""],
+          ["200 freestyle", "Andrew Calabrese", "1st", ""],
+          ["200 freestyle", "Lia DeMato", "2nd", ""],
+          ["200 freestyle", "Sean Callahan", "3rd", ""],
+          ["200 IM", "Max Scott", "1st", ""],
+          ["200 IM", "Caleb Clark", "3rd", ""],
+          ["200 IM", "Caitlin Clark", "4th", ""],
+          ["50 freestyle", "Ben Hoctor", "2nd", ""],
+          ["50 freestyle", "Eddie Nardone", "4th", ""],
+          ["Diving", "Taylor Landry", "2nd", ""],
+          ["Diving", "Amy Nako", "3rd", ""],
+          ["Diving", "Andy Hansen", "4th", ""],
+          ["100 butterfly", "Spencer McLlarky", "1st", ""],
+          ["100 butterfly", "Maddie Martin", "4th", ""],
+          ["500 freestyle", "Max Scott", "1st", ""],
+          ["500 freestyle", "Brian Callahan", "3rd", ""],
+          ["500 freestyle", "Olivia Zamore", "4th", ""],
+          ["100 backstroke", "Spencer McLlarky", "1st", ""],
+          ["100 backstroke", "Lia DeMato", "2nd", ""],
+          ["100 backstroke", "Marley Beaulieu", "4th", ""],
+          ["100 breaststroke", "Caitlin Clark", "4th", ""],
+          ["400 freestyle relay", "Spencer McLlarky, Max Scott, Taylor Landry, Lia DeMato", "1st", ""]
+        ],
+        resultsNote: "Places from coach Meghan Beaulieu's meet recap, which doesn't include times.",
+        sources: [{ label: "Coach Meghan Beaulieu's meet recap", url: null }] },
       { id: 9, date: "2026-12-19T13:00", name: "NEC diving meet", opponent: "Gloucester and six more teams", home: false, league: true, site: "Peabody YMCA, Peabody", result: null, notes: ["The Northeastern Conference diving meet at the Torigian Family YMCA in Peabody, with seven teams", "Listed as the NEC diving meet in the Peabody Weekly News schedule; ArbiterLive lists it as a seven-team meet"] },
       { id: 2, date: "2026-12-23T16:00", opponent: "Marblehead", mascot: "Magicians", home: false, league: true, site: "Lynch/van Otterloo YMCA, Marblehead", result: null },
       { id: 3, date: "2027-01-06T19:00", opponent: "Swampscott", mascot: "Big Blue", home: false, league: true, site: "Jewish Community Center, Marblehead", result: null },
@@ -69,7 +96,24 @@ const TEAMS = {
       { id: 8, date: "2027-01-27T18:30", opponent: "Masconomet", mascot: "Chieftains", home: true, league: true, site: "St. John's Prep, 72 Spring Street, Danvers", result: null, notes: ["A home meet at St. John's Prep"] },
       { id: 11, date: "2027-01-29T19:00", name: "NEC meet at the Peabody YMCA", opponent: "Gloucester and six more teams", home: false, league: true, site: "Peabody YMCA, Peabody", result: null, notes: ["A seven-team Northeastern Conference meet on the school's ArbiterLive schedule", "Last winter, the seven- and eight-team NEC meets on the schedule were listed as diving meets"] }
     ],
-    players: [],
+    players: [
+      { name: "Max Scott", pos: ["IM", "Freestyle"], grade: "So.", captain: false },
+      { name: "Andrew Calabrese", pos: ["Freestyle"], grade: "8th gr.", captain: false },
+      { name: "Spencer McLlarky", pos: ["Butterfly", "Backstroke"], grade: "8th gr.", captain: false },
+      { name: "Marley Beaulieu", pos: ["Backstroke"], grade: null, captain: false },
+      { name: "Sean Callahan", pos: ["Freestyle"], grade: null, captain: false },
+      { name: "Brian Callahan", pos: ["Freestyle"], grade: null, captain: false },
+      { name: "Caleb Clark", pos: ["IM"], grade: null, captain: false },
+      { name: "Caitlin Clark", pos: ["IM", "Breaststroke"], grade: null, captain: false },
+      { name: "Lia DeMato", pos: ["Freestyle", "Backstroke"], grade: null, captain: false },
+      { name: "Andy Hansen", pos: ["Diving"], grade: null, captain: false },
+      { name: "Ben Hoctor", pos: ["Freestyle"], grade: null, captain: false },
+      { name: "Taylor Landry", pos: ["Diving", "Freestyle"], grade: null, captain: false },
+      { name: "Maddie Martin", pos: ["Butterfly"], grade: null, captain: false },
+      { name: "Amy Nako", pos: ["Diving"], grade: null, captain: false },
+      { name: "Eddie Nardone", pos: ["Freestyle"], grade: null, captain: false },
+      { name: "Olivia Zamore", pos: ["Freestyle"], grade: null, captain: false }
+    ],
     pastIntro: "The last three winters, meet by meet, with team scores.",
     past: [
       {
@@ -118,7 +162,7 @@ const TEAMS = {
         post: "Zachary Cotter, 16th in the 100 backstroke at the Division 2 state meet",
         keyPlayers: [
           { name: "Zachary Cotter", note: "NEC All-Conference and a Salem News all-star." },
-          { name: "Max Scott", note: "NEC All-Conference. (The MIAA lists a Max Scott in the class of 2029, which doesn't fit; the sources disagree.)" },
+          { name: "Max Scott", note: "NEC All-Conference as an eighth-grader (class of 2029 in the MIAA's results; a sophomore this winter, per his coach)." },
           { name: "Caleb Clark", note: "NEC All-Star." }
         ]
       },
