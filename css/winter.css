@@ -213,3 +213,7 @@ table.records.results small.flag { font-family: var(--body, inherit); font-size:
   #filters .chip-row { max-width: 100%; margin-bottom: 10px; }
   #filters .search { display: block; width: 100%; max-width: none; margin-left: 0; }
 }
+
+/* the hero scoreboard's name column may shrink below its longest word, so the card keeps to the page width on a
+   phone; winter.js then shrinks the names and scores until each name fits */
+#scoreboard .sb-row .nm { min-width: 0; }

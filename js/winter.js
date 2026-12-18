@@ -1027,8 +1027,23 @@
     v.style.fontSize = "";
     for (let n = parseFloat(getComputedStyle(v).fontSize); v.clientWidth && v.scrollWidth > v.clientWidth && n > 16; n -= 1) v.style.fontSize = `${n - 1}px`;
   });
-  fitTiles();
-  if (document.fonts?.ready) document.fonts.ready.then(fitTiles);
+  /* a hero scoreboard too wide for a phone ("MASCONOMET" beside "24.5"): the team names shrink first, all rows alike,
+     down to 20px; then the scores, since the score is the main number; then the names again as a last resort */
+  const fitBoard = () => {
+    const rows = $$("#scoreboard .sb-row");
+    const names = rows.map((r) => $(".nm", r)), scores = rows.map((r) => $(".pts", r)).filter(Boolean);
+    [...names, ...scores].forEach((e) => (e.style.fontSize = ""));
+    const over = () => names.some((nm) => nm.clientWidth && nm.scrollWidth > nm.clientWidth);
+    const shrink = (els, floor) => {
+      for (let n = els.length ? parseFloat(getComputedStyle(els[0]).fontSize) : 0; over() && n > floor; ) { n -= 1; els.forEach((e) => (e.style.fontSize = `${n}px`)); }
+    };
+    shrink(names, 20);
+    shrink(scores, 36);
+    shrink(names, 16);
+  };
+  const fit = () => { fitTiles(); fitBoard(); };
+  fit();
+  if (document.fonts?.ready) document.fonts.ready.then(fit);
   let fitWait;
-  addEventListener("resize", () => { clearTimeout(fitWait); fitWait = setTimeout(fitTiles, 150); });
+  addEventListener("resize", () => { clearTimeout(fitWait); fitWait = setTimeout(fit, 150); });
 })();
