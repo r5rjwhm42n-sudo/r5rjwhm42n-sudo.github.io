@@ -704,7 +704,7 @@
       const other = games.filter((g) => !["W", "L", "T"].includes(g[4]));
       const cx = other.filter((g) => !g[4] && /cancel/i.test(g[7] || "")).length, placed = other.filter((g) => g[4]).length;
       const why = [cx && `${cx} cancelled`, placed && plural(placed, "team placing"), other.length - cx - placed && `${other.length - cx - placed} without a score`].filter(Boolean).join(" · ");
-      $("#season-sum").innerHTML = games.length ? `<b>${esc(s.season)}</b> · ${plural(games.length, S.game)} on file${s.record ? ` · results ${esc(s.record)}` : ""}${why ? ` · ${why}` : ""}` : "";
+      $("#season-sum").innerHTML = games.length ? `<b>${esc(s.season)}</b> · ${plural(games.length, S.game)} on file${s.record ? S.game === "meet" ? ` · ${esc(s.record)} in duals` : ` · results ${esc(s.record)}` : ""}${why ? ` · ${why}` : ""}` : "";   // a meet's record counts duals, and one meet can hold several
       $("#season-sum").hidden = !games.length;
       $("#season-games").innerHTML = games.length ? games.map(pastRow).join("") : `<tr><td colspan="3" class="pg-none">${esc(s.gamesNote || "Game-by-game results for this season aren't on file.")}</td></tr>`;
       /* results (optional): a season's state meets, athlete by athlete —
