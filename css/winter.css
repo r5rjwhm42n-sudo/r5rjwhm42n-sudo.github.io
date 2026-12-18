@@ -182,3 +182,34 @@ dialog.modal > .modal-close.pinned:hover { background: var(--navy, #0b1f4d); }
 .modal-body .modal-results + .fine { margin-top: 8px; font-size: 14px; color: var(--muted); }
 
 .modal-body p.unofficial { margin-top: 10px; }
+
+/* a mark's personal-best (PR) or season-best (SB) flag in a meet's results */
+table.records.results small.flag { font-family: var(--body, inherit); font-size: 11px; font-weight: 700; letter-spacing: .06em; color: var(--muted); margin-left: 3px; vertical-align: 2px; }
+/* a result that's in but not yet scored ("Score not posted yet") wraps on a phone instead of widening the row */
+.game .result.cancelled.pending { white-space: normal; line-height: 1.25; max-width: 11em; }
+/* a tile with a long word (a past season's meet name) shares its row instead of pushing the page wider than a phone */
+.strip > .tile { min-width: 0; overflow-wrap: break-word; }
+/* the track pace calculator stacks on a phone; a long sponsor tag on a schedule row wraps */
+@media (max-width: 720px) { .pace-grid { grid-template-columns: minmax(0, 1fr); } }
+.game > div:nth-child(2) { min-width: 0; }
+.game .meta .tag { white-space: normal; }
+.player-log .nw { white-space: nowrap; }
+.player-log .note { color: var(--muted); font-style: italic; }
+
+/* roster filter chips: a row of their own; on a phone one row that swipes sideways (like the Record Book's event
+   buttons), each chip at least 40px tall */
+#filters .chip-row { display: flex; flex-wrap: wrap; gap: 8px; }
+@media (max-width: 720px) {
+  #filters .chip-row { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-bottom: 4px; -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent); }
+  #filters .chip-row::-webkit-scrollbar { display: none; }
+  #filters .chip { flex: none; min-height: 40px; }
+}
+/* a roster card's stat boxes: 3 + 2 on a narrow phone so each label stays readable */
+@media (max-width: 400px) { .player-stats { grid-template-columns: repeat(auto-fit, minmax(84px, 1fr)); } }
+/* a long tile value ("619–410–125") stays on one line on a narrow phone; winter.js shrinks it to fit its tile */
+@media (max-width: 400px) { .strip > .tile .v.long:not(:has(.words)) { font-size: 24px; } }
+@media (max-width: 720px) {   /* chips above, the search box below at full width */
+  #filters { display: block; }
+  #filters .chip-row { max-width: 100%; margin-bottom: 10px; }
+  #filters .search { display: block; width: 100%; max-width: none; margin-left: 0; }
+}

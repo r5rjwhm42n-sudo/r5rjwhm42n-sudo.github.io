@@ -37,6 +37,7 @@ const SPORT = {
   game: "meet", games: "meets", players: "wrestlers", start: "Start Time",
   scoreWord: "Team points", lineTitle: "", periods: [], boxTitle: "Results",
   stats: [["w", "Wins", "win"], ["pin", "Pins", "pin"]],
+  logNote: "Bout-by-bout results not posted",   // under a wrestler's season totals until bouts are on file
   ties: false, spanYears: true
 };
 

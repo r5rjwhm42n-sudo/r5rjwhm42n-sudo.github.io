@@ -11,7 +11,8 @@
      scrimmage: true   not counted in the record
      result: "W" / "L" (null until it's played), us, them
      line:   { us: [12, 15, 9, 18], them: [10, 11, 14, 16] }   points by quarter
-     stats:  { "Player Name": { pts: 18, reb: 7, ast: 3 }, ... }   adds up into the roster
+     stats:  { "Player Name": { pts: 18, reb: 7, ast: 3, stl: 2, blk: 1, tpm: 2 }, ... }   adds up into the roster;
+             a player who played and didn't score is listed with {}
      summary: a short recap    notes: ["bullet", ...]
      sources: [{ label, url }]    replay: a full-game video link
      watch: the game's own stream page (an NFHS Network event, a Hudl broadcast) · watchNote: a line under
@@ -33,8 +34,9 @@
 const SPORT = {
   key: "basketball", name: "Basketball", season: "2026–27",
   game: "game", games: "games", players: "players", start: "Tip-off",
-  scoreWord: "Points", lineTitle: "Score by Quarter", periods: ["1st", "2nd", "3rd", "4th"], boxTitle: "Scoring",
-  stats: [["pts", "Points", "point"], ["reb", "Rebounds", "rebound"], ["ast", "Assists", "assist"]],
+  scoreWord: "Points", lineTitle: "Score by Quarter", periods: ["1st", "2nd", "3rd", "4th"], boxTitle: "Box Score",
+  stats: [["pts", "Points", "point"], ["reb", "Rebounds", "rebound"], ["ast", "Assists", "assist"], ["stl", "Steals", "steal"], ["blk", "Blocks", "block"], ["tpm", "3-pointers", "3-pointer", "3-pt"]],
+  groups: { Guards: ["PG", "SG", "G"], Forwards: ["SF", "PF", "F"], Centers: ["C"] },
   ties: false, spanYears: true
 };
 
@@ -66,7 +68,7 @@ const TEAMS = {
       "The Falcons play their home games in the Danvers High School Field House and face Northeastern Conference rivals Beverly, Peabody, Marblehead, Masconomet, Gloucester, Salem, Saugus, Swampscott and Winthrop.",
       "Coaching staff as listed on the school's team page."
     ],
-    statsAsOf: "Only each game's top scorers are on file so far, from MaxPreps' game recaps of the team's own stats.",
+    statsNote: "Box scores from the stats the team posts on MaxPreps.",
     rosterNote: "The 2026–27 roster will be posted after tryouts, which began Monday, Nov. 30.",
     schedule: [
       {
@@ -85,18 +87,23 @@ const TEAMS = {
         name: "Scrimmage at Lynn Tech", notes: ["A second preseason scrimmage, two days before the opener", "Not counted in the record"] },
       { id: 2, date: "2026-12-11T17:00", opponent: "Marblehead", mascot: "Magicians", home: false, league: true, tag: "Markowitz Memorial", site: "Salem Academy Charter School (Read Gymnasium), Salem", result: "L", us: 36, them: 58,
         summary: "Danvers opened the season with a 58–36 Northeastern Conference loss to Marblehead in the semifinals of the Zach Markowitz Memorial Tournament at Salem Academy's Read Gymnasium. Cole Andrews led the Falcons with 11 points and six rebounds, and Matthew McCrea added 8 points and three steals.",
-        stats: { "Cole Andrews": { pts: 11, reb: 6 }, "Matthew McCrea": { pts: 8 } },
+        stats: { "Cole Andrews": { pts: 11, reb: 6, ast: 1, stl: 1, tpm: 3 }, "Matthew McCrea": { pts: 8, ast: 4, stl: 3 }, "Reece Leshin": { pts: 6, reb: 4, blk: 1 }, "Maher Bourote": { pts: 5, reb: 9, ast: 1 }, "Andrew Dos Santos": { pts: 3, reb: 4, tpm: 1 }, "Camden Sillars": { pts: 3, reb: 3, ast: 2, tpm: 1 }, "Miguelangel Mendez Moreno": { stl: 1, blk: 2 }, "Darrian Harris": { reb: 3, ast: 1 }, "Jordan Fernandez": {} },
         notes: ["A semifinal of the fifth annual Zach Markowitz Memorial Tournament, hosted by Salem Academy; it also counts as a Northeastern Conference game", "Marblehead won the tournament the next day, beating Bishop Fenwick 57–39 in the final", "Tournament name and round from the Boston Globe's scoreboard and The Daily Item"],
-        sources: [{ label: "Roundup (The Daily Item)", url: "https://itemlive.com/2026/12/11/roundup-clutch-moments-help-saugus-earn-win/" },
+        sources: [{ label: "Box score (MaxPreps)", url: "https://www.maxpreps.com/ma/basketball/game/danvers-vs-marblehead/12-11-2026/?c=714d6fd4-af9a-471d-a247-6bb8fcf9df69&tab=Stats" },
+          { label: "Roundup (The Daily Item)", url: "https://itemlive.com/2026/12/11/roundup-clutch-moments-help-saugus-earn-win/" },
           { label: "Marblehead Current", url: "https://marbleheadcurrent.org/2026/12/15/mhs-basketball-magicians-secure-salem-academys-zach-markowitz-memorial-tournament-title-to-begin-new-season/" },
           { label: "MaxPreps recap (team stats)", url: "https://www.maxpreps.com/news/pKP-shqf1kS8uDAUHt28NA/basketball-recap-tough-loss-for-danvers.htm" }] },
       { id: 22, date: "2026-12-12T11:00", opponent: "Salem Academy", mascot: "Navigators", home: false, league: false, tournament: true, tag: "Markowitz Memorial", site: "Salem Academy Charter School (Read Gymnasium), Salem", result: "L", us: 49, them: 53,
         summary: "Host Salem Academy beat the Falcons 53–49 on the second day of the Zach Markowitz Memorial Tournament, a day after Danvers lost to Marblehead. Cole Andrews led the Falcons with 14 points and six rebounds, freshman Camden Sillars added 12, and Danvers grabbed 12 offensive rebounds.",
-        stats: { "Cole Andrews": { pts: 14, reb: 6 }, "Camden Sillars": { pts: 12 } },
-        sources: [{ label: "MaxPreps recap (team stats)", url: "https://www.maxpreps.com/news/8_sOzemdf0GRRTeA13G3Dw/basketball-recap-danvers-comes-up-short-against-salem-academy-charter.htm" }],
+        stats: { "Cole Andrews": { pts: 14, reb: 6, ast: 3, stl: 2, tpm: 4 }, "Camden Sillars": { pts: 12, ast: 1, stl: 1, tpm: 4 }, "Matthew McCrea": { pts: 6, reb: 9, ast: 6, stl: 1, tpm: 2 }, "Miguelangel Mendez Moreno": { pts: 6, reb: 4, ast: 1, stl: 2 }, "Maher Bourote": { pts: 6, reb: 8, ast: 2, stl: 1 }, "Max Burke": { pts: 3, reb: 2, tpm: 1 }, "Darrian Harris": { pts: 2, reb: 2, stl: 1 }, "Andrew Dos Santos": { reb: 1, ast: 2, blk: 1 }, "Reece Leshin": { reb: 2, ast: 1, stl: 1 } },
+        sources: [{ label: "Box score (MaxPreps)", url: "https://www.maxpreps.com/ma/basketball/game/danvers-vs-salem-academy-charter/12-12-2026/?c=08afbe87-bb3c-459b-ad97-556b93bd26c1&tab=Stats" },
+          { label: "MaxPreps recap (team stats)", url: "https://www.maxpreps.com/news/8_sOzemdf0GRRTeA13G3Dw/basketball-recap-danvers-comes-up-short-against-salem-academy-charter.htm" }],
         notes: ["The second day of the Zach Markowitz Memorial Tournament at Salem Academy, after the Dec. 11 semifinal with Marblehead", "Final score from Salem Academy athletics, High School on SI and ArbiterLive"] },
       { id: 3, date: "2026-12-16T18:30", opponent: "Essex Tech", mascot: "Hawks", home: false, league: false, site: "Essex Tech, Hathorne", result: "W", us: 50, them: 45,
-        summary: "Danvers earned its first win of the season, beating crosstown Essex Tech 50–45 in Hathorne." },
+        stats: { "Miguelangel Mendez Moreno": { pts: 17, reb: 7, ast: 2, stl: 2, blk: 1 }, "Reece Leshin": { pts: 8, reb: 7, ast: 1, stl: 1, blk: 1 }, "Matthew McCrea": { pts: 6, reb: 2, ast: 5, stl: 1 }, "Maher Bourote": { pts: 6, reb: 4, ast: 1, blk: 1 }, "Andrew Dos Santos": { pts: 5, reb: 6, ast: 3, stl: 4, tpm: 1 }, "Cole Andrews": { pts: 4, reb: 1, ast: 2, stl: 2, tpm: 1 }, "Camden Sillars": { pts: 3, reb: 1, tpm: 1 }, "Darrian Harris": { stl: 2 }, "Max Burke": { reb: 1 }, "Adrian Shehu": {} },
+        summary: "Danvers earned its first win of the season, beating crosstown Essex Tech 50–45 in Hathorne. Miguelangel Mendez Moreno led the Falcons with 17 points and 7 rebounds, Reece Leshin added 8 points and 7 rebounds, and Andrew Dos Santos had 4 steals.",
+        notes: ["The team's MaxPreps box score adds up to 49 of Danvers' 50 points, so one point isn't credited to a player"],
+        sources: [{ label: "Box score (MaxPreps)", url: "https://www.maxpreps.com/ma/basketball/game/danvers-vs-essex-north-shore-agric-and-tech-school-hathorne/12-16-2026/?c=0ec05dc1-d839-45da-b7cf-0ae9aca7c2ff&tab=Stats" }] },
       { id: 4, tickets: { label: "Buy tickets", note: "Winthrop sells tickets online on GoFan.", url: "https://gofan.co/event/7146891?schoolId=MA14553" }, date: "2026-12-18T18:30", opponent: "Winthrop", mascot: "Vikings", home: false, league: true, site: "Winthrop High School, Winthrop", result: null },
       { id: 5, date: "2026-12-28T16:30", opponent: "Excel Academy", home: false, league: false, site: "Gloucester High School Field House, Gloucester", result: null, neutral: true },
       {
@@ -130,17 +137,17 @@ const TEAMS = {
     ],
     players: [
       { name: "Andrew Dos Santos", num: 1, pos: ["SG", "SF"], grade: "Sr.", captain: false },
-      { name: "Matthew McCrea", num: 2, pos: [], grade: "Jr.", captain: false },
-      { name: "Jordan Fernandez", num: 3, pos: [], grade: "Sr.", captain: false },
+      { name: "Matthew McCrea", num: 2, pos: ["PG"], grade: "Jr.", captain: false },
+      { name: "Jordan Fernandez", num: 3, pos: ["G"], grade: "Sr.", captain: false },
       { name: "Cole Andrews", num: 4, pos: ["SG"], grade: "Sr.", captain: false },
-      { name: "Max Burke", num: 10, pos: [], grade: "So.", captain: false },
-      { name: "Miguelangel Mendez Moreno", num: 11, pos: [], grade: "Jr.", captain: false },
-      { name: "Adrian Shehu", num: 12, pos: [], grade: "So.", captain: false },
-      { name: "Camden Sillars", num: 15, pos: [], grade: "Fr.", captain: false },
-      { name: "Reece Leshin", num: 20, pos: [], grade: "So.", captain: false },
+      { name: "Max Burke", num: 10, pos: ["G"], grade: "So.", captain: false },
+      { name: "Miguelangel Mendez Moreno", num: 11, pos: ["SF", "PF"], grade: "Jr.", captain: false },
+      { name: "Adrian Shehu", num: 12, pos: ["G"], grade: "So.", captain: false },
+      { name: "Camden Sillars", num: 15, pos: ["G", "F"], grade: "Fr.", captain: false },
+      { name: "Reece Leshin", num: 20, pos: ["SF"], grade: "So.", captain: false },
       { name: "Maher Bourote", num: 21, pos: [], grade: "Jr.", captain: false },
-      { name: "Elliot Esslinger", num: 23, pos: [], grade: "Sr.", captain: false },
-      { name: "Darrian Harris", num: 24, pos: [], grade: "Jr.", captain: false }
+      { name: "Elliot Esslinger", num: 23, pos: ["G", "F"], grade: "Sr.", captain: false },
+      { name: "Darrian Harris", num: 24, pos: ["F", "G"], grade: "Jr.", captain: false }
     ],
     past: [
       {
@@ -572,17 +579,20 @@ const TEAMS = {
       "The program has won five conference titles in the record book and has four 1,000-point scorers. One of the most anticipated games each winter is the rivalry game with Beverly, when family and friends pack the field house.",
       "Coaching staff as listed on the school's team page."
     ],
-    statsAsOf: "Only the players named in MaxPreps' game recaps of the team's own stats are on file so far.",
+    statsNote: "Box scores from the stats the team posts on MaxPreps.",
     rosterNote: "The 2026–27 roster will be posted after tryouts, which began Monday, Nov. 30.",
     schedule: [
       { id: 1, date: "2026-12-07T18:00", opponent: "Somerville", mascot: "Highlanders", home: true, league: false, scrimmage: true, site: "Danvers High School, Danvers", result: null },
       { id: 2, date: "2026-12-11T19:00", opponent: "Peabody", mascot: "Tanners", home: false, league: true, site: "Peabody Veterans Memorial High School, Peabody", result: "W", us: 52, them: 34,
-        summary: "The defending Northeastern Conference champions opened the season with a 52–34 league win at Peabody.",
-        sources: [{ label: "Peabody Weekly News roundup", url: "https://peabodyweeklynews.com/2026/12/15/roundup-nunes-in-no-time/" }] },
+        stats: { "Annabel Boyd": { pts: 15, reb: 2, ast: 2, stl: 7, tpm: 5 }, "Stella Shairs": { pts: 11, reb: 3, ast: 2, tpm: 3 }, "Kyla Moroney": { pts: 8, reb: 7, ast: 1, stl: 1 }, "Kendall Murphy": { pts: 8, reb: 3, ast: 2, stl: 1, tpm: 1 }, "Sienna Lynch": { pts: 5, reb: 15, ast: 4, stl: 3, blk: 1 }, "Avery Baril": { pts: 3, reb: 3, ast: 3 }, "Raegan Cassidy": { pts: 2 }, "Sienna Goldberg": { reb: 1 } },
+        summary: "The defending Northeastern Conference champions opened the season with a 52–34 league win at Peabody. Annabel Boyd led the Falcons with 15 points, five 3-pointers and 7 steals, Stella Shairs added 11 points, and Sienna Lynch pulled down 15 rebounds.",
+        sources: [{ label: "Box score (MaxPreps)", url: "https://www.maxpreps.com/ma/basketball/girls/game/danvers-vs-peabody-veterans-memorial/12-11-2026/?c=0e2a1ed5-8647-4462-9bad-c10e08da1602&tab=Stats" },
+          { label: "Peabody Weekly News roundup", url: "https://peabodyweeklynews.com/2026/12/15/roundup-nunes-in-no-time/" }] },
       { id: 3, date: "2026-12-14T18:00", opponent: "Melrose", mascot: "Red Hawks", home: false, league: false, site: "Melrose Middle School, Melrose", result: "L", us: 46, them: 48,
         summary: "Danvers lost a 48–46 nonleague game at Melrose, its first loss of the season. Annabel Boyd had 9 points and four steals.",
-        stats: { "Annabel Boyd": { pts: 9 } },
-        sources: [{ label: "MaxPreps game report (team stats)", url: "https://www.maxpreps.com/news/bHd2ENiBo0OPNZrvWuFG8A/annabel-boyd-game-report-@-melrose.htm" }] },
+        stats: { "Kendall Murphy": { pts: 11, reb: 5, ast: 1, stl: 1 }, "Sienna Lynch": { pts: 10, reb: 4, ast: 1, stl: 1, tpm: 2 }, "Annabel Boyd": { pts: 9, reb: 3, ast: 2, stl: 4 }, "Avery Baril": { pts: 6, reb: 2, ast: 2, stl: 1 }, "Kyla Moroney": { pts: 6, reb: 9, ast: 2, stl: 2, blk: 1 }, "Stella Shairs": { pts: 4, reb: 2, ast: 1, blk: 1 }, "Sienna Goldberg": { reb: 2, stl: 1 } },
+        sources: [{ label: "Box score (MaxPreps)", url: "https://www.maxpreps.com/ma/basketball/girls/game/danvers-vs-melrose-red-hawks/12-14-2026/?c=22869f35-40cc-4132-a2b1-f4ce187b5013&tab=Stats" },
+          { label: "MaxPreps game report (team stats)", url: "https://www.maxpreps.com/news/bHd2ENiBo0OPNZrvWuFG8A/annabel-boyd-game-report-@-melrose.htm" }] },
       { id: 4, tickets: { label: "Buy tickets", note: "Danvers sells tickets on GoFan: $7 for adults, $5 for students and seniors.", url: "https://gofan.co/event/7166511?schoolId=MA14553" }, spotlight: { kicker: "Home opener", blurb: "The defending Northeastern Conference champions play their first regular-season home game since a 19–2 season, the best in program history." }, watch: "https://www.youtube.com/watch?v=gJqEj8l7y1o", watchBy: "DCAT (YouTube)", watchNote: "Danvers Community Access Television streams the game free on YouTube. The NFHS Network carries it too, with a subscription.", date: "2026-12-18T18:30", opponent: "Winthrop", mascot: "Vikings", home: true, league: true, site: "Danvers High School Gym, Danvers", result: null },
       { id: 5, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gam80b8b571d4", date: "2026-12-28T17:00", opponent: "Hamilton-Wenham", mascot: "Generals", home: true, league: false, site: "Danvers High School Gym, Danvers", result: null },
       {

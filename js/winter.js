@@ -101,7 +101,7 @@
   const cap = (s) => s[0].toUpperCase() + s.slice(1);
   const last = (name) => name.split(" ").slice(1).join(" ") || name;
   const initials = (name) => name.split(" ").map((w) => w[0]).join("").slice(0, 2);
-  const tile = ([k, v, d]) => `<div class="card tile"><div class="k">${k}</div><div class="v count ${String(v).length > 8 ? "long" : ""}">${v}</div><div class="d">${d}</div></div>`;
+  const tile = ([k, v, d]) => `<div class="card tile"><div class="k">${k}</div><div class="v count ${String(v).length > 8 ? "long" : ""}">${v}</div><div class="d">${String(d).replace(/([A-Za-z])\/([A-Za-z])/g, "$1/<wbr>$2")}</div></div>`;   // a co-op name ("Hamilton-Wenham/Manchester Essex") may wrap after its slash
   /* a winter season is listed by the year it ended: 2026 reads "2025–26" */
   const span = (year) => (S.spanYears && /^\d{4}$/.test(String(year)) ? `${year - 1}–${String(year).slice(2)}` : String(year));
   /* a conference finish from the record book ("4th in Lynch", "NEC Champs") as a big word and a small line */
@@ -116,21 +116,38 @@
   const hide = (el, yes) => { const sec = el && el.closest("section"); if (sec) sec.hidden = yes; };
 
   /* ---------- Player numbers, added up from each game's stats in data.js ----------
-     a game's stats: { "Player Name": { pts: 18 }, ... } using the keys in SPORT.stats */
-  const STATS = S.stats || [];
+     a game's stats: { "Player Name": { pts: 18 }, ... } using the keys in SPORT.stats; a player who played without
+     a stat is listed with {}.
+     A meet sport (no SPORT.stats) adds up its athletes' event results instead, as the cross country site does:
+     results: [[event, athlete (a relay lists its athletes, comma-separated), place ("1st of 12"), mark, flag ("PR"/"SB")]] */
+  const placeNo = (place) => { const m = String(place || "").match(/^(\d+)(?:st|nd|rd|th)\b/); return m ? +m[1] : null; };
+  const MEETS = GAMES.filter((g) => g.results?.length);   // a meet's results can be posted before its team score
+  const MEET = !(S.stats || []).length && MEETS.length > 0;
+  /* [key, title, word, short label for a card's stat box] */
+  const STATS = MEET ? [["wins", "Event wins", "event win", "Wins"], ["top3", "Top-3 finishes", "top-3 finish", "Top 3"], ["pr", "Personal bests", "personal best", "PRs"]] : S.stats || [];
   const tally = {};
   played.forEach((g) => Object.entries(g.stats || {}).forEach(([name, line]) => {
     const t = (tally[name] ??= { totals: {}, games: {} });
     t.games[g.id] = line;
     STATS.forEach(([key]) => { if (line[key]) t.totals[key] = (t.totals[key] || 0) + line[key]; });
   }));
+  const entered = (name, who) => String(who).split(/\s*,\s*/).includes(name);
+  const varsity = (event) => !/\bJV\b/.test(event);   // junior varsity races are in an athlete's log but not the wins and top-3 counts
   const PLAYERS = (T.players || []).map((p) => {
     const t = tally[p.name] || { totals: {}, games: {} };
     const totals = { ...t.totals };   // a player's own totals (from games without a box score) add to the games' numbers
     Object.entries(p.totals || {}).forEach(([key, n]) => { totals[key] = (totals[key] || 0) + n; });
-    return { ...p, pos: p.pos || [], totals, games: t.games };
+    /* a meet athlete's log: [meet, [their result rows]] for every meet they competed in */
+    const log = MEET ? MEETS.map((g) => [g, g.results.filter(([, who]) => entered(p.name, who))]).filter(([, rows]) => rows.length) : [];
+    log.forEach(([, rows]) => rows.forEach(([event, , place, , flag]) => {
+      const n = varsity(event) ? placeNo(place) : null;
+      if (n === 1) totals.wins = (totals.wins || 0) + 1;
+      if (n && n <= 3) totals.top3 = (totals.top3 || 0) + 1;
+      if (/^P[RB]$/i.test(flag || "")) totals.pr = (totals.pr || 0) + 1;
+    }));
+    return { ...p, pos: p.pos || [], totals, games: t.games, log };
   });
-  const logLine = (line) => STATS.filter(([key]) => line[key]).map(([key, , word]) => plural(line[key], word)).join(", ");
+  const logLine = (line) => STATS.filter(([key]) => line[key]).map(([key, , word]) => plural(line[key], word)).join(", ") || "Played";
   const hasStats = PLAYERS.some((p) => Object.keys(p.totals).length);
 
   /* ---------- Top bar, header, schedule strip ---------- */
@@ -189,7 +206,7 @@
       : g.result
       ? `<div class="result"><span class="wl ${g.result}">${g.result}</span>${scoreOf(g)}</div>`
       : g.place ? `<div class="result placed">${esc(g.place)}${g.score != null ? `<small>${esc(g.score)}</small>` : ""}</div>`
-      : awaiting(g) ? `<div class="result cancelled">${esc(g.resultNote || (g.scrimmage ? "Scrimmage" : ""))}</div>`
+      : awaiting(g) ? `<div class="result cancelled pending">${esc(g.resultNote || (g.scrimmage ? "Scrimmage" : ""))}</div>`
       : `<div class="result upcoming">${startOf(g) || "Time TBA"}</div>`;
     return `
       <button class="game ${g.cancelled ? "is-cancelled" : ""}" data-game="${g.id}">
@@ -259,7 +276,7 @@
     if (g.results?.length) {
       body += `<h4>${esc(US)} ${esc(S.boxTitle || "Results")}</h4><div class="table-scroll modal-results"><table class="records results">
           <thead><tr>${["Event", "Athlete", "Place", "Mark"].map((h) => `<th>${h}</th>`).join("")}</tr></thead>
-          <tbody>${g.results.map(([e, a, p, mk]) => `<tr><td>${esc(e)}</td><td>${esc(a)}</td><td class="yr">${esc(p)}</td><td class="yr">${esc(mk)}</td></tr>`).join("")}</tbody>
+          <tbody>${g.results.map(([e, a, p, mk, flag]) => `<tr><td>${esc(e)}</td><td>${esc(a)}</td><td class="yr">${esc(p)}</td><td class="yr">${esc(mk)}${flag ? ` <small class="flag" title="${/^S/i.test(flag) ? "Season best" : "Personal best"}">${esc(flag)}</small>` : ""}</td></tr>`).join("")}</tbody>
         </table></div>${g.resultsNote ? `<p class="fine">${esc(g.resultsNote)}</p>` : ""}`;
     }
     if (g.notes?.length) body += `<h4>Notes</h4><ul>${g.notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>`;
@@ -306,7 +323,9 @@
     return groups.some(([, ns]) => ns.length > 1) ? parts.join(", ") : `${parts.slice(0, -1).join(", ")} & ${parts[parts.length - 1]}`;
   };
   function leaders() {
-    return STATS.filter(([key]) => PLAYERS.some((p) => p.totals[key])).slice(0, 3).map(([key, title]) => {   // categories nobody has yet stay off
+    const bestOf = (key) => Math.max(...PLAYERS.map((p) => p.totals[key] || 0), 0);
+    /* categories nobody has yet stay off, and so does one where a crowd shares a single (a dozen athletes with one PR) */
+    return STATS.filter(([key]) => bestOf(key) && !(bestOf(key) === 1 && PLAYERS.filter((p) => p.totals[key] === 1).length > 3)).slice(0, 3).map(([key, title]) => {
       const best = Math.max(...PLAYERS.map((p) => p.totals[key] || 0), 0);
       const top = PLAYERS.filter((p) => best && p.totals[key] === best);
       const shown = top.length ? tied(top) : "";
@@ -433,7 +452,7 @@
       (next ? `<button class="card next-game" data-game="${next.id}">
         <div>
           <div class="k">${played.length ? `Next ${S.game}` : "Season opener"}</div>
-          <h3>${vs(next)} ${esc(who(next))}</h3>
+          <h3>${vs(next)} ${esc(who(next)).replace(/\//g, "/<wbr>")}</h3>
           <div class="meta">${esc([dayOf(next, dateLong), startOf(next), next.site].filter(Boolean).join(" · "))}</div>
           ${streams(next) ? `<div class="meta live-on">▶ Live on ${esc(watchBy(next))}</div>` : ""}
         </div>
@@ -490,10 +509,67 @@
     $("#about").innerHTML = (T.about || []).map((p) => `<p>${esc(p)}</p>`).join("");
     hide($("#about"), !(T.about || []).length);
 
-    $("#stats-asof").textContent = T.statsAsOf || "";
-    $("#stats-asof").hidden = !T.statsAsOf;
+    /* ---------- the season in numbers, as on the fall sites' Player Stats page ---------- */
+    const apDay = (iso) => { const d = new Date(iso); return `${["Jan.", "Feb.", "March", "April", "May", "June", "July", "Aug.", "Sept.", "Oct.", "Nov.", "Dec."][d.getMonth()]} ${d.getDate()}`; };
+    const lastIn = (list) => (list.length ? apDay(list[list.length - 1].date) : "");
+    const counted = MEET ? MEETS : played.filter((g) => g.stats);
+    const asOf = T.statsAsOf || (counted.length ? `Through ${plural(counted.length, S.game)} (${lastIn(counted)})` : "");
+    $("#stats-asof").textContent = asOf;
+    $("#stats-asof").hidden = !asOf;
+    const tiles = $("#team-tiles");
+    if (tiles) {
+      const n = withScore.length, diff = pf - pa;
+      const rows = MEETS.flatMap((g) => g.results);
+      const athletes = new Set(rows.flatMap(([, who]) => String(who).split(/\s*,\s*/)));
+      const recTile = ["Record", record, T.noLeague ? plural(played.length, S.game) : `NEC ${rec((g) => g.league)}`];
+      tiles.innerHTML = (MEET ? [
+        recTile,
+        ["Event wins", rows.filter(([e, , pl]) => varsity(e) && placeNo(pl) === 1).length, `in ${plural(MEETS.length, S.game)}, relays included`],
+        ["Top-3 finishes", rows.filter(([e, , pl]) => varsity(e) && placeNo(pl) && placeNo(pl) <= 3).length, rows.some(([e]) => !varsity(e)) ? "varsity 1st, 2nd and 3rd places" : "1st, 2nd and 3rd places"],
+        rows.some((r) => r[4]) ? ["Personal bests", rows.filter((r) => /^P[RB]$/i.test(r[4] || "")).length, "PRs, as athletic.net marks them"] : ["Athletes", athletes.size, "with a posted result"]
+      ] : n ? [
+        recTile,
+        [`${S.scoreWord} per ${S.game}`, (pf / n).toFixed(1), `${pf} in ${plural(n, S.game)}`],
+        ["Allowed per " + S.game, (pa / n).toFixed(1), `${pa} allowed`],
+        ["Average margin", (diff > 0 ? "+" : diff < 0 ? "−" : "") + Math.abs(diff / n).toFixed(1), `${diff > 0 ? "+" : diff < 0 ? "−" : ""}${Math.abs(diff)} for the season`]
+      ] : []).map(tile).join("");
+      const note = $("#stats-note");
+      if (note) { note.textContent = T.statsNote || ""; note.hidden = !T.statsNote; }
+      hide(tiles, !tiles.innerHTML);
+    }
     $("#leaders").innerHTML = hasStats ? leaders() : "";
     hide($("#leaders"), !hasStats);
+
+    /* ---------- the chart: each player's numbers as a bar, split in two like the fall sites' scoring chart ---------- */
+    const chart = $("#chart");
+    if (chart) {
+      const has = (k) => STATS.some(([key]) => key === k);
+      const v = (p, k) => p.totals[k] || 0;
+      const gp = (p) => Object.keys(p.games).length || 1;
+      const spec = MEET ? { title: "Top-3 finishes", pill: "Wins + 2nd and 3rd places", parts: [["Event wins", (p) => v(p, "wins")], ["2nd or 3rd", (p) => v(p, "top3") - v(p, "wins")]], total: (p) => v(p, "top3"), small: (p) => (v(p, "wins") ? plural(v(p, "wins"), "win") : ""), empty: "No top-3 finishes yet." }
+        : has("pts") ? { title: "Scoring", pill: "Points per player", parts: [["From 3-pointers", (p) => 3 * v(p, "tpm")], ["2-pointers and free throws", (p) => v(p, "pts") - 3 * v(p, "tpm")]], total: (p) => v(p, "pts"), small: (p) => `${(v(p, "pts") / gp(p)).toFixed(1)} per ${S.game}`, empty: "No points on file yet." }
+        : has("g") ? { title: "Scoring", pill: "Goals + assists = points", parts: [["Goals", (p) => v(p, "g")], ["Assists", (p) => v(p, "a")]], total: (p) => v(p, "g") + v(p, "a"), small: (p) => `${v(p, "g")} G · ${v(p, "a")} A`, empty: "No goals or assists on file yet; they'll be added once box scores are posted." }
+        : has("w") ? { title: "Wins", pill: "Pins and other wins", parts: [["Pins", (p) => v(p, "pin")], ["Other wins", (p) => Math.max(0, v(p, "w") - v(p, "pin"))]], total: (p) => v(p, "w"), small: (p) => plural(v(p, "pin"), "pin"), empty: "No individual wins on file yet." }
+        : null;
+      /* a split nobody has a number for yet (pins aren't on file) leaves the chart one color */
+      if (spec && !PLAYERS.some((p) => spec.parts[0][1](p) > 0)) { spec.parts = [[spec.title, spec.total]]; spec.small = () => ""; spec.pill = `${cap(S.players)} with a ${spec.title.toLowerCase().replace(/s$/, "")}`; }
+      const list = spec ? PLAYERS.filter((p) => spec.total(p) > 0).sort((a, b) => spec.total(b) - spec.total(a) || spec.parts[0][1](b) - spec.parts[0][1](a)) : [];
+      const max = Math.max(1, ...list.map(spec ? spec.total : () => 0));
+      if (spec) {
+        $("#chart-title").textContent = spec.title;
+        $("#chart-pill").textContent = spec.pill;
+        chart.innerHTML = list.length ? `
+          <div class="legend-row">${spec.parts.map(([label], i) => `<span><i class="${i ? "s3" : "s1"}"></i>${esc(label)}</span>`).join("")}</div>
+          ${list.map((p) => `<div class="bar-row">
+            <div class="nm">${esc(p.name)}<small>${esc([p.pos.join(" / "), p.grade].filter(Boolean).join(" · "))}</small></div>
+            <div class="bar-track"><div class="bar-fill" style="--w:${(spec.total(p) / max * 100).toFixed(1)}%">
+              ${spec.parts.map(([label, f], i) => (f(p) > 0 ? `<span class="${i ? "s3" : "s1"}" style="flex:${f(p)}" title="${esc(`${label}: ${f(p)}`)}">${f(p)}</span>` : "")).join("")}
+            </div></div>
+            <div class="tot">${spec.total(p)}<small>${esc(spec.small(p))}</small></div>
+          </div>`).join("")}` : `<div class="empty">${esc(spec.empty)}</div>`;
+      }
+      hide(chart, !spec || !(played.length || MEETS.length));
+    }
 
     /* until this winter's roster is out, last winter's returning standouts: returning: [{ name, grade, note }] */
     if ((T.returning || []).length && !$("#returning")) {
@@ -510,11 +586,27 @@
       $("#filters").hidden = true;
       return;
     }
-    let q = "";
-    $("#filters").innerHTML = `<input class="search" type="search" placeholder="Search ${esc(S.players)}…" aria-label="Search ${esc(S.players)}">`;
-    const boxes = (p) => STATS.filter(([key]) => p.totals[key]).map(([key, title]) => [title, p.totals[key]]);
+    /* filter chips, as on the fall sites: position groups (SPORT.groups: { "Guards": ["PG", "SG", "G"], ... }, or each
+       position on the roster when it's a word, not a weight class), then Captains */
+    const GROUPS = S.groups || null;
+    const groupOf = (p) => (GROUPS ? Object.keys(GROUPS).filter((grp) => p.pos.some((x) => GROUPS[grp].includes(x))) : p.pos.filter((x) => !/^\d/.test(x)));
+    const counts = {};
+    PLAYERS.forEach((p) => groupOf(p).forEach((grp) => { counts[grp] = (counts[grp] || 0) + 1; }));
+    const order = GROUPS ? Object.keys(GROUPS).filter((grp) => counts[grp]) : Object.keys(counts).sort((a, b) => counts[b] - counts[a]);
+    const chips = [...(order.length > 1 ? order : []), ...(PLAYERS.some((p) => p.captain) ? ["Captains"] : [])];
+    let q = "", active = "All";
+    /* the chips sit in one row that swipes sideways on a phone, so the roster still starts on the first screen */
+    $("#filters").innerHTML = (chips.length ? `<div class="chip-row">${["All", ...chips].map((grp) => `<button class="chip" aria-pressed="${grp === "All"}" data-group="${esc(grp)}">${esc(grp)}</button>`).join("")}</div>` : "")
+      + `<input class="search" type="search" placeholder="Search ${esc(S.players)}…" aria-label="Search ${esc(S.players)}">`;
+    const boxes = (p) => [
+      ...(MEET && p.log.length ? [[cap(S.games), p.log.length]] : !MEET && Object.keys(p.games).length ? [[cap(S.games), Object.keys(p.games).length]] : []),
+      ...STATS.filter(([key]) => p.totals[key]).map(([key, title, , short]) => [short || title, p.totals[key]])
+    ].slice(0, 5);   // one row of boxes, as on the fall cards; every number is still in the game-by-game log
+    const meetLine = (rows) => rows.map(([event, , place, mark, flag]) =>   // a mark ("41-06.50 PR") never splits across lines
+      `${esc(event)}: ${[esc(place), mark ? `<span class="nw">${esc([mark, flag].filter(Boolean).join(" "))}</span>` : ""].filter(Boolean).join(" · ")}`).join("<br>");
     const draw = () => {
-      const list = PLAYERS.filter((p) => p.name.toLowerCase().includes(q));
+      const list = PLAYERS.filter((p) => p.name.toLowerCase().includes(q) &&
+        (active === "All" || (active === "Captains" ? p.captain : groupOf(p).includes(active))));
       box.innerHTML = list.length ? list.map((p) => `
         <article class="card player">
           <div class="player-top">
@@ -528,13 +620,28 @@
               </div>
             </div>
           </div>
-          ${boxes(p).length ? `<div class="player-stats">${boxes(p).map(([k, v]) => `<div><b>${v}</b><span>${k}</span></div>`).join("")}</div>` : ""}
-          ${played.some((g) => p.games[g.id]) ? `<div class="player-log">
+          ${boxes(p).length ? `<div class="player-stats">${boxes(p).map(([k, n]) => `<div><b>${n}</b><span>${esc(k)}</span></div>`).join("")}</div>` : ""}
+          ${p.log.length ? `<div class="player-log">
+            ${p.log.map(([g, rows]) => `<div class="row"><span class="opp">${vs(g)} ${esc(who(g))}</span><span>${meetLine(rows)}</span></div>`).join("")}
+          </div>` : played.some((g) => p.games[g.id]) ? `<div class="player-log">
             ${played.filter((g) => p.games[g.id]).map((g) =>
               `<div class="row"><span class="opp">${vs(g)} ${esc(g.opponent)}</span><span>${esc(logLine(p.games[g.id]))}</span></div>`).join("")}
-          </div>` : ""}
+          </div>` : S.logNote && boxes(p).length ? `<div class="player-log"><div class="row"><span class="note">${esc(S.logNote)}</span></div></div>` : ""}
         </article>`).join("") : `<div class="empty card" style="grid-column:1/-1">No ${esc(S.players)} match.</div>`;
     };
+    $("#filters").addEventListener("click", (e) => {
+      const chip = e.target.closest(".chip");
+      if (!chip) return;
+      active = chip.dataset.group;
+      $$("#filters .chip").forEach((c) => c.setAttribute("aria-pressed", c === chip));
+      const row = chip.parentElement, inset = 16;   // bring the chosen chip fully into view, clear of the faded edge
+      if (row.scrollWidth > row.clientWidth) {
+        const l = chip.offsetLeft - row.offsetLeft, r = l + chip.offsetWidth;
+        if (l - inset < row.scrollLeft) row.scrollTo({ left: l - inset, behavior: "smooth" });
+        else if (r + inset + 28 > row.scrollLeft + row.clientWidth) row.scrollTo({ left: r + inset + 28 - row.clientWidth, behavior: "smooth" });
+      }
+      draw();
+    });
     $("#filters").addEventListener("input", (e) => { q = e.target.value.trim().toLowerCase(); draw(); });
     draw();
   }
@@ -912,4 +1019,16 @@
   } else {
     blocks.forEach(show);
   }
+
+  /* a long number in a tile ("619–410–125") shrinks until it fits on one line, instead of running past its tile or
+     splitting after a dash on a narrow phone; tiles written out in words wrap as before */
+  const fitTiles = () => $$(".strip > .tile .v.long").forEach((v) => {
+    if (v.querySelector(".words")) return;
+    v.style.fontSize = "";
+    for (let n = parseFloat(getComputedStyle(v).fontSize); v.clientWidth && v.scrollWidth > v.clientWidth && n > 16; n -= 1) v.style.fontSize = `${n - 1}px`;
+  });
+  fitTiles();
+  if (document.fonts?.ready) document.fonts.ready.then(fitTiles);
+  let fitWait;
+  addEventListener("resize", () => { clearTimeout(fitWait); fitWait = setTimeout(fitTiles, 150); });
 })();

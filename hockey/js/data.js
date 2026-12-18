@@ -35,6 +35,7 @@ const SPORT = {
   game: "game", games: "games", players: "players", start: "Puck Drop",
   scoreWord: "Goals", lineTitle: "Score by Period", periods: ["1st", "2nd", "3rd"], boxTitle: "Scoring",
   stats: [["g", "Goals", "goal"], ["a", "Assists", "assist"], ["sv", "Saves", "save"]],
+  groups: { Forwards: ["F", "C", "LW", "RW"], Defense: ["D"], Goalies: ["G"] },
   ties: true, spanYears: true
 };
 
