@@ -823,7 +823,7 @@ const TEAMS = {
         league: false,
         site: "McVann-O'Keefe Rink, Peabody",
         result: null,
-        notes: ["Listed on MyHockeyLive and the Boston Globe's schedule; it isn't on the school's ArbiterLive schedule yet, so check before you go"]
+        notes: ["On the school's ArbiterLive schedule, MyHockeyLive and the Boston Globe's schedule"]
       },
       { id: 4, date: "2026-12-23T16:00", opponent: "Grafton", home: false, league: false, site: "Buffone Arena, Worcester", result: null },
       { id: 5, date: "2026-12-26T16:40", opponent: "Masconomet", mascot: "Chieftains", home: false, league: false, site: "Valley Forum, Haverhill", result: null },

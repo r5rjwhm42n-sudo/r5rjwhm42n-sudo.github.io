@@ -43,7 +43,7 @@ TEAMS = [
 #   dates:    games the site has from another source (MyHockeyLive; for boys basketball, the Dec. 12
 #             Markowitz consolation game, played but since dropped from ArbiterLive) that ArbiterLive doesn't list
 KNOWN = {
-    ("hockey", "girls"): {"league", "2026-12-19"},
+    ("hockey", "girls"): {"league"},
     ("basketball", "boys"): {"2026-12-12"},
     ("wrestling", "varsity"): {"league"},
     ("gymnastics", "varsity"): {"league"},

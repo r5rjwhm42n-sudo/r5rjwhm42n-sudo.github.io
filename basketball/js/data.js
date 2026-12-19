@@ -51,8 +51,8 @@ const TEAMS = {
     label: "Boys Basketball",
     short: "Boys",
     headCoach: "Jabari Clarke",
-    heroTitle: "Falcons get their first win at Essex Tech",
-    preview: "Tryouts began Monday, Nov. 30. After scrimmages against Mystic Valley on Dec. 7 and at Lynn Tech on Dec. 9, the season opened at Salem Academy's Zach Markowitz Memorial Tournament with losses to Marblehead (58–36) and the host Navigators (53–49). The Falcons got their first win, 50–45 at Essex Tech, on Dec. 16. Next is a Northeastern Conference game at Winthrop on Friday, Dec. 18. Jabari Clarke is in his fourth season as coach; Danvers went 9–11 last winter.",
+    heroTitle: "Two straight wins after a 39–31 win at Winthrop",
+    preview: "Tryouts began Monday, Nov. 30. After scrimmages against Mystic Valley on Dec. 7 and at Lynn Tech on Dec. 9, the season opened at Salem Academy's Zach Markowitz Memorial Tournament with losses to Marblehead (58–36) and the host Navigators (53–49). The Falcons got their first win, 50–45 at Essex Tech, on Dec. 16, then won their conference opener 39–31 at Winthrop on Dec. 18 to reach 2–2. Next is Excel Academy on Monday, Dec. 28 at Gloucester High's field house. Jabari Clarke is in his fourth season as coach; Danvers went 9–11 last winter.",
     stripTile: ["State titles", 3, "2012 · 2013 · 2015"],
     scheduleNote: "Dates, times and gyms are from the school's ArbiterLive schedule for 2026–27 and can change; it has the latest.",
     links: {
@@ -103,7 +103,9 @@ const TEAMS = {
         summary: "Danvers earned its first win of the season, beating crosstown Essex Tech 50–45 in Hathorne. Miguelangel Mendez Moreno led the Falcons with 17 points and 7 rebounds, Reece Leshin added 8 points and 7 rebounds, and Andrew Dos Santos had 4 steals.",
         notes: ["The team's MaxPreps box score adds up to 49 of Danvers' 50 points, so one point isn't credited to a player"],
         sources: [{ label: "Box score (MaxPreps)", url: "https://www.maxpreps.com/ma/basketball/game/danvers-vs-essex-north-shore-agric-and-tech-school-hathorne/12-16-2026/?c=0ec05dc1-d839-45da-b7cf-0ae9aca7c2ff&tab=Stats" }] },
-      { id: 4, tickets: { label: "Buy tickets", note: "Winthrop sells tickets online on GoFan.", url: "https://gofan.co/event/7146891?schoolId=MA14553" }, date: "2026-12-18T18:30", opponent: "Winthrop", mascot: "Vikings", home: false, league: true, site: "Winthrop High School, Winthrop", result: null },
+      { id: 4, tickets: { label: "Buy tickets", note: "Winthrop sells tickets online on GoFan.", url: "https://gofan.co/event/7146891?schoolId=MA14553" }, date: "2026-12-18T18:30", opponent: "Winthrop", mascot: "Vikings", home: false, league: true, site: "Winthrop High School, Winthrop", result: "W", us: 39, them: 31,
+        summary: "Danvers won its Northeastern Conference opener 39–31 at Winthrop, its second straight win.",
+        notes: ["Score from ArbiterLive; High School on SI has the same score"] },
       { id: 5, date: "2026-12-28T16:30", opponent: "Excel Academy", home: false, league: false, site: "Gloucester High School Field House, Gloucester", result: null, neutral: true },
       {
         id: 6,
@@ -561,8 +563,8 @@ const TEAMS = {
     label: "Girls Basketball",
     short: "Girls",
     headCoach: "David Chisholm",
-    heroTitle: "Home opener Friday against Winthrop",
-    preview: "The Falcons are 1–1 after a 52–34 win at Peabody on Dec. 11 and a 48–46 loss at Melrose on Dec. 14. Next is the home opener against Winthrop on Friday, Dec. 18. Last winter Danvers won the Northeastern Conference and set a school record at 19–2.",
+    heroTitle: "Falcons win home opener over Winthrop",
+    preview: "The Falcons are 2–1 after a 52–34 win at Peabody on Dec. 11, a 48–46 loss at Melrose on Dec. 14 and a 59–26 win over Winthrop in the home opener on Dec. 18. Next is Hamilton-Wenham at home on Monday, Dec. 28. Last winter Danvers won the Northeastern Conference and set a school record at 19–2.",
     stripTile: ["NEC titles", 5, "Latest in 2026"],
     scheduleNote: "Dates, times and gyms are from the school's ArbiterLive schedule for 2026–27 and can change; it has the latest.",
     links: {
@@ -591,7 +593,9 @@ const TEAMS = {
         stats: { "Kendall Murphy": { pts: 11, reb: 5, ast: 1, stl: 1 }, "Sienna Lynch": { pts: 10, reb: 4, ast: 1, stl: 1, tpm: 2 }, "Annabel Boyd": { pts: 9, reb: 3, ast: 2, stl: 4 }, "Avery Baril": { pts: 6, reb: 2, ast: 2, stl: 1 }, "Kyla Moroney": { pts: 6, reb: 9, ast: 2, stl: 2, blk: 1 }, "Stella Shairs": { pts: 4, reb: 2, ast: 1, blk: 1 }, "Sienna Goldberg": { reb: 2, stl: 1 } },
         sources: [{ label: "Box score (MaxPreps)", url: "https://www.maxpreps.com/ma/basketball/girls/game/danvers-vs-melrose-red-hawks/12-14-2026/?c=22869f35-40cc-4132-a2b1-f4ce187b5013&tab=Stats" },
           { label: "MaxPreps game report (team stats)", url: "https://www.maxpreps.com/news/bHd2ENiBo0OPNZrvWuFG8A/annabel-boyd-game-report-@-melrose.htm" }] },
-      { id: 4, tickets: { label: "Buy tickets", note: "Danvers sells tickets on GoFan: $7 for adults, $5 for students and seniors.", url: "https://gofan.co/event/7166511?schoolId=MA14553" }, spotlight: { kicker: "Home opener", blurb: "The defending Northeastern Conference champions play their first regular-season home game since a 19–2 season, the best in program history." }, watch: "https://www.youtube.com/watch?v=gJqEj8l7y1o", watchBy: "DCAT (YouTube)", watchNote: "Danvers Community Access Television streams the game free on YouTube. The NFHS Network carries it too, with a subscription.", date: "2026-12-18T18:30", opponent: "Winthrop", mascot: "Vikings", home: true, league: true, site: "Danvers High School Gym, Danvers", result: null },
+      { id: 4, tickets: { label: "Buy tickets", note: "Danvers sells tickets on GoFan: $7 for adults, $5 for students and seniors.", url: "https://gofan.co/event/7166511?schoolId=MA14553" }, spotlight: { kicker: "Home opener", blurb: "The defending Northeastern Conference champions play their first regular-season home game since a 19–2 season, the best in program history." }, watch: "https://www.youtube.com/watch?v=gJqEj8l7y1o", watchBy: "DCAT (YouTube)", watchNote: "Danvers Community Access Television streams the game free on YouTube. The NFHS Network carries it too, with a subscription.", date: "2026-12-18T18:30", opponent: "Winthrop", mascot: "Vikings", home: true, league: true, site: "Danvers High School Gym, Danvers", result: "W", us: 59, them: 26,
+        summary: "The defending conference champions won their home opener 59–26 over Winthrop.",
+        notes: ["Score from ArbiterLive; High School on SI has the same score"] },
       { id: 5, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gam80b8b571d4", date: "2026-12-28T17:00", opponent: "Hamilton-Wenham", mascot: "Generals", home: true, league: false, site: "Danvers High School Gym, Danvers", result: null },
       {
         id: 6, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/game9cd295420",
