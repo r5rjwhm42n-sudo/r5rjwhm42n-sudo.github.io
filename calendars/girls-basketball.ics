@@ -70,10 +70,12 @@ UID:girls-basketball-4@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261218T183000
 DURATION:PT1H45M
-SUMMARY:Danvers Girls Basketball vs Winthrop
+SUMMARY:Danvers Girls Basketball vs Winthrop (W 59–26)
 LOCATION:Danvers High School Gym\, Danvers
-DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
- alconsathletics.org/basketball/?team=girls#schedule
+DESCRIPTION:Northeastern Conference\nFinal: Danvers 59\, Winthrop 26\nThe d
+ efending conference champions won their home opener 59–26 over Winthrop.
+ \nSchedule and results: https://danversfalconsathletics.org/basketball/?te
+ am=girls#schedule
 URL:https://danversfalconsathletics.org/basketball/?team=girls#schedule
 END:VEVENT
 BEGIN:VEVENT

@@ -99,10 +99,12 @@ UID:boys-basketball-4@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261218T183000
 DURATION:PT1H45M
-SUMMARY:Danvers Boys Basketball at Winthrop
+SUMMARY:Danvers Boys Basketball at Winthrop (W 39–31)
 LOCATION:Winthrop High School\, Winthrop
-DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
- alconsathletics.org/basketball/?team=boys#schedule
+DESCRIPTION:Northeastern Conference\nFinal: Danvers 39\, Winthrop 31\nDanve
+ rs won its Northeastern Conference opener 39–31 at Winthrop\, its second
+  straight win.\nSchedule and results: https://danversfalconsathletics.org/
+ basketball/?team=boys#schedule
 URL:https://danversfalconsathletics.org/basketball/?team=boys#schedule
 END:VEVENT
 BEGIN:VEVENT
