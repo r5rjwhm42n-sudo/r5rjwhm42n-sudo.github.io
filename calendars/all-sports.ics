@@ -2527,32 +2527,36 @@ UID:wrestling-3@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261219T090000
 DURATION:PT2H30M
-SUMMARY:Danvers Wrestling vs Triton
+SUMMARY:Danvers Wrestling vs Triton (L 37–42)
 LOCATION:Danvers High School (Vye Gym)\, Danvers
-DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
- cs.org/wrestling/#schedule
+DESCRIPTION:Non-league\nFinal: Danvers 37\, Triton 42\nTriton edged the Fal
+ cons 42–37\, the closest dual of the home quad.\nSchedule and results: h
+ ttps://danversfalconsathletics.org/wrestling/#schedule
 URL:https://danversfalconsathletics.org/wrestling/#schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:wrestling-4@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Danvers Wrestling vs Essex Tech/Masconomet
+DTSTART;TZID=America/New_York:20261219T090000
+DURATION:PT2H30M
+SUMMARY:Danvers Wrestling vs Essex Tech/Masconomet (W 48–36)
 LOCATION:Danvers High School (Vye Gym)\, Danvers
-DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
- alconsathletics.org/wrestling/#schedule
+DESCRIPTION:Northeastern Conference\nFinal: Danvers 48\, Essex Tech/Mascono
+ met 36\nThe Falcons beat the Essex Tech/Masconomet co-op 48–36 for their
+  first conference win.\nSchedule and results: https://danversfalconsathlet
+ ics.org/wrestling/#schedule
 URL:https://danversfalconsathletics.org/wrestling/#schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:wrestling-5@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Danvers Wrestling vs East Boston
+DTSTART;TZID=America/New_York:20261219T090000
+DURATION:PT2H30M
+SUMMARY:Danvers Wrestling vs East Boston (W 60–18)
 LOCATION:Danvers High School (Vye Gym)\, Danvers
-DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
- cs.org/wrestling/#schedule
+DESCRIPTION:Non-league\nFinal: Danvers 60\, East Boston 18\nThe Falcons rol
+ led past East Boston 60–18.\nSchedule and results: https://danversfalcon
+ sathletics.org/wrestling/#schedule
 URL:https://danversfalconsathletics.org/wrestling/#schedule
 END:VEVENT
 BEGIN:VEVENT
