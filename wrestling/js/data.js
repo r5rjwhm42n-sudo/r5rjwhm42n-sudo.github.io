@@ -51,8 +51,8 @@ const TEAMS = {
     label: "Wrestling",
     short: "Varsity",
     headCoach: "Tom Savage",
-    heroTitle: "Home quad meet Saturday",
-    preview: "The Falcons are 0–5 after four duals at Barnstable on Dec. 12, where they fell 36–35 to Carver in the closest, and a 69–12 conference loss to the Saugus/Peabody co-op on Dec. 16. Next is a home quad meet with Triton, Essex Tech/Masconomet and East Boston on Saturday, Dec. 19.",
+    heroTitle: "Two wins at the home quad",
+    preview: "The Falcons are 2–6 after Saturday's home quad, where they beat East Boston 60–18 and Essex Tech/Masconomet 48–36 for their first wins and fell 42–37 to Triton. They went 0–4 at Barnstable on Dec. 12 and lost 69–12 to Saugus/Peabody on Dec. 16. Next is a meet at Marshfield on Wednesday, Dec. 23.",
     stripTile: ["State champions", 13, "7 wrestlers · 2015 to 2024"],
     scheduleNote: "The 2026–27 meets from the school's ArbiterLive schedule. Tournaments are added as they're announced, and times can change; ArbiterLive has the latest.",
     links: {
@@ -110,9 +110,10 @@ const TEAMS = {
         home: true,
         league: false,
         site: "Danvers High School (Vye Gym), Danvers",
-        result: null,
+        result: "L", us: 37, them: 42,
+        summary: "Triton edged the Falcons 42–37, the closest dual of the home quad.",
         tag: "Home quad",
-        notes: ["Quad meet at Danvers High: the Falcons wrestle Triton, Essex Tech/Masconomet and East Boston", "Each dual counts in the team record"]
+        notes: ["Quad meet at Danvers High: the Falcons wrestle Triton, Essex Tech/Masconomet and East Boston", "Each dual counts in the team record", "Score from head coach Tom Savage's results email"]
       },
       {
         id: 4, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/game911ba8a20",
@@ -121,10 +122,10 @@ const TEAMS = {
         home: true,
         league: true,
         site: "Danvers High School (Vye Gym), Danvers",
-        result: null,
+        result: "W", us: 48, them: 36,
+        summary: "The Falcons beat the Essex Tech/Masconomet co-op 48–36 for their first conference win.",
         tag: "Home quad",
-        timeTbd: true,
-        notes: ["Quad meet at Danvers High: the Falcons wrestle Triton, Essex Tech/Masconomet and East Boston", "Each dual counts in the team record", "Essex Tech and Masconomet wrestle as one co-op team: the MIAA lists Essex Tech as a co-op program for 2025–26 and 2026–27, and the Boston Globe's schedule names the team Essex Tech/Masco"]
+        notes: ["Quad meet at Danvers High: the Falcons wrestle Triton, Essex Tech/Masconomet and East Boston", "Each dual counts in the team record", "Score from head coach Tom Savage's results email", "Essex Tech and Masconomet wrestle as one co-op team: the MIAA lists Essex Tech as a co-op program for 2025–26 and 2026–27, and the Boston Globe's schedule names the team Essex Tech/Masco"]
       },
       {
         id: 5, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/game911ba8a20",
@@ -134,10 +135,10 @@ const TEAMS = {
         home: true,
         league: false,
         site: "Danvers High School (Vye Gym), Danvers",
-        result: null,
+        result: "W", us: 60, them: 18,
+        summary: "The Falcons rolled past East Boston 60–18.",
         tag: "Home quad",
-        timeTbd: true,
-        notes: ["Quad meet at Danvers High: the Falcons wrestle Triton, Essex Tech/Masconomet and East Boston", "Each dual counts in the team record"]
+        notes: ["Quad meet at Danvers High: the Falcons wrestle Triton, Essex Tech/Masconomet and East Boston", "Each dual counts in the team record", "Score from head coach Tom Savage's results email"]
       },
       {
         id: 6,
