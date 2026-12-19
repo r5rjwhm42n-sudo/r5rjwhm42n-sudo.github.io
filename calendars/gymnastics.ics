@@ -31,10 +31,13 @@ UID:gymnastics-1@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261218T193000
 DURATION:PT2H
-SUMMARY:Danvers Gymnastics at Beverly
+SUMMARY:Danvers Gymnastics at Beverly (L 128.1–131.15)
 LOCATION:Sterling YMCA\, Beverly
-DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
- alconsathletics.org/gymnastics/#schedule
+DESCRIPTION:Northeastern Conference\nFinal: Danvers 128.1\, Beverly 131.15\
+ nBeverly won the season opener 131.15–128.1 on its depth\, with key seco
+ nd- and third-place finishes. Marblehead also competed and scored 126.65.\
+ nSchedule and results: https://danversfalconsathletics.org/gymnastics/#sch
+ edule
 URL:https://danversfalconsathletics.org/gymnastics/#schedule
 END:VEVENT
 BEGIN:VEVENT
