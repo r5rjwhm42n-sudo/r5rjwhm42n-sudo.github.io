@@ -69,10 +69,12 @@ UID:girls-hockey-3@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261219T160000
 DURATION:PT1H45M
-SUMMARY:Danvers Girls Hockey at Peabody/Lynnfield/North Reading
+SUMMARY:Danvers Girls Hockey at Peabody/Lynnfield/North Reading (W 3–1)
 LOCATION:McVann-O'Keefe Rink\, Peabody
-DESCRIPTION:Northeast Hockey League\nSchedule and results: https://danversf
- alconsathletics.org/hockey/?team=girls#schedule
+DESCRIPTION:Northeast Hockey League\nFinal: Danvers 3\, Peabody/Lynnfield/N
+ orth Reading 1\nThe co-op beat Peabody/Lynnfield/North Reading 3–1 at Mc
+ Vann-O'Keefe Rink.\nSchedule and results: https://danversfalconsathletics.
+ org/hockey/?team=girls#schedule
 URL:https://danversfalconsathletics.org/hockey/?team=girls#schedule
 END:VEVENT
 BEGIN:VEVENT
