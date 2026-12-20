@@ -84,7 +84,7 @@ const TEAMS = {
       { id: 3, tickets: { label: "Buy tickets", note: "Saugus sells tickets online on GoFan.", url: "https://gofan.co/event/7142652?schoolId=MA14553" }, date: "2026-12-19T19:30", opponent: "Saugus", mascot: "Sachems", home: false, league: true, site: "Kasabuski Rink, Saugus", result: "L", us: 3, them: 5,
         summary: "Saugus beat the Falcons 5–3 in the Northeastern Conference opener at Kasabuski Rink.",
         notes: ["Score from ArbiterLive; the Boston Globe's scoreboard has the same score"] },
-      { id: 4, tickets: { label: "Buy tickets", note: "Danvers sells tickets on GoFan: $7 for adults, $5 for students and seniors.", url: "https://gofan.co/event/7166540?schoolId=MA14553" }, date: "2026-12-23T15:30", opponent: "Winthrop", mascot: "Vikings", home: true, league: true, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },
+      { id: 4, tickets: { label: "Buy tickets", note: "Danvers sells tickets on GoFan: $7 for adults, $5 for students and seniors.", url: "https://gofan.co/event/7166540?schoolId=MA14553" }, spotlight: { kicker: "Conference home opener", blurb: "The Falcons host Winthrop at Bourque Arena in their first Northeastern Conference home game, three days before the Cape Ann Savings Bank Holiday Tournament." }, date: "2026-12-23T15:30", opponent: "Winthrop", mascot: "Vikings", home: true, league: true, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },
       {
         id: 5,
         date: "2026-12-26T16:00",
@@ -97,7 +97,7 @@ const TEAMS = {
         result: null,
         neutral: true,
         tag: "Cape Ann Savings Bank Holiday Tournament",
-        notes: ["First round of the Cape Ann Savings Bank Holiday Tournament at Gloucester's Talbot Rink", "A championship or consolation game follows on Sunday, Dec. 27"]
+        notes: ["First round of the Cape Ann Savings Bank Holiday Tournament at Gloucester's Talbot Rink", "Host Gloucester plays Medfield in the other first-round game at 6 p.m. (Gloucester's NFHS Network schedule)", "A championship or consolation game follows on Sunday, Dec. 27"]
       },
       {
         id: 6,
@@ -112,7 +112,7 @@ const TEAMS = {
         tournament: true,
         neutral: true,
         tag: "Cape Ann Savings Bank Holiday Tournament",
-        notes: ["The championship or consolation game of the Cape Ann Savings Bank Holiday Tournament", "The opponent, time and rink depend on Saturday's results"]
+        notes: ["The championship or consolation game of the Cape Ann Savings Bank Holiday Tournament", "The opponent, time and rink depend on Saturday's results; Gloucester's NFHS Network schedule has the host playing at 4 p.m. that day"]
       },
       { id: 7, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, date: "2026-12-30T12:00", opponent: "Swampscott", mascot: "Big Blue", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },
       { id: 8, watch: "https://www.nfhsnetwork.com/events/gloucester-high-school-gloucester-ma/gama949bc443e", date: "2027-01-06T18:00", opponent: "Gloucester", mascot: "Fishermen", home: false, league: true, site: "Dorothy Talbot Rink, Gloucester", result: null },

@@ -106,7 +106,8 @@ const TEAMS = {
       { id: 4, tickets: { label: "Buy tickets", note: "Winthrop sells tickets online on GoFan.", url: "https://gofan.co/event/7146891?schoolId=MA14553" }, date: "2026-12-18T18:30", opponent: "Winthrop", mascot: "Vikings", home: false, league: true, site: "Winthrop High School, Winthrop", result: "W", us: 39, them: 31,
         summary: "Danvers won its Northeastern Conference opener 39–31 at Winthrop, its second straight win.",
         notes: ["Score from ArbiterLive; High School on SI has the same score"] },
-      { id: 5, date: "2026-12-28T16:30", opponent: "Excel Academy", home: false, league: false, site: "Gloucester High School Field House, Gloucester", result: null, neutral: true },
+      { id: 5, date: "2026-12-28T16:30", opponent: "Excel Academy", home: false, league: false, site: "Gloucester High School Field House, Gloucester", result: null, neutral: true, tag: "Holiday tournament",
+        notes: ["Opening round of the holiday tournament at Gloucester High; host Gloucester plays Salem Academy at 6 p.m. (Gloucester's NFHS Network schedule)"] },
       {
         id: 6,
         date: "2026-12-29T16:30",
@@ -116,8 +117,8 @@ const TEAMS = {
         site: "Gloucester High School Field House, Gloucester",
         result: null,
         name: "Game at Gloucester: opponent to be announced",
-        notes: ["On the school's schedule for Tuesday, Dec. 29 at Gloucester High School's field house, with the opponent to be announced", "The day before, Danvers plays Excel Academy at the same gym"],
-        neutral: true
+        notes: ["On the school's schedule for Tuesday, Dec. 29 at Gloucester High School's field house, with the opponent to be announced", "Day 2 of the holiday tournament: the day before, Danvers plays Excel Academy and Gloucester plays Salem Academy at the same gym"],
+        neutral: true, tag: "Holiday tournament"
       },
       { id: 7, date: "2027-01-04T19:00", opponent: "Masconomet", mascot: "Chieftains", home: false, league: true, site: "Masconomet Regional High School, Boxford", result: null },
       { id: 8, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, spotlight: { kicker: "Home opener", blurb: "The Falcons' first regular-season game at Danvers High this winter, a Northeastern Conference rematch of the Dec. 11 opener with Marblehead." }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gamd8bba79071", date: "2027-01-07T19:00", opponent: "Marblehead", mascot: "Magicians", home: true, league: true, site: "Danvers High School Gym, Danvers", result: null },
