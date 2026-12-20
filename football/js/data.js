@@ -170,7 +170,6 @@ const SCHEDULE = [
     ],
     sources: [
       { label: "Danvers Falcons live updates on X", url: "https://x.com/WeAreDanvers/status/2103629294874309060" },
-      { label: "Full-game replay on Hudl", url: REPLAY + "QnJvYWRjYXN0NDQ5MzkzNQ%3D%3D" },
       { label: "MaxPreps box score", url: "https://www.maxpreps.com/ma/football/game/danvers-vs-reading-memorial/9-25-2026/?c=f11d41e9-7f18-40d5-bd55-eef839236282" },
       { label: "Boston Globe roundup", url: "https://www.bostonglobe.com/2026/09/25/sports/miaa-high-school-football-scores-week-3/" },
       { label: "MaxPreps recap", url: "https://www.maxpreps.com/news/jNgJBQqC9kmjtMIKO3zvCQ/football-recap-higher-ranked-danvers-takes-care-of-reading-memorial.htm" }
@@ -219,7 +218,6 @@ const SCHEDULE = [
     ],
     sources: [
       { label: "Full-game replay on DCAT (YouTube)", url: "https://www.youtube.com/watch?v=oPuOQaoCMaw" },
-      { label: "Full-game replay on Hudl", url: REPLAY + "QnJvYWRjYXN0NDU5MTI0Mw%3D%3D" },
       { label: "Salem News recap", url: "https://www.salemnews.com/sports/back-in-black-danvers-opens-up-its-offense-rolls-all-over-beverly/article_f184c7c4-6046-4bb5-a29d-ffe49f8eb165.html" },
       { label: "Boston Globe roundup", url: "https://www.bostonglobe.com/2026/10/09/sports/miaa-high-school-football-roundup-october-9/" },
       { label: "MaxPreps box score", url: "https://www.maxpreps.com/ma/football/game/beverly-vs-danvers/10-9-2026/?c=29748a55-fb2f-41c1-873a-84a48f00c882" }
@@ -252,7 +250,6 @@ const SCHEDULE = [
       "First win over Masconomet since 2023 (Danvers is 4–7 all-time in the series)"
     ],
     sources: [
-      { label: "Full-game replay on Hudl", url: REPLAY + "QnJvYWRjYXN0NDUwNzQ3MQ%3D%3D" },
       { label: "Salem News recap", url: "https://www.salemnews.com/sports/defense-continues-to-dominate-for-danvers-while-offense-kicks-into-gear-in-shutout-over-masco/article_575aac00-4d6e-4d9b-8891-26367b290445.html" },
       { label: "Danvers Falcons live updates on X", url: "https://x.com/WeAreDanvers/status/2111236801679511760" },
       { label: "Boston Globe roundup", url: "https://www.bostonglobe.com/2026/10/16/sports/miaa-high-school-football-october-16-roundup/" },
@@ -285,7 +282,6 @@ const SCHEDULE = [
     sources: [
       { label: "Salem News recap", url: "https://www.salemnews.com/sports/unbeaten-danvers-football-pitches-third-straight-shutout-hammers-salem/article_c6f8caf9-e058-4b62-8e4b-de3e94a209ac.html" },
       { label: "Boston Globe roundup", url: "https://www.bostonglobe.com/2026/10/23/sports/eastern-mass-football-st-johns-shrewsbury/" },
-      { label: "Full-game replay on Hudl", url: REPLAY + "QnJvYWRjYXN0NDUwNzQ3NQ%3D%3D" },
       { label: "Full-game replay on DCAT (YouTube)", url: "https://www.youtube.com/watch?v=cmhsONsWyNk" },
       { label: "Danvers Falcons final score on X", url: "https://x.com/WeAreDanvers/status/2113792959753900212" },
       { label: "Danvers Falcons halftime update on X", url: "https://x.com/WeAreDanvers/status/2113776620670517517" },
@@ -361,14 +357,13 @@ const SCHEDULE = [
       kicker: "Division 4 Round of 16",
       blurb: "No. 3 Danvers opens the MIAA Division 4 state tournament at home against No. 14 Bedford. A win sends the Falcons to the quarterfinals.",
       oppRecord: "5–4",   // Bedford's record after the game
-      watch: REPLAY + "QnJvYWRjYXN0NDczNjA0NA%3D%3D",   // Hudl livestream
+      watch: "https://www.youtube.com/watch?v=-Vyq5snBILM",   // DCAT's YouTube stream (the Hudl livestream replay was taken down)
       tickets: { label: "Tickets", note: "Tickets on GoFan", url: "https://gofan.co/app/school/MA14553" },
       won: "On to the Quarterfinals",
       lost: "Final"
     },
     notes: ["A 30–27 win in the MIAA Division 4 Round of 16 keeps Danvers unbeaten at 8–0", "Bedford's 27 points were the most Danvers allowed this season", "Bedford came in 5–3 on a two-game win streak: 55–30 over Wayland and 44–34 over Acton-Boxborough", "Danvers came in No. 16 in the Globe Top 20 (Nov. 2)", "Danvers hosts No. 6 Tantasqua Regional, a 27–21 winner over No. 11 Wayland, in the quarterfinals on Fri., Nov. 13", "Zach Fultz was named one of the Boston Globe's players of the week"],
     sources: [
-      { label: "Full-game replay on Hudl", url: REPLAY + "QnJvYWRjYXN0NDczNjA0NA%3D%3D" },
       { label: "Full-game replay on DCAT (YouTube)", url: "https://www.youtube.com/watch?v=-Vyq5snBILM" },
       { label: "MaxPreps box score", url: "https://www.maxpreps.com/ma/football/game/bedford-vs-danvers/11-6-2026/?c=48b36cbd-abb6-4f44-9163-fe865e696ac7" },
       { label: "Danvers Falcons final score on X", url: "https://x.com/WeAreDanvers/status/2118892918195007890" },
@@ -844,12 +839,10 @@ const LEGENDS = [
 const HL = HUDL_TEAM + "/boys-varsity-football/watch?ot=TEAM&oi=33811&hr=";
 const VIDEOS = [
   { title: "Danvers vs. Tantasqua", sub: "Division 4 Quarterfinal Replay · Nov. 13", season: 2026, len: "Replay", by: "DCAT (YouTube)", url: "https://www.youtube.com/watch?v=nC8YkSKaY7Y" },
-  { title: "Danvers vs. Bedford", sub: "Full-Game Replay · Nov. 6", season: 2026, len: "Replay", url: REPLAY + "QnJvYWRjYXN0NDczNjA0NA%3D%3D" },
+  { title: "Danvers vs. Bedford", sub: "Full-Game Replay · Nov. 6", season: 2026, len: "Replay", by: "DCAT (YouTube)", url: "https://www.youtube.com/watch?v=-Vyq5snBILM" },
   { title: "Danvers at Peabody", sub: "Full-Game Replay · Oct. 30", season: 2026, len: "Replay", by: "Peabody TV (YouTube)", url: "https://www.youtube.com/watch?v=JtIVvNMIin8" },
-  { title: "Danvers vs. Salem", sub: "Full-Game Replay · Oct. 23", season: 2026, len: "Replay", url: REPLAY + "QnJvYWRjYXN0NDUwNzQ3NQ%3D%3D" },
-  { title: "Danvers at Masconomet", sub: "Full-Game Replay · Oct. 16", season: 2026, len: "Replay", url: REPLAY + "QnJvYWRjYXN0NDUwNzQ3MQ%3D%3D" },
-  { title: "Danvers vs. Beverly", sub: "Full-Game Replay · Oct. 9", season: 2026, len: "Replay", url: REPLAY + "QnJvYWRjYXN0NDU5MTI0Mw%3D%3D" },
-  { title: "Danvers at Reading", sub: "Full-Game Replay · Sept. 25", season: 2026, len: "Replay", url: REPLAY + "QnJvYWRjYXN0NDQ5MzkzNQ%3D%3D" },
+  { title: "Danvers vs. Salem", sub: "Full-Game Replay · Oct. 23", season: 2026, len: "Replay", by: "DCAT (YouTube)", url: "https://www.youtube.com/watch?v=cmhsONsWyNk" },
+  { title: "Danvers vs. Beverly", sub: "Full-Game Replay · Oct. 9", season: 2026, len: "Replay", by: "DCAT (YouTube)", url: "https://www.youtube.com/watch?v=oPuOQaoCMaw" },
   { title: "Danvers vs. Concord-Carlisle", sub: "Full-Game Replay · Sept. 10", season: 2026, len: "Replay", by: "DCAT (YouTube)", url: "https://www.youtube.com/watch?v=MQH2xTfdNwE" },
   { title: "Danvers at Concord-Carlisle", sub: "Game Recap", season: 2025, len: "1:42", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YTliMDBiNmM2NzUyOTZjZmI1MGZlZGE%3D" },
   { title: "Danvers vs. Peabody", sub: "Game Recap", season: 2025, len: "1:41", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2OThmYTBhOWE2NmUzZGMxZWMxMzBjMjY%3D" },

@@ -136,7 +136,6 @@ const SCHEDULE = [
     saves: [["Eva Selaya-Mendez", 4], ["Ellie Barnes", 3]],
     standouts: ["Olivia Henry", "Addie Moore"],
     notes: ["Both goalkeepers saw time in the cage", "Marblehead led 4–0 going into the fourth quarter"],
-    video: HUDL_TEAM + "/watch?b=QnJvYWRjYXN0NDM2MDI5Ng%3D%3D",
     sources: [
       { label: "Salem News roundup, Sept. 8", url: null },
       { label: "Danvers Falcons live updates on X", url: "https://x.com/WeAreDanvers/status/2096981858093318490" },
@@ -152,7 +151,6 @@ const SCHEDULE = [
     saves: [["Ellie Barnes", 14]],
     standouts: ["Olivia Henry", "Addie Moore", "Caden Diozzi"],
     notes: ["Hamilton-Wenham was held without a goal over the final two quarters"],
-    video: HUDL_TEAM + "/watch?b=QnJvYWRjYXN0NDM2MDMwMQ%3D%3D",
     sources: [
       { label: "Salem News roundup, Sept. 8", url: null },
       { label: "Danvers Falcons live updates on X", url: "https://x.com/WeAreDanvers/status/2097434360588726436" },
@@ -173,7 +171,6 @@ const SCHEDULE = [
       "Peabody goalkeeper Mia Covey made 37 saves",
       "Selaya-Mendez played the first half in goal and Barnes the second"
     ],
-    video: HUDL_TEAM + "/watch?b=QnJvYWRjYXN0NDQzNTkxOQ%3D%3D",
     sources: [
       { label: "Salem News game story, Sept. 15", url: null },
       { label: "MaxPreps box score", url: MP + "danvers-vs-peabody-veterans-memorial/9-15-2026/?c=21a88b77-594c-4303-b191-32173d1f0a75" }
@@ -191,7 +188,6 @@ const SCHEDULE = [
       { when: "3rd", play: "Kyla Moroney, penalty stroke", score: "2–1" }
     ],
     notes: ["15 penalty corners and 27 shots on goal for Danvers"],
-    video: HUDL_TEAM + "/watch?b=QnJvYWRjYXN0NDQ1Mzk4Nw%3D%3D",
     sources: [
       { label: "Salem News roundup, Sept. 17", url: null },
       { label: "MaxPreps box score", url: MP + "danvers-vs-saugus/9-17-2026/?c=2f7e0701-9628-4937-8a07-66505da51bf4" }
@@ -282,7 +278,6 @@ const SCHEDULE = [
     ],
     standouts: ["Olivia Henry", "Rylee Sheppard", "Lia Chiarenza"],
     notes: ["Masconomet led 2–1 at halftime and 3–1 after three quarters; neither team scored in the fourth"],
-    video: HUDL_TEAM + "/watch?b=QnJvYWRjYXN0NDU4MDI4OA%3D%3D",
     sources: [
       { label: "Salem News roundup, Oct. 6", url: null },
       { label: "Danvers Falcons live updates on X", url: "https://x.com/WeAreDanvers/status/2107602786791669992" },
@@ -297,7 +292,6 @@ const SCHEDULE = [
     saves: [["Eva Selaya-Mendez", 7]],
     standouts: ["Olivia Henry", "Rylee Sheppard", "Kyla Moroney"],
     notes: ["Second meeting in nine days — Gloucester also won 5–2 on Oct. 1", "Gloucester improved to 10–0 and qualified for the Division 3 tournament", "Gloucester goalkeeper Aleena Brown made eight saves"],
-    video: HUDL_TEAM + "/watch?b=QnJvYWRjYXN0NDU5NTcyOA%3D%3D",
     sources: [
       { label: "Salem News roundups, Oct. 9 and Oct. 11", url: null },
       { label: "Danvers Falcons live updates on X", url: "https://x.com/WeAreDanvers/status/2108659812577821148" },
@@ -313,7 +307,6 @@ const SCHEDULE = [
     saves: [["Ellie Barnes", 3], ["Eva Selaya-Mendez", 6]],
     standouts: ["Rylee Sheppard", "Isabella Latusky", "Addie Moore"],
     notes: ["Four goals in the fourth quarter", "Barnes played the first half in goal (3 saves on 4 shots) and Selaya-Mendez the second (6 saves, no goals allowed)"],
-    video: HUDL_TEAM + "/watch?b=QnJvYWRjYXN0NDYxOTA2MA%3D%3D",
     sources: [
       { label: "Salem News roundup, Oct. 13", url: null },
       { label: "Danvers Falcons live updates on X", url: "https://x.com/WeAreDanvers/status/2110113850502639921" },
@@ -344,7 +337,6 @@ const SCHEDULE = [
     saves: [["Eva Selaya-Mendez", 8]],
     standouts: ["Elizabeth Sher", "Sophia Goudreau"],
     notes: ["Danvers trailed 2–0 after one quarter", "Revenge for the 6–2 opening-day loss to Marblehead"],
-    video: HUDL_TEAM + "/watch?b=QnJvYWRjYXN0NDU0MDU2Mg%3D%3D",
     sources: [
       { label: "Salem News roundup, Oct. 16", url: null },
       { label: "MaxPreps box score", url: MP + "danvers-vs-marblehead/10-16-2026/?c=f79313c9-8814-4ecf-831d-31d44454528f" }
@@ -381,7 +373,6 @@ const SCHEDULE = [
       { when: "4th · 0:17 left", play: "Reese Robillard (Bishop Fenwick)", score: "1–2" }
     ],
     notes: ["Second meeting — the teams tied 2–2 on Sept. 29", "Fenwick improved to 11–3–3"],
-    video: HUDL_TEAM + "/watch?b=QnJvYWRjYXN0NDcwMjg5Mw%3D%3D",
     sources: [
       { label: "Salem News roundup, Oct. 27", url: "https://www.salemnews.com/sports/tuesdays-area-roundup-robillards-last-second-tally-gives-fenwick-field-hockey-dramatic-win/article_2afefd52-4443-4517-874b-31d073f65529.html" },
       { label: "Danvers Athletics on X", url: "https://x.com/WeAreDanvers/status/2115215456474960112" },
@@ -707,23 +698,8 @@ const RECORDS = {
 const WATCH = HUDL_TEAM + "/watch?b=";                                      // full-game livestream replays
 const REEL = (id) => HUDL_TEAM + "/watch?hr=" + id + "&ot=TEAM&oi=356796";   // highlight reels
 const VIDEOS = [
-  { title: "Danvers at Marblehead", sub: "Full-Game Replay · Oct. 16", season: 2026, len: "Replay", url: WATCH + "QnJvYWRjYXN0NDU0MDU2Mg%3D%3D" },
-  { title: "Danvers vs. Malden Catholic", sub: "Full-Game Replay · Oct. 13", season: 2026, len: "Replay", url: WATCH + "QnJvYWRjYXN0NDYxOTA2MA%3D%3D" },
-  { title: "Danvers vs. Gloucester", sub: "Full-Game Replay · Oct. 9", season: 2026, len: "Replay", url: WATCH + "QnJvYWRjYXN0NDU5NTcyOA%3D%3D" },
-  { title: "Danvers vs. Masconomet", sub: "Full-Game Replay · Oct. 6", season: 2026, len: "Replay", url: WATCH + "QnJvYWRjYXN0NDU4MDI4OA%3D%3D" },
-  { title: "Danvers vs. Saugus", sub: "Full-Game Replay · Sept. 17", season: 2026, len: "Replay", url: WATCH + "QnJvYWRjYXN0NDQ1Mzk4Nw%3D%3D" },
-  { title: "Danvers vs. Peabody", sub: "Full-Game Replay · Sept. 15", season: 2026, len: "Replay", url: WATCH + "QnJvYWRjYXN0NDQzNTkxOQ%3D%3D" },
-  { title: "Danvers vs. Hamilton-Wenham", sub: "Full-Game Replay · Sept. 8", season: 2026, len: "Replay", url: WATCH + "QnJvYWRjYXN0NDM2MDMwMQ%3D%3D" },
-  { title: "Danvers vs. Marblehead", sub: "Full-Game Replay · Sept. 7", season: 2026, len: "Replay", url: WATCH + "QnJvYWRjYXN0NDM2MDI5Ng%3D%3D" },
   { title: "Kyla Moroney", sub: "Player Highlights", season: 2025, len: "0:40", url: REEL("SGlnaGxpZ2h0UmVlbFN1bW1hcnk2OTA4ZWU1ODBjMDJjYzc4OGU3MjkxMWU%3D") },
   { title: "Danvers at Marblehead", sub: "Game Highlights", season: 2025, len: "0:40", url: REEL("SGlnaGxpZ2h0UmVlbFN1bW1hcnk2OTA3ZmI0MDYwMzFmNmZlMjRiYmMwYzc%3D") },
-  { title: "Danvers at Marblehead", sub: "Full-Game Replay · Oct. 20", season: 2025, len: "Replay", url: WATCH + "QnJvYWRjYXN0MjgyOTQ3NA%3D%3D" },
-  { title: "Danvers vs. Essex Tech", sub: "Full-Game Replay · Oct. 11", season: 2024, len: "Replay", url: WATCH + "QnJvYWRjYXN0MTQyNDg4OQ%3D%3D" },
-  { title: "Danvers vs. Peabody", sub: "Full-Game Replay · Oct. 4", season: 2024, len: "Replay", url: WATCH + "QnJvYWRjYXN0MTM5NjczMw%3D%3D" },
-  { title: "Danvers vs. Gloucester", sub: "Full-Game Replay · Sept. 24", season: 2024, len: "Replay", url: WATCH + "QnJvYWRjYXN0MTM1NTE5Ng%3D%3D" },
-  { title: "Danvers vs. Saugus", sub: "Full-Game Replay · Sept. 20", season: 2024, len: "Replay", url: WATCH + "QnJvYWRjYXN0MTMzODI1Mg%3D%3D" },
-  { title: "Danvers vs. Marblehead", sub: "Full-Game Replay · Sept. 5", season: 2024, len: "Replay", url: WATCH + "QnJvYWRjYXN0MTI3MzExNw%3D%3D" },
-  { title: "Danvers vs. Andover", sub: "Full-Game Replay · Sept. 3", season: 2024, len: "Replay", url: WATCH + "QnJvYWRjYXN0MTI1OTI5OQ%3D%3D" },
   { title: "Danvers vs. Westwood", sub: "Tournament Highlights", season: 2021, len: "3:54", url: REEL("SGlnaGxpZ2h0UmVlbFN1bW1hcnk2MThlODg4NzE5YWYyMjBjYThjNGRhZjA%3D") },
   { title: "Danvers vs. Central Catholic", sub: "Game Highlights", season: 2019, len: "2:17", url: REEL("SGlnaGxpZ2h0UmVlbFN1bW1hcnk1ZDdhZTk2MGMxMWIyMTE2NjQxODQ4NjM%3D") },
   { title: "Danvers vs. Gloucester", sub: "Game Highlights", season: 2019, len: "2:13", url: REEL("SGlnaGxpZ2h0UmVlbFN1bW1hcnk1ZDdhY2ZjMGY1NmEyZDExNDg0MDc3MDQ%3D") },

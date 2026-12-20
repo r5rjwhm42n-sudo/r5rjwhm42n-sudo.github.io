@@ -388,7 +388,6 @@ const SCHEDULE = [
     notes: ["Eighth win in a row", "Third five-set win of the season"],
     sources: [
       { label: "MaxPreps box score", url: MP + "danvers-vs-winthrop/10-7-2026/?c=dcf22755-2d21-4eff-85fa-da4ecd248e0a" },
-      { label: "Full-match replay on Hudl", url: HUDL_TEAM + "/watch?b=QnJvYWRjYXN0NDU1MDA1Mg%3D%3D" }
     ] },
 
   { id: 13, date: "2026-10-09T17:30", opponent: "Stoneham", mascot: "Spartans", home: false, league: false, site: "Stoneham High School",
@@ -409,7 +408,6 @@ const SCHEDULE = [
     notes: ["Ninth win in a row", "Season sweep of Stoneham"],
     sources: [
       { label: "MaxPreps box score", url: MP + "danvers-vs-stoneham/10-9-2026/?c=91ec865f-4aee-4be8-94c8-328c4e288385" },
-      { label: "Full-match replay on Hudl", url: HUDL_TEAM + "/watch?b=QnJvYWRjYXN0NDM0MjIyOQ%3D%3D" }
     ] },
 
   { id: 14, date: "2026-10-12T10:30", opponent: "Mystic Valley", mascot: "Eagles", home: true, league: false, site: HOME,
@@ -790,8 +788,6 @@ const RP = HUDL_TEAM + "/watch?b=";                        // full-match livestr
 const VIDEOS = [
   { title: "Danvers at Notre Dame Academy", sub: "MIAA Round of 32 Replay · Nov. 5", season: 2026, len: "Replay", url: "https://www.nfhsnetwork.com/events/notre-dame-academy-worcester-worcester-ma/gam2b29c4f396" },
   { title: "Danvers at Beverly", sub: "Full-Match Replay · Oct. 19", season: 2026, len: "Replay", by: "BevCam (YouTube)", url: "https://www.youtube.com/watch?v=f7tc1weMt7c" },
-  { title: "Danvers at Stoneham", sub: "Full-Match Replay · Oct. 9", season: 2026, len: "Replay", url: RP + "QnJvYWRjYXN0NDM0MjIyOQ%3D%3D" },
-  { title: "Danvers at Winthrop", sub: "Full-Match Replay · Oct. 7", season: 2026, len: "Replay", url: RP + "QnJvYWRjYXN0NDU1MDA1Mg%3D%3D" },
   { title: "Danvers at Saugus", sub: "Full-Match Replay · Sept. 28", season: 2026, len: "Replay", by: "Saugus TV (YouTube)", url: "https://www.youtube.com/watch?v=XY-vEy-If4U" },
   { title: "Danvers at Peabody", sub: "Full-Match Replay · Sept. 25", season: 2026, len: "Replay", url: RP + "QnJvYWRjYXN0NDM4Mjg5Nw%3D%3D" },
   { title: "Danvers vs. Beverly", sub: "Full-Match Replay · Sept. 23", season: 2026, len: "Replay", url: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gam1123b82d64" },
