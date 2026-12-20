@@ -185,7 +185,7 @@
     ];
     srcs = (window.dfaLinks || ((l) => l))(srcs);
     if (srcs.length) body += `<h4>Links</h4><div class="srcs">${srcs.map((s) => s.url
-      ? `<a href="${s.url}" target="_blank" rel="noopener">${esc(s.label)} ↗</a>`
+      ? `<a href="${s.url}" target="_blank" rel="noopener">${esc(s.label)} <span aria-hidden="true">↗</span></a>`
       : `<span class="src-text">${esc(s.label)}</span>`).join("")}</div>`;
 
     return `

@@ -130,7 +130,7 @@
     if (g.notes?.length) body += `<h4>Notes</h4><ul>${g.notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>`;
     let srcs = [...(g.sources || []), ...(g.cancelled ? [] : [{ label: g.result ? "Film on Hudl" : "Watch live on Hudl", url: TEAM.links.hudl }])];
     srcs = (window.dfaLinks || ((l) => l))(srcs);
-    if (srcs.length) body += `<h4>Links</h4><div class="srcs">${srcs.map((s) => `<a href="${s.url}" target="_blank" rel="noopener">${esc(s.label)} ↗</a>`).join("")}</div>`;
+    if (srcs.length) body += `<h4>Links</h4><div class="srcs">${srcs.map((s) => `<a href="${s.url}" target="_blank" rel="noopener">${esc(s.label)} <span aria-hidden="true">↗</span></a>`).join("")}</div>`;
 
     return `
       <div class="modal-head">

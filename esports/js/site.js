@@ -174,7 +174,7 @@
     if (m.notes?.length) body += `<h4>Notes</h4><ul>${m.notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>`;
     let srcs = [...(m.sources || []), { label: `${g.short} rulebook`, url: g.rules }, { label: "State league", url: TEAM.links.league }];
     srcs = (window.dfaLinks || ((l) => l))(srcs);
-    if (srcs.length) body += `<h4>Links</h4><div class="srcs">${srcs.map((s) => `<a href="${s.url}" target="_blank" rel="noopener">${esc(s.label)} ↗</a>`).join("")}</div>`;
+    if (srcs.length) body += `<h4>Links</h4><div class="srcs">${srcs.map((s) => `<a href="${s.url}" target="_blank" rel="noopener">${esc(s.label)} <span aria-hidden="true">↗</span></a>`).join("")}</div>`;
 
     return `
       <div class="modal-head">

@@ -134,7 +134,7 @@ const TEAMS = {
       { id: 17, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, spotlight: { kicker: "Beverly at Danvers", blurb: "Neighboring Beverly comes to the Danvers High gym for the second meeting of the winter; the first is Jan. 15 at Beverly." }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gamc39c2dd047", date: "2027-02-08T19:00", opponent: "Beverly", mascot: "Panthers", home: true, league: true, site: "Danvers High School Gym, Danvers", result: null },
       { id: 18, date: "2027-02-11T19:00", opponent: "Swampscott", mascot: "Big Blue", home: false, league: true, site: "Swampscott High School, Swampscott", result: null },
       { id: 19, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gam59535d0d8f", watchNote: "The stream opens a few minutes before the start.", date: "2027-02-14T10:00", opponent: "Peabody", mascot: "Tanners", home: true, league: false, site: "Danvers High School Field House, Danvers", result: null,
-        notes: ["Opponent changed from Salem Academy, which has its own home game that afternoon. Check before you go", "Non-league; the conference game with Peabody is Jan. 19 at Peabody"] },
+        notes: ["Opponent changed from Salem Academy, which has its own home game that afternoon. Check before you go.", "Non-league; the conference game with Peabody is Jan. 19 at Peabody"] },
       { id: 20, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gam11ab4d6927", date: "2027-02-16T19:00", opponent: "Wakefield", mascot: "Warriors", home: true, league: false, site: "Danvers High School Field House, Danvers", result: null }
     ],
     players: [
@@ -158,7 +158,7 @@ const TEAMS = {
         coach: "Jabari Clarke",
         finish: "4th in Lynch",
         captains: "Connor DiTomaso, Luca Tirella, Kyle Sillars",
-        photo: { src: "../images/teams/boys-basketball.jpg", caption: "The 2025–26 Danvers boys basketball team. Photo: Danvers High School Athletics." },
+        photo: { src: "../images/teams/boys-basketball.jpg", caption: "The 2025–26 Danvers boys basketball team. Photo: Danvers High School Athletics" },
         allStars: "Kyle Sillars, Luca Tirella",
         games: [
           ["2025-12-12", 0, "Marblehead", "NEC", "L", 51, 58, ""],
@@ -646,7 +646,7 @@ const TEAMS = {
         finish: "NEC Champions",
         post: "Division 2 Round of 32 as the No. 21 seed: lost 51–48 at No. 12 Mansfield",
         captains: "Angie Djoko, Lila Flynn, Kayda Brown",
-        photo: { src: "../images/teams/girls-basketball.jpg", caption: "The 2025–26 Danvers girls basketball team. Photo: Danvers High School Athletics." },
+        photo: { src: "../images/teams/girls-basketball.jpg", caption: "The 2025–26 Danvers girls basketball team. Photo: Danvers High School Athletics" },
         allStars: "Kayda Brown, Annabel Boyd, Sienna Lynch",
         awards: "Angie Djoko, NEC Player of the Year and Boston Globe All-Scholastic · Dave Chisholm, NEC Coach of the Year · 19–2 is the school record",
         games: [

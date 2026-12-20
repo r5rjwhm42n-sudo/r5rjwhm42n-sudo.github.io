@@ -200,7 +200,7 @@ const TEAMS = {
         post: "Division 3 Round of 16 as the No. 21 seed: won 4–1 at No. 12 Westfield, then lost 4–0 at No. 5 Shawsheen Valley Tech",
         captains: "Drew Godfried and Thomas Fish",
         allLeague: "Drew Godfried and Cooper Dunham",
-        photo: { src: "../images/teams/boys-hockey.jpg", caption: "The 2025–26 Danvers boys hockey team. Photo: Danvers High School Athletics." },
+        photo: { src: "../images/teams/boys-hockey.jpg", caption: "The 2025–26 Danvers boys hockey team. Photo: Danvers High School Athletics" },
         allStars: "Owen Swanton, Evan Morey",
         awards: "Thomas Fish, MIAA Bruins Sportsmanship Award",
         games: [
@@ -856,7 +856,7 @@ const TEAMS = {
         post: "Lost in a shootout at Malden Catholic in the Round of 32",
         allLeague: "Asuka Keough, Meredith Johnston", allStars: "Morgan Linskey, Ashley Freitas, Avery LeBlanc",
         awards: "Chris LeBlanc, NEHL Coach of the Year · Asuka Keough, Boston Globe All-Scholastic honorable mention · Ashley Freitas, MIAA Bruins Sportsmanship Award",
-        photo: { src: "../images/teams/girls-hockey.jpg", caption: "Members of the 2025–26 Beverly/Danvers/Ipswich girls hockey team. Photo: Danvers High School Athletics." },
+        photo: { src: "../images/teams/girls-hockey.jpg", caption: "Members of the 2025–26 Beverly/Danvers/Ipswich girls hockey team. Photo: Danvers High School Athletics" },
         games: [
           ["2025-12-13", 0, "Gloucester", "", "W", 7, 5, "Dorothy Talbot Rink"],
           ["2025-12-20", 1, "Peabody/Lynnfield/North Reading", "", "W", 3, 1, "Bourque Arena", "Asuka Keough scored twice for the Panthers (2-0-0) in the Northeastern win at Endicott."],

@@ -135,7 +135,7 @@ const TEAMS = {
           ["2026-01-31", 0, "NEC Swim Championships", "NEC", null, null, null, "7 teams"]
         ],
         note: "Two duals have no score on file.",
-        photo: { src: "../images/teams/swim-dive.jpg", caption: "The 2025–26 Danvers swim and dive team. Photo: Danvers High School Athletics." },
+        photo: { src: "../images/teams/swim-dive.jpg", caption: "The 2025–26 Danvers swim and dive team. Photo: Danvers High School Athletics" },
         post: "36th at the Division 2 state meet (6 points), all from Zachary Cotter's 11th in the 100 backstroke",
         keyPlayers: [
           { name: "Zachary Cotter", note: "11th in the 100 backstroke (57.70) at the Division 2 state meet." },

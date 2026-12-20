@@ -95,7 +95,7 @@ const TEAMS = {
           ["2026-02-02", 0, "Beverly", "", "L", 101.5, 133.55, ""],
           ["2026-02-07", 0, "Beverly and eight more teams", "NEC", null, null, null, "Multi-team meet"]
         ],
-        photo: { src: "../images/teams/gymnastics.jpg", caption: "The 2025–26 Danvers gymnastics team. Photo: Danvers High School Athletics." },
+        photo: { src: "../images/teams/gymnastics.jpg", caption: "The 2025–26 Danvers gymnastics team. Photo: Danvers High School Athletics" },
         note: "A meet against two teams counts as two. The MIAA seeds the state tournament on the average of a team's four best scores: Danvers' was 123.68.",
         tiles: [["Record", "0–6", "Regular season"], ["Season high", "127.8", "vs. Hamilton-Wenham/Manchester Essex, Jan. 17"], ["MIAA seeding average", "123.68", "Average of the four best scores"]]
       },

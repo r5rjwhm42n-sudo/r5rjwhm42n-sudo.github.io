@@ -294,7 +294,7 @@
       ...(g.sources || []),
     ];
     srcs = (window.dfaLinks || ((l) => l))(srcs);
-    if (srcs.length) body += `<h4>Links</h4><div class="srcs">${srcs.map((s) => `<a href="${s.url}" target="_blank" rel="noopener">${esc(s.label)} ↗</a>`).join("")}</div>`;
+    if (srcs.length) body += `<h4>Links</h4><div class="srcs">${srcs.map((s) => `<a href="${s.url}" target="_blank" rel="noopener">${esc(s.label)} <span aria-hidden="true">↗</span></a>`).join("")}</div>`;
 
     return `
       <button class="modal-close pinned" aria-label="Close">✕</button>

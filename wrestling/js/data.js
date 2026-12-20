@@ -79,7 +79,7 @@ const TEAMS = {
         scrimmage: true,
         site: "Marblehead High School, Marblehead",
         result: null,
-        notes: ["A preseason practice meet at Marblehead with the Marblehead/Swampscott co-op and three other teams", "Not counted in the record", "This meet has moved more than once, from Marblehead to Triton and back to Marblehead. Check before you go"]
+        notes: ["A preseason practice meet at Marblehead with the Marblehead/Swampscott co-op and three other teams", "Not counted in the record", "This meet has moved more than once, from Marblehead to Triton and back to Marblehead. Check before you go."]
       },
       { id: 17, date: "2026-12-12T10:00", opponent: "Upper Cape Tech", home: false, neutral: true, league: false, site: "Barnstable High School, Hyannis",
         result: "L", us: 35, them: 48,
@@ -280,7 +280,7 @@ const TEAMS = {
           ["2026-02-07", 0, "North Andover and five more teams", "Non-league", null, null, null, "Tournament"],
           ["2026-02-14", 0, "MIAA Division 3 North Sectional", "State", "12th", "61 pts", null, "14 teams scored"]
         ],
-        photo: { src: "../images/teams/wrestling.jpg", caption: "The 2025–26 Danvers wrestling team. Photo: Danvers High School Athletics." },
+        photo: { src: "../images/teams/wrestling.jpg", caption: "The 2025–26 Danvers wrestling team. Photo: Danvers High School Athletics" },
         note: "Tournaments are scored for individuals, and a few duals have no score on file. Open a meet to read its story. At the Division 3 state meet Logan Jacques (126 pounds) placed 6th and Dylan Kinney wrestled at 285; Danvers scored 11.5 points, 40th in the state. At the Division 3 North sectional Danvers scored 61 points with a 3rd-place finisher, a 4th and three 6ths; Tyngsborough/Dracut won.",
         keyPlayers: [
           { name: "Logan Jacques", note: "NEC All-Star. 6th at 126 pounds at the Division 3 state meet." },

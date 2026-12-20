@@ -172,7 +172,7 @@
     ];
     srcs = (window.dfaLinks || ((l) => l))(srcs);
     if (srcs.length) body += `<h4>Links</h4><div class="srcs">${srcs.map((s) => s.url
-      ? `<a href="${s.url}" target="_blank" rel="noopener">${esc(s.label)} ↗</a>`
+      ? `<a href="${s.url}" target="_blank" rel="noopener">${esc(s.label)} <span aria-hidden="true">↗</span></a>`
       : `<span class="src-text">${esc(s.label)}</span>`).join("")}</div>`;
 
     return `
@@ -397,7 +397,7 @@
       <thead><tr><th>#</th><th>Team</th><th>NEC</th><th>Pct.</th><th>Overall</th></tr></thead>
       <tbody>${STANDINGS.map(([team, w, l, t, ow, ol, ot], i) => `<tr class="${team === "Danvers" ? "us" : ""}">
         <td>${i + 1}</td><td>${esc(team)}</td><td>${w}–${l}–${t}</td><td>${pctOf(w, l, t).toFixed(3).replace(/^0/, "")}</td><td>${ow}–${ol}–${ot}</td></tr>`).join("")}</tbody>`;
-    $("#standings-note").innerHTML = `As of ${esc(STANDINGS_AS_OF)}. Ties count as half a win. <a href="${T.links.standings}" target="_blank" rel="noopener">Full NEC standings ↗</a>`;
+    $("#standings-note").innerHTML = `As of ${esc(STANDINGS_AS_OF)}. Ties count as half a win. <a href="${T.links.standings}" target="_blank" rel="noopener">Full NEC standings <span aria-hidden="true">↗</span></a>`;
     $("#preseason-block").hidden = !PRESEASON.length;
     $("#preseason").innerHTML = PRESEASON.map(gameRow).join("");
   }
