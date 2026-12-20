@@ -103,7 +103,7 @@ const TEAMS = {
         summary: "The Saugus/Peabody co-op beat the Falcons 69–12 at Saugus High School in Danvers' Northeastern Conference opener. Senior Ian McMahon bumped up to the 215-pound class and pinned his opponent to improve to 5–0 on the season.",
         notes: ["Final score from ArbiterLive and the Boston Globe (first reported as 63–12)", "Ian McMahon's pin and record from head coach Tom Savage's results email", "Saugus and Peabody wrestle as one co-op team; Saugus hosts", "Co-op from ArbiterLive's Saugus–Peabody team listing and the Boston Globe's schedule; the MIAA lists Saugus as a co-op program for 2025–26 and 2026–27"] },
       {
-        id: 3, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/game911ba8a20",
+        id: 3, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" },
         date: "2026-12-19T09:00",
         opponent: "Triton",
         mascot: "Vikings",
@@ -113,10 +113,10 @@ const TEAMS = {
         result: "L", us: 37, them: 42,
         summary: "Triton edged the Falcons 42–37, the closest dual of the home quad.",
         tag: "Home quad",
-        notes: ["Quad meet at Danvers High: the Falcons wrestle Triton, Essex Tech/Masconomet and East Boston", "Each dual counts in the team record", "Score from head coach Tom Savage's results email"]
+        notes: ["Quad meet at Danvers High: the Falcons wrestle Triton, Essex Tech/Masconomet and East Boston", "Each dual counts in the team record", "Score from head coach Tom Savage's results email; the Boston Globe's scoreboard has the same score"]
       },
       {
-        id: 4, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/game911ba8a20",
+        id: 4, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" },
         date: "2026-12-19T09:00",
         opponent: "Essex Tech/Masconomet",
         home: true,
@@ -125,10 +125,10 @@ const TEAMS = {
         result: "W", us: 48, them: 36,
         summary: "The Falcons beat the Essex Tech/Masconomet co-op 48–36 for their first conference win.",
         tag: "Home quad",
-        notes: ["Quad meet at Danvers High: the Falcons wrestle Triton, Essex Tech/Masconomet and East Boston", "Each dual counts in the team record", "Score from head coach Tom Savage's results email", "Essex Tech and Masconomet wrestle as one co-op team: the MIAA lists Essex Tech as a co-op program for 2025–26 and 2026–27, and the Boston Globe's schedule names the team Essex Tech/Masco"]
+        notes: ["Quad meet at Danvers High: the Falcons wrestle Triton, Essex Tech/Masconomet and East Boston", "Each dual counts in the team record", "Score from head coach Tom Savage's results email; the Boston Globe's scoreboard has the same score", "Essex Tech and Masconomet wrestle as one co-op team: the MIAA lists Essex Tech as a co-op program for 2025–26 and 2026–27, and the Boston Globe's schedule names the team Essex Tech/Masco"]
       },
       {
-        id: 5, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/game911ba8a20",
+        id: 5, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" },
         date: "2026-12-19T09:00",
         opponent: "East Boston",
         mascot: "Jets",
@@ -138,7 +138,7 @@ const TEAMS = {
         result: "W", us: 60, them: 18,
         summary: "The Falcons rolled past East Boston 60–18.",
         tag: "Home quad",
-        notes: ["Quad meet at Danvers High: the Falcons wrestle Triton, Essex Tech/Masconomet and East Boston", "Each dual counts in the team record", "Score from head coach Tom Savage's results email"]
+        notes: ["Quad meet at Danvers High: the Falcons wrestle Triton, Essex Tech/Masconomet and East Boston", "Each dual counts in the team record", "Score from head coach Tom Savage's results email; the Boston Globe's scoreboard has the same score"]
       },
       {
         id: 6,

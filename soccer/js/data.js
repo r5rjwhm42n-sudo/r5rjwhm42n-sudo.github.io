@@ -459,10 +459,8 @@ const TEAMS = {
         summary: "The Falcons' season ended at Westwood, where the 14th-seeded Wolverines won 1–0 in the MIAA Division 2 Round of 32. Danvers finishes 8–7–4.",
         scorers: [], assists: [],
         notes: ["MIAA Division 2 Round of 32: No. 19 Danvers at No. 14 Westwood", "Season over: Danvers finishes 8–7–4", "Westwood (9–6–5) plays No. 3 King Philip Regional in the Round of 16 on Thu., Nov. 12"],
-        replay: "https://www.nfhsnetwork.com/events/westwood-high-school-westwood-ma/gam873df5ea8e", replayBy: "NFHS Network",
         sources: [
-          { label: "MIAA Division 2 bracket (final score)", url: "https://www.miaa.net/miaa-girls-soccer-2026-division-2-state-tournament" },
-          { label: "Game on NFHS Network", url: "https://www.nfhsnetwork.com/events/westwood-high-school-westwood-ma/gam873df5ea8e" }
+          { label: "MIAA Division 2 bracket (final score)", url: "https://www.miaa.net/miaa-girls-soccer-2026-division-2-state-tournament" }
         ] }
     ],
 
@@ -862,7 +860,7 @@ const TEAMS = {
         summary: "Beverly completed the season sweep with a convincing home win.",
         scorers: [], assists: [],
         notes: [],
-        replay: "https://www.youtube.com/watch?v=ZeyP4IM71OY", replayBy: "BevCam (YouTube)",
+        replay: "https://www.youtube.com/watch?v=Zeyp4IM71OY", replayBy: "BevCam (YouTube)",
         sources: [{ label: "Salem News roundup, Oct. 14", url: null }, { label: "MaxPreps box score", url: "https://www.maxpreps.com/ma/soccer/match/beverly-vs-danvers/10-14-2026/?c=b89e44aa-a16e-4734-8511-a008f63a1487" }] },
 
       { id: 13, date: "2026-10-16T16:00", opponent: "Gloucester", mascot: "Fishermen", home: false, league: false, site: "Newell Stadium, Gloucester",

@@ -317,7 +317,7 @@ const SCHEDULE = [
       kicker: "NEC Title Game",
       blurb: "A Danvers win clinches the Northeastern Conference title, the program's first since 2019.",
       oppRecord: "6–2",   // Peabody's record after the game
-      watch: "https://www.youtube.com/results?search_query=Peabody+TV+Danvers+vs+Peabody+football+live",   // Peabody TV's YouTube broadcast
+      watch: "https://www.youtube.com/watch?v=JtIVvNMIin8",   // Peabody TV's YouTube broadcast
       tickets: { label: "Tickets", note: "Peabody sells tickets on GoFan", url: "https://gofan.co/" },
       won: "NEC Dunn Division Champions",
       lost: "Final"
@@ -448,7 +448,7 @@ const SCHEDULE = [
       { label: "MIAA Division 4 bracket", url: "https://www.miaa.net/miaa-football-2026-division-4-state-tournament" },
       { label: "Boston Globe scoreboard and recap", url: "https://www.bostonglobe.com/sports/high-schools/football/scoreboard/?date=2026-11-20" },
       { label: "Boston Globe box score", url: "https://www.bostonglobe.com/sports/high-schools/story/?season=202627&sport=football&id=20261120-1-danvers-tewksbury" },
-      { label: "Full-game replay on TewksburyTV (YouTube)", url: "https://www.youtube.com/results?search_query=TewksburyTV+TMHS+Football+vs+Danvers+2026+MIAA+Division+4+Football+Semifinals" },
+      { label: "Full-game replay on TewksburyTV (YouTube)", url: "https://www.youtube.com/watch?v=Pz8kCjTdcXg" },
       { label: "MaxPreps game page", url: "https://www.maxpreps.com/ma/football/game/danvers-vs-tewksbury-memorial/11-20-2026/?c=0fc7b1ed-76d0-4913-8d3c-5c14e6dc985f" },
       { label: "Tewksbury 49, Shepherd Hill 14 (MaxPreps)", url: "https://www.maxpreps.com/ma/football/game/shepherd-hill-regional-dudley-vs-tewksbury-memorial/11-13-2026/?c=a25582ba-4d94-459c-9793-03ecf523088e" }
     ] },
