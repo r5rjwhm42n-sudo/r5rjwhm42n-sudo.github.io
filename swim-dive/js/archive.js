@@ -38,7 +38,7 @@ TEAMS["varsity"].past.push(...[
     "Jewish Community Center (Marblehead) Baseball Diamond"
    ]
   ],
-  "note": "Every meet on the school's ArbiterLive schedule. The results on file add up to 1–2."
+  "note": ""
  },
  {
   "season": "2021–22",
@@ -76,6 +76,6 @@ TEAMS["varsity"].past.push(...[
     "Gordon College Gordon College"
    ]
   ],
-  "note": "Every meet on the school's ArbiterLive schedule. The 4–3 record is from the history table; the results on file add up to 2–1."
+  "note": "The meets listed add up to 2–1."
  }
 ]);

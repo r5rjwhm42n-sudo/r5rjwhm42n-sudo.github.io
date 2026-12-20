@@ -131,7 +131,7 @@
       ${tour ? `<div class="bk-tabs" role="tablist" aria-label="State tournament brackets">${brackets.map((x) => `<button type="button" role="tab" id="bkt-${x.key}" aria-controls="bk-panel" aria-selected="false" data-k="${x.key}"><svg aria-hidden="true"><use href="#i-${x.t.sport}"/></svg><span><b>${esc(x.t.name)}</b><small>No. ${DFABracket.seedOf(x.B)} seed · ${esc(x.division)}</small></span></button>`).join("")}</div>
       <div class="bk-panel card" id="bk-panel" role="tabpanel"></div>` : ""}
       ${rest.length ? `<div class="rd-grid">${rest.join("")}</div>` : ""}
-      <p class="credit">${tour ? "Brackets and seeds from the MIAA. " : ""}${ranked ? `Rankings as of ${esc(asOf)} from the ${RULE}` : ""}</p>
+      <p class="credit">${ranked ? RULE.replace("MIAA power rankings.", `MIAA power rankings as of ${esc(asOf)}.`) : ""}</p>
     </div>`;
     box.hidden = false;
 

@@ -18,7 +18,7 @@ TEAMS["varsity"].past.push(...[
     "W",
     145.55,
     127.15,
-    "Entered on the schedule as a 127.15–145.55 loss; Danvers scored 146 or more in every other meet that month"
+    ""
    ],
    [
     "2023-01-08",
@@ -48,7 +48,7 @@ TEAMS["varsity"].past.push(...[
     "W",
     147.125,
     134.05,
-    "A tri-meet with Masconomet; score from Masconomet's results page"
+    "A tri-meet with Masconomet"
    ],
    [
     "2023-01-22",
@@ -61,7 +61,7 @@ TEAMS["varsity"].past.push(...[
     "Yellow Jackets Gymnastics Academy-M Yellow Jackets Gymnastics Academy - D"
    ]
   ],
-  "note": "Every meet on the school's ArbiterLive schedule, with Masconomet's scores from its own results page. The results on file add up to 4–1. A Danvers–Lynnfield–North Reading co-op that winter."
+  "note": "A Danvers–Lynnfield–North Reading co-op that winter."
  },
  {
   "season": "2021–22",
@@ -78,7 +78,7 @@ TEAMS["varsity"].past.push(...[
     "L",
     135.8,
     148.95,
-    "Score from Masconomet's results page"
+    ""
    ],
    [
     "2022-01-23",
@@ -98,7 +98,7 @@ TEAMS["varsity"].past.push(...[
     "L",
     127.05,
     133.3,
-    "A tri-meet with Masconomet; score from Masconomet's results page"
+    "A tri-meet with Masconomet"
    ],
    [
     "2022-01-28",
@@ -128,9 +128,9 @@ TEAMS["varsity"].past.push(...[
     "W",
     134.1,
     124.8,
-    "Yellow Jackets, Middleton · from Local Headline News"
+    "Yellow Jackets, Middleton"
    ]
   ],
-  "note": "Every meet on the school's ArbiterLive schedule, with Masconomet's scores from its own results page. The results on file add up to 2–4. A Danvers–North Reading co-op that winter."
+  "note": "A Danvers–North Reading co-op that winter."
  }
 ]);

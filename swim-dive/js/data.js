@@ -47,13 +47,13 @@ const TEAMS = {
     preview: "The co-ed swimming and diving team opened with a 99–85 win at Peabody on Thursday, Dec. 17. Next is the NEC diving meet at the Peabody YMCA on Saturday, Dec. 19, then a dual at Marblehead on Wednesday, Dec. 23. Three home meets at St. John's Prep follow in January.",
     stripTile: ["State tournament", "D2 North", "Boys and girls · MIAA"],
     noScheduleNote: "This winter's meets haven't been posted yet. Practice began Monday, Nov. 30 at St. John's Prep.",
-    scheduleNote: "The schedule is from the school's ArbiterLive page and can change. The NEC meet and the MIAA state meets follow for swimmers and divers who qualify.",
+    scheduleNote: "The schedule can change. The NEC meet and the MIAA state meets follow for swimmers and divers who qualify.",
     links: { school: "https://danverspublicschools.org/dhs/athletics/swimming-and-diving/", schedule: "https://www.arbiterlive.com/Teams?entityId=5538" },
     staff: [["Head coach", "Meghan Beaulieu", "A Danvers High graduate who swam at Babson College"], ["Assistant coaches", "Graham Beck, Ezra Lombardi & Maddie Butler"]],
     about: [
       "Danvers has a co-ed swimming and diving program at the varsity and junior varsity levels. Boys and girls practice together five to six days a week, with a meet most weeks.",
       "Home meets are at St. John's Prep, an eight-lane, 25-yard pool with starting blocks and a diving board. The Falcons swim in the Northeastern Conference against Beverly, Marblehead, Peabody and Swampscott, and swimmers and divers qualify each year for the NEC meet at Salem State University. In the MIAA state tournament, the boys and girls both compete in Division 2 North.",
-      "Head coach Meghan Beaulieu played soccer, swam and played softball at Danvers High before swimming at Babson College. She teaches business at the high school. Program information from the school's team page."
+      "Head coach Meghan Beaulieu played soccer, swam and played softball at Danvers High before swimming at Babson College. She teaches business at the high school."
     ],
     rosterNote: "The 2026–27 roster will be posted once the team is set.",
     schedule: [
@@ -84,18 +84,18 @@ const TEAMS = {
           ["400 freestyle relay", "Spencer McLlarky, Max Scott, Taylor Landry, Lia DeMato", "1st", ""]
         ],
         resultsNote: "Places from coach Meghan Beaulieu's meet recap, which doesn't include times.",
-        notes: ["Score from coach Meghan Beaulieu's recap; the Boston Globe's scoreboard has the same score"],
+        notes: [],
         sources: [{ label: "Coach Meghan Beaulieu's meet recap", url: null }] },
-      { id: 9, date: "2026-12-19T13:00", name: "NEC diving meet", opponent: "Gloucester and six more teams", home: false, league: true, site: "Peabody YMCA, Peabody", result: null, notes: ["The Northeastern Conference diving meet at the Torigian Family YMCA in Peabody, with seven teams", "Listed as the NEC diving meet in the Peabody Weekly News schedule; ArbiterLive lists it as a seven-team meet"] },
+      { id: 9, date: "2026-12-19T13:00", name: "NEC diving meet", opponent: "Gloucester and six more teams", home: false, league: true, site: "Peabody YMCA, Peabody", result: null, notes: ["The Northeastern Conference diving meet at the Torigian Family YMCA in Peabody, with seven teams"] },
       { id: 2, date: "2026-12-23T16:00", opponent: "Marblehead", mascot: "Magicians", home: false, league: true, site: "Lynch/van Otterloo YMCA, Marblehead", result: null },
       { id: 3, date: "2027-01-06T19:00", opponent: "Swampscott", mascot: "Big Blue", home: false, league: true, site: "Jewish Community Center, Marblehead", result: null },
       { id: 4, date: "2027-01-07T20:00", opponent: "Hamilton-Wenham", mascot: "Generals", home: false, league: true, site: "Gordon College, Wenham", result: null },
-      { id: 10, date: "2027-01-09T13:00", name: "NEC meet at the Peabody YMCA", opponent: "Gloucester and six more teams", home: false, league: true, site: "Peabody YMCA, Peabody", result: null, notes: ["A seven-team Northeastern Conference meet on the school's ArbiterLive schedule", "Last winter, the seven- and eight-team NEC meets on the schedule were listed as diving meets"] },
+      { id: 10, date: "2027-01-09T13:00", name: "NEC meet at the Peabody YMCA", opponent: "Gloucester and six more teams", home: false, league: true, site: "Peabody YMCA, Peabody", result: null, notes: ["A seven-team Northeastern Conference meet", "Last winter, the seven- and eight-team NEC meets on the schedule were listed as diving meets"] },
       { id: 5, date: "2027-01-11T17:00", opponent: "Lynn Classical", home: false, league: false, site: "Lynn Vocational Technical Institute, Lynn", result: null },
       { id: 6, date: "2027-01-13T18:30", opponent: "Gloucester", mascot: "Fishermen", home: true, league: true, site: "St. John's Prep, 72 Spring Street, Danvers", result: null, notes: ["A home meet at St. John's Prep"] },
       { id: 7, date: "2027-01-20T18:30", opponent: "Salem", mascot: "Witches", home: true, league: true, site: "St. John's Prep, 72 Spring Street, Danvers", result: null, notes: ["A home meet at St. John's Prep"] },
       { id: 8, date: "2027-01-27T18:30", opponent: "Masconomet", mascot: "Chieftains", home: true, league: true, site: "St. John's Prep, 72 Spring Street, Danvers", result: null, notes: ["A home meet at St. John's Prep"] },
-      { id: 11, date: "2027-01-29T19:00", name: "NEC meet at the Peabody YMCA", opponent: "Gloucester and six more teams", home: false, league: true, site: "Peabody YMCA, Peabody", result: null, notes: ["A seven-team Northeastern Conference meet on the school's ArbiterLive schedule", "Last winter, the seven- and eight-team NEC meets on the schedule were listed as diving meets"] }
+      { id: 11, date: "2027-01-29T19:00", name: "NEC meet at the Peabody YMCA", opponent: "Gloucester and six more teams", home: false, league: true, site: "Peabody YMCA, Peabody", result: null, notes: ["A seven-team Northeastern Conference meet", "Last winter, the seven- and eight-team NEC meets on the schedule were listed as diving meets"] }
     ],
     players: [
       { name: "Max Scott", pos: ["IM", "Freestyle"], grade: "So.", captain: false },
@@ -134,8 +134,8 @@ const TEAMS = {
           ["2026-01-30", 0, "NEC Dive Championships", "NEC", null, null, null, "7 teams"],
           ["2026-01-31", 0, "NEC Swim Championships", "NEC", null, null, null, "7 teams"]
         ],
-        note: "Every meet on the school's ArbiterLive schedule, with the scores entered there; two duals have no score on file. The season record is from the school's team page. State and sectional places and times from the MIAA's official results.",
-        photo: { src: "../images/teams/swim-dive.jpg", caption: "The 2025–26 Danvers swim and dive team. Photo from the Danvers High School athletics page." },
+        note: "Two duals have no score on file.",
+        photo: { src: "../images/teams/swim-dive.jpg", caption: "The 2025–26 Danvers swim and dive team. Photo: Danvers High School Athletics." },
         post: "36th at the Division 2 state meet (6 points), all from Zachary Cotter's 11th in the 100 backstroke",
         keyPlayers: [
           { name: "Zachary Cotter", note: "11th in the 100 backstroke (57.70) at the Division 2 state meet." },
@@ -153,17 +153,17 @@ const TEAMS = {
           ["2025-01-16", 1, "Salem", "NEC", "W", 93, 57, ""],
           ["2025-01-21", 0, "Peabody", "NEC", "L", 84, 102, ""],
           ["2025-01-23", 0, "Marblehead", "NEC", "L", 75, 103, ""],
-          ["2025-01-24", 0, "NEC Championship meet", "NEC", "3rd", "601 pts", null, "Beverly · boys' and girls' points combined; 3rd of 7, behind Marblehead (1,138) and Masconomet (775) (Marblehead Current)"],
+          ["2025-01-24", 0, "NEC Championship meet", "NEC", "3rd", "601 pts", null, "Beverly · boys' and girls' points combined; 3rd of 7, behind Marblehead (1,138) and Masconomet (775)"],
           ["2025-01-28", 1, "Gloucester", "NEC", "W", 95, 88, ""]
         ],
         allLeague: "Zachary Cotter, Max Scott",
         allStars: "Caleb Clark",
-        note: "Every meet on the school's ArbiterLive schedule, with the scores entered there; the record counts the meets with a score. Honors from the school's team page.",
+        note: "The record counts the meets with a score.",
         record: "3–4",
         post: "Zachary Cotter, 16th in the 100 backstroke at the Division 2 state meet",
         keyPlayers: [
           { name: "Zachary Cotter", note: "NEC All-Conference and a Salem News all-star." },
-          { name: "Max Scott", note: "NEC All-Conference as an eighth-grader (class of 2029 in the MIAA's results; a sophomore this winter, per his coach)." },
+          { name: "Max Scott", note: "NEC All-Conference as an eighth-grader; a sophomore this winter." },
           { name: "Caleb Clark", note: "NEC All-Star." }
         ]
       },
@@ -177,16 +177,16 @@ const TEAMS = {
           ["2024-01-17", 1, "Peabody", "NEC", "L", 83, 94, ""],
           ["2024-01-19", 0, "Masconomet", "NEC", "L", 85, 93, ""],
           ["2024-01-23", 0, "Gloucester", "NEC", null, null, null, "No score on file"],
-          ["2024-01-30", 0, "NEC Championship meet", "NEC", "5th", "257 pts", null, "Girls' team standings · 5th of 8; Marblehead won with 515 (Marblehead Current)"]
+          ["2024-01-30", 0, "NEC Championship meet", "NEC", "5th", "257 pts", null, "Girls' team standings · 5th of 8; Marblehead won with 515"]
         ],
-        note: "Every meet on the school's ArbiterLive schedule, with the scores entered there; the record counts the meets with a score.",
+        note: "The record counts the meets with a score.",
         record: "3–3"
       }
     ],
     historyIntro: "A co-ed program with the 1991 Northeastern Conference championship, two NEC Male Swimmers of the Year in Graham Beck (2011) and Jared Casey (2019), and a coach, Meghan Beaulieu, twice named NEC Coach of the Year.",
     banners: [],
     necTitles: [1991],
-    historyNote: "No swim and dive record book is posted. The NEC title is from the school's team page; season records since 2021–22 count the dual meets with a score on ArbiterLive, except 2021–22 (4–3), from the Salem News, and 2025–26, from the school's team page.",
+    historyNote: "",
     seasons: [
       [2026, 2, 4, 0, "Meghan Beaulieu", "", "36th at the Division 2 state meet (6 points)"],
       [2025, 3, 4, 0, "", "", "40th at the Division 2 state meet (1 point)"],
@@ -196,7 +196,7 @@ const TEAMS = {
       [2020, null, null, null, "", "", "Raphael Hicaro and the 200 free relay at the Division 2 state meet"]
     ],
     honors: [
-      { year: 2026, captains: "", allLeague: "", note: "NEC All-Stars (Boston Globe's league list): Caleb Clark, Max Scott. Division 2 state meet: Zachary Cotter 11th (100 back) and 17th (100 free), Max Scott 20th (100 breaststroke)" },
+      { year: 2026, captains: "", allLeague: "", note: "NEC All-Stars: Caleb Clark, Max Scott. Division 2 state meet: Zachary Cotter 11th (100 back) and 17th (100 free), Max Scott 20th (100 breaststroke)" },
       { year: 2025, captains: "", allLeague: "Zachary Cotter, Max Scott", note: "NEC All-Star: Caleb Clark; Salem News all-star: Zachary Cotter" },
       { year: 2023, captains: "", allLeague: "Spencer Keyes", note: "NEC All-Stars: Kylee McGraw, Zachary Cotter" },
       { year: 2020, captains: "", allLeague: "", note: "Division 2 state meet: Raphael Hicaro (50 free) and the 200 free relay" },
@@ -217,7 +217,7 @@ const TEAMS = {
       { year: "2026", text: "Zachary Cotter swims to 11th in the Division 2 100 backstroke (57.70) and 17th in the 100 freestyle, and Max Scott is 20th in the 100 breaststroke." }
     ],
     follow: [
-      { kind: "Instagram", title: "@dhsswimstagram", text: "The swim and dive team's own Instagram, linked from the school's team page.", url: "https://www.instagram.com/dhsswimstagram/", go: "Instagram" },
+      { kind: "Instagram", title: "@dhsswimstagram", text: "The swim and dive team's own Instagram.", url: "https://www.instagram.com/dhsswimstagram/", go: "Instagram" },
       { kind: "Schedule", title: "Official schedule", text: "Every meet, time and change on the school's ArbiterLive page.", url: "https://www.arbiterlive.com/Teams?entityId=5538", go: "ArbiterLive" },
       { kind: "School", title: "Team page", text: "Coaches, program notes and announcements from Danvers High School.", url: "https://danverspublicschools.org/dhs/athletics/swimming-and-diving/", go: "danverspublicschools.org" },
       { kind: "Athletics", title: "Falcons Athletics", text: "The athletic department's site, with schedules for every level.", url: "https://www.danversfalconsathletics.com/", go: "danversfalconsathletics.com" },
@@ -231,6 +231,6 @@ const TEAMS = {
     ],
     seasonsLabel: "on file",
     recordsNote: "A season is listed by the year it ended, and blank cells are details not on file.",
-    honorsNote: "NEC awards from the Daily Item and the Salem News, 2025 picks from the school's team page and state qualifiers from the MIAA's meet program. Captains aren't posted for these seasons."
+    honorsNote: "Captains aren't on file for these seasons."
   }
 };

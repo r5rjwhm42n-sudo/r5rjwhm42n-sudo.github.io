@@ -207,7 +207,7 @@ TEAMS["boys"].past.push(...[
     "Danvers HS Field house"
    ]
   ],
-  "note": "Every game on the school's ArbiterLive schedule, checked against High School on SI. The results on file add up to 5–15."
+  "note": ""
  },
  {
   "season": "2021–22",
@@ -243,7 +243,7 @@ TEAMS["boys"].past.push(...[
     "L",
     35,
     62,
-    "Score from High School on SI"
+    ""
    ],
    [
     "2021-12-23",
@@ -253,7 +253,7 @@ TEAMS["boys"].past.push(...[
     "L",
     53,
     78,
-    "Score from High School on SI"
+    ""
    ],
    [
     "2021-12-27",
@@ -273,7 +273,7 @@ TEAMS["boys"].past.push(...[
     "L",
     59,
     63,
-    "Score from High School on SI"
+    ""
    ],
    [
     "2022-01-04",
@@ -333,7 +333,7 @@ TEAMS["boys"].past.push(...[
     "L",
     45,
     66,
-    "Score from High School on SI"
+    ""
    ],
    [
     "2022-01-25",
@@ -353,7 +353,7 @@ TEAMS["boys"].past.push(...[
     "L",
     48,
     79,
-    "Score from High School on SI"
+    ""
    ],
    [
     "2022-02-06",
@@ -396,7 +396,7 @@ TEAMS["boys"].past.push(...[
     "Manchester Essex Regional HS Gym"
    ]
   ],
-  "note": "Every game on the school's ArbiterLive schedule, plus 5 more from High School on SI. The 2–18 record is from the school record book; the results on file add up to 2–16."
+  "note": "The games listed add up to 2–16."
  }
 ]);
 TEAMS["girls"].past.push(...[
@@ -608,7 +608,7 @@ TEAMS["girls"].past.push(...[
     "Danvers HS Danvers High School"
    ]
   ],
-  "note": "Every game on the school's ArbiterLive schedule, checked against High School on SI. The results on file add up to 5–15."
+  "note": ""
  },
  {
   "season": "2021–22",
@@ -644,7 +644,7 @@ TEAMS["girls"].past.push(...[
     "W",
     59,
     35,
-    "Score from High School on SI"
+    ""
    ],
    [
     "2021-12-27",
@@ -664,7 +664,7 @@ TEAMS["girls"].past.push(...[
     "L",
     35,
     42,
-    "Score from High School on SI"
+    ""
    ],
    [
     "2022-01-04",
@@ -777,6 +777,6 @@ TEAMS["girls"].past.push(...[
     "Danvers High School"
    ]
   ],
-  "note": "Every game on the school's ArbiterLive schedule, plus 2 more from High School on SI. The 6–14 record is from the school record book; the results on file add up to 5–11."
+  "note": "The games listed add up to 5–11."
  }
 ]);

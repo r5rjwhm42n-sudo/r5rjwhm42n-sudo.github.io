@@ -369,7 +369,7 @@
     const credits = [...new Set(list.map((p) => p.credit).filter(Boolean))];
     if (grid && credits.length && !document.querySelector(".dfa-credit")) {
       grid.insertAdjacentHTML("afterend", `<p class="dfa-credit">Photos: ${credits.map((c) => c.startsWith("@")
-        ? `<a href="https://www.instagram.com/${esc(c.slice(1))}/" target="_blank" rel="noopener">${esc(c)}</a> on Instagram` : esc(c)).join(", ")}</p>`);
+        ? `<a href="https://www.instagram.com/${esc(c.slice(1))}/" target="_blank" rel="noopener">${esc(c)}</a>` : esc(c)).join(", ")}</p>`);
     }
   }
 

@@ -30,7 +30,7 @@
         rows: [["160 lbs.", "Joseph Baker", "6th", ""], ["285 lbs.", "Adam Guzofski", "—", "Didn't place"]] }
     ],
     "2021–22": [
-      { meet: "MIAA Division 3 North sectional", head: H, notes: true, team: "No team scores in the MIAA's results",
+      { meet: "MIAA Division 3 North sectional", head: H, notes: true, team: "No team score",
         rows: [["120 lbs.", "Mark Haskins", "3rd", Q], ["132 lbs.", "Connor McCarthy", "5th", ""], ["138 lbs.", "Matthew Dowling", "4th", Q],
                ["145 lbs.", "Seth Fagone", "4th", Q], ["160 lbs.", "Joseph Baker", "3rd", Q], ["170 lbs.", "Michael Ambliotis", "1st", "Sectional champion"],
                ["195 lbs.", "Brendan Whalen", "4th", "Forfeited the 3rd-place bout and didn't wrestle at the state meet"], ["285 lbs.", "Joey Parisi", "6th", ""]] },
@@ -41,6 +41,6 @@
   };
   for (const p of TEAMS.varsity.past) if (R[p.season]) {
     p.results = R[p.season];
-    p.note = (p.note ? p.note + " " : "") + "Tournament places below are from the MIAA's official brackets.";
+    p.note = (p.note ? p.note + " " : "") + "";
   }
 })();

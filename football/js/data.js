@@ -463,7 +463,7 @@ const SCHEDULE = [
       "Scoreless after one quarter and 7–0 Gloucester at halftime",
       "Danvers was shut out for the first time this season",
       "Gloucester's second straight Thanksgiving win over Danvers, after a 27–7 win at Danvers last year",
-      "The Globe has Gloucester leading the all-time series 48–28–2",
+      "Gloucester leads the all-time series 48–28–2",
       "Danvers finishes 9–2: a perfect regular season, the NEC Dunn Division title and a trip to the Division 4 semifinals"
     ],
     sources: [
@@ -757,7 +757,7 @@ const HONORS = [
   { year: 2012, captains: "Alex Grant, Connor Morrison, Jake Cawlina" },
   { year: 2011, captains: "Nick Valle, Mike Connors, Paul Nicolo, Scott Hovey" },
   { year: 2010, captains: "Greg Little, Zach Ryan" },
-  { year: 2009, captains: "Greg Ladd, Eric Burgos", allLeague: "Erik Burgos, Steven Hennessey, John McInnis, Zach Ryan, Nick Serino, Dan Skinner, Corey Walker (NEC all-stars, from the Boston Globe's All-Scholastics); John McInnis was also a Globe Division 3 all-star" },
+  { year: 2009, captains: "Greg Ladd, Eric Burgos", allLeague: "Erik Burgos, Steven Hennessey, John McInnis, Zach Ryan, Nick Serino, Dan Skinner, Corey Walker (NEC all-stars); John McInnis was also a Globe Division 3 all-star" },
   { year: 2008, captains: "Josh Levesque, Cody Croft, John Gikas" },
   { year: 2007, captains: "Chris Martin, Kevin Keogh, Pat Hennessey", allLeague: "Chris Martin" },
   { year: 2006, captains: "Nick Steele, Pete Spiros, Brett Fravel" },
@@ -797,7 +797,7 @@ const HONORS = [
 
 const MILESTONES = [
   { year: "1895", text: "First meeting in the Danvers–Gloucester series, one of the oldest rivalries on the North Shore." },
-  { year: "1902", text: "The earliest season in the record book: 5–1–1 under coach Edward Kearns." },
+  { year: "1902", text: "The earliest season on record: 5–1–1 under coach Edward Kearns." },
   { year: "1932", text: "Charlie Vye's Falcons go 9–0–1 and win the Essex County League." },
   { year: "1941", text: "Danvers wins its first Northeastern Conference championship." },
   { year: "1964", text: "Danvers and Gloucester begin meeting on Thanksgiving morning — a tradition that continues today." },

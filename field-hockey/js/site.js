@@ -165,12 +165,13 @@
     }
     if (g.standouts?.length) body += `<h4>Also Stood Out</h4><div class="srcs">${g.standouts.map((n) => `<span class="tag">${esc(n)}</span>`).join("")}</div>`;
     if (g.notes?.length) body += `<h4>Notes</h4><ul>${g.notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>`;
-    const srcs = [
+    let srcs = [
       ...(g.video ? [{ label: "Full-game replay on Hudl", url: g.video }] : []),
       ...(g.sources || []),
       ...(g.result || g.cancelled || g.scrimmage ? [] : [{ label: "Watch live on Hudl", url: T.links.hudl }])
     ];
-    if (srcs.length) body += `<h4>Links &amp; Sources</h4><div class="srcs">${srcs.map((s) => s.url
+    srcs = (window.dfaLinks || ((l) => l))(srcs);
+    if (srcs.length) body += `<h4>Links</h4><div class="srcs">${srcs.map((s) => s.url
       ? `<a href="${s.url}" target="_blank" rel="noopener">${esc(s.label)} ↗</a>`
       : `<span class="src-text">${esc(s.label)}</span>`).join("")}</div>`;
 
@@ -356,7 +357,7 @@
         <tfoot><tr><td></td><td>Team (${ROSTER.length} players)</td><td></td><td></td><td>${tot("goals")}</td><td>${tot("assists")}</td><td><b>${tot("points")}</b></td><td>${ROSTER.reduce((n, p) => n + (p.inGoal ? p.saves : 0), 0)}</td></tr></tfoot>`;
     };
     const named = ROSTER.reduce((n, p) => n + p.goals, 0);
-    $("#sheet-note").textContent = "Official 2026 varsity roster from the school's schedule site. C = captain." +
+    $("#sheet-note").textContent = "2026 varsity roster. C = captain." +
       (named < gf ? ` Danvers has scored ${gf} goals; ${plural(gf - named, "goal")} ${gf - named === 1 ? "has" : "have"} no scorer on record yet.` : "");
     $("#sheet").addEventListener("click", (e) => {
       const b = e.target.closest("[data-sort]");
@@ -396,7 +397,7 @@
       <thead><tr><th>#</th><th>Team</th><th>NEC</th><th>Pct.</th><th>Overall</th></tr></thead>
       <tbody>${STANDINGS.map(([team, w, l, t, ow, ol, ot], i) => `<tr class="${team === "Danvers" ? "us" : ""}">
         <td>${i + 1}</td><td>${esc(team)}</td><td>${w}–${l}–${t}</td><td>${pctOf(w, l, t).toFixed(3).replace(/^0/, "")}</td><td>${ow}–${ol}–${ot}</td></tr>`).join("")}</tbody>`;
-    $("#standings-note").innerHTML = `As of ${esc(STANDINGS_AS_OF)}, from the <a href="${T.links.standings}" target="_blank" rel="noopener">MaxPreps league standings ↗</a>. Ties count as half a win.`;
+    $("#standings-note").innerHTML = `As of ${esc(STANDINGS_AS_OF)}. Ties count as half a win. <a href="${T.links.standings}" target="_blank" rel="noopener">Full NEC standings ↗</a>`;
     $("#preseason-block").hidden = !PRESEASON.length;
     $("#preseason").innerHTML = PRESEASON.map(gameRow).join("");
   }
@@ -448,7 +449,7 @@
     const best = full.filter((s) => !s.caveat).sort((a, b) => pct(b) - pct(a) || b.w - a.w)[0];
     $("#history-tiles").innerHTML = [
       ["NEC titles", NEC_TITLES.length, `First in ${NEC_TITLES[0]} · latest in ${NEC_TITLES[NEC_TITLES.length - 1]}`],
-      ["All-time record", `${sum("w")}–${sum("l")}–${sum("t")}`, `${full.length} seasons in the record book`],
+      ["All-time record", `${sum("w")}–${sum("l")}–${sum("t")}`, `${full.length} seasons on record`],
       ["Best season", `${best.w}–${best.l}–${best.t}`, `${best.year} · ${best.coach}`],
       HISTORY_TILE
     ].map(tile).join("");

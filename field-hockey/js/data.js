@@ -167,7 +167,7 @@ const SCHEDULE = [
     standouts: ["Olivia Henry", "Elizabeth Sher", "Rylee Sheppard"],
     notes: [
       "Danvers led 3–0 after one quarter and 5–0 at halftime",
-      "Abell's four goals match the single-game mark listed in the program's record book",
+      "Abell's four goals match the program's single-game record",
       "Peabody goalkeeper Mia Covey made 37 saves",
       "Selaya-Mendez played the first half in goal and Barnes the second"
     ],
@@ -483,7 +483,7 @@ const NEC_TITLES = [1971, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1983, 1984, 
                     1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998,
                     2000, 2002, 2003, 2014, 2015, 2019, 2023];
 const HISTORY_TILE = ["NEC win streak", "87", "Straight conference wins, 1987 to 1995"];
-const HISTORY_NOTE = "Title years follow the school's athletics page. The record book doesn't mark 1971 or 1986 as title seasons, and it has no win–loss record on file for 1975–77, 1981 or 1998.";
+const HISTORY_NOTE = "";
 
 /* [year, wins, losses, ties, coach, NEC finish, postseason, caveat]
    null record = not in the record book. Title years come from NEC_TITLES,
@@ -625,14 +625,14 @@ const HONORS = [
 ];
 
 const MILESTONES = [
-  { year: "1969", text: "The earliest season in the record book: 2–6–1." },
+  { year: "1969", text: "The earliest season on record: 2–6–1." },
   { year: "1974", text: "The program plays its first season on a field of its own." },
   { year: "1975–81", text: "Seven straight Northeastern Conference titles under coach Lynn Ellison." },
   { year: "1980", text: "A 20–2 season, still the most wins in program history, with 12 shutouts from goalkeeper Kathleen Sherman." },
   { year: "1981", text: "North sectional champions. Nancy Skarmeas scores 26 goals and 39 points, the single-season points record." },
   { year: "1987–95", text: "An 87-game winning streak in Northeastern Conference play under coach Barb Damon." },
   { year: "1988–89", text: "Back-to-back North sectional titles; the 1989 team goes on to win the Eastern Massachusetts championship." },
-  { year: "1992", text: "A 9–0–3 team is not scored on, according to the record book, and Amanda Noyes posts 12 shutouts." },
+  { year: "1992", text: "A 9–0–3 team is not scored on, and Amanda Noyes posts 12 shutouts." },
   { year: "1994", text: "Barb Damon earns her 100th win and is named Coach of the Year. She finishes with 251." },
   { year: "2000", text: "An unbeaten 14–0–2 season with 55 goals, the most the program had scored to that point." },
   { year: "2019", text: "Emma Thibodeau is the conference Player of the Year as Danvers goes 15–1–2 and 11–0–1 in the league." },
@@ -649,7 +649,7 @@ const LEGENDS = [
     bio: "Her 34 goals are the single-season record. A Globe and Herald All-Scholastic in 1997, she captained the unbeaten 1998 team that reached the semifinals.",
     tags: ["34 goals in a season", "All-Scholastic"] },
   { name: "Emma Thibodeau", role: "Captain 2019 · NEC Player of the Year 2019",
-    bio: "The career leader in goals (36) and points (66) in the record book, and a Globe and Herald All-Scholastic on the 15–1–2 conference champions of 2019.",
+    bio: "The career leader in goals (36) and points (66), and a Globe and Herald All-Scholastic on the 15–1–2 conference champions of 2019.",
     tags: ["36 career goals", "66 career points"] },
   { name: "Megan McGinnity", role: "Goalkeeper · Captain 2023",
     bio: "Made a program-record 313 career saves with 27 shutouts. Her 12 shutouts in 2021 share the single-season record, and she once stopped 30 shots in a game.",

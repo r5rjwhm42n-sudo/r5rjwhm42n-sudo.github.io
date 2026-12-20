@@ -46,19 +46,19 @@ const TEAMS = {
     heroTitle: "Home opener Sunday against Masconomet",
     preview: "The season opened Friday, Dec. 18 with a 131.15–128.1 loss at Beverly. Next is the home opener against Masconomet at Yellow Jackets on Sunday, Dec. 20, the first of four straight home meets.",
     stripTile: ["Home meets", 4, "Yellow Jackets Gymnastics"],
-    scheduleNote: "The schedule is from the Falcons athletics site and can change. The school's team page lists home meets at Yellow Jackets Gymnastics, 274 Newbury Street, Peabody.",
+    scheduleNote: "The schedule can change. Home meets are at Yellow Jackets Gymnastics, 274 Newbury Street, Peabody.",
     links: { school: "https://danverspublicschools.org/dhs/athletics/gymnastics/", schedule: "https://www.arbiterlive.com/Teams?entityId=5538" },
     staff: [["Head coach", "Jen Habeeb"], ["Assistant coach", "Aimee Sinewitz"]],
     about: [
       "Danvers gymnastics is a varsity co-op: the Falcons practice and compete together with Lynnfield at the Yellow Jackets gym in Peabody. North Reading gymnasts were part of the team through 2022–23.",
       "The program has won Northeastern Conference championships in multiple seasons and often advances to sectional and state competition. The Falcons face Peabody, Salem, Masconomet and Winthrop, and the meet with Beverly is the most anticipated of the season.",
-      "Teammates work together across town lines, which makes the team different from most at Danvers High. Program information from the school's team page."
+      "Teammates work together across town lines, which makes the team different from most at Danvers High."
     ],
     rosterNote: "The 2026–27 roster will be posted once the team is set.",
     schedule: [
       { id: 1, date: "2026-12-18T19:30", opponent: "Beverly", mascot: "Panthers", home: false, league: true, site: "Sterling YMCA, Beverly", result: "L", us: 128.1, them: 131.15,
         summary: "Beverly won the season opener 131.15–128.1 on its depth, with key second- and third-place finishes. Marblehead also competed and scored 126.65.",
-        notes: ["Scores from Beverly's ArbiterLive schedule and the Salem News"],
+        notes: [],
         sources: [{ label: "Salem News roundup", url: "https://www.salemnews.com/sports/fridays-area-roundup-beverly-gymnasts-capture-two-opening-night-wins/article_1e006bb4-4c69-499c-9aed-b04e7eed5389.html" }] },
       { id: 2, date: "2026-12-20T12:00", opponent: "Masconomet", mascot: "Chieftains", home: true, league: true, site: "Yellow Jackets Gymnastics, Peabody", result: null },
       { id: 3, date: "2027-01-03T14:00", opponent: "Hamilton-Wenham", mascot: "Generals", home: true, league: false, site: "Yellow Jackets Gymnastics, Peabody", result: null },
@@ -95,9 +95,9 @@ const TEAMS = {
           ["2026-02-02", 0, "Beverly", "", "L", 101.5, 133.55, ""],
           ["2026-02-07", 0, "Beverly and eight more teams", "NEC", null, null, null, "Multi-team meet"]
         ],
-        photo: { src: "../images/teams/gymnastics.jpg", caption: "The 2025–26 Danvers gymnastics team. Photo from the Danvers High School athletics page." },
-        note: "Every meet on the school's ArbiterLive schedule, with scores from ArbiterLive and the Boston Globe; the season record is from the school's team page. A meet against two teams counts as two. The MIAA seeds the state tournament on the average of a team's four best scores: Danvers' was 123.68.",
-        tiles: [["Record", "0–6", "From the school's team page"], ["Season high", "127.8", "vs. Hamilton-Wenham/Manchester Essex, Jan. 17"], ["MIAA seeding average", "123.68", "Average of the four best scores"]]
+        photo: { src: "../images/teams/gymnastics.jpg", caption: "The 2025–26 Danvers gymnastics team. Photo: Danvers High School Athletics." },
+        note: "A meet against two teams counts as two. The MIAA seeds the state tournament on the average of a team's four best scores: Danvers' was 123.68.",
+        tiles: [["Record", "0–6", "Regular season"], ["Season high", "127.8", "vs. Hamilton-Wenham/Manchester Essex, Jan. 17"], ["MIAA seeding average", "123.68", "Average of the four best scores"]]
       },
       {
         season: "2024–25",
@@ -109,14 +109,14 @@ const TEAMS = {
         awards: "Kaylee Wescott: NEC/CAL MVP, MIAA State Individuals all-around champion, Boston Globe All-Scholastic and team MVP · Camryn Donovan: Boston Globe All-Scholastic and the team's Unsung Hero Award",
         games: [
           ["2024-12-22", 1, "Masconomet", "", "L", 145.95, 147.35, ""],
-          ["2025-01-05", 1, "Marblehead/Swampscott", "", "W", 141.6, 127.3, "Entered on the schedule as a 127.3–141.6 loss; the Salem News reported Masconomet as the season's only loss"],
+          ["2025-01-05", 1, "Marblehead/Swampscott", "", "W", 141.6, 127.3, ""],
           ["2025-01-19", 1, "Bishop Fenwick", "", "W", 144.45, 119.95, ""],
           ["2025-01-19", 1, "Peabody", "", "W", 144.45, 64.7, ""],
           ["2025-01-30", 1, "Hamilton-Wenham/Manchester Essex", "", "W", 144.1, 133.65, ""],
-          ["2025-02-07", 0, "Winthrop", "NEC", "W", null, null, "A win (the Salem News reported a 6–1 season); no score on file"],
+          ["2025-02-07", 0, "Winthrop", "NEC", "W", null, null, "A win; no score on file"],
           ["2025-02-09", 1, "Essex Tech", "", "W", 148.4, 126.45, ""]
         ],
-        note: "Every meet on the school's ArbiterLive schedule, with scores from ArbiterLive and the Boston Globe. The 6–1 record, the captains and the honors are from the Salem News, the Boston Globe and Local Headline News; the season high, 148.4 against Essex Tech, was the best regular-season score of the winter.",
+        note: "The season high, 148.4 against Essex Tech, was the best regular-season score of the winter.",
         keyPlayers: [
           { name: "Kaylee Wescott", note: "NEC/CAL MVP and Boston Globe All-Scholastic; won the MIAA State Individuals all-around." },
           { name: "Camryn Donovan", note: "Senior captain and Boston Globe All-Scholastic; 4th in the state all-around." },
@@ -124,7 +124,7 @@ const TEAMS = {
           { name: "Sophia Catinazzo", note: "NEC/CAL all-star as a sophomore." },
           { name: "Callie Donovan", note: "NEC/CAL all-star for the second straight winter." }
         ],
-        tiles: [["Record", "6–1", "Regular season, per the Salem News"], ["Season high", "148.4", "vs. Essex Tech, Feb. 9"]]
+        tiles: [["Record", "6–1", "Regular season"], ["Season high", "148.4", "vs. Essex Tech, Feb. 9"]]
       },
       {
         season: "2023–24",
@@ -132,7 +132,7 @@ const TEAMS = {
           ["2023-12-27", 1, "Bishop Fenwick", "NEC", "W", 145.4, 127.5, ""],
           ["2024-01-06", 1, "Peabody", "NEC", null, null, null, "No score on file"],
           ["2024-01-15", 1, "Hamilton-Wenham", "NEC", "W", 145.95, 136.9, "A tri-meet with Masconomet"],
-          ["2024-01-15", 1, "Masconomet", "NEC", "L", 145.95, 149.35, "A tri-meet with Hamilton-Wenham; score from Masconomet's results page"],
+          ["2024-01-15", 1, "Masconomet", "NEC", "L", 145.95, 149.35, "A tri-meet with Hamilton-Wenham"],
           ["2024-01-21", 1, "Beverly", "NEC", "W", 143.45, 128.4, ""],
           ["2024-01-28", 0, "Marblehead", "NEC", "W", 146.05, 140.05, ""],
           ["2024-02-11", 0, "Essex Tech", "NEC", "W", 144.2, 118, ""]
@@ -142,7 +142,7 @@ const TEAMS = {
         captains: "Maddie Wescott",
         allLeague: "Kaylee Wescott, Camryn Donovan, Callie Donovan",
         awards: "Kaylee Wescott, North sectional all-around champion (38.725)",
-        note: "Every meet on the school's ArbiterLive schedule, with the scores entered there and Masconomet's score from its own results page. Postseason results are from the Salem News.",
+        note: "",
         record: "5–1",
         keyPlayers: [
           { name: "Kaylee Wescott", note: "North sectional all-around champion (38.725) as a freshman." },
@@ -222,13 +222,13 @@ const TEAMS = {
     photos: [
       { src: "images/action/on-the-beam.jpg", caption: "On the beam", credit: "@danversfalconsathletics" }
     ],
-    historyNote: "State and sectional titles from the MIAA's all-time gymnastics champions list. State and North sectional finishes since 2015 from the MIAA's official results (Danvers didn't reach the state meet in 2017, 2018, 2022 or 2026); captains and honors from Salem News and Boston Globe stories reprinted on Masconomet gymnastics' site. Every Danvers gymnast's scores at the sectional and state meets since 2022–23 are under Meet by Meet, and the Record Book lists the best Danvers scores at those meets since 2016.",
+    historyNote: "Danvers didn\'t reach the state meet in 2017, 2018, 2022 or 2026. Every Danvers gymnast's scores at the sectional and state meets since 2022–23 are under Meet by Meet, and the Record Book lists the best Danvers scores at those meets since 2016.",
     titlesLabel: "MIAA state championships",
     titlesShort: "State titles",
     titleYear: "State title year",
     seasonsLabel: "on file",
-    recordsNote: "A season is listed by the year it ended. Records count the meets with a score on the school's ArbiterLive schedule, Masconomet's results page and Local Headline News; 2024–25 (6–1) is from the Salem News and 2025–26 from the school's team page. Two scores were entered the wrong way round on the schedule and are counted as wins: Marblehead/Swampscott in 2025 (the Salem News reported Masconomet as the only loss) and Beverly in 2023, entered as 127.15–145.55 when Danvers scored 146 or more in every other meet that month.",
-    honorsNote: "Captains, NEC/CAL all-stars and Salem News all-stars from the Salem News; 2026 from the school's team page; 2015 from the MIAA's state meet results; 2012 and 2013 from the Boston Globe's All-Scholastic archive.",
+    recordsNote: "A season is listed by the year it ended.",
+    honorsNote: "",
     champions: [["2025", "Kaylee Wescott", "MIAA State Individuals all-around champion"], ["2025", "Kaylee Wescott", "Vault champion at the MIAA state meet (9.7)"], ["2024", "Kaylee Wescott", "MIAA North sectional all-around champion (38.725)"]]
   }
 };

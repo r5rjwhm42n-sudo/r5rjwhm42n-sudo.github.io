@@ -222,9 +222,9 @@ TEAMS.boys.past.push(...[
     "Graf Rink"
    ]
   ],
-  "note": "Every game on MyHockeyLive's 2022–23 season page, which lists Kevin Fessette as head coach. The results add up to 6–12–3.",
+  "note": "",
   "roster": "Braedyn Oteri (Jr.), Trevor McNeil (Sr.), Nicholas Robinson (Jr.), Bobby Joyce (Sr.), Michael DeLisio (Jr.), William Brooks (Jr.), Ryan Irving (So.), Jack Flynn (Sr.), Joshua Henry (So.), Ty Langlais (Jr.), Seamus Cary (So.), Jackson Durkee (Jr.), Brady Plaza (Jr.), Caleb White (Jr.), Brayden Holt (So.)",
-  "rosterTitle": "Roster (MyHockeyLive)"
+  "rosterTitle": "Roster"
  },
  {
   "season": "2021–22",
@@ -464,9 +464,9 @@ TEAMS.boys.past.push(...[
     "Navin Arena"
    ]
   ],
-  "note": "Every game on MyHockeyLive's 2021–22 season page, which lists Kevin Fessette as head coach. The 9–7–4 record is from the school's record book; the results on file add up to 12–7–4.",
+  "note": "The games listed add up to 12–7–4.",
   "roster": "Braedyn Oteri (So.), Connor Horn (Sr.), Tyler McGuinness (Sr.), Trevor McNeil (Jr.), Jake Ryan (Sr.), Nicholas Robinson (So.), Jimmy Thibodeau (Sr.), Aidan Lanphere (Sr.), Bobby Joyce (Jr.), Michael DeLisio (So.), William Brooks (So.), Ryan Irving (Fr.), Jack Flynn (Jr.), Joshua Henry (Fr.), Ty Langlais (So.), Seamus Cary (Fr.), Jackson Durkee (So.), Brian Mahoney (Sr.), Brady Plaza (So.), Caleb White (So.), Brayden Holt (Fr.)",
-  "rosterTitle": "Roster (MyHockeyLive)"
+  "rosterTitle": "Roster"
  },
  {
   "season": "2020–21",
@@ -596,9 +596,9 @@ TEAMS.boys.past.push(...[
     "Dorothy Talbot Rink"
    ]
   ],
-  "note": "Every game on MyHockeyLive's 2020–21 season page, which lists Steve Baldassare as head coach. The 6–7–0 record is from the school's record book; the results on file add up to 5–7–0.",
+  "note": "The games listed add up to 5–7–0.",
   "roster": "Connor Horn (Jr.), Michael Papamechail (Sr.), Jimmy Thibodeau (Jr.), Trevor McNeil (So.), Dillon Driscoll (Sr.), Aidan Lanphere (Jr.), Bobby Joyce (So.), James Carmilia (Jr.), Griffin Geraghty (Sr.), Brian Taylor (Sr.), Brett Baldassare (Jr.), Jake Ryan (Jr.), Tyler Robinson (Sr.), Adam Bridgeo (Sr.)",
-  "rosterTitle": "Roster (MyHockeyLive)"
+  "rosterTitle": "Roster"
  },
  {
   "season": "2019–20",
@@ -819,9 +819,9 @@ TEAMS.boys.past.push(...[
     "McVann-O'Keefe Skating Rink"
    ]
   ],
-  "note": "Every game on MyHockeyLive's 2019–20 season page, which lists Steve Baldassare as head coach. The 9–10–2 record is from the school's record book; the results on file add up to 9–9–3.",
+  "note": "The games listed add up to 9–9–3.",
   "roster": "Isaac Tawyer (Sr.), Connor Horn (So.), Michael Papamechail (Jr.), Jimmy Thibodeau (So.), Trevor McNeil (Fr.), Cam DiMeglio (C) (Sr.), Dillon Driscoll (Jr.), Chris Tansey (Sr.), Aidan Lanphere (So.), Bobby Joyce (Fr.), Brett Palladino (Sr.), Calvin Mansfield (C) (Sr.), Tyler Puska (C) (Sr.), James Carmilia (So.), Griffin Geraghty (Jr.), Brian Taylor (Jr.), Brett Baldassare (So.), Jake Ryan (So.), Tyler Robinson (Jr.), Adam Bridgeo (Jr.), PJ Drakos (Sr.)",
-  "rosterTitle": "Roster (MyHockeyLive)"
+  "rosterTitle": "Roster"
  },
  {
   "season": "2018–19",
@@ -1072,9 +1072,9 @@ TEAMS.boys.past.push(...[
     "Division 2 North semifinal · Tsongas Center"
    ]
   ],
-  "note": "Every game on MyHockeyLive's 2018–19 season page, which lists Steve Baldassare as head coach. The 12–9–2 record is from the school's record book; the results on file add up to 12–10–2.",
+  "note": "The games listed add up to 12–10–2.",
   "roster": "PJ Drakos (Jr.), Michael Papamechail (So.), Jimmy Thibodeau (Fr.), Cam DiMeglio (Jr.), Dillon Driscoll (So.), Chris Tansey (Jr.), Jack Thibodeau (Sr.), Connor Horn (Fr.), Jared Mscisz (Sr.), Brett Palladino (Jr.), Calvin Mansfield (Jr.), Tyler Puska (Jr.), James Carmilia (Fr.), Griffin Geraghty (So.), Brian Taylor (So.), Cooper Adrien (Sr.), Brett Baldassare (Fr.), Jake Ryan (Fr.), Cody Plaza (Fr.), Tyler Robinson (So.), Adam Bridgeo (So.), Robertt Prentiss (Sr.)",
-  "rosterTitle": "Roster (MyHockeyLive)"
+  "rosterTitle": "Roster"
  },
  {
   "season": "2017–18",
@@ -1306,9 +1306,9 @@ TEAMS.boys.past.push(...[
     "Division 2 North first round · Stoneham Arena"
    ]
   ],
-  "note": "Every game on MyHockeyLive's 2017–18 season page, which lists Steve Baldassare as head coach. The results add up to 16–5–1.",
+  "note": "",
   "roster": "Yegor Bublik (Sr.), John Kelter (So.), Owen Desmond (So.), Johnathon Tansey (Sr.), Cam DiMeglio (So.), Conor Purtell (C) (Sr.), Chris Tansey (Sr.), Jack Thibodeau (Jr.), Jared Mscisz (Jr.), Calvin Mansfield (So.), Tyler Puska (So.), William Flynn (So.), Nick DiSciullo (C) (Sr.), Matt Taylor (C) (Sr.), Cooper Adrien (Jr.), Thomas Mento (C) (Sr.), Brian Taylor (Fr.), Colin Desmond (Sr.), Tyler Robinson (Fr.), Adam Bridgeo (Fr.), Robertt Prentiss (Jr.)",
-  "rosterTitle": "Roster (MyHockeyLive)"
+  "rosterTitle": "Roster"
  },
  {
   "season": "2016–17",
@@ -1539,9 +1539,9 @@ TEAMS.boys.past.push(...[
     "Division 2 North quarterfinal · O'Brien Arena"
    ]
   ],
-  "note": "Every game on MyHockeyLive's 2016–17 season page, which lists Steve Baldassare as head coach. The 15–4–2 record is from the school's record book; the results on file add up to 15–5–2.",
+  "note": "The games listed add up to 15–5–2.",
   "roster": "Yegor Bublik (Jr.), John Kelter (Fr.), Owen Desmond (Fr.), Johnathon Tansey (Jr.), Kristopher Mullaney (Sr.), Jack Spencer (So.), Justin Nadeau (Jr.), Conor Purtell (Jr.), Robert Tibbetts (C) (Sr.), Jack Thibodeau (So.), Robert Glidden (Sr.), Jared Mscisz (So.), Declan Gill (C) (Sr.), Calvin Mansfield (Fr.), Tyler Puska (Fr.), William Flynn (Fr.), Nick DiSciullo (Jr.), Matt Taylor (Jr.), Cooper Adrien (So.), Thomas Mento (Jr.), Jacob Gamble (Jr.), Colin Desmond (Jr.), Robertt Prentiss (So.)",
-  "rosterTitle": "Roster (MyHockeyLive)"
+  "rosterTitle": "Roster"
  },
  {
   "season": "2015–16",
@@ -1760,9 +1760,9 @@ TEAMS.boys.past.push(...[
     "Graf Rink · Newburyport Bank Classic Consolation Game"
    ]
   ],
-  "note": "Every game on MyHockeyLive's 2015–16 season page, which lists Steve Baldassare as head coach. The 7–10–3 record is from the school's record book; the results on file add up to 7–11–3.",
+  "note": "The games listed add up to 7–11–3.",
   "roster": "Zach Kelley (Jr.), Conor Purtell (So.), Robert Tibbetts (Jr.), Declan Gill (Jr.), Nick DiSciullo (So.), Matt Taylor (So.), Thomas Mento (So.), Colin Desmond (So.), Yegor Bublik (So.), Mikey Jeannotte (So.), Cam Libby (So.)",
-  "rosterTitle": "Roster (MyHockeyLive)"
+  "rosterTitle": "Roster"
  },
  {
   "season": "2014–15",
@@ -1982,9 +1982,9 @@ TEAMS.boys.past.push(...[
     "Division 2 North first round · overtime · Stoneham Arena"
    ]
   ],
-  "note": "Every game on MyHockeyLive's 2014–15 season page, which lists Kevin Brown as head coach. The 11–7–4 record is from the school's record book; the results on file add up to 11–7–3.",
+  "note": "The games listed add up to 11–7–3.",
   "roster": "Alex Taylor (Sr.), Zach Kelley (So.), Sean Lundergan (Sr.), TJ Deinstadt (Sr.), James Curley (Sr.), Ryan Buchanan (Sr.), Conor Purtell (Fr.), Robert Tibbetts (So.), Curtis Cunningham (Sr.), Erik D'Orlando (Sr.), Kyle Cahill (Sr.), Declan Gill (So.), Stephen Ganley (Sr.), Chris Wiemert (Sr.), Zach Daly (Sr.), Nick DiSciullo (Fr.), Matt Taylor (Fr.), Troy Fleming (Sr.), Nick Crugnale (Sr.), Thomas Mento (Fr.), Colin Desmond (Fr.), Yegor Bublik (Fr.), Mikey Jeannotte (Fr.), Cam Libby (Fr.)",
-  "rosterTitle": "Roster (MyHockeyLive)"
+  "rosterTitle": "Roster"
  }
 ]);
 TEAMS.girls.past.push(...[
@@ -2216,9 +2216,9 @@ TEAMS.girls.past.push(...[
     "Ed Burns Arena"
    ]
   ],
-  "note": "Every game on MyHockeyLive's 2022–23 season page, which lists Matt Lampert as head coach. The results add up to 10–10–2.",
+  "note": "",
   "roster": "Megan McGinnity (Jr.), Ashley Freitas (Fr.), Meghan Ryan (Fr.), Emily Mahoney (So.), Victoria Willington (Fr.), Kelly Woodbury (Jr.), Halle Greenleaf (Jr.), Lizzie Farrell (So.), Katherine Purcell (Sr.), Kaylee Rich (Sr.), Caroline Horn (So.), Julia Chirco (So.), Bradie Arnold (So.), Sadie Papamechail (Sr.), Shea Nemeskal (Sr.)",
-  "rosterTitle": "Roster (MyHockeyLive)"
+  "rosterTitle": "Roster"
  },
  {
   "season": "2021–22",
@@ -2437,9 +2437,9 @@ TEAMS.girls.past.push(...[
     "Rockland Arena"
    ]
   ],
-  "note": "Every game on MyHockeyLive's 2021–22 season page, which lists Matt Lampert as head coach. The 9–9–2 record is from the season records in this site's history; the results on file add up to 9–10–2.",
+  "note": "The games listed add up to 9–10–2.",
   "roster": "Megan McGinnity (So.), Ashley Freitas, Kayleigh Crowell (Sr.), Meghan Ryan, Emily Mahoney (Fr.), Victoria Willington, Kelly Woodbury (So.), Halle Greenleaf (So.), Lizzie Farrell (Fr.), Katherine Purcell (Jr.), Jamie Dupont (Sr.), Kaylee Rich (Jr.), Caroline Horn (Fr.), Julia Chirco (Fr.), Bradie Arnold (Fr.), Sadie Papamechail (Jr.), Shea Nemeskal (Jr.)",
-  "rosterTitle": "Roster (MyHockeyLive)"
+  "rosterTitle": "Roster"
  },
  {
   "season": "2020–21",
@@ -2577,9 +2577,9 @@ TEAMS.girls.past.push(...[
     "LoConte Rink"
    ]
   ],
-  "note": "Every game on MyHockeyLive's 2020–21 season page, which lists Danielle Finocchiaro as head coach. The 5–9–1 record is from the season records in this site's history; the results on file add up to 4–8–1.",
+  "note": "The games listed add up to 4–8–1.",
   "roster": "Julia Otterbein (Sr.), Cayla Greenleaf (C) (Sr.), Kayleigh Crowell (Jr.), Catie Nemeskal (Sr.), Grace Brinkley (Jr.), Lily Cook (Sr.), Amanda Forziati (So.), Hailey Belo (Sr.), Ashley Clark (Jr.), Katherine Purcell (So.), Jamie Dupont (Jr.), Kaylee Rich (So.), Emma Knott (Sr.), Shea Nemeskal (So.), Madison Delano (Sr.)",
-  "rosterTitle": "Roster (MyHockeyLive)"
+  "rosterTitle": "Roster"
  },
  {
   "season": "2019–20",
@@ -2788,9 +2788,9 @@ TEAMS.girls.past.push(...[
     "Nashoba Valley Olympia"
    ]
   ],
-  "note": "Every game on MyHockeyLive's 2019–20 season page, which lists Danielle Finocchiaro as head coach. The results add up to 6–12–2.",
+  "note": "",
   "roster": "Julia Otterbein (Jr.), Tori Shea (C) (Sr.), Cayla Greenleaf (C) (Jr.), Kayleigh Crowell (So.), Catie Nemeskal (Jr.), Grace Brinkley (So.), Lily Cook (Jr.), Amanda Forziati (Fr.), Hailey Belo (Jr.), Ashley Clark (So.), Katherine Purcell (Fr.), Jamie Dupont (So.), Kaylee Rich (Fr.), Sophia McNeill (Sr.), Emma Thibodeau (Sr.), Emma Knott (Jr.), Shea Nemeskal (Fr.), Madison Delano (Jr.)",
-  "rosterTitle": "Roster (MyHockeyLive)"
+  "rosterTitle": "Roster"
  },
  {
   "season": "2018–19",
@@ -2989,9 +2989,9 @@ TEAMS.girls.past.push(...[
     "Loring Arena"
    ]
   ],
-  "note": "Every game on MyHockeyLive's 2018–19 season page, which lists Danielle Finocchiaro as head coach. The results add up to 6–13–0.",
+  "note": "",
   "roster": "Julia Otterbein (So.), Tori Shea (Jr.), Cayla Greenleaf (So.), Kayleigh Crowell (Fr.), Emma Thibodeau (Jr.), Ava Daly (C) (Sr.), Ana Rich (So.), Lily Cook (So.), Shelby Johnson (C) (Sr.), Emma Arsenault (Fr.), Jamie Dupont (Fr.), Sofiya Palermo (Fr.), Ashley Clark (Fr.), Sophia McNeill (Jr.), Catie Nemeskal (So.), Emma Knott (So.), Grace Brinkley (Fr.), Amanda Barry (So.)",
-  "rosterTitle": "Roster (MyHockeyLive)"
+  "rosterTitle": "Roster"
  },
  {
   "season": "2017–18",
@@ -3200,9 +3200,9 @@ TEAMS.girls.past.push(...[
     "Hallenborg Memorial Pavilion"
    ]
   ],
-  "note": "Every game on MyHockeyLive's 2017–18 season page, which lists Brian Seabury as head coach. The results add up to 4–15–1.",
+  "note": "",
   "roster": "Tori Shea (So.), Cayla Greenleaf (Fr.), Kayleigh Crowell, Emma Thibodeau (So.), Ava Daly (Jr.), Emmy Casagrande (Sr.), Natalie Gesualdi (Sr.), Marlee Hamor (C) (Sr.), Shelby Johnson (Jr.), Jamie Dupont, Jessica Adkerson (So.), Megan Caley (Sr.), Sophia McNeill (So.), Katie Nemeskal (Fr.), Emma Knott (Fr.), Jessica Barthelmess (Sr.), Erica Haibon (Sr.), Madison Jalbert (Sr.), Jordan Kimmel (Sr.)",
-  "rosterTitle": "Roster (MyHockeyLive)"
+  "rosterTitle": "Roster"
  },
  {
   "season": "2016–17",
@@ -3432,9 +3432,9 @@ TEAMS.girls.past.push(...[
     "Raymond J. Bourque Arena"
    ]
   ],
-  "note": "Every game on MyHockeyLive's 2016–17 season page, which lists Brian Seabury as head coach. The results add up to 17–2–3.",
+  "note": "",
   "roster": "Tori Shea (Fr.), Angel Deschamps (Fr.), McKinley Karpa (C) (Sr.), Emma Thibodeau (Fr.), Ava Daly (So.), Kasey Allain (Fr.), Emmy Casagrande (Jr.), Sophia McNeil (Fr.), Natalie Gesualdi (Jr.), Marlee Hamor (C) (Jr.), Shelby Johnson (So.), Skylar Davis (So.), Isabel Primack( C) (Sr.), Erin Marmen (C) (Sr.), Megan Caley (Jr.), Brittany Foster (So.), Sydney Foster (So.), Tiffany Foster (So.), Jessica Barthelmess (Jr.), Erica Halbon (Jr.), Madison Jalbert (Jr.), Jordan Kimmel (Jr.)",
-  "rosterTitle": "Roster (MyHockeyLive)"
+  "rosterTitle": "Roster"
  },
  {
   "season": "2014–15",
@@ -3623,10 +3623,10 @@ TEAMS.girls.past.push(...[
     "John A. Ryan Arena"
    ]
   ],
-  "note": "Every game on MyHockeyLive's 2014–15 season page, which lists Brian Seabury as head coach. The 14–6–1 record is from the season records in this site's history; the results on file add up to 11–6–1.",
+  "note": "The games listed add up to 11–6–1.",
   "roster": "Kyra Wolonsavich (Sr.), Anna Hayden (Jr.), Jordan Kimmel (Fr.), McKinley Karpa (So.), Kristen McCarthy (A) (Jr.), Danielle DeDeo (Sr.), Isabelle Jeannotte (Jr.), Emmy Casagrande (Fr.), Anna O'Neill (Jr.), Crystal Mahan (So.), Marlee Hamor (Fr.), Rachel Spencer (Jr.), Isabel Primack (So.), Erin Marmen (So.), Megan Caley (Fr.), Olivia Pawlyk (Jr.), Caitlin McBride (C) (Sr.), Isabelle Straw (C) (Sr.), Natalie Gesualdi (Fr.), Jessica Barthelmess (Fr.), Erica Halbon (Fr.), Madison Jalbert (Fr.)",
-  "rosterTitle": "Roster (MyHockeyLive)"
+  "rosterTitle": "Roster"
  }
 ]);
 TEAMS.boys.pastIntro = "Every winter since 2014–15, game by game, with each season's record, coach, captains and honors.";
-TEAMS.girls.pastIntro = "Every winter since 2014–15 that MyHockeyLive has, game by game, with each season's record and coach.";
+TEAMS.girls.pastIntro = "Every winter since 2014–15, game by game, with each season's record and coach.";

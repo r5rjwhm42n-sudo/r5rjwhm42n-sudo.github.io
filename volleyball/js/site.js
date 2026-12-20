@@ -179,11 +179,12 @@
     }
     if (g.standouts?.length) body += `<h4>Also Stood Out</h4><div class="srcs">${g.standouts.map((n) => `<span class="tag">${esc(n)}</span>`).join("")}</div>`;
     if (g.notes?.length) body += `<h4>Notes</h4><ul>${g.notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>`;
-    const srcs = [
+    let srcs = [
       ...(g.sources || []),
       ...(g.result || g.cancelled || g.scrimmage ? [] : [{ label: "Watch live on Hudl", url: T.links.hudl }])
     ];
-    if (srcs.length) body += `<h4>Links &amp; Sources</h4><div class="srcs">${srcs.map((s) => s.url
+    srcs = (window.dfaLinks || ((l) => l))(srcs);
+    if (srcs.length) body += `<h4>Links</h4><div class="srcs">${srcs.map((s) => s.url
       ? `<a href="${s.url}" target="_blank" rel="noopener">${esc(s.label)} ↗</a>`
       : `<span class="src-text">${esc(s.label)}</span>`).join("")}</div>`;
 
@@ -462,7 +463,7 @@
     const best = full.filter((s) => !s.caveat).sort((a, b) => b.w - a.w || pct(b) - pct(a))[0];
     $("#history-tiles").innerHTML = [
       ["NEC titles", NEC_TITLES.length, `First in ${NEC_TITLES[0]} · latest in ${NEC_TITLES[NEC_TITLES.length - 1]}`],
-      ["All-time record", wl({ w: sum("w"), l: sum("l"), t: sum("t") }), `${full.length} seasons in the record book`],
+      ["All-time record", wl({ w: sum("w"), l: sum("l"), t: sum("t") }), `${full.length} seasons on record`],
       ["Most wins", wl(best), `${best.year} · ${best.post}`],
       HISTORY_TILE
     ].map(tile).join("");

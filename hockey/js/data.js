@@ -54,7 +54,7 @@ const TEAMS = {
     heroTitle: "Winthrop at home Wednesday",
     preview: "The Falcons are 0–2–1 after a 2–2 overtime tie with Somerville on Dec. 14, an 8–0 loss at Essex Tech on Dec. 16 and a 5–3 loss at Saugus in the conference opener on Dec. 19. Next is Winthrop at Bourque Arena on Wednesday, Dec. 23. Last winter Danvers went 10–10–2, finished second in the conference and won a state tournament game at Westfield before falling in the Round of 16.",
     stripTile: ["State titles", 2, "1994 · 2001"],
-    scheduleNote: "The 2026–27 schedule and rinks are from the school's ArbiterLive page and can change; it has the latest.",
+    scheduleNote: "Dates, times and rinks can change.",
     links: {
       school: "https://danverspublicschools.org/dhs/athletics/boys-hockey/",
       schedule: "https://www.arbiterlive.com/Teams?entityId=5538",
@@ -83,7 +83,7 @@ const TEAMS = {
         summary: "Essex Tech beat the Falcons 8–0 at the Essex Sports Center in Middleton, two days after Danvers opened with a 2–2 tie against Somerville." },
       { id: 3, tickets: { label: "Buy tickets", note: "Saugus sells tickets online on GoFan.", url: "https://gofan.co/event/7142652?schoolId=MA14553" }, date: "2026-12-19T19:30", opponent: "Saugus", mascot: "Sachems", home: false, league: true, site: "Kasabuski Rink, Saugus", result: "L", us: 3, them: 5,
         summary: "Saugus beat the Falcons 5–3 in the Northeastern Conference opener at Kasabuski Rink.",
-        notes: ["Score from ArbiterLive; the Boston Globe's scoreboard has the same score"] },
+        notes: [] },
       { id: 4, tickets: { label: "Buy tickets", note: "Danvers sells tickets on GoFan: $7 for adults, $5 for students and seniors.", url: "https://gofan.co/event/7166540?schoolId=MA14553" }, spotlight: { kicker: "Conference home opener", blurb: "The Falcons host Winthrop at Bourque Arena in their first Northeastern Conference home game, three days before the Cape Ann Savings Bank Holiday Tournament." }, date: "2026-12-23T15:30", opponent: "Winthrop", mascot: "Vikings", home: true, league: true, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },
       {
         id: 5,
@@ -149,7 +149,7 @@ const TEAMS = {
         result: null,
         tournament: true,
         tag: "Newburyport Bank Classic",
-        notes: ["First round of the Newburyport Bank Classic, against Triton at Graf Rink", "ArbiterLive lists the championship or consolation game the same day, time to be announced"]
+        notes: ["First round of the Newburyport Bank Classic, against Triton at Graf Rink", "The championship or consolation game is the same day, time to be announced"]
       },
       {
         id: 19,
@@ -164,7 +164,7 @@ const TEAMS = {
         tournament: true,
         neutral: true,
         tag: "Newburyport Bank Classic",
-        notes: ["The championship or consolation game of the Newburyport Bank Classic, at Graf Rink", "ArbiterLive moved it from Wednesday, Feb. 17 to Monday, Feb. 15; the opponent and time depend on the first-round result"]
+        notes: ["The championship or consolation game of the Newburyport Bank Classic, at Graf Rink", "Moved from Wednesday, Feb. 17 to Monday, Feb. 15; the opponent and time depend on the first-round result"]
       }
     ],
     players: [
@@ -200,7 +200,7 @@ const TEAMS = {
         post: "Division 3 Round of 16 as the No. 21 seed: won 4–1 at No. 12 Westfield, then lost 4–0 at No. 5 Shawsheen Valley Tech",
         captains: "Drew Godfried and Thomas Fish",
         allLeague: "Drew Godfried and Cooper Dunham",
-        photo: { src: "../images/teams/boys-hockey.jpg", caption: "The 2025–26 Danvers boys hockey team. Photo from the Danvers High School athletics page." },
+        photo: { src: "../images/teams/boys-hockey.jpg", caption: "The 2025–26 Danvers boys hockey team. Photo: Danvers High School Athletics." },
         allStars: "Owen Swanton, Evan Morey",
         awards: "Thomas Fish, MIAA Bruins Sportsmanship Award",
         games: [
@@ -377,7 +377,7 @@ const TEAMS = {
             "Josh Baker, Justin Harrington, Kyle MacKeen and Jacoby Patterson handled the scoring and Dylan Mainini was perfect in goal for the fifth-seeded Rams (19-2-1) in a second-round victory over the 21st-seeded Falcons (10-10-2) at Hallenborg Pavilion in Billerica."
           ]
         ],
-        note: "Game stories from the Boston Globe's high school scoreboard. Open a game to read its story.",
+        note: "Open a game to read its story.",
         keyPlayers: [
           { name: "Cooper Dunham", grade: "Sr.", note: "NEC All-Conference. A hat trick and an assist in the 4–1 tournament win at Westfield." },
           { name: "Owen Swanton", grade: "Jr.", note: "NEC All-Star. Scored the overtime winner against Gloucester." },
@@ -538,7 +538,7 @@ const TEAMS = {
             "Seniors Colin Ward and Logan Poulin and junior Jake Eldredge each tallied hat tricks to propel the top-seeded Warriors (21-0-2) past the 16th-seeded Falcons in a second-round matchup in front of a sellout crowd at Charles Moore Arena in Orleans. Nauset will face No. 8 Marblehead (17-5-1) in a rematch of last year's state final, won by the latter, 1-0. \"It just adds a little more juice,\" Nauset coach Connor Brickley said of the Marblehead rematch. \"They're a great team and obviously they got the best of us last year. It's a great opportunity for us.\""
           ]
         ],
-        note: "Game stories from the Boston Globe's high school scoreboard. Open a game to read its story.",
+        note: "Open a game to read its story.",
         keyPlayers: [
           { name: "Seamus Cary", note: "Captain. A hat trick in the 5–2 win at Beverly." },
           { name: "Josh Henry", note: "Captain, NEC All-Conference and a Salem News all-star." },
@@ -584,7 +584,7 @@ const TEAMS = {
     historyIntro: "Two state championships, 11 conference titles and a record book full of 100-point scorers. The seasons and players behind Danvers boys hockey.",
     banners: [{ year: 2001, label: "Division 2 State Champions" }, { year: 1994, label: "Division 2 State Champions" }],
     necTitles: [1981, 1990, 1991, 1992, 1993, 1994, 1996, 2002, 2012, 2017, 2018],
-    historyNote: "Title years follow the school's team page. The 1991 team was the first in NEC history to go 16–0–0 in the conference. The 1994 state final and 1997 North final scores are from the MIAA's champions list. Tournament seeds and scores for every year since 1998 are from the MIAA's bracket archive, and they match the record book's results; the record book adds that the 2003 semifinal went to overtime.",
+    historyNote: "The 1991 team was the first in NEC history to go 16–0–0 in the conference, and the 2003 semifinal went to overtime.",
     historyTile: ["100-point club", 17, "Newest: Cooper Dunham, 2026"],
     seasons: [
       [2026, 10, 10, 2, "Bill Sheehan", "2nd", "Division 3 Round of 16 as the No. 21 seed: beat No. 12 Westfield 4–1 at Westfield, lost 4–0 to No. 5 Shawsheen Valley Tech"],
@@ -665,7 +665,7 @@ const TEAMS = {
       { year: 2013, captains: "", allLeague: "", note: "NEC all-stars: Rob Buchanon, AJ Couto, Mike Discuillo, Adam Merry, Joe Strangie, Alex Taylor" },
       { year: 2012, captains: "", allLeague: "", note: "NEC all-stars: Peter Marshall, Joe Strangie" },
       { year: 1993, captains: "", allLeague: "David Finn", note: "" },
-      { year: 1991, captains: "", allLeague: "Brian Thibodeau", note: "First NEC team to go 16-0-0. Captain Brian Thibodeau was the NEC MVP and led the league with 49 points (17 goals, 32 assists), per his Blue and White Hall of Fame bio; the record book lists 35 assists that season" },
+      { year: 1991, captains: "", allLeague: "Brian Thibodeau", note: "First NEC team to go 16-0-0. Captain Brian Thibodeau was the NEC MVP and led the league with 49 points (17 goals, 32 assists)" },
       { year: 1987, captains: "Mark Lombard, George Stamulis, Mike Thibodeau", allLeague: "", note: "" },
       { year: 1986, captains: "Mike Mscisz, John O'Neill", allLeague: "", note: "" },
       { year: 1985, captains: "Adam Belanger, Steve Horn, Jamie Whitmyer", allLeague: "", note: "" },
@@ -680,7 +680,7 @@ const TEAMS = {
       { year: 1976, captains: "Mark Finnegan, Ted Kontos", allLeague: "", note: "" },
       { year: 1971, captains: "Loren Kelley (C) (senior) Gary Famigletti", allLeague: "", note: "" }
     ],
-    legendsNote: "Record holders and championship builders from the program's record book.",
+    legendsNote: "Record holders and championship builders.",
     legends: [
       {
         name: "Jeff McGonagle",
@@ -798,13 +798,13 @@ const TEAMS = {
     heroTitle: "Co-op beats Peabody/Lynnfield/North Reading, 3–1",
     preview: "Danvers girls skate on a co-op varsity team with Beverly and Ipswich, and after a scrimmage against Masconomet on Dec. 6, the season opened Friday, Dec. 11 with a 2–1 win over Gloucester at Bourque Arena, followed by a 5–2 loss at St. Mary's on Dec. 16 and a 3–1 win at Peabody/Lynnfield/North Reading on Dec. 19. Next is Grafton at Buffone Arena in Worcester on Wednesday, Dec. 23. Last winter the team went 15–6 and won the Northeast Hockey League.",
     stripTile: ["Co-op since", "2005", "Danvers · Beverly · Ipswich"],
-    scheduleNote: "The co-op team's schedule is from MyHockeyLive and can change. Home games are at Bourque Arena.",
+    scheduleNote: "The co-op team's schedule can change. Home games are at Bourque Arena.",
     links: { school: "https://danverspublicschools.org/dhs/athletics/girls-hockey/", watch: "https://www.nfhsnetwork.com/schools/danvers-high-school-danvers-ma" },
     staff: [["Head coach", "Chris LeBlanc"]],
     about: [
       "The girls hockey program is a co-operative varsity team of players from Danvers, Beverly and Ipswich high schools. It began play in 2005 and has grown into one of the area's established programs, facing teams such as Marblehead, Masconomet and Winthrop.",
       "Teammates work together across three towns, and the players often describe each other as a second family. Home games are at the Raymond J. Bourque Arena at Endicott College in Beverly.",
-      "The team plays as the Beverly/Danvers/Ipswich Panthers. Information from the Danvers High School team page."
+      "The team plays as the Beverly/Danvers/Ipswich Panthers."
     ],
     rosterNote: "The 2026–27 roster will be posted once the team is set.",
     schedule: [
@@ -814,7 +814,7 @@ const TEAMS = {
         summary: "The Danvers–Beverly–Ipswich co-op opened its season with a 2–1 win over Gloucester at Bourque Arena." },
       { id: 2, date: "2026-12-16T19:00", opponent: "St. Mary's", mascot: "Spartans", home: false, league: false, site: "Connery Memorial Rink, Lynn", result: "L", us: 2, them: 5,
         summary: "St. Mary's beat the Danvers–Beverly–Ipswich co-op 5–2 at Connery Memorial Rink in Lynn, the co-op's first loss after a season-opening win over Gloucester.",
-        notes: ["Score from ArbiterLive, The Daily Item and the Boston Globe's scoreboard"],
+        notes: [],
         sources: [{ label: "Roundup (The Daily Item)", url: "https://itemlive.com/2026/12/16/roundup-lynn-english-is-on-the-board/" }] },
       {
         id: 3,
@@ -826,13 +826,13 @@ const TEAMS = {
         site: "McVann-O'Keefe Rink, Peabody",
         result: "W", us: 3, them: 1,
         summary: "The co-op beat Peabody/Lynnfield/North Reading 3–1 at McVann-O'Keefe Rink.",
-        notes: ["Score from ArbiterLive; the Boston Globe's scoreboard has the same score"]
+        notes: []
       },
       { id: 4, date: "2026-12-23T16:00", opponent: "Grafton", home: false, league: false, site: "Buffone Arena, Worcester", result: null },
       { id: 5, date: "2026-12-26T16:40", opponent: "Masconomet", mascot: "Chieftains", home: false, league: false, site: "Valley Forum, Haverhill", result: null },
       { id: 6, tickets: { label: "Buy tickets", note: "Beverly sells the co-op's home games online on GoFan.", url: "https://gofan.co/event/7149839?schoolId=MA14507" }, date: "2026-12-30T14:00", opponent: "Woburn", mascot: "Tanners", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },
       { id: 7, tickets: { label: "Buy tickets", note: "Beverly sells the co-op's home games online on GoFan.", url: "https://gofan.co/event/7149837?schoolId=MA14507" }, date: "2027-01-02T14:00", opponent: "Wakefield", mascot: "Warriors", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },
-      { id: 8, watch: "https://www.nfhsnetwork.com/events/gloucester-high-school-gloucester-ma/gam03e4a2b5f2", watchNote: "Gloucester's NFHS Network page lists this 4 p.m. girls game with the opponent as \"Away\". The NFHS Network needs a subscription.", date: "2027-01-06T16:00", opponent: "Gloucester", mascot: "Fishermen", home: false, league: false, site: "Dorothy Talbot Rink, Gloucester", result: null },
+      { id: 8, watch: "https://www.nfhsnetwork.com/events/gloucester-high-school-gloucester-ma/gam03e4a2b5f2", watchNote: "The NFHS Network needs a subscription.", date: "2027-01-06T16:00", opponent: "Gloucester", mascot: "Fishermen", home: false, league: false, site: "Dorothy Talbot Rink, Gloucester", result: null },
       { id: 9, date: "2027-01-09T16:00", opponent: "Brookline", mascot: "Warriors", home: false, league: false, site: "Walter Brown Arena, Boston", result: null },
       { id: 10, tickets: { label: "Buy tickets", note: "Beverly sells the co-op's home games online on GoFan.", url: "https://gofan.co/event/7149840?schoolId=MA14507" }, date: "2027-01-11T19:30", opponent: "Melrose", mascot: "Red Hawks", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },
       { id: 11, tickets: { label: "Buy tickets", note: "Beverly sells the co-op's home games online on GoFan.", url: "https://gofan.co/event/7149841?schoolId=MA14507" }, date: "2027-01-13T16:30", opponent: "Medford/Malden", mascot: "Mustangs", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },
@@ -856,7 +856,7 @@ const TEAMS = {
         post: "Lost in a shootout at Malden Catholic in the Round of 32",
         allLeague: "Asuka Keough, Meredith Johnston", allStars: "Morgan Linskey, Ashley Freitas, Avery LeBlanc",
         awards: "Chris LeBlanc, NEHL Coach of the Year · Asuka Keough, Boston Globe All-Scholastic honorable mention · Ashley Freitas, MIAA Bruins Sportsmanship Award",
-        photo: { src: "../images/teams/girls-hockey.jpg", caption: "Members of the 2025–26 Beverly/Danvers/Ipswich girls hockey team. Photo from the Danvers High School athletics page." },
+        photo: { src: "../images/teams/girls-hockey.jpg", caption: "Members of the 2025–26 Beverly/Danvers/Ipswich girls hockey team. Photo: Danvers High School Athletics." },
         games: [
           ["2025-12-13", 0, "Gloucester", "", "W", 7, 5, "Dorothy Talbot Rink"],
           ["2025-12-20", 1, "Peabody/Lynnfield/North Reading", "", "W", 3, 1, "Bourque Arena", "Asuka Keough scored twice for the Panthers (2-0-0) in the Northeastern win at Endicott."],
@@ -940,7 +940,7 @@ const TEAMS = {
             "After three scoreless overtime periods, the No. 14 Lancers (8-11-2) won a shootout, 2-0, to defeat No. 19 BDI (15-6) in a first-round marathon contest at Kasabuski Rink. Senior Abbie Poole netted a pair of goals, including the tying goal with 2:07 remaining in regulation, and sophomore Isabella Silva posted 27 saves in the win."
           ]
         ],
-        note: "Game stories from the Boston Globe's high school scoreboard. Open a game to read its story.",
+        note: "Open a game to read its story.",
         keyPlayers: [
           { name: "Asuka Keough", grade: "Jr.", note: "NEHL All-Conference. Her hat trick against Winthrop clinched the league title." },
           { name: "Avery LeBlanc", grade: "So.", note: "NEHL All-Star and the playmaker, with four assists against Andover." },
@@ -1107,7 +1107,7 @@ const TEAMS = {
             "Caitlyn Tremblay, Chloe Rabazzi, Emma Steiner, and Samantha Cicolini netted two goals apiece and Sofia Cleary also scored for the No. 5 Red Devils (15-6) in a first round victory over the No. 28 Panthers (9-12) at Burlington Ice Palace."
           ]
         ],
-        note: "Game stories from the Boston Globe's high school scoreboard. Open a game to read its story.",
+        note: "Open a game to read its story.",
         keyPlayers: [
           { name: "Meredith Johnston", grade: "Jr.", note: "Hat tricks against Medford and at Marblehead." },
           { name: "Bradie Arnold", note: "A hat trick in the 9–3 win at Marblehead." },
@@ -1148,10 +1148,10 @@ const TEAMS = {
       }
     ],
     historyIntro: "A three-town team since 2005: seven straight state tournaments from 2011 to 2017, No. 2 seeds in Division 1 three times, the Northeast Hockey League title in 2026 and five more straight tournament trips.",
-    historyNote: "No girls hockey record book is posted. Records for 2011–2017 are the regular-season records in the MIAA's tournament brackets plus the tournament games (a shootout counts as a loss); 2018–2025 are from MyHockeyLive and 2025–26 from the school's team page. Brian Seabury's six seasons add up to the 87–35–10 the Salem News reported. Head coaches from MyHockeyLive and the Salem News. Tournament seeds and scores are from the MIAA's bracket archive, which has no girls bracket posted for 2024 or 2026.",
+    historyNote: "In the season records, a shootout counts as a loss.",
     seasonsLabel: "on file",
-    recordsNote: "A season is listed by the year it ended. The NEC column is the team's conference record where MyHockeyLive has one, and blank cells are details not on file.",
-    honorsNote: "League and MIAA honors from the school's team page and the DHS Blue and White Hall of Fame. Captains aren't posted for these seasons.",
+    recordsNote: "A season is listed by the year it ended. Blank cells are details not on file.",
+    honorsNote: "Captains aren't on file for these seasons.",
     historyTile: ["State tournament", "12 trips", "2011 to 2017 and 2022 to 2026"],
     banners: [{ year: 2026, label: "Northeast Hockey League Champions" }],
     necTitles: [],
@@ -1174,7 +1174,7 @@ const TEAMS = {
       [2012, 10, 9, 2, "", "", "Division 1 first round: lost 4–1 to Lexington"],
       [2011, 13, 8, 0, "", "", "Division 1 preliminary round: lost to Shrewsbury in a shootout"]
     ],
-    honors: [{ year: 2026, captains: "", allLeague: "Asuka Keough, Meredith Johnston", note: "NEHL All-Stars: Morgan Linskey, Ashley Freitas, Avery LeBlanc; Chris LeBlanc, NEHL Coach of the Year; Asuka Keough, Boston Globe All-Scholastic honorable mention; Ashley Freitas, MIAA Bruins Sportsmanship Award. The league's award list and the Globe name all five; the school's team page lists only Freitas." }, { year: 2024, captains: "", allLeague: "", note: "Salem News all-stars: Halle Greenleaf, Meredith Johnston" }],
+    honors: [{ year: 2026, captains: "", allLeague: "Asuka Keough, Meredith Johnston", note: "NEHL All-Stars: Morgan Linskey, Ashley Freitas, Avery LeBlanc; Chris LeBlanc, NEHL Coach of the Year; Asuka Keough, Boston Globe All-Scholastic honorable mention; Ashley Freitas, MIAA Bruins Sportsmanship Award." }, { year: 2024, captains: "", allLeague: "", note: "Salem News all-stars: Halle Greenleaf, Meredith Johnston" }],
     milestones: [
       { year: "2005", text: "The co-operative girls hockey program begins play, bringing together players from Danvers, Beverly and Ipswich, with Fiona Rice as its first coach." },
       { year: "2012", text: "Brian Seabury takes over. In six seasons his teams go 87–35–10 and win four league titles." },

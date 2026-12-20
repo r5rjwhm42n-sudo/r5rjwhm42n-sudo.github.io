@@ -209,7 +209,7 @@
   const LINK = "https://www.athletic.net/team/19210/track-and-field-indoor/records";
   for (const [k, book] of [["boys", B], ["girls", G]]) {
     if (!TEAMS[k]) continue;
-    TEAMS[k].records = { "All-time top ten (athletic.net)": book };
+    TEAMS[k].records = { "All-time top ten": book };
     TEAMS[k].links = { ...(TEAMS[k].links || {}), recordBook: LINK };
   }
 })();

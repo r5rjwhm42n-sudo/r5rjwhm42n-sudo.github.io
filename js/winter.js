@@ -288,13 +288,13 @@
         </table></div>${g.resultsNote ? `<p class="fine">${esc(g.resultsNote)}</p>` : ""}`;
     }
     if (g.notes?.length) body += `<h4>Notes</h4><ul>${g.notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>`;
-    const srcs = [
+    let srcs = [
       ...(streams(g) ? [{ label: `Watch live on ${watchBy(g)}`, url: g.watch }] : []),
       ...(rp && !g.cancelled ? [{ label: `Full replay on ${rp.by}`, url: rp.url }] : []),
       ...(g.sources || []),
-      ...(!g.result && !g.cancelled && T.links?.schedule ? [{ label: "Official schedule (ArbiterLive)", url: T.links.schedule }] : [])
     ];
-    if (srcs.length) body += `<h4>Links &amp; Sources</h4><div class="srcs">${srcs.map((s) => `<a href="${s.url}" target="_blank" rel="noopener">${esc(s.label)} ↗</a>`).join("")}</div>`;
+    srcs = (window.dfaLinks || ((l) => l))(srcs);
+    if (srcs.length) body += `<h4>Links</h4><div class="srcs">${srcs.map((s) => `<a href="${s.url}" target="_blank" rel="noopener">${esc(s.label)} ↗</a>`).join("")}</div>`;
 
     return `
       <button class="modal-close pinned" aria-label="Close">✕</button>
@@ -506,7 +506,7 @@
         recTile,
         ["Event wins", rows.filter(([e, , pl]) => varsity(e) && placeNo(pl) === 1).length, `in ${plural(MEETS.length, S.game)}, relays included`],
         ["Top-3 finishes", rows.filter(([e, , pl]) => varsity(e) && placeNo(pl) && placeNo(pl) <= 3).length, rows.some(([e]) => !varsity(e)) ? "varsity 1st, 2nd and 3rd places" : "1st, 2nd and 3rd places"],
-        rows.some((r) => r[4]) ? ["Personal bests", rows.filter((r) => /^P[RB]$/i.test(r[4] || "")).length, "PRs, as athletic.net marks them"] : ["Athletes", athletes.size, "with a posted result"]
+        rows.some((r) => r[4]) ? ["Personal bests", rows.filter((r) => /^P[RB]$/i.test(r[4] || "")).length, "personal records set"] : ["Athletes", athletes.size, "with a posted result"]
       ] : n ? [
         recTile,
         [`${S.scoreWord} per ${S.game}`, (pf / n).toFixed(1), `${pf} in ${plural(n, S.game)}`],
@@ -774,7 +774,7 @@
       const best = [...full].sort((a, b) => pct(b) - pct(a) || b.w - a.w)[0];
       $("#history-tiles").innerHTML = [
         ...(TITLES.length ? [[T.titlesShort || "NEC titles", TITLES.length, TITLES.length === 1 ? `Won in ${TITLES[0]}` : `First in ${TITLES[0]} · latest in ${TITLES[TITLES.length - 1]}`]] : []),
-        ["Record on file", hwlt(sum("w"), sum("l"), sum("t")), `${full.length} seasons ${T.seasonsLabel || "in the record book"}`],
+        ["Record on file", hwlt(sum("w"), sum("l"), sum("t")), `${full.length} seasons ${T.seasonsLabel || "on record"}`],
         ["Best season", hwlt(best.w, best.l, best.t), `${span(best.year)}${best.coach ? " · " + esc(best.coach) : ""}`],
         ...(T.historyTile ? [T.historyTile] : [])
       ].map(tile).join("");

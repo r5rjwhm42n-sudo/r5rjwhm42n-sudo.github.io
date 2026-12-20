@@ -5,7 +5,7 @@ window.PAST_GAMES = {
 "seasons": {
 "2025": {
 "record": "6–5",
-"note": "The scores match the Boston Globe's results.",
+"note": "",
 "rows": [
 [
 "2025-09-05",
@@ -121,7 +121,7 @@ window.PAST_GAMES = {
 },
 "2024": {
 "record": "5–6",
-"note": "The scores match the Boston Globe's results.",
+"note": "",
 "rows": [
 [
 "2024-09-06",
@@ -231,7 +231,7 @@ window.PAST_GAMES = {
 "W",
 29,
 13,
-"Score from the Boston Globe; the school's schedule has none"
+""
 ]
 ]
 },
@@ -363,7 +363,7 @@ window.PAST_GAMES = {
 },
 "2022": {
 "record": "2–4",
-"note": "The scores on file add up to 2–4; the record book has 5–6 for the season, so 5 results are missing from the school's schedule.",
+"note": "The season record was 5–6; scores for 5 of those games aren't available.",
 "rows": [
 [
 "2022-09-09",

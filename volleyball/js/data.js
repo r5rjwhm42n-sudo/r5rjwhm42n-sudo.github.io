@@ -497,7 +497,7 @@ const SCHEDULE = [
       "Emma Coffin":        [5, 0, 2, 0, 4, 0, 0, 0, 2]
     },
     notes: [
-      "Lindeman's 37 digs are ten more than the single-match record of 27 listed in the program's record book",
+      "Lindeman's 37 digs are ten more than the program's single-match record of 27",
       "Third straight loss, after a 10-match winning streak",
       "116 digs as a team"
     ],
@@ -663,7 +663,7 @@ const BANNERS = [
 /* Northeastern Conference title years, as listed on the school's athletics page */
 const NEC_TITLES = [2015, 2016, 2017, 2018, 2019, 2020];
 const HISTORY_TILE = ["NEC Players of the Year", "4", "Grace Leete 2017–18 · Lily Eldridge 2019–20"];
-const HISTORY_NOTE = "Title years follow the school's athletics page. The record book lists 2015 as a shared title (co-champions) and 2016–20 as NEC North championships.";
+const HISTORY_NOTE = "";
 
 /* [year, wins, losses, ties, coach, NEC finish, postseason, caveat]
    null record = not in the record book. Title years come from NEC_TITLES,
@@ -712,7 +712,7 @@ const HONORS = [
 ];
 
 const MILESTONES = [
-  { year: "2013", text: "The earliest season in the record book: 0–16 under coach George LeVasseur." },
+  { year: "2013", text: "The earliest season on record: 0–16 under coach George LeVasseur." },
   { year: "2014", text: "A 12-win turnaround and a trip to the state tournament. LeVasseur is named NEC Coach of the Year." },
   { year: "2015", text: "The first Northeastern Conference title, shared, and a run to the sectional semifinals." },
   { year: "2016", text: "17–2 and the first of five straight NEC North championships." },

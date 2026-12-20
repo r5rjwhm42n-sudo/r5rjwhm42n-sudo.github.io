@@ -54,7 +54,7 @@ const TEAMS = {
     heroTitle: "Two wins at the home quad",
     preview: "The Falcons are 2–6 after Saturday's home quad, where they beat East Boston 60–18 and Essex Tech/Masconomet 48–36 for their first wins and fell 42–37 to Triton. They went 0–4 at Barnstable on Dec. 12 and lost 69–12 to Saugus/Peabody on Dec. 16. Next is a meet at Marshfield on Wednesday, Dec. 23.",
     stripTile: ["State champions", 13, "7 wrestlers · 2015 to 2024"],
-    scheduleNote: "The 2026–27 meets from the school's ArbiterLive schedule. Tournaments are added as they're announced, and times can change; ArbiterLive has the latest.",
+    scheduleNote: "Tournaments are added as they're announced, and times can change.",
     links: {
       school: "https://danverspublicschools.org/dhs/athletics/wrestling/",
       schedule: "https://www.arbiterlive.com/Teams?entityId=5538",
@@ -65,7 +65,7 @@ const TEAMS = {
     about: [
       "Danvers wrestling began in 2011 and grew quickly from a young, inexperienced team into a Northeastern Conference contender. Falcons have won 13 individual state championships since 2015.",
       "Some wrestlers arrive with experience, but many are multi-sport athletes trying the sport for the first time. The team wrestles NEC rivals such as Beverly, Peabody and Salem, faces area prep schools and travels to tournaments through the winter.",
-      "Wrestling is an individual sport and a team sport at once: every bout is one-on-one, and every result adds to the team score. Home meets are at Danvers High School, 60 Cabot Road. Program information from the school's team page."
+      "Wrestling is an individual sport and a team sport at once: every bout is one-on-one, and every result adds to the team score. Home meets are at Danvers High School, 60 Cabot Road."
     ],
     rosterNote: "The 2026–27 lineup will be posted once the team is set.",
     schedule: [
@@ -79,29 +79,29 @@ const TEAMS = {
         scrimmage: true,
         site: "Marblehead High School, Marblehead",
         result: null,
-        notes: ["A preseason practice meet at Marblehead with the Marblehead/Swampscott co-op and three other teams", "Not counted in the record", "The school's schedule has changed this meet more than once: it was listed at Marblehead, then at Triton, and is back at Marblehead"]
+        notes: ["A preseason practice meet at Marblehead with the Marblehead/Swampscott co-op and three other teams", "Not counted in the record", "This meet has moved more than once, from Marblehead to Triton and back to Marblehead. Check before you go"]
       },
       { id: 17, date: "2026-12-12T10:00", opponent: "Upper Cape Tech", home: false, neutral: true, league: false, site: "Barnstable High School, Hyannis",
         result: "L", us: 35, them: 48,
         summary: "Upper Cape Tech beat the Falcons 48–35 at Barnstable. On the day, junior captain Cameron Stewart (132) and brothers Ian (190) and Drew McMahon (215) went 4–0, Odin Prudente (106) and Dylan Kinney (285) went 3–1, and Joseph Moreschi (126) went 2–2.",
-        notes: ["One of four duals at a Saturday meet at Barnstable High School with Barnstable, Carver, Middleboro and Upper Cape Tech; each counts in the record", "Scores and highlights from head coach Tom Savage's results email; the Boston Globe's scoreboard lists the same scores", "Individual records from the team's Instagram recap"] },
+        notes: ["One of four duals at a Saturday meet at Barnstable High School with Barnstable, Carver, Middleboro and Upper Cape Tech; each counts in the record"] },
       { id: 18, date: "2026-12-12T10:00", opponent: "Carver", home: false, neutral: true, league: false, site: "Barnstable High School, Hyannis",
         result: "L", us: 35, them: 36,
         summary: "Carver edged the Falcons 36–35, the closest of their four duals at Barnstable. On the day, junior captain Cameron Stewart (132) and brothers Ian (190) and Drew McMahon (215) went 4–0, Odin Prudente (106) and Dylan Kinney (285) went 3–1, and Joseph Moreschi (126) went 2–2.",
-        notes: ["One of four duals at a Saturday meet at Barnstable High School with Barnstable, Carver, Middleboro and Upper Cape Tech; each counts in the record", "Scores and highlights from head coach Tom Savage's results email; the Boston Globe's scoreboard lists the same scores", "Individual records from the team's Instagram recap"] },
+        notes: ["One of four duals at a Saturday meet at Barnstable High School with Barnstable, Carver, Middleboro and Upper Cape Tech; each counts in the record"] },
       { id: 16, date: "2026-12-12T10:00", opponent: "Barnstable", home: false, league: false, site: "Barnstable High School, Hyannis",
         result: "L", us: 36, them: 48,
         summary: "Host Barnstable beat the Falcons 48–36. On the day, junior captain Cameron Stewart (132) and brothers Ian (190) and Drew McMahon (215) went 4–0, Odin Prudente (106) and Dylan Kinney (285) went 3–1, and Joseph Moreschi (126) went 2–2.",
-        notes: ["One of four duals at a Saturday meet at Barnstable High School with Barnstable, Carver, Middleboro and Upper Cape Tech; each counts in the record", "Scores and highlights from head coach Tom Savage's results email; the Boston Globe's scoreboard lists the same scores", "Individual records from the team's Instagram recap"] },
+        notes: ["One of four duals at a Saturday meet at Barnstable High School with Barnstable, Carver, Middleboro and Upper Cape Tech; each counts in the record"] },
       { id: 19, date: "2026-12-12T10:00", opponent: "Middleboro", home: false, neutral: true, league: false, site: "Barnstable High School, Hyannis",
         result: "L", us: 24, them: 56,
         headline: "Stewart, McMahons unbeaten as Falcons open 0–4 at Barnstable",
         summary: "Middleboro beat the Falcons 56–24 at Barnstable. Danvers went 0–4 at the meet, also losing 36–35 to Carver, 48–35 to Upper Cape Tech and 48–36 to Barnstable. On the day, junior captain Cameron Stewart (132) and brothers Ian (190) and Drew McMahon (215) went 4–0, Odin Prudente (106) and Dylan Kinney (285) went 3–1, and Joseph Moreschi (126) went 2–2.",
-        notes: ["One of four duals at a Saturday meet at Barnstable High School with Barnstable, Carver, Middleboro and Upper Cape Tech; each counts in the record", "Scores and highlights from head coach Tom Savage's results email; the Boston Globe's scoreboard lists the same scores", "Individual records from the team's Instagram recap"] },
+        notes: ["One of four duals at a Saturday meet at Barnstable High School with Barnstable, Carver, Middleboro and Upper Cape Tech; each counts in the record"] },
       { id: 2, date: "2026-12-16T17:30", opponent: "Saugus/Peabody", home: false, league: true, site: "Saugus High School, Saugus", result: "L", us: 12, them: 69,
         headline: "Ian McMahon pins at 215 as Falcons fall to Saugus/Peabody",
         summary: "The Saugus/Peabody co-op beat the Falcons 69–12 at Saugus High School in Danvers' Northeastern Conference opener. Senior Ian McMahon bumped up to the 215-pound class and pinned his opponent to improve to 5–0 on the season.",
-        notes: ["Final score from ArbiterLive and the Boston Globe (first reported as 63–12)", "Ian McMahon's pin and record from head coach Tom Savage's results email", "Saugus and Peabody wrestle as one co-op team; Saugus hosts", "Co-op from ArbiterLive's Saugus–Peabody team listing and the Boston Globe's schedule; the MIAA lists Saugus as a co-op program for 2025–26 and 2026–27"] },
+        notes: ["Saugus and Peabody wrestle as one co-op team; Saugus hosts"] },
       {
         id: 3, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" },
         date: "2026-12-19T09:00",
@@ -113,7 +113,7 @@ const TEAMS = {
         result: "L", us: 37, them: 42,
         summary: "Triton edged the Falcons 42–37, the closest dual of the home quad.",
         tag: "Home quad",
-        notes: ["Quad meet at Danvers High: the Falcons wrestle Triton, Essex Tech/Masconomet and East Boston", "Each dual counts in the team record", "Score from head coach Tom Savage's results email; the Boston Globe's scoreboard has the same score"]
+        notes: ["Quad meet at Danvers High: the Falcons wrestle Triton, Essex Tech/Masconomet and East Boston", "Each dual counts in the team record"]
       },
       {
         id: 4, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" },
@@ -125,7 +125,7 @@ const TEAMS = {
         result: "W", us: 48, them: 36,
         summary: "The Falcons beat the Essex Tech/Masconomet co-op 48–36 for their first conference win.",
         tag: "Home quad",
-        notes: ["Quad meet at Danvers High: the Falcons wrestle Triton, Essex Tech/Masconomet and East Boston", "Each dual counts in the team record", "Score from head coach Tom Savage's results email; the Boston Globe's scoreboard has the same score", "Essex Tech and Masconomet wrestle as one co-op team: the MIAA lists Essex Tech as a co-op program for 2025–26 and 2026–27, and the Boston Globe's schedule names the team Essex Tech/Masco"]
+        notes: ["Quad meet at Danvers High: the Falcons wrestle Triton, Essex Tech/Masconomet and East Boston", "Each dual counts in the team record", "Essex Tech and Masconomet wrestle as one co-op team"]
       },
       {
         id: 5, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" },
@@ -138,7 +138,7 @@ const TEAMS = {
         result: "W", us: 60, them: 18,
         summary: "The Falcons rolled past East Boston 60–18.",
         tag: "Home quad",
-        notes: ["Quad meet at Danvers High: the Falcons wrestle Triton, Essex Tech/Masconomet and East Boston", "Each dual counts in the team record", "Score from head coach Tom Savage's results email; the Boston Globe's scoreboard has the same score"]
+        notes: ["Quad meet at Danvers High: the Falcons wrestle Triton, Essex Tech/Masconomet and East Boston", "Each dual counts in the team record"]
       },
       {
         id: 6,
@@ -189,7 +189,7 @@ const TEAMS = {
         tag: "Quad meet",
         site: "King Philip Regional High School, Wrentham",
         result: null,
-        notes: ["A Saturday meet in the King Philip Regional gym with King Philip and three other teams", "Added to ArbiterLive Dec. 16; the time hasn't been set"]
+        notes: ["A Saturday meet in the King Philip Regional gym with King Philip and three other teams", "Added Dec. 16; the time hasn't been set"]
       },
       { id: 11, date: "2027-01-20T18:30", opponent: "Marblehead/Swampscott", home: false, league: true, site: "Marblehead High School, Marblehead", result: null, notes: ["Marblehead and Swampscott wrestle as one co-op team"] },
       {
@@ -280,8 +280,8 @@ const TEAMS = {
           ["2026-02-07", 0, "North Andover and five more teams", "Non-league", null, null, null, "Tournament"],
           ["2026-02-14", 0, "MIAA Division 3 North Sectional", "State", "12th", "61 pts", null, "14 teams scored"]
         ],
-        photo: { src: "../images/teams/wrestling.jpg", caption: "The 2025–26 Danvers wrestling team. Photo from the Danvers High School athletics page." },
-        note: "Every meet on the school's ArbiterLive schedule for the season. Scores come from ArbiterLive and the Boston Globe; tournaments are scored for individuals, and a few duals have no score on file. The season record is from the school's record book. Game stories from the Boston Globe's high school scoreboard. Open a meet to read its story. At the Division 3 state meet Logan Jacques (126 pounds) placed 6th and Dylan Kinney wrestled at 285; Danvers scored 11.5 points, 40th in the state. At the Division 3 North sectional Danvers scored 61 points with a 3rd-place finisher, a 4th and three 6ths; Tyngsborough/Dracut won.",
+        photo: { src: "../images/teams/wrestling.jpg", caption: "The 2025–26 Danvers wrestling team. Photo: Danvers High School Athletics." },
+        note: "Tournaments are scored for individuals, and a few duals have no score on file. Open a meet to read its story. At the Division 3 state meet Logan Jacques (126 pounds) placed 6th and Dylan Kinney wrestled at 285; Danvers scored 11.5 points, 40th in the state. At the Division 3 North sectional Danvers scored 61 points with a 3rd-place finisher, a 4th and three 6ths; Tyngsborough/Dracut won.",
         keyPlayers: [
           { name: "Logan Jacques", note: "NEC All-Star. 6th at 126 pounds at the Division 3 state meet." },
           { name: "Tommy Duval and Drew McMahon", note: "Won their bouts in the win at Triton." },
@@ -319,11 +319,11 @@ const TEAMS = {
           ["2025-01-16", 1, "Essex Tech/Masconomet", "NEC", "T", 42, 42, ""],
           ["2025-01-22", 0, "Saugus/Peabody", "NEC", "L", 21, 54, ""],
           ["2025-01-28", 1, "Salem", "NEC", "L", 12, 59, ""],
-          ["2025-02-01", 0, "CAL/NEC Tournament", "NEC", "10th", "28 pts", null, "Triton Regional, Byfield · 10th of 10; Saugus-Peabody won with 204.5 (Marblehead Weekly News)"],
+          ["2025-02-01", 0, "CAL/NEC Tournament", "NEC", "10th", "28 pts", null, "Triton Regional, Byfield · 10th of 10; Saugus-Peabody won with 204.5"],
           ["2025-02-05", 0, "Pentucket", "Non-league", null, null, null, "No score on file"],
           ["2025-02-12", 0, "Beverly", "NEC", "L", 18, 53, ""]
         ],
-        note: "Every meet on the school's ArbiterLive schedule for the season. Scores come from ArbiterLive and the Boston Globe; tournaments are scored for individuals, and a few duals have no score on file. The season record is from the school's record book. Game stories from the Boston Globe's high school scoreboard. Open a meet to read its story. At the Division 3 North sectional Danvers scored 43 points, 13th, with two 5th-place finishers: JJ Rand at 113 pounds and Logan Jacques at 126.",
+        note: "Tournaments are scored for individuals, and a few duals have no score on file. Open a meet to read its story. At the Division 3 North sectional Danvers scored 43 points, 13th, with two 5th-place finishers: JJ Rand at 113 pounds and Logan Jacques at 126.",
         post: "13th at the Division 3 North sectional (43 points)",
         keyPlayers: [{ name: "Logan Jacques", note: "NEC All-Conference; 5th at 126 pounds at the Division 3 North sectional." }, { name: "JJ Rand", note: "NEC All-Conference; 5th at 113 pounds at the Division 3 North sectional." }]
       },
@@ -350,13 +350,13 @@ const TEAMS = {
           ["2024-01-27", 0, "Gloucester and ten more teams", "NEC", null, null, null, "Tournament"],
           ["2024-01-31", 1, "Pentucket", "NEC", "L", 26, 51, ""]
         ],
-        note: "Every meet on the school's ArbiterLive schedule for the season. Scores come from ArbiterLive and the Boston Globe; tournaments are scored for individuals, and a few duals have no score on file. The season record is from the school's record book."
+        note: "Tournaments are scored for individuals, and a few duals have no score on file."
       }
     ],
     historyIntro: "A program that started in 2011, won its first conference title four years later and has sent seven wrestlers to the top of the state podium.",
     banners: [],
     necTitles: [2015, 2016, 2018, 2022],
-    historyNote: "Title seasons follow the record book, listed by the year each season ended. The school's team page lists NEC championships in 2014, 2015, 2016 and 2018.",
+    historyNote: "Title seasons are listed by the year each season ended.",
     historyTile: ["State champions", 13, "7 wrestlers · 2015 to 2024"],
     seasons: [
       [2026, 3, 23, 0, "Tom Savage", "9th", "12th at the D3 North sectional (61 points); 40th at the Division 3 state meet (11.5), with Logan Jacques 6th at 126"],
@@ -391,7 +391,7 @@ const TEAMS = {
       { year: 2014, captains: "Chris Behen, Sam Anderson, Chris Davis", allLeague: "", note: "" },
       { year: 2013, captains: "Matt Chigas, Sam Anderson", allLeague: "", note: "" }
     ],
-    legendsNote: "State champions and record holders from the school's team page and record book.",
+    legendsNote: "State champions and record holders.",
     legends: [
       {
         name: "Max Leete",
@@ -450,7 +450,7 @@ const TEAMS = {
     },
     milestones: [
       { year: "2011", text: "Danvers High School wrestling begins under head coach Mark DeCiccio." },
-      { year: "2015", text: "A 12–6 season brings the program's first NEC championship in the record book, and three Falcons win state titles: Chris Behen at 138 pounds, Colby Holland at 113 and Quintin Holland at 152." },
+      { year: "2015", text: "A 12–6 season brings the program's first NEC championship, and three Falcons win state titles: Chris Behen at 138 pounds, Colby Holland at 113 and Quintin Holland at 152." },
       { year: "2016", text: "The Falcons go 7–0 in dual meets and win the NEC again. Colby Holland takes his second state title, at 132 pounds." },
       { year: "2017", text: "Three more state champions: Jack Anderson at 160 pounds, Colby Holland at 145 and Quintin Holland at 170." },
       { year: "2018", text: "An 8–0 dual-meet season and another NEC championship under Tim Rich, the conference's Coach of the Year. Max Leete wins his first state title, at 113 pounds." },

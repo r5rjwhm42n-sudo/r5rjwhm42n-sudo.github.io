@@ -594,7 +594,21 @@
     document.addEventListener("fx:show", (e) => boxes.forEach((b) => { if (b.box.contains(e.detail)) b.show(); }));
   })();
 
-  /* ---------- Long source notes: two lines, then "How we checked this" for the rest ---------- */
+  /* ---------- Game popups' links: stories, recaps, box scores and replays, not the pages a fact was checked on ---------- */
+  window.dfaLinks = (list) => list.map((s) => {
+    let l = String(s.label || "");
+    if (/box score/i.test(l)) l = "Box score";
+    else if (/\(team stats\)/i.test(l)) l = "Team stats";
+    else if (/^MaxPreps recap$/i.test(l)) l = "Game recap";
+    else if (/^MaxPreps game preview$/i.test(l)) l = "Game preview";
+    else if (/^Results on athletic\.net$/i.test(l)) l = "Full results";
+    l = l.replace(/^Boston Globe scoreboard and recap/i, "Boston Globe recap").replace(/^Roundup \(The Daily Item\)/i, "Daily Item roundup")
+      .replace(/\s*\((?:athletic\.net|Golf Genius|final score)\)/gi, "");
+    if (/arbiter ?live|\bscoreboard\b|\bon X$|\bpost on X$|\bupdates? on X$|on Instagram$|\(MaxPreps\)$|^MaxPreps (final|game page)$|Good Morning Gloucester|^(School schedule|Falcons Athletics schedule|MIAA cross country schedule \(PDF\))$/i.test(l)) return null;
+    return { ...s, label: l };
+  }).filter(Boolean);
+
+  /* ---------- Long notes: two lines, then "Show more" for the rest ---------- */
   (function notes() {
     const fold = () => document.querySelectorAll("main p.sub.fine").forEach((el) => {
       if (el.hidden || el.dataset.fxNote === "open") return;
@@ -606,13 +620,16 @@
         btn = document.createElement("button");
         btn.type = "button";
         btn.className = "fx-note-btn";
-        btn.textContent = "How we checked this";
+        btn.textContent = "Show more";
+        const head = el.closest("section")?.querySelector("h2")?.textContent.trim();
+        if (head) btn.setAttribute("aria-label", `Show more: ${head} notes`);
         btn.setAttribute("aria-expanded", "false");
         btn.addEventListener("click", () => {
           const open = el.dataset.fxNote !== "open";
           el.dataset.fxNote = open ? "open" : "";
           el.classList.toggle("fx-clamp", !open);
-          btn.textContent = open ? "Show less" : "How we checked this";
+          btn.textContent = open ? "Show less" : "Show more";
+          if (btn.hasAttribute("aria-label")) btn.setAttribute("aria-label", btn.getAttribute("aria-label").replace(/^Show (more|less)/, open ? "Show less" : "Show more"));
           btn.setAttribute("aria-expanded", String(open));
         });
         el.after(btn);

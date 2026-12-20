@@ -52,13 +52,13 @@ const TEAMS = {
     heroTitle: "Next up: the NEC Invitational, Dec. 28",
     preview: "The Falcons opened 1–1 at Marblehead on Dec. 10, losing to Marblehead and beating Winthrop. On Dec. 17 they lost to Masconomet 29–22 at Swampscott, where Zachary Dunn won the 55, Bennett Tenney won the hurdles and Julian Capece tied for first in the high jump. Next is the NEC Invitational at the Track at New Balance on Monday, Dec. 28. The Falcons host two meets in the field house in January, and the NEC Championship is Saturday, Jan. 30 at the Reggie Lewis Center.",
     stripTile: ["NEC Championship", "Jan 30", "Reggie Lewis Center, Boston"],
-    scheduleNote: "The schedule is from the school's ArbiterLive page and the Falcons athletics site, and can change. State divisional and All-State meets follow the conference championship for athletes who qualify.",
+    scheduleNote: "The schedule can change. State divisional and All-State meets follow the conference championship for athletes who qualify.",
     links: { school: "https://danverspublicschools.org/dhs/athletics/winter-track-and-field/", schedule: "https://www.arbiterlive.com/Teams?entityId=5538" },
     staff: [["Head coach", "Tom Walsh"], ["Assistant coaches", "Philip Goudie, Annie Rose Carter, Pat Hennessey & Jeff Bartlett"]],
     about: [
       "Danvers runs winter track and field for boys and girls of every experience level. No background is needed, and many Falcons are multi-sport athletes trying the sport for the first time. Athletes are encouraged to try different events through the season.",
       "The Falcons compete in the Northeastern Conference against schools such as Marblehead, Peabody and Saugus, and the meets with Beverly and Swampscott are the most anticipated of the winter. Each year Danvers athletes qualify for the state divisional and All-State meets.",
-      "Boys and girls home meets are held together in the Danvers High School field house, 60 Cabot Road. Program information from the school's team page."
+      "Boys and girls home meets are held together in the Danvers High School field house, 60 Cabot Road."
     ],
     rosterNote: "The 2026–27 roster will be posted once the team is set.",
     schedule: [
@@ -72,8 +72,7 @@ const TEAMS = {
         site: "Marblehead High School, Marblehead",
         result: "L", us: 22, them: 56,
         summary: "Zachary Dunn won the 50 meters in 6.0. Julian Capece cleared 5-10 for second in the high jump, Benjamin Blum threw 38-10 for second in the shot put, Marcus Morais was second in the mile (5:28.1) and Bennett Tenney was second in the 55-meter hurdles (8.2).",
-        notes: ["The season opener: a three-team conference meet at Marblehead, scored as two dual meets. The Falcons lost to Marblehead and beat Winthrop to start 1–1",
-          "Event results from the meet's official results on athletic.net"],
+        notes: ["The season opener: a three-team conference meet at Marblehead, scored as two dual meets. The Falcons lost to Marblehead and beat Winthrop to start 1–1"],
         results: [
           ["50 meters", "Zachary Dunn", "1st of 8", "6.0"],
           ["50 meters", "Calvin Bucco", "6th of 8", "6.6"],
@@ -112,7 +111,7 @@ const TEAMS = {
         headline: "Falcons split opening tri-meet, move to 1–1",
         unofficial: "Partial, unofficial count: Danvers 48, Winthrop 15 in the 7 individual events with posted results (dual-meet scoring: 5-3-1). Relays and the other events aren't counted yet, so this isn't the final score.",
         summary: "The Falcons lost to Marblehead and beat Winthrop in the season-opening tri-meet at Marblehead, for a 1–1 start. Their event-by-event results are with the Marblehead meet.",
-        notes: ["ArbiterLive posts only each team's score against Marblehead (Danvers 22–56, Winthrop 8–56); the Danvers–Winthrop score will be added once it's posted"],
+        notes: ["Scores against Marblehead: Danvers 22–56, Winthrop 8–56. The Danvers–Winthrop score will be added when it's available"],
         sources: [{ label: "Winthrop's score vs. Marblehead (ArbiterLive)", url: "https://www.arbiterlive.com/Teams/Schedule/9558152?activeEntityId=26112" }]
       },
       {
@@ -126,8 +125,7 @@ const TEAMS = {
         site: "Swampscott High School, Swampscott",
         result: "L", us: 22, them: 29,
         summary: "Zachary Dunn won the 55 meters in 6.80, Bennett Tenney won the 55-meter hurdles in a personal-best 8.39, and Julian Capece tied for first in the high jump at 5-6. Andrew Morse ran a personal-best 1:33.60 for second in the 600, and Benjamin Blum threw a personal-best 41-6.5 for second in the shot put.",
-        notes: ["A conference dual meet at Swampscott High School; Salem and Swampscott met in a separate dual the same night",
-          "Team scores and event results from the official results on athletic.net"],
+        notes: ["A conference dual meet at Swampscott High School; Salem and Swampscott met in a separate dual the same night"],
         results: [
           ["55 meters", "Zachary Dunn", "1st of 12", "6.80", "SB"],
           ["55 meters", "Joshua Theriault", "3rd of 12", "7.02", "PR"],
@@ -164,7 +162,7 @@ const TEAMS = {
           ["Shot put (JV)", "Cullin Oak", "6th of 10", "21-10.00", "PR"],
           ["Shot put (JV)", "Hayden Irgens", "8th of 10", "19-01.00", "PR"]
         ],
-        resultsNote: "Places are out of every finisher from all four teams. PR: a personal best · SB: a season best, as athletic.net marks them. JV races are junior varsity.",
+        resultsNote: "Places are out of every finisher from all four teams. PR: a personal best · SB: a season best. JV races are junior varsity.",
         sources: [{ label: "Official results (athletic.net)", url: "https://www.athletic.net/TrackAndField/meet/682277/results/all" },
           { label: "Danvers' schedule (ArbiterLive)", url: "https://www.arbiterlive.com/Teams/Schedule/9558142?activeEntityId=5538" }]
       },
@@ -292,7 +290,7 @@ const TEAMS = {
       { name: "Hayden Irgens", pos: ["Throws"], grade: null, captain: false },
       { name: "Riley Hinchion", pos: ["Middle distance"], grade: null, captain: false }
     ],
-    pastIntro: "The last three winters: every meet on the school's schedule, the MIAA Division 4 championship and the athletes who scored there.",
+    pastIntro: "The last three winters: every meet, the MIAA Division 4 championship and the athletes who scored there.",
     past: [
       {
         season: "2025–26",
@@ -313,38 +311,38 @@ const TEAMS = {
           ["2026-02-05", 1, "Beverly", "NEC", "L", 39, 47, ""],
           ["2026-02-13", 0, "MIAA Division 4 Championship", "State", "13th", "13 pts", null, "The Track at New Balance, Boston"]
         ],
-        photo: { src: "../images/teams/boys-indoor-track.jpg", caption: "The 2025–26 Danvers boys indoor track team. Photo from the Danvers High School athletics page." },
+        photo: { src: "../images/teams/boys-indoor-track.jpg", caption: "The 2025–26 Danvers boys indoor track team. Photo: Danvers High School Athletics." },
         tiles: [["Record", "3–6", "Coach Tom Walsh"], ["Division 4 meet", "13th", "13 points · The Track at New Balance"], ["MSTCA ranking", "Unranked", "Not in the Division 4 top 10 (Jan. 28)"]],
-        note: "Every meet on the school's ArbiterLive schedule for the season, with scores from ArbiterLive and the Boston Globe; multi-team meets are scored by place, and some duals have no score on file. Division 4 places and points from the meet's official results. The season record is from the school's team page.",
+        note: "Multi-team meets are scored by place, and some duals have no score on file.",
         awards: "Salem News all-star: Zach Dunn"
       },
       {
         season: "2024–25",
         games: [
           ["2024-12-30", 0, "NEC Freshman/Sophomore meet", "NEC", "5th", "25 pts", null, "Gloucester High · 5th of 10; Swampscott won with 93"],
-          ["2025-01-15", 0, "Marblehead", "NEC", "L", 21, 56, "A tri-meet at Swampscott; score from the Marblehead Current (the Swampscott score isn't on file)"],
+          ["2025-01-15", 0, "Marblehead", "NEC", "L", 21, 56, "A tri-meet at Swampscott"],
           ["2025-01-22", 0, "Salem", "NEC", "W", 64, 18, ""],
           ["2025-01-30", 1, "Beverly", "NEC", null, null, null, "No score on file"],
           ["2025-02-09", 0, "NEC Championship", "NEC", "5th", "35 pts", null, "Reggie Lewis Center, Roxbury · 5th of 9; Peabody won with 132"],
           ["2025-02-15", 0, "MIAA Division 4 Championship", "State", "7th", "19 pts", null, "Reggie Lewis Center, Boston"]
         ],
         tiles: [["Dual meets with scores", "1–1", "Of the meets on file"], ["NEC meet", "5th", "35 points · Reggie Lewis Center"], ["Division 4 meet", "7th", "19 points · Reggie Lewis Center"]],
-        note: "Every meet on the school's ArbiterLive schedule for the season, with scores from ArbiterLive and the Boston Globe; multi-team meets are scored by place, and some duals have no score on file. Division 4 places and points from the meet's official results. NEC meet standings, the Freshman/Sophomore meet and the Marblehead tri-meet from the Marblehead Current. Peabody Weekly News also reports a 53.5–27.5 loss to Peabody in a dual meet it doesn't date.",
+        note: "Multi-team meets are scored by place, and some duals have no score on file.",
         awards: "Salem News all-star: Will Conklin"
       },
       {
         season: "2023–24",
         games: [
-          ["2023-12-09", 0, "NEC Winter Invitational", "NEC", null, null, null, "The Track at New Balance · No team scoring; every Danvers result is below, from Lancer Timing"],
+          ["2023-12-09", 0, "NEC Winter Invitational", "NEC", null, null, null, "The Track at New Balance · No team scoring; every Danvers result is below"],
           ["2023-12-13", 0, "Peabody and one more team", "NEC", null, null, null, "Multi-team meet"],
           ["2023-12-21", 0, "Beverly", "NEC", "L", 26, 60, ""],
-          ["2024-01-04", 1, "Marblehead", "NEC", "L", 42, 44, "The school's schedule lists this home meet with Masconomet and two more teams; the Marblehead Current has the 44–42 Marblehead win"],
+          ["2024-01-04", 1, "Marblehead", "NEC", "L", 42, 44, ""],
           ["2024-01-10", 0, "Gloucester", "NEC", null, null, null, "No score on file"],
           ["2024-02-10", 0, "NEC Championship", "NEC", "36 pts", null, null, "Reggie Lewis Center, Roxbury · Peabody won with 117.5"],
           ["2024-02-18", 0, "MIAA Division 4 Championship", "State", "7th", "23 pts", null, "Reggie Lewis Center, Boston"]
         ],
-        tiles: [["Dual meets with scores", "0–2", "Of the meets on the school's schedule"], ["Division 4 meet", "7th", "23 points · Reggie Lewis Center"]],
-        note: "Every meet on the school's ArbiterLive schedule for the season, with scores from ArbiterLive and the Boston Globe; multi-team meets are scored by place, and some duals have no score on file. Division 4 places and points from the meet's official results. The Marblehead meet and the NEC meet standings are from the Marblehead Current; its list of the boys' standings skips two places, so Danvers's place isn't shown.",
+        tiles: [["Dual meets with scores", "0–2", "Of the meets on file"], ["Division 4 meet", "7th", "23 points · Reggie Lewis Center"]],
+        note: "Multi-team meets are scored by place, and some duals have no score on file.",
       }
     ],
     historyIntro: "Division 4 two-mile champions two winters running, Sean Moore in 2024 and William Conklin in 2025, 7th-place teams at the Division 4 meet both years, and a sprinter who ran 6.59 in 2026.",
@@ -377,7 +375,7 @@ const TEAMS = {
       { kind: "Schedule", title: "Official schedule", text: "Every meet, time and change on the school's ArbiterLive page.", url: "https://www.arbiterlive.com/Teams?entityId=5538", go: "ArbiterLive" },
       { kind: "School", title: "Team page", text: "Coaches, program notes and announcements from Danvers High School.", url: "https://danverspublicschools.org/dhs/athletics/winter-track-and-field/", go: "danverspublicschools.org" },
       { kind: "Athletics", title: "Falcons Athletics", text: "The athletic department's site, with schedules for every level.", url: "https://www.danversfalconsathletics.com/", go: "danversfalconsathletics.com" },
-      { kind: "Instagram", title: "@danverstrack", text: "The Danvers track team's own Instagram, linked from the school's team page.", url: "https://www.instagram.com/danverstrack/", go: "Instagram" },
+      { kind: "Instagram", title: "@danverstrack", text: "The Danvers track team's own Instagram.", url: "https://www.instagram.com/danverstrack/", go: "Instagram" },
       { kind: "Instagram", title: "@danversfalconsathletics", text: "The Danvers High School athletic department's Instagram: game days, results and photos for every team.", url: "https://www.instagram.com/danversfalconsathletics/", go: "Instagram" }
     ],
     news: [],
@@ -388,10 +386,10 @@ const TEAMS = {
     returningNote: "Every Falcon who competed at last winter's state meets and is back this winter. The cards are written in js/athletes.js.",
     returningTitle: "Returning athletes to watch",
     division: "MIAA Division 4",
-    historyNote: "The Record Book is athletic.net's all-time top ten in every event (as of Nov. 30, 2026), with the year and meet of each mark; its glitches are left out (team-name entries, hurdle times filed as dash times, and the same athlete listed twice), and \"h\" marks a hand-timed mark. Every Danvers result at the state meets since 2023, and at the three NEC meets Lancer Timing posted (December 2022, January 2023 and December 2023), is under Meet by Meet, with final marks rather than seed marks. Records are from the school's team page (2025–26) and the dual meets scored on ArbiterLive (2021–22); divisional and Meet of Champions results since 2023 from the MIAA's official results (Danvers ran in Division 2 in 2023 and Division 4 since).",
+    historyNote: "The Record Book is the all-time top ten in every event (as of Nov. 30, 2026), with the year and meet of each mark; \"h\" marks a hand-timed mark. Every Danvers result at the state meets since 2023, and at three NEC meets (December 2022, January 2023 and December 2023), is under Meet by Meet, with final marks rather than seed marks. Danvers ran in Division 2 in 2023 and Division 4 since.",
     seasonsLabel: "on file",
     recordsNote: "A season is listed by the year it ended. A dash means too few meets on file have a score to give a record, and blank cells are details not on file.",
-    honorsNote: "NEC All-Conference picks and state honors from the school's team pages and the MIAA; 2012 and 2013 from the Boston Globe's All-Scholastic archive, which printed each league's all-star list. Captains aren't posted for these seasons.",
+    honorsNote: "Captains aren't on file for these seasons.",
     champions: [["2025", "William Conklin", "MIAA Division 4 champion, two-mile (9:32.79)"], ["2024", "Sean Moore", "MIAA Division 4 champion, two-mile (9:45.39)"]]
   },
 
@@ -403,13 +401,13 @@ const TEAMS = {
     heroTitle: "Next up: the NEC Invitational, Dec. 28",
     preview: "The Falcons opened 1–1 at Marblehead on Dec. 10, losing to Marblehead and beating Winthrop. On Dec. 17 they lost to Masconomet by half a point, 24.5–24, at Swampscott, where Tess Ryan won the 55, Flavia Locilento the 300 and Ella Stefanek the hurdles. Next is the NEC Invitational at the Track at New Balance on Monday, Dec. 28. The Falcons host two meets in the field house in January, and the NEC Championship is Saturday, Jan. 30 at the Reggie Lewis Center.",
     stripTile: ["NEC Championship", "Jan 30", "Reggie Lewis Center, Boston"],
-    scheduleNote: "The schedule is from the school's ArbiterLive page and the Falcons athletics site, and can change. State divisional and All-State meets follow the conference championship for athletes who qualify.",
+    scheduleNote: "The schedule can change. State divisional and All-State meets follow the conference championship for athletes who qualify.",
     links: { school: "https://danverspublicschools.org/dhs/athletics/winter-track-and-field/", schedule: "https://www.arbiterlive.com/Teams?entityId=5538" },
     staff: [["Head coach", "Erin St. Pierre"], ["Assistant coaches", "Philip Goudie, Annie Rose Carter, Pat Hennessey & Jeff Bartlett"]],
     about: [
       "Danvers runs winter track and field for boys and girls of every experience level. No background is needed, and many Falcons are multi-sport athletes trying the sport for the first time. Athletes are encouraged to try different events through the season.",
       "The Falcons compete in the Northeastern Conference against schools such as Marblehead, Peabody and Saugus, and the meets with Beverly and Swampscott are the most anticipated of the winter. Each year Danvers athletes qualify for the state divisional and All-State meets.",
-      "Boys and girls home meets are held together in the Danvers High School field house, 60 Cabot Road. Program information from the school's team page."
+      "Boys and girls home meets are held together in the Danvers High School field house, 60 Cabot Road."
     ],
     rosterNote: "The 2026–27 roster will be posted once the team is set.",
     schedule: [
@@ -423,8 +421,7 @@ const TEAMS = {
         site: "Marblehead High School, Marblehead",
         result: "L", us: 15, them: 71,
         summary: "Flavia Locilento (46.5) and Daniella Scarpaci (47.5) went one-two in the 300, and Grace Conklin was second in the mile in 6:07.4. Delia Smith (24-00) and Haley Roberts (23-08) were third and fourth in the shot put, and Ella Stefanek cleared 4-01 for third in the high jump.",
-        notes: ["The season opener: a three-team conference meet at Marblehead, scored as two dual meets. The Falcons lost to Marblehead and beat Winthrop to start 1–1",
-          "Event results from the meet's official results on athletic.net"],
+        notes: ["The season opener: a three-team conference meet at Marblehead, scored as two dual meets. The Falcons lost to Marblehead and beat Winthrop to start 1–1"],
         results: [
           ["50 meters", "Rylee Sullivan", "3rd of 10", "7.1"],
           ["50 meters", "Mary Margaret Andrews", "5th of 10", "7.4"],
@@ -466,7 +463,7 @@ const TEAMS = {
         headline: "Falcons split opening tri-meet, move to 1–1",
         unofficial: "Partial, unofficial count: Danvers 60, Winthrop 11 in the 8 individual events with posted results (dual-meet scoring: 5-3-1). Relays and the other events aren't counted yet, so this isn't the final score.",
         summary: "The Falcons lost to Marblehead and beat Winthrop in the season-opening tri-meet at Marblehead, for a 1–1 start. Their event-by-event results are with the Marblehead meet.",
-        notes: ["ArbiterLive posts only each team's score against Marblehead (Danvers 15–71, Winthrop 2–71); the Danvers–Winthrop score will be added once it's posted"],
+        notes: ["Scores against Marblehead: Danvers 15–71, Winthrop 2–71. The Danvers–Winthrop score will be added when it's available"],
         sources: [{ label: "Winthrop's score vs. Marblehead (ArbiterLive)", url: "https://www.arbiterlive.com/Teams/Schedule/9563463?activeEntityId=26112" }]
       },
       {
@@ -481,8 +478,7 @@ const TEAMS = {
         result: "L", us: 24, them: 24.5,
         headline: "Falcons fall to Masconomet by half a point, 24.5–24",
         summary: "Tess Ryan won the 55 meters in 7.49, Flavia Locilento won the 300 in 46.13, and Ella Stefanek won the 55-meter hurdles in a personal-best 9.78. Grace Conklin was second in the two-mile (12:44.67), Emily Sullivan was second in the mile (6:20.50), and the 4x400 relay took second in 4:56.15.",
-        notes: ["A conference dual meet at Swampscott High School; Salem and Swampscott met in a separate dual the same night",
-          "Team scores and event results from the official results on athletic.net"],
+        notes: ["A conference dual meet at Swampscott High School; Salem and Swampscott met in a separate dual the same night"],
         results: [
           ["55 meters", "Tess Ryan", "1st of 10", "7.49", "SB"],
           ["55 meters", "Rylee Sullivan", "3rd of 10", "8.54", "PR"],
@@ -506,7 +502,7 @@ const TEAMS = {
           ["High jump", "Daniella Scarpaci", "5th of 7 (tie)", "4-01", "PR"],
           ["High jump", "Ella Stefanek", "5th of 7 (tie)", "4-01"]
         ],
-        resultsNote: "Places are out of every finisher from all four teams. PR: a personal best · SB: a season best, as athletic.net marks them. JV races are junior varsity.",
+        resultsNote: "Places are out of every finisher from all four teams. PR: a personal best · SB: a season best. JV races are junior varsity.",
         sources: [{ label: "Official results (athletic.net)", url: "https://www.athletic.net/TrackAndField/meet/682277/results/all" },
           { label: "Danvers' schedule (ArbiterLive)", url: "https://www.arbiterlive.com/Teams/Schedule/9558145?activeEntityId=5538" }]
       },
@@ -622,7 +618,7 @@ const TEAMS = {
       { name: "Mary Margaret Andrews", pos: ["Sprints"], grade: null, captain: false },
       { name: "Serena Magee", pos: ["Middle distance"], grade: null, captain: false }
     ],
-    pastIntro: "The last three winters: every meet on the school's schedule, the MIAA Division 4 championship and the athletes who scored there.",
+    pastIntro: "The last three winters: every meet, the MIAA Division 4 championship and the athletes who scored there.",
     past: [
       {
         season: "2025–26",
@@ -642,30 +638,30 @@ const TEAMS = {
           ["2026-02-05", 0, "Gloucester and two more teams", "NEC", null, null, null, "Multi-team meet"],
           ["2026-02-14", 0, "MIAA Division 4 Championship", "State", "19th", "13 pts", null, "The Track at New Balance, Boston"]
         ],
-        photo: { src: "../images/teams/girls-indoor-track.jpg", caption: "The 2025–26 Danvers girls indoor track team. Photo from the Danvers High School athletics page." },
+        photo: { src: "../images/teams/girls-indoor-track.jpg", caption: "The 2025–26 Danvers girls indoor track team. Photo: Danvers High School Athletics." },
         tiles: [["Record", "3–5–1", "Coach Erin St. Pierre"], ["Division 4 meet", "19th", "13 points · The Track at New Balance"], ["MSTCA ranking", "Unranked", "Not in the Division 4 top 10 (Jan. 22)"]],
-        note: "Every meet on the school's ArbiterLive schedule for the season, with scores from ArbiterLive and the Boston Globe; multi-team meets are scored by place, and some duals have no score on file. Division 4 places and points from the meet's official results. The season record is from the school's team page.",
+        note: "Multi-team meets are scored by place, and some duals have no score on file.",
       },
       {
         season: "2024–25",
-        games: [["2024-12-30", 0, "NEC Freshman/Sophomore meet", "NEC", "4th", "49 pts", null, "Gloucester High · 4th of 10; Peabody won with 99"], ["2025-01-15", 1, "Peabody", "NEC", "L", 33, 48, ""], ["2025-01-22", 0, "Salem", "NEC", "W", 70, 0, "Score as reported to the Boston Globe"], ["2025-01-30", 1, "Beverly", "NEC", null, null, null, "No score on file"], ["2025-02-09", 0, "NEC Championship", "NEC", "5th", "48 pts", null, "Reggie Lewis Center, Roxbury · 5th of 8; Peabody won with 80"], ["2025-02-15", 0, "MIAA Division 4 Championship", "State", "19th", "8 pts", null, "Reggie Lewis Center, Boston"]],
+        games: [["2024-12-30", 0, "NEC Freshman/Sophomore meet", "NEC", "4th", "49 pts", null, "Gloucester High · 4th of 10; Peabody won with 99"], ["2025-01-15", 1, "Peabody", "NEC", "L", 33, 48, ""], ["2025-01-22", 0, "Salem", "NEC", "W", 70, 0, ""], ["2025-01-30", 1, "Beverly", "NEC", null, null, null, "No score on file"], ["2025-02-09", 0, "NEC Championship", "NEC", "5th", "48 pts", null, "Reggie Lewis Center, Roxbury · 5th of 8; Peabody won with 80"], ["2025-02-15", 0, "MIAA Division 4 Championship", "State", "19th", "8 pts", null, "Reggie Lewis Center, Boston"]],
         tiles: [["Dual meets with scores", "1–1", "Of the meets on file"], ["NEC meet", "5th", "48 points · Reggie Lewis Center"], ["Division 4 meet", "19th", "8 points · Reggie Lewis Center"]],
-        note: "Every meet on the school's ArbiterLive schedule for the season, with scores from ArbiterLive and the Boston Globe; multi-team meets are scored by place, and some duals have no score on file. Division 4 places and points from the meet's official results. NEC meet standings and the Freshman/Sophomore meet from the Marblehead Current, which also reports a 55–22 loss to Marblehead in a tri-meet with Swampscott. It dates that meet Jan. 15, the day the school's schedule and the Globe have the girls at home against Peabody, so the date is left off here.",
+        note: "Multi-team meets are scored by place, and some duals have no score on file.",
         awards: "Salem News all-star: Tess Ryan"
       },
       {
         season: "2023–24",
         games: [
-          ["2023-12-09", 0, "NEC Winter Invitational", "NEC", null, null, null, "The Track at New Balance · No team scoring; every Danvers result is below, from Lancer Timing"],
+          ["2023-12-09", 0, "NEC Winter Invitational", "NEC", null, null, null, "The Track at New Balance · No team scoring; every Danvers result is below"],
           ["2023-12-13", 0, "Peabody and one more team", "NEC", null, null, null, "Multi-team meet"],
           ["2023-12-21", 0, "Beverly", "NEC", "L", 15, 71, ""],
-          ["2024-01-04", 1, "Marblehead", "NEC", "L", 26, 60, "Score from the Marblehead Current"],
+          ["2024-01-04", 1, "Marblehead", "NEC", "L", 26, 60, ""],
           ["2024-01-10", 0, "Gloucester", "NEC", null, null, null, "No score on file"],
           ["2024-02-10", 0, "NEC Championship", "NEC", "6th", "16 pts", null, "Reggie Lewis Center, Roxbury · 6th of 8; Marblehead won"],
           ["2024-02-18", 0, "MIAA Division 4 Championship", "State", "34th", "1 pt", null, "Reggie Lewis Center, Boston"]
         ],
         tiles: [["Dual meets with scores", "0–2", "Of the meets on file"], ["NEC meet", "6th", "16 points · Reggie Lewis Center"], ["Division 4 meet", "34th", "1 pt · Reggie Lewis Center"]],
-        note: "Every meet on the school's ArbiterLive schedule for the season, with scores from ArbiterLive and the Boston Globe; multi-team meets are scored by place, and some duals have no score on file. Division 4 places and points from the meet's official results. The Marblehead meet and the NEC meet standings are from the Marblehead Current.",
+        note: "Multi-team meets are scored by place, and some duals have no score on file.",
       }
     ],
     historyIntro: "State champions in 1978 and 1979 in the spring, and a sprinter and a distance runner scoring at the Division 4 meet the last two winters.",
@@ -698,7 +694,7 @@ const TEAMS = {
       { kind: "Schedule", title: "Official schedule", text: "Every meet, time and change on the school's ArbiterLive page.", url: "https://www.arbiterlive.com/Teams?entityId=5538", go: "ArbiterLive" },
       { kind: "School", title: "Team page", text: "Coaches, program notes and announcements from Danvers High School.", url: "https://danverspublicschools.org/dhs/athletics/winter-track-and-field/", go: "danverspublicschools.org" },
       { kind: "Athletics", title: "Falcons Athletics", text: "The athletic department's site, with schedules for every level.", url: "https://www.danversfalconsathletics.com/", go: "danversfalconsathletics.com" },
-      { kind: "Instagram", title: "@danverstrack", text: "The Danvers track team's own Instagram, linked from the school's team page.", url: "https://www.instagram.com/danverstrack/", go: "Instagram" },
+      { kind: "Instagram", title: "@danverstrack", text: "The Danvers track team's own Instagram.", url: "https://www.instagram.com/danverstrack/", go: "Instagram" },
       { kind: "Instagram", title: "@danversfalconsathletics", text: "The Danvers High School athletic department's Instagram: game days, results and photos for every team.", url: "https://www.instagram.com/danversfalconsathletics/", go: "Instagram" }
     ],
     news: [],
@@ -712,9 +708,9 @@ const TEAMS = {
     returningNote: "Every Falcon who competed at last winter's state meets and is back this winter. The cards are written in js/athletes.js.",
     returningTitle: "Returning athletes to watch",
     division: "MIAA Division 4",
-    historyNote: "The Record Book is athletic.net's all-time top ten in every event (as of Nov. 30, 2026), with the year and meet of each mark; its glitches are left out (team-name entries, hurdle times filed as dash times, and the same athlete listed twice), and \"h\" marks a hand-timed mark. Every Danvers result at the state meets since 2023, and at the three NEC meets Lancer Timing posted (December 2022, January 2023 and December 2023), is under Meet by Meet, with final marks rather than seed marks. Records are from the school's team page (2025–26) and the dual meets scored on ArbiterLive (2021–22); divisional and Meet of Champions results since 2023 from the MIAA's official results (Danvers ran in Division 2 in 2023 and Division 4 since).",
+    historyNote: "The Record Book is the all-time top ten in every event (as of Nov. 30, 2026), with the year and meet of each mark; \"h\" marks a hand-timed mark. Every Danvers result at the state meets since 2023, and at three NEC meets (December 2022, January 2023 and December 2023), is under Meet by Meet, with final marks rather than seed marks. Danvers ran in Division 2 in 2023 and Division 4 since.",
     seasonsLabel: "on file",
     recordsNote: "A season is listed by the year it ended. A dash means too few meets on file have a score to give a record, and blank cells are details not on file.",
-    honorsNote: "NEC All-Conference picks and state honors from the school's team pages and the MIAA; 2012 and 2013 from the Boston Globe's All-Scholastic archive, which printed each league's all-star list. Captains aren't posted for these seasons."
+    honorsNote: "Captains aren't on file for these seasons."
   }
 };

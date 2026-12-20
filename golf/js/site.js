@@ -173,8 +173,9 @@
     }
     if (g.opp?.length) body += `<h4>${esc(g.opponent)}</h4><ul>${g.opp.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>`;
     if (g.notes?.length) body += `<h4>Notes</h4><ul>${g.notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>`;
-    const srcs = [...(g.sources || []), { label: "School schedule", url: TEAM.links.schedule }];
-    body += `<h4>Links</h4><div class="srcs">${srcs.map((s) => s.url
+    let srcs = [...(g.sources || []), { label: "School schedule", url: TEAM.links.schedule }];
+    srcs = (window.dfaLinks || ((l) => l))(srcs);
+    if (srcs.length) body += `<h4>Links</h4><div class="srcs">${srcs.map((s) => s.url
       ? `<a href="${s.url}" target="_blank" rel="noopener">${esc(s.label)} ↗</a>`
       : `<span class="src-text">${esc(s.label)}</span>`).join("")}</div>`;
 

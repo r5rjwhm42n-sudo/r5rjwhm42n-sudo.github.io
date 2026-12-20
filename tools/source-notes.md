@@ -1,0 +1,925 @@
+# Source notes taken off the site pages
+
+In December 2026 the site stopped showing where its information comes from. Every sentence that was removed or reworded is kept here, with the file it came from, so each fact can still be checked.
+
+Still in the data files, but not shown on the pages:
+- each game's `sources` list (the popups show only stories, recaps, box scores and replays)
+- the `source` line in each fall sport's `pastgames.js`
+- athletic.net's team-records link in `cross-country/js/data.js` (`ALL_TIME_SOURCE`)
+
+
+## basketball/index.html
+
+- Was: From the school's record book. A season is listed by the year it ended, and blank cells are details the book doesn't have.
+  Now: A season is listed by the year it ended, and blank cells are details not on file.
+- Was: From the record book. Seasons it has nothing for are left out.
+  Now: Seasons with nothing on file are left out.
+
+## basketball/js/archive.js
+
+- Was: Every game on the school's ArbiterLive schedule, checked against High School on SI.
+  Now: (removed)
+- Was: Every game on the school's ArbiterLive schedule, plus 5 more from High School on SI.
+  Now: (removed)
+- Was: Every game on the school's ArbiterLive schedule, checked against High School on SI.
+  Now: (removed)
+- Was: Every game on the school's ArbiterLive schedule, plus 2 more from High School on SI.
+  Now: (removed)
+- Was: "Score from High School on SI"
+  Now: ""
+- Was: "Score from High School on SI"
+  Now: ""
+- Was: "Score from High School on SI"
+  Now: ""
+- Was: "Score from High School on SI"
+  Now: ""
+- Was: "Score from High School on SI"
+  Now: ""
+- Was: "Score from High School on SI"
+  Now: ""
+- Was: "Score from High School on SI"
+  Now: ""
+- Was: The 2–18 record is from the school record book; the results on file add up to 2–16.
+  Now: The games listed add up to 2–16.
+- Was: The 6–14 record is from the school record book; the results on file add up to 5–11.
+  Now: The games listed add up to 5–11.
+- Was: "note": "The results on file add up to 5–15."
+  Now: "note": ""
+- Was: "note": "The results on file add up to 5–15."
+  Now: "note": ""
+
+## basketball/js/data.js
+
+- Was: Score from ArbiterLive; High School on SI has the same score (2 places)
+  Now: (removed)
+- Was: . Photo from the Danvers High School athletics page.
+  Now: . Photo: Danvers High School Athletics.
+- Was: . Photo from the Danvers High School athletics page.
+  Now: . Photo: Danvers High School Athletics.
+- Was: , linked from the school's team page.
+  Now: .
+- Was: , linked from the school's team page.
+  Now: .
+- Was: Game stories from the Boston Globe's high school scoreboard.
+  Now: (removed)
+- Was: Game stories from the Boston Globe's high school scoreboard.
+  Now: (removed)
+- Was: Game stories from the Boston Globe's high school scoreboard.
+  Now: (removed)
+- Was: Game stories from the Boston Globe's high school scoreboard.
+  Now: (removed)
+- Was: scheduleNote: "Dates, times and gyms are from the school's ArbiterLive schedule for 2026–27 and can change; it has the latest." (2 places)
+  Now: scheduleNote: "Dates, times and gyms can change."
+- Was: statsNote: "Box scores from the stats the team posts on MaxPreps." (2 places)
+  Now: statsNote: ""
+- Was: Tournament name and round from the Boston Globe's scoreboard and The Daily Item
+  Now: (removed)
+- Was: Final score from Salem Academy athletics, High School on SI and ArbiterLive
+  Now: (removed)
+- Was: The team's MaxPreps box score adds up to 49 of Danvers' 50 points, so one point isn't credited to a player
+  Now: One of Danvers' 50 points isn't credited to a player in the box score
+- Was: Changed from Peabody: Danvers' and Salem Academy's ArbiterLive schedules and the NFHS Network all list Salem Academy
+  Now: Opponent changed from Peabody to Salem Academy
+- Was: Changed from Salem Academy, which has its own home game that afternoon. Peabody's ArbiterLive and the NFHS Network list Peabody; Danvers' ArbiterLive still says Salem Academy
+  Now: Opponent changed from Salem Academy, which has its own home game that afternoon. Check before you go
+- Was: The record book lists this season as 8–12; one game isn't in the results on file.
+  Now: The season record was 8–12; one game's score isn't available.
+- Was: historyNote: "Title years follow the school's team page. The record book also marks 1970 and 2011 as NEC championship seasons and has no entry for 1964. Tournament scores and seeds since 1998 are from the MIAA's bracket archive, with the state semifinals and finals checked against Patch, ESPN Boston and CBS Boston; where the record book understated a run (2011, 2014), the bracket is used."
+  Now: historyNote: ""
+- Was: historyNote: "Title years are the seasons the record book marks as NEC champions. Tournament seeds and scores for every year since 1996 are from the MIAA's bracket archive. In a few years (1996, 2001–2003, 2007, 2009, 2011, 2013, 2016) the record book's season record is one or two games off the MIAA's pre-tournament record plus the tournament games; the record book's figure is shown."
+  Now: historyNote: ""
+- Was: also a Salem News all-star (Blue and White Hall of Fame)
+  Now: also a Salem News all-star
+- Was: legendsNote: "From the program's record book."
+  Now: legendsNote: ""
+- Was: won six straight conference titles in the record book and
+  Now: won six straight conference titles and
+- Was: has won five conference titles in the record book and
+  Now: has won five conference titles and
+- Was: The NFHS Network lists this stream at 6:30, an hour after the 5:30 start on the school's schedule.
+  Now: The stream is listed for 6:30, an hour after the 5:30 start.
+- Was: (MIAA bracket; the record book lists a second-round loss)
+  Now: (removed)
+- Was: (MIAA bracket; the record book lists a loss to Lynn)
+  Now: (removed)
+- Was: (the record book calls it the quarterfinals)
+  Now: (removed)
+- Was: The program's 1,000-point scorers, from the record book.
+  Now: The program's 1,000-point scorers.
+
+## cross-country/index.html
+
+- Was: The 20 fastest 5,000-meter times by Danvers runners, from <a id="alltime-src" target="_blank" rel="noopener">athletic.net's team records</a> (results back to about 2000).
+  Now: The 20 fastest 5,000-meter times by Danvers runners, with results back to about 2000.
+- Was: Dual-meet records. 2025 per the DHS athletics page.
+  Now: Dual-meet records.
+- Was: Meet write-ups and results from around the web.
+  Now: Meet write-ups and results.
+
+## cross-country/js/data.js
+
+- Was: (from the Boston Globe's All-Scholastics)
+  Now: (removed)
+- Was: by a Danvers girl on athletic.net's all-time list
+  Now: by a Danvers girl on the all-time list
+- Was: "Times from the team's results sheet"
+  Now: ""
+- Was: "Times from the team's results sheet"
+  Now: ""
+
+## cross-country/js/site.js
+
+- Was: $("#alltime-src").href = ALL_TIME_SOURCE;
+  Now: (removed)
+- Was: const srcs =
+  Now: let srcs =
+- Was: if (srcs.length) body += `<h4>Links</h4>
+  Now: srcs = (window.dfaLinks || ((l) => l))(srcs);
+    if (srcs.length) body += `<h4>Links</h4>
+
+## css/fx.css
+
+- Was: 
+  Now: main p.sub.fine:empty, main p.fine:empty, p.credit:empty { display: none; }
+
+## esports/index.html
+
+- Was: From the MSAA's list of past champions. Underlined schools
+  Now: Underlined schools
+- Was: Team information from the school, and standings and champions from the state league.
+  Now: The team page, plus league standings and past state champions.
+
+## esports/js/site.js
+
+- Was: From the MSAA standings on PlayVS, as the team sent them. Opp. win %
+  Now: Opp. win %
+- Was: const srcs =
+  Now: let srcs =
+- Was: body += `<h4>Links</h4>
+  Now: srcs = (window.dfaLinks || ((l) => l))(srcs);
+    if (srcs.length) body += `<h4>Links</h4>
+
+## fall.html
+
+- Was: Team photos from the Danvers High School athletics pages (Danvers Public Schools).
+  Now: Team photos: Danvers High School Athletics.
+
+## field-hockey/index.html
+
+- Was: Replays and highlights from the Falcons' Hudl page.
+  Now: Replays and highlights.
+- Was: Award winners, record holders and the coach who built the program, from the school's record book.
+  Now: Award winners, record holders and the coach who built the program.
+- Was: Records are W–L–T, from the school's record book. Blank cells are seasons the book doesn't have details for, and its individual records list only what is on file.
+  Now: Records are W–L–T. Blank cells are seasons with no details on file.
+- Was: From the record book's Team Records tab. POY = NEC Player of the Year. "…" marks a name cut off in the book, and seasons it has nothing for are left out.
+  Now: POY = NEC Player of the Year. "…" marks an incomplete name, and seasons with nothing on file are left out.
+
+## field-hockey/js/data.js
+
+- Was: The earliest season in the record book:
+  Now: The earliest season on record:
+- Was: Abell's four goals match the single-game mark listed in the program's record book
+  Now: Abell's four goals match the program's single-game record
+- Was: const HISTORY_NOTE = "Title years follow the school's athletics page. The record book doesn't mark 1971 or 1986 as title seasons, and it has no win–loss record on file for 1975–77, 1981 or 1998."
+  Now: const HISTORY_NOTE = ""
+- Was: A 9–0–3 team is not scored on, according to the record book, and
+  Now: A 9–0–3 team is not scored on, and
+- Was: The career leader in goals (36) and points (66) in the record book,
+  Now: The career leader in goals (36) and points (66),
+
+## field-hockey/js/pastgames.js
+
+- Was: "note": "The scores match the Boston Globe's results."
+  Now: "note": ""
+- Was: "note": "The scores match the Boston Globe's results."
+  Now: "note": ""
+- Was: "The scores on file add up to 11–1–1; the record book has 16–3–3 for the season, so 9 results are missing from the school's schedule."
+  Now: "The season record was 16–3–3; scores for 9 of those games aren't available."
+- Was: "The scores on file add up to 11–1–2; the record book has 15–2–4 for the season, so 7 results are missing from the school's schedule."
+  Now: "The season record was 15–2–4; scores for 7 of those games aren't available."
+
+## field-hockey/js/site.js
+
+- Was: Official 2026 varsity roster from the school's schedule site. C = captain.
+  Now: 2026 varsity roster. C = captain.
+- Was: As of ${esc(STANDINGS_AS_OF)}, from the <a href="${T.links.standings}" target="_blank" rel="noopener">MaxPreps league standings ↗</a>. Ties count as half a win.
+  Now: As of ${esc(STANDINGS_AS_OF)}. Ties count as half a win. <a href="${T.links.standings}" target="_blank" rel="noopener">Full NEC standings ↗</a>
+- Was: ${full.length} seasons in the record book
+  Now: ${full.length} seasons on record
+- Was: <h4>Links &amp; Sources</h4>
+  Now: <h4>Links</h4>
+- Was: const srcs =
+  Now: let srcs =
+- Was: if (srcs.length) body += `<h4>Links</h4>
+  Now: srcs = (window.dfaLinks || ((l) => l))(srcs);
+    if (srcs.length) body += `<h4>Links</h4>
+
+## football/index.html
+
+- Was: Records are W–L–T, from the Danvers Football Record Book, which goes back to 1902. League records from 2004 on are from MaxPreps. Title years follow the school's athletics page; the record book doesn't mark 2005 or 2013 as NEC title seasons.
+  Now: Records are W–L–T, back to 1902.
+- Was: From the record book. "…" marks a list the book doesn't finish, and seasons it has nothing for are left out.
+  Now: "…" marks an incomplete list, and seasons with nothing on file are left out.
+- Was: Recaps, highlights and full-game replays from the Falcons' Hudl page.
+  Now: Recaps, highlights and full-game replays.
+
+## football/js/data.js
+
+- Was: (NEC all-stars, from the Boston Globe's All-Scholastics)
+  Now: (NEC all-stars)
+- Was: The earliest season in the record book:
+  Now: The earliest season on record:
+- Was: The Globe has Gloucester leading the all-time series 48–28–2
+  Now: Gloucester leads the all-time series 48–28–2
+
+## football/js/pastgames.js
+
+- Was: "note": "The scores match the Boston Globe's results."
+  Now: "note": ""
+- Was: "note": "The scores match the Boston Globe's results."
+  Now: "note": ""
+- Was: "The scores on file add up to 2–4; the record book has 5–6 for the season, so 5 results are missing from the school's schedule."
+  Now: "The season record was 5–6; scores for 5 of those games aren't available."
+- Was: "Score from the Boston Globe; the school's schedule has none"
+  Now: ""
+
+## football/js/site.js
+
+- Was: ${x.source ? ` · ${x.source}` : ""}
+  Now: (removed)
+- Was: const srcs =
+  Now: let srcs =
+- Was: if (srcs.length) body += `<h4>Links</h4>
+  Now: srcs = (window.dfaLinks || ((l) => l))(srcs);
+    if (srcs.length) body += `<h4>Links</h4>
+
+## golf/index.html
+
+- Was: Title years are from the Danvers High athletics golf page. The 2018 sectional and state results are from newspaper coverage that fall.
+  Now: (removed)
+- Was: Regular-season records for 2021–2026 from the school's schedule page.
+  Now: Regular-season records for 2021–2026.
+- Was: Tee times, courses and scores, straight from the school.
+  Now: Tee times, courses and scores.
+
+## golf/js/data.js
+
+- Was: (from the Boston Globe's All-Scholastics)
+  Now: (removed)
+
+## golf/js/pastgames.js
+
+- Was: "source": "From the school
+  Now: "legend": "Scores are match-play points unless a match says stroke play.",
+  "source": "From the school
+
+## golf/js/site.js
+
+- Was: const srcs =
+  Now: let srcs =
+- Was: body += `<h4>Links</h4>
+  Now: srcs = (window.dfaLinks || ((l) => l))(srcs);
+    if (srcs.length) body += `<h4>Links</h4>
+
+## gymnastics/index.html
+
+- Was: From the school's record book. A season is listed by the year it ended, and blank cells are details the book doesn't have.
+  Now: A season is listed by the year it ended, and blank cells are details not on file.
+- Was: From the record book. Seasons it has nothing for are left out.
+  Now: Seasons with nothing on file are left out.
+
+## gymnastics/js/archive.js
+
+- Was: ; score from Masconomet's results page
+  Now: (removed)
+- Was: ; score from Masconomet's results page
+  Now: (removed)
+- Was: "Score from Masconomet's results page"
+  Now: ""
+- Was: · from Local Headline News
+  Now: (removed)
+- Was: Every meet on the school's ArbiterLive schedule, with Masconomet's scores from its own results page. The results on file add up to 4–1.
+  Now: (removed)
+- Was: Every meet on the school's ArbiterLive schedule, with Masconomet's scores from its own results page. The results on file add up to 2–4.
+  Now: (removed)
+
+## gymnastics/js/data.js
+
+- Was: . Photo from the Danvers High School athletics page.
+  Now: . Photo: Danvers High School Athletics.
+- Was: Program information from the school's team page.
+  Now: (removed)
+- Was: The schedule is from the Falcons athletics site and can change. The school's team page lists home meets at Yellow Jackets Gymnastics,
+  Now: The schedule can change. Home meets are at Yellow Jackets Gymnastics,
+- Was: Scores from Beverly's ArbiterLive schedule and the Salem News
+  Now: (removed)
+- Was: Every meet on the school's ArbiterLive schedule, with scores from ArbiterLive and the Boston Globe; the season record is from the school's team page. A meet
+  Now: A meet
+- Was: "From the school's team page"
+  Now: "Regular season"
+- Was: "Entered on the schedule as a 127.3–141.6 loss; the Salem News reported Masconomet as the season's only loss"
+  Now: ""
+- Was: A win (the Salem News reported a 6–1 season); no score on file
+  Now: A win; no score on file
+- Was: Every meet on the school's ArbiterLive schedule, with scores from ArbiterLive and the Boston Globe. The 6–1 record, the captains and the honors are from the Salem News, the Boston Globe and Local Headline News; the season high,
+  Now: The season high,
+- Was: Regular season, per the Salem News
+  Now: Regular season
+- Was: ; score from Masconomet's results page
+  Now: (removed)
+- Was: note: "Every meet on the school's ArbiterLive schedule, with the scores entered there and Masconomet's score from its own results page. Postseason results are from the Salem News."
+  Now: note: ""
+- Was: historyNote: "State and sectional titles from the MIAA's all-time gymnastics champions list. State and North sectional finishes since 2015 from the MIAA's official results (Danvers didn't reach the state meet in 2017, 2018, 2022 or 2026); captains and honors from Salem News and Boston Globe stories reprinted on Masconomet gymnastics' site. Every Danvers gymnast's scores at the sectional and state meets since 2022–23 are under Meet by Meet, and the Record Book lists the best Danvers scores at those meets since 2016."
+  Now: historyNote: "Danvers didn\'t reach the state meet in 2017, 2018, 2022 or 2026. Every Danvers gymnast's scores at the sectional and state meets since 2022–23 are under Meet by Meet, and the Record Book lists the best Danvers scores at those meets since 2016."
+- Was: recordsNote: "A season is listed by the year it ended. Records count the meets with a score on the school's ArbiterLive schedule, Masconomet's results page and Local Headline News; 2024–25 (6–1) is from the Salem News and 2025–26 from the school's team page. Two scores were entered the wrong way round on the schedule and are counted as wins: Marblehead/Swampscott in 2025 (the Salem News reported Masconomet as the only loss) and Beverly in 2023, entered as 127.15–145.55 when Danvers scored 146 or more in every other meet that month."
+  Now: recordsNote: "A season is listed by the year it ended."
+- Was: honorsNote: "Captains, NEC/CAL all-stars and Salem News all-stars from the Salem News; 2026 from the school's team page; 2015 from the MIAA's state meet results; 2012 and 2013 from the Boston Globe's All-Scholastic archive."
+  Now: honorsNote: ""
+
+## hockey/index.html
+
+- Was: From the school's record book. A season is listed by the year it ended, and blank cells are details the book doesn't have.
+  Now: A season is listed by the year it ended, and blank cells are details not on file.
+- Was: From the record book. Seasons it has nothing for are left out.
+  Now: Seasons with nothing on file are left out.
+
+## hockey/js/archive.js
+
+- Was: Every game on MyHockeyLive's 2022–23 season page, which lists Kevin Fessette as head coach.
+  Now: (removed)
+- Was: Every game on MyHockeyLive's 2021–22 season page, which lists Kevin Fessette as head coach.
+  Now: (removed)
+- Was: Every game on MyHockeyLive's 2020–21 season page, which lists Steve Baldassare as head coach.
+  Now: (removed)
+- Was: Every game on MyHockeyLive's 2019–20 season page, which lists Steve Baldassare as head coach.
+  Now: (removed)
+- Was: Every game on MyHockeyLive's 2018–19 season page, which lists Steve Baldassare as head coach.
+  Now: (removed)
+- Was: Every game on MyHockeyLive's 2017–18 season page, which lists Steve Baldassare as head coach.
+  Now: (removed)
+- Was: Every game on MyHockeyLive's 2016–17 season page, which lists Steve Baldassare as head coach.
+  Now: (removed)
+- Was: Every game on MyHockeyLive's 2015–16 season page, which lists Steve Baldassare as head coach.
+  Now: (removed)
+- Was: Every game on MyHockeyLive's 2014–15 season page, which lists Kevin Brown as head coach.
+  Now: (removed)
+- Was: Every game on MyHockeyLive's 2022–23 season page, which lists Matt Lampert as head coach.
+  Now: (removed)
+- Was: Every game on MyHockeyLive's 2021–22 season page, which lists Matt Lampert as head coach.
+  Now: (removed)
+- Was: Every game on MyHockeyLive's 2020–21 season page, which lists Danielle Finocchiaro as head coach.
+  Now: (removed)
+- Was: Every game on MyHockeyLive's 2019–20 season page, which lists Danielle Finocchiaro as head coach.
+  Now: (removed)
+- Was: Every game on MyHockeyLive's 2018–19 season page, which lists Danielle Finocchiaro as head coach.
+  Now: (removed)
+- Was: Every game on MyHockeyLive's 2017–18 season page, which lists Brian Seabury as head coach.
+  Now: (removed)
+- Was: Every game on MyHockeyLive's 2016–17 season page, which lists Brian Seabury as head coach.
+  Now: (removed)
+- Was: Every game on MyHockeyLive's 2014–15 season page, which lists Brian Seabury as head coach.
+  Now: (removed)
+- Was: The 9–7–4 record is from the school's record book; the results on file add up to 12–7–4.
+  Now: The games listed add up to 12–7–4.
+- Was: The 6–7–0 record is from the school's record book; the results on file add up to 5–7–0.
+  Now: The games listed add up to 5–7–0.
+- Was: The 9–10–2 record is from the school's record book; the results on file add up to 9–9–3.
+  Now: The games listed add up to 9–9–3.
+- Was: The 12–9–2 record is from the school's record book; the results on file add up to 12–10–2.
+  Now: The games listed add up to 12–10–2.
+- Was: The 15–4–2 record is from the school's record book; the results on file add up to 15–5–2.
+  Now: The games listed add up to 15–5–2.
+- Was: The 7–10–3 record is from the school's record book; the results on file add up to 7–11–3.
+  Now: The games listed add up to 7–11–3.
+- Was: The 11–7–4 record is from the school's record book; the results on file add up to 11–7–3.
+  Now: The games listed add up to 11–7–3.
+- Was: The 9–9–2 record is from the season records in this site's history; the results on file add up to 9–10–2.
+  Now: The games listed add up to 9–10–2.
+- Was: The 5–9–1 record is from the season records in this site's history; the results on file add up to 4–8–1.
+  Now: The games listed add up to 4–8–1.
+- Was: The 14–6–1 record is from the season records in this site's history; the results on file add up to 11–6–1.
+  Now: The games listed add up to 11–6–1.
+- Was: "note": "The results add up to 6–12–3."
+  Now: "note": ""
+- Was: "note": "The results add up to 16–5–1."
+  Now: "note": ""
+- Was: "note": "The results add up to 10–10–2."
+  Now: "note": ""
+- Was: "note": "The results add up to 6–12–2."
+  Now: "note": ""
+- Was: "note": "The results add up to 6–13–0."
+  Now: "note": ""
+- Was: "note": "The results add up to 4–15–1."
+  Now: "note": ""
+- Was: "note": "The results add up to 17–2–3."
+  Now: "note": ""
+- Was: "Roster (MyHockeyLive)"
+  Now: "Roster"
+- Was: "Roster (MyHockeyLive)"
+  Now: "Roster"
+- Was: "Roster (MyHockeyLive)"
+  Now: "Roster"
+- Was: "Roster (MyHockeyLive)"
+  Now: "Roster"
+- Was: "Roster (MyHockeyLive)"
+  Now: "Roster"
+- Was: "Roster (MyHockeyLive)"
+  Now: "Roster"
+- Was: "Roster (MyHockeyLive)"
+  Now: "Roster"
+- Was: "Roster (MyHockeyLive)"
+  Now: "Roster"
+- Was: "Roster (MyHockeyLive)"
+  Now: "Roster"
+- Was: "Roster (MyHockeyLive)"
+  Now: "Roster"
+- Was: "Roster (MyHockeyLive)"
+  Now: "Roster"
+- Was: "Roster (MyHockeyLive)"
+  Now: "Roster"
+- Was: "Roster (MyHockeyLive)"
+  Now: "Roster"
+- Was: "Roster (MyHockeyLive)"
+  Now: "Roster"
+- Was: "Roster (MyHockeyLive)"
+  Now: "Roster"
+- Was: "Roster (MyHockeyLive)"
+  Now: "Roster"
+- Was: "Roster (MyHockeyLive)"
+  Now: "Roster"
+- Was: Every winter since 2014–15 that MyHockeyLive has, game by game,
+  Now: Every winter since 2014–15, game by game,
+
+## hockey/js/data.js
+
+- Was: Score from ArbiterLive; the Boston Globe's scoreboard has the same score (2 places)
+  Now: (removed)
+- Was: . Photo from the Danvers High School athletics page.
+  Now: . Photo: Danvers High School Athletics.
+- Was: . Photo from the Danvers High School athletics page.
+  Now: . Photo: Danvers High School Athletics.
+- Was: Game stories from the Boston Globe's high school scoreboard.
+  Now: (removed)
+- Was: Game stories from the Boston Globe's high school scoreboard.
+  Now: (removed)
+- Was: Game stories from the Boston Globe's high school scoreboard.
+  Now: (removed)
+- Was: Game stories from the Boston Globe's high school scoreboard.
+  Now: (removed)
+- Was: The 2026–27 schedule and rinks are from the school's ArbiterLive page and can change; it has the latest.
+  Now: Dates, times and rinks can change.
+- Was: ArbiterLive lists the championship or consolation game the same day, time to be announced
+  Now: The championship or consolation game is the same day, time to be announced
+- Was: ArbiterLive moved it from Wednesday, Feb. 17 to Monday, Feb. 15;
+  Now: Moved from Wednesday, Feb. 17 to Monday, Feb. 15;
+- Was: historyNote: "Title years follow the school's team page. The 1991 team was the first in NEC history to go 16–0–0 in the conference. The 1994 state final and 1997 North final scores are from the MIAA's champions list. Tournament seeds and scores for every year since 1998 are from the MIAA's bracket archive, and they match the record book's results; the record book adds that the 2003 semifinal went to overtime."
+  Now: historyNote: "The 1991 team was the first in NEC history to go 16–0–0 in the conference, and the 2003 semifinal went to overtime."
+- Was: , per his Blue and White Hall of Fame bio; the record book lists 35 assists that season
+  Now: (removed)
+- Was: Record holders and championship builders from the program's record book.
+  Now: Record holders and championship builders.
+- Was: The co-op team's schedule is from MyHockeyLive and can change.
+  Now: The co-op team's schedule can change.
+- Was: Information from the Danvers High School team page.
+  Now: (removed)
+- Was: Score from ArbiterLive, The Daily Item and the Boston Globe's scoreboard
+  Now: (removed)
+- Was: historyNote: "No girls hockey record book is posted. Records for 2011–2017 are the regular-season records in the MIAA's tournament brackets plus the tournament games (a shootout counts as a loss); 2018–2025 are from MyHockeyLive and 2025–26 from the school's team page. Brian Seabury's six seasons add up to the 87–35–10 the Salem News reported. Head coaches from MyHockeyLive and the Salem News. Tournament seeds and scores are from the MIAA's bracket archive, which has no girls bracket posted for 2024 or 2026."
+  Now: historyNote: "In the season records, a shootout counts as a loss."
+- Was: The NEC column is the team's conference record where MyHockeyLive has one, and blank cells are details not on file.
+  Now: Blank cells are details not on file.
+- Was: League and MIAA honors from the school's team page and the DHS Blue and White Hall of Fame. Captains aren't posted for these seasons.
+  Now: Captains aren't on file for these seasons.
+- Was: The league's award list and the Globe name all five; the school's team page lists only Freitas.
+  Now: (removed)
+
+## index.html
+
+- Was: Team photos from the Danvers High School athletics pages (Danvers Public Schools).
+  Now: Team photos: Danvers High School Athletics.
+
+## indoor-track/index.html
+
+- Was: From the school's record book. A season is listed by the year it ended, and blank cells are details the book doesn't have.
+  Now: A season is listed by the year it ended, and blank cells are details not on file.
+- Was: From the record book. Seasons it has nothing for are left out.
+  Now: Seasons with nothing on file are left out.
+
+## indoor-track/js/archive.js
+
+- Was: · official team scoring from Lancer Timing (the school's ArbiterLive schedule has 25–61)
+  Now: (removed)
+- Was: · official team scoring from Lancer Timing
+  Now: (removed)
+- Was: · official team scoring from Lancer Timing
+  Now: (removed)
+- Was: · official team scoring from Lancer Timing (the school's ArbiterLive schedule lists a 29–57 loss to Beverly instead)
+  Now: (removed)
+- Was: · official team scoring from Lancer Timing
+  Now: (removed)
+- Was: · official team scoring from Lancer Timing (the school's schedule lists the meet at Swampscott)
+  Now: (removed)
+- Was: ; score from the Marblehead Weekly News
+  Now: (removed)
+- Was: ; score from the Marblehead Weekly News
+  Now: (removed)
+- Was: "note": "Every meet on the school's ArbiterLive schedule; multi-team meets are scored by place. The results on file add up to 2–3–0: the two NEC meets at The Track at New Balance are scored from Lancer Timing's official results, and the Marblehead score is from the Marblehead Weekly News. Division 2 places and points from the MIAA's official results."
+  Now: "note": "Multi-team meets are scored by place."
+- Was: "note": "Every meet on the school's ArbiterLive schedule; multi-team meets are scored by place. The results on file add up to 4–2–0."
+  Now: "note": "Multi-team meets are scored by place."
+- Was: "note": "Every meet on the school's ArbiterLive schedule; multi-team meets are scored by place. The results on file add up to 1–4–0: the two NEC meets at The Track at New Balance are scored from Lancer Timing's official results, and the Marblehead score is from the Marblehead Weekly News. Division 2 places and points from the MIAA's official results."
+  Now: "note": "Multi-team meets are scored by place."
+- Was: "note": "Every meet on the school's ArbiterLive schedule; multi-team meets are scored by place. The results on file add up to 2–4–0."
+  Now: "note": "Multi-team meets are scored by place."
+
+## indoor-track/js/data.js
+
+- Was: . Photo from the Danvers High School athletics page.
+  Now: . Photo: Danvers High School Athletics.
+- Was: . Photo from the Danvers High School athletics page.
+  Now: . Photo: Danvers High School Athletics.
+- Was: Program information from the school's team page.
+  Now: (removed)
+- Was: Program information from the school's team page.
+  Now: (removed)
+- Was: , linked from the school's team page.
+  Now: .
+- Was: , linked from the school's team page.
+  Now: .
+- Was: The schedule is from the school's ArbiterLive page and the Falcons athletics site, and can change. (2 places)
+  Now: The schedule can change.
+- Was: Event results from the meet's official results on athletic.net (2 places)
+  Now: (removed)
+- Was: Team scores and event results from the official results on athletic.net (2 places)
+  Now: (removed)
+- Was: ArbiterLive posts only each team's score against Marblehead (Danvers 22–56, Winthrop 8–56); the Danvers–Winthrop score will be added once it's posted
+  Now: Scores against Marblehead: Danvers 22–56, Winthrop 8–56. The Danvers–Winthrop score will be added when it's available
+- Was: ArbiterLive posts only each team's score against Marblehead (Danvers 15–71, Winthrop 2–71); the Danvers–Winthrop score will be added once it's posted
+  Now: Scores against Marblehead: Danvers 15–71, Winthrop 2–71. The Danvers–Winthrop score will be added when it's available
+- Was: PR: a personal best · SB: a season best, as athletic.net marks them. (2 places)
+  Now: PR: a personal best · SB: a season best.
+- Was: Every meet on the school's ArbiterLive schedule for the season, with scores from ArbiterLive and the Boston Globe; multi-team meets are scored by place, and some duals have no score on file. Division 4 places and points from the meet's official results. The season record is from the school's team page.
+  Now: Multi-team meets are scored by place, and some duals have no score on file.
+- Was: Every meet on the school's ArbiterLive schedule for the season, with scores from ArbiterLive and the Boston Globe; multi-team meets are scored by place, and some duals have no score on file. Division 4 places and points from the meet's official results. NEC meet standings, the Freshman/Sophomore meet and the Marblehead tri-meet from the Marblehead Current. Peabody Weekly News also reports a 53.5–27.5 loss to Peabody in a dual meet it doesn't date.
+  Now: Multi-team meets are scored by place, and some duals have no score on file.
+- Was: Every meet on the school's ArbiterLive schedule for the season, with scores from ArbiterLive and the Boston Globe; multi-team meets are scored by place, and some duals have no score on file. Division 4 places and points from the meet's official results. The Marblehead meet and the NEC meet standings are from the Marblehead Current; its list of the boys' standings skips two places, so Danvers's place isn't shown.
+  Now: Multi-team meets are scored by place, and some duals have no score on file.
+- Was: Every meet on the school's ArbiterLive schedule for the season, with scores from ArbiterLive and the Boston Globe; multi-team meets are scored by place, and some duals have no score on file. Division 4 places and points from the meet's official results. The season record is from the school's team page.
+  Now: Multi-team meets are scored by place, and some duals have no score on file.
+- Was: Every meet on the school's ArbiterLive schedule for the season, with scores from ArbiterLive and the Boston Globe; multi-team meets are scored by place, and some duals have no score on file. Division 4 places and points from the meet's official results. NEC meet standings and the Freshman/Sophomore meet from the Marblehead Current, which also reports a 55–22 loss to Marblehead in a tri-meet with Swampscott. It dates that meet Jan. 15, the day the school's schedule and the Globe have the girls at home against Peabody, so the date is left off here.
+  Now: Multi-team meets are scored by place, and some duals have no score on file.
+- Was: Every meet on the school's ArbiterLive schedule for the season, with scores from ArbiterLive and the Boston Globe; multi-team meets are scored by place, and some duals have no score on file. Division 4 places and points from the meet's official results. The Marblehead meet and the NEC meet standings are from the Marblehead Current.
+  Now: Multi-team meets are scored by place, and some duals have no score on file.
+- Was: "A tri-meet at Swampscott; score from the Marblehead Current (the Swampscott score isn't on file)"
+  Now: "A tri-meet at Swampscott"
+- Was: "The school's schedule lists this home meet with Masconomet and two more teams; the Marblehead Current has the 44–42 Marblehead win"
+  Now: ""
+- Was: "Score as reported to the Boston Globe"
+  Now: ""
+- Was: "Score from the Marblehead Current"
+  Now: ""
+- Was: historyNote: "The Record Book is athletic.net's all-time top ten in every event (as of Nov. 30, 2026), with the year and meet of each mark; its glitches are left out (team-name entries, hurdle times filed as dash times, and the same athlete listed twice), and \"h\" marks a hand-timed mark. Every Danvers result at the state meets since 2023, and at the three NEC meets Lancer Timing posted (December 2022, January 2023 and December 2023), is under Meet by Meet, with final marks rather than seed marks. Records are from the school's team page (2025–26) and the dual meets scored on ArbiterLive (2021–22); divisional and Meet of Champions results since 2023 from the MIAA's official results (Danvers ran in Division 2 in 2023 and Division 4 since)."
+  Now: historyNote: "The Record Book is the all-time top ten in every event (as of Nov. 30, 2026), with the year and meet of each mark; \"h\" marks a hand-timed mark. Every Danvers result at the state meets since 2023, and at three NEC meets (December 2022, January 2023 and December 2023), is under Meet by Meet, with final marks rather than seed marks. Danvers ran in Division 2 in 2023 and Division 4 since."
+- Was: historyNote: "The Record Book is athletic.net's all-time top ten in every event (as of Nov. 30, 2026), with the year and meet of each mark; its glitches are left out (team-name entries, hurdle times filed as dash times, and the same athlete listed twice), and \"h\" marks a hand-timed mark. Every Danvers result at the state meets since 2023, and at the three NEC meets Lancer Timing posted (December 2022, January 2023 and December 2023), is under Meet by Meet, with final marks rather than seed marks. Records are from the school's team page (2025–26) and the dual meets scored on ArbiterLive (2021–22); divisional and Meet of Champions results since 2023 from the MIAA's official results (Danvers ran in Division 2 in 2023 and Division 4 since)."
+  Now: historyNote: "The Record Book is the all-time top ten in every event (as of Nov. 30, 2026), with the year and meet of each mark; \"h\" marks a hand-timed mark. Every Danvers result at the state meets since 2023, and at three NEC meets (December 2022, January 2023 and December 2023), is under Meet by Meet, with final marks rather than seed marks. Danvers ran in Division 2 in 2023 and Division 4 since."
+- Was: honorsNote: "NEC All-Conference picks and state honors from the school's team pages and the MIAA; 2012 and 2013 from the Boston Globe's All-Scholastic archive, which printed each league's all-star list. Captains aren't posted for these seasons."
+  Now: honorsNote: "Captains aren't on file for these seasons."
+- Was: honorsNote: "NEC All-Conference picks and state honors from the school's team pages and the MIAA; 2012 and 2013 from the Boston Globe's All-Scholastic archive, which printed each league's all-star list. Captains aren't posted for these seasons."
+  Now: honorsNote: "Captains aren't on file for these seasons."
+
+## indoor-track/js/records.js
+
+- Was: All-time top ten (athletic.net)
+  Now: All-time top ten
+
+## js/extras.js
+
+- Was: ${esc(c)}</a> on Instagram` : esc(c)).join(", ")}</p>`
+  Now: ${esc(c)}</a>` : esc(c)).join(", ")}</p>`
+
+## js/fx.js
+
+- Was: /* ---------- Long source notes: two lines, then "How we checked this" for the rest ---------- */
+  Now: /* ---------- Long notes: two lines, then "Show more" for the rest ---------- */
+- Was: btn.textContent = "How we checked this";
+  Now: btn.textContent = "Show more";
+        const head = el.closest("section")?.querySelector("h2")?.textContent.trim();
+        if (head) btn.setAttribute("aria-label", `Show more: ${head} notes`);
+- Was: btn.textContent = open ? "Show less" : "How we checked this";
+  Now: btn.textContent = open ? "Show less" : "Show more";
+          if (btn.hasAttribute("aria-label")) btn.setAttribute("aria-label", btn.getAttribute("aria-label").replace(/^Show (more|less)/, open ? "Show less" : "Show more"));
+- Was: /* ---------- Long notes: two lines, then "Show more" for the rest ---------- */
+  Now: /* ---------- Game popups' links: stories, recaps, box scores and replays, not the pages a fact was checked on ---------- */
+  window.dfaLinks = (list) => list.map((s) => {
+    let l = String(s.label || "");
+    if (/box score/i.test(l)) l = "Box score";
+    else if (/\(team stats\)/i.test(l)) l = "Team stats";
+    else if (/^MaxPreps recap$/i.test(l)) l = "Game recap";
+    else if (/^MaxPreps game preview$/i.test(l)) l = "Game preview";
+    else if (/^Results on athletic\.net$/i.test(l)) l = "Full results";
+    l = l.replace(/^Boston Globe scoreboard and recap/i, "Boston Globe recap").replace(/^Roundup \(The Daily Item\)/i, "Daily Item roundup")
+      .replace(/\s*\((?:athletic\.net|Golf Genius|final score)\)/gi, "");
+    if (/arbiter ?live|\bscoreboard\b|\bon X$|\bpost on X$|\bupdates? on X$|on Instagram$|\(MaxPreps\)$|^MaxPreps (final|game page)$|Good Morning Gloucester|^(School schedule|Falcons Athletics schedule|MIAA cross country schedule \(PDF\))$/i.test(l)) return null;
+    return { ...s, label: l };
+  }).filter(Boolean);
+
+  /* ---------- Long notes: two lines, then "Show more" for the rest ---------- */
+
+## js/home.js
+
+- Was: ${esc(c)}</a> on Instagram` : esc(c)).join(", ")}.`
+  Now: ${esc(c)}</a>` : esc(c)).join(", ")}.`
+
+## js/pastgames.js
+
+- Was: [S.note, D.source].filter(Boolean)
+  Now: [S.note, D.legend].filter(Boolean)
+
+## js/tracker.js
+
+- Was: ${tour ? "Brackets and seeds from the MIAA. " : ""}${ranked ? `Rankings as of ${esc(asOf)} from the ${RULE}` : ""}
+  Now: ${ranked ? RULE.replace("MIAA power rankings.", `MIAA power rankings as of ${esc(asOf)}.`) : ""}
+
+## js/winter.js
+
+- Was: "PRs, as athletic.net marks them"
+  Now: "personal records set"
+- Was: T.seasonsLabel || "in the record book"
+  Now: T.seasonsLabel || "on record"
+- Was: ...(!g.result && !g.cancelled && T.links?.schedule ? [{ label: "Official schedule (ArbiterLive)", url: T.links.schedule }] : [])
+  Now: (removed)
+- Was: <h4>Links &amp; Sources</h4>
+  Now: <h4>Links</h4>
+- Was: const srcs =
+  Now: let srcs =
+- Was: if (srcs.length) body += `<h4>Links</h4>
+  Now: srcs = (window.dfaLinks || ((l) => l))(srcs);
+    if (srcs.length) body += `<h4>Links</h4>
+
+## soccer/index.html
+
+- Was: Recaps, highlights and full-game replays from the Falcons' Hudl page.
+  Now: Recaps, highlights and full-game replays.
+- Was: Award winners and record holders from the program's record book.
+  Now: Award winners and record holders.
+- Was: Records are W–L–T, from the school's record book. Blank cells are seasons the book doesn't have details for.
+  Now: Records are W–L–T. Blank cells are seasons with no details on file.
+- Was: From the record book's Team Records tab. MVP = NEC MVP, POY = NEC Player of the Year. "…" marks a name the book doesn't finish, and seasons it has nothing for are left out.
+  Now: MVP = NEC MVP, POY = NEC Player of the Year. "…" marks an incomplete name, and seasons with nothing on file are left out.
+
+## soccer/js/data.js
+
+- Was: The earliest season in the record book:
+  Now: The earliest season on record:
+- Was: historyNote: "Title years follow the school's athletics page. The record book also lists the unbeaten 2020 season as an NEC title."
+  Now: historyNote: ""
+- Was: historyNote: "Title years follow the school's athletics page; the season notes follow the record book, and the two don't always agree (the record book also credits 2009)."
+  Now: historyNote: ""
+- Was: Her 61 career assists are second in the record book,
+  Now: Her 61 career assists are second in program history,
+- Was: The Globe calls him the NEC South MVP, where the record book lists Eric Martin as Player of the Year
+  Now: (removed)
+- Was: The earliest season with a record in the record book:
+  Now: The earliest season with a record on file:
+
+## soccer/js/pastgames.js
+
+- Was: "note": "The scores match the Boston Globe's results."
+  Now: "note": ""
+- Was: "note": "The scores match the Boston Globe's results, except for Newburyport (noted on the game)."
+  Now: "note": ""
+- Was: "note": "The scores match the Boston Globe's results."
+  Now: "note": ""
+- Was: "note": "The scores match the Boston Globe's results."
+  Now: "note": ""
+- Was: "The scores on file add up to 5–2–2; the record book has 11–4–2 for the season, so 8 results are missing from the school's schedule."
+  Now: "The season record was 11–4–2; scores for 8 of those games aren't available."
+- Was: "The scores on file add up to 9–2–2, but the record book has 13–2–1 for the season; the two sources disagree, and some games are missing from the school's schedule."
+  Now: "The season record was 13–2–1."
+- Was: "The scores on file add up to 5–12–2, but the record book has 4–12–2 for the season; the two sources disagree."
+  Now: "The season record was 4–12–2."
+- Was: "The scores on file add up to 2–5–1; the record book has 3–14–1 for the season, so 10 results are missing from the school's schedule."
+  Now: "The season record was 3–14–1; scores for 10 of those games aren't available."
+- Was: "The scores on file add up to 3–5–4; the record book has 6–7–5 for the season, so 6 results are missing from the school's schedule."
+  Now: "The season record was 6–7–5; scores for 6 of those games aren't available."
+- Was: "The Boston Globe has W 3–0"
+  Now: ""
+
+## soccer/js/site.js
+
+- Was: ${full.length} seasons in the record book
+  Now: ${full.length} seasons on record
+- Was: <h4>Links &amp; Sources</h4>
+  Now: <h4>Links</h4>
+- Was: const srcs =
+  Now: let srcs =
+- Was: if (srcs.length) body += `<h4>Links</h4>
+  Now: srcs = (window.dfaLinks || ((l) => l))(srcs);
+    if (srcs.length) body += `<h4>Links</h4>
+
+## swim-dive/index.html
+
+- Was: From the school's record book. A season is listed by the year it ended, and blank cells are details the book doesn't have.
+  Now: A season is listed by the year it ended, and blank cells are details not on file.
+- Was: From the record book. Seasons it has nothing for are left out.
+  Now: Seasons with nothing on file are left out.
+
+## swim-dive/js/archive.js
+
+- Was: "note": "Every meet on the school's ArbiterLive schedule. The results on file add up to 1–2."
+  Now: "note": ""
+- Was: Every meet on the school's ArbiterLive schedule. The 4–3 record is from the history table; the results on file add up to 2–1.
+  Now: The meets listed add up to 2–1.
+
+## swim-dive/js/data.js
+
+- Was: . Photo from the Danvers High School athletics page.
+  Now: . Photo: Danvers High School Athletics.
+- Was: Program information from the school's team page.
+  Now: (removed)
+- Was: , linked from the school's team page.
+  Now: .
+- Was: (Marblehead Current)
+  Now: (removed)
+- Was: (Marblehead Current)
+  Now: (removed)
+- Was: The schedule is from the school's ArbiterLive page and can change.
+  Now: The schedule can change.
+- Was: Score from coach Meghan Beaulieu's recap; the Boston Globe's scoreboard has the same score
+  Now: (removed)
+- Was: Listed as the NEC diving meet in the Peabody Weekly News schedule; ArbiterLive lists it as a seven-team meet
+  Now: (removed)
+- Was: A seven-team Northeastern Conference meet on the school's ArbiterLive schedule (2 places)
+  Now: A seven-team Northeastern Conference meet
+- Was: Every meet on the school's ArbiterLive schedule, with the scores entered there; two duals have no score on file. The season record is from the school's team page. State and sectional places and times from the MIAA's official results.
+  Now: Two duals have no score on file.
+- Was: Every meet on the school's ArbiterLive schedule, with the scores entered there; the record counts the meets with a score. Honors from the school's team page.
+  Now: The record counts the meets with a score.
+- Was: Every meet on the school's ArbiterLive schedule, with the scores entered there; the record counts the meets with a score.
+  Now: The record counts the meets with a score.
+- Was: (class of 2029 in the MIAA's results; a sophomore this winter, per his coach).
+  Now: ; a sophomore this winter.
+- Was: historyNote: "No swim and dive record book is posted. The NEC title is from the school's team page; season records since 2021–22 count the dual meets with a score on ArbiterLive, except 2021–22 (4–3), from the Salem News, and 2025–26, from the school's team page."
+  Now: historyNote: ""
+- Was: NEC All-Stars (Boston Globe's league list):
+  Now: NEC All-Stars:
+- Was: honorsNote: "NEC awards from the Daily Item and the Salem News, 2025 picks from the school's team page and state qualifiers from the MIAA's meet program. Captains aren't posted for these seasons."
+  Now: honorsNote: "Captains aren't on file for these seasons."
+
+## volleyball/index.html
+
+- Was: Replays and highlights from the Falcons' Hudl page.
+  Now: Replays and highlights.
+- Was: Award winners, record holders and the coach who built the program, from the school's record book.
+  Now: Award winners, record holders and the coach who built the program.
+- Was: Records are W–L (2021 includes one tie), from the school's record book, which starts in 2013. Blank NEC cells are seasons the book doesn't list a finish for.
+  Now: Records are W–L (2021 includes one tie), starting in 2013. Blank NEC cells are seasons with no finish on file.
+- Was: From the record book's Team Records tab. POY = NEC Player of the Year. "…" marks a name the book doesn't finish, and seasons it has nothing for are left out.
+  Now: POY = NEC Player of the Year. "…" marks an incomplete name, and seasons with nothing on file are left out.
+
+## volleyball/js/data.js
+
+- Was: The earliest season in the record book:
+  Now: The earliest season on record:
+- Was: Lindeman's 37 digs are ten more than the single-match record of 27 listed in the program's record book
+  Now: Lindeman's 37 digs are ten more than the program's single-match record of 27
+- Was: const HISTORY_NOTE = "Title years follow the school's athletics page. The record book lists 2015 as a shared title (co-champions) and 2016–20 as NEC North championships."
+  Now: const HISTORY_NOTE = ""
+
+## volleyball/js/pastgames.js
+
+- Was: "note": "The scores match the Boston Globe's results."
+  Now: "note": ""
+- Was: "note": "The scores match the Boston Globe's results."
+  Now: "note": ""
+- Was: "The scores on file add up to 5–8; the record book has 8–14 for the season, so 9 results are missing from the school's schedule."
+  Now: "The season record was 8–14; scores for 9 of those games aren't available."
+- Was: "The scores on file add up to 6–12; the record book has 7–15–1 for the season, so 5 results are missing from the school's schedule."
+  Now: "The season record was 7–15–1; scores for 5 of those games aren't available."
+- Was: "source": "From the school
+  Now: "legend": "Scores are sets won.",
+  "source": "From the school
+
+## volleyball/js/site.js
+
+- Was: ${full.length} seasons in the record book
+  Now: ${full.length} seasons on record
+- Was: <h4>Links &amp; Sources</h4>
+  Now: <h4>Links</h4>
+- Was: const srcs =
+  Now: let srcs =
+- Was: if (srcs.length) body += `<h4>Links</h4>
+  Now: srcs = (window.dfaLinks || ((l) => l))(srcs);
+    if (srcs.length) body += `<h4>Links</h4>
+
+## wrestling/index.html
+
+- Was: From the school's record book. A season is listed by the year it ended, and blank cells are details the book doesn't have.
+  Now: A season is listed by the year it ended, and blank cells are details not on file.
+- Was: From the record book. Seasons it has nothing for are left out.
+  Now: Seasons with nothing on file are left out.
+
+## wrestling/js/archive.js
+
+- Was: Every meet on the school's ArbiterLive schedule. The 3–6 record is from the school record book; the results on file add up to 2–3.
+  Now: (removed)
+- Was: Every meet on the school's ArbiterLive schedule. The 10–1 record is from the school record book; the results on file add up to 3–1.
+  Now: (removed)
+
+## wrestling/js/data.js
+
+- Was: Score from head coach Tom Savage's results email; the Boston Globe's scoreboard has the same score (3 places)
+  Now: (removed)
+- Was: Scores and highlights from head coach Tom Savage's results email; the Boston Globe's scoreboard lists the same scores (4 places)
+  Now: (removed)
+- Was: Individual records from the team's Instagram recap (4 places)
+  Now: (removed)
+- Was: . Photo from the Danvers High School athletics page.
+  Now: . Photo: Danvers High School Athletics.
+- Was: Program information from the school's team page.
+  Now: (removed)
+- Was: Game stories from the Boston Globe's high school scoreboard.
+  Now: (removed)
+- Was: Game stories from the Boston Globe's high school scoreboard.
+  Now: (removed)
+- Was: (Marblehead Weekly News)
+  Now: (removed)
+- Was: The 2026–27 meets from the school's ArbiterLive schedule. Tournaments are added as they're announced, and times can change; ArbiterLive has the latest.
+  Now: Tournaments are added as they're announced, and times can change.
+- Was: Final score from ArbiterLive and the Boston Globe (first reported as 63–12)
+  Now: (removed)
+- Was: Ian McMahon's pin and record from head coach Tom Savage's results email
+  Now: (removed)
+- Was: Co-op from ArbiterLive's Saugus–Peabody team listing and the Boston Globe's schedule; the MIAA lists Saugus as a co-op program for 2025–26 and 2026–27
+  Now: (removed)
+- Was: Essex Tech and Masconomet wrestle as one co-op team: the MIAA lists Essex Tech as a co-op program for 2025–26 and 2026–27, and the Boston Globe's schedule names the team Essex Tech/Masco
+  Now: Essex Tech and Masconomet wrestle as one co-op team
+- Was: Added to ArbiterLive Dec. 16; the time hasn't been set
+  Now: Added Dec. 16; the time hasn't been set
+- Was: Every meet on the school's ArbiterLive schedule for the season. Scores come from ArbiterLive and the Boston Globe; tournaments
+  Now: Tournaments
+- Was: Every meet on the school's ArbiterLive schedule for the season. Scores come from ArbiterLive and the Boston Globe; tournaments
+  Now: Tournaments
+- Was: Every meet on the school's ArbiterLive schedule for the season. Scores come from ArbiterLive and the Boston Globe; tournaments
+  Now: Tournaments
+- Was: The season record is from the school's record book.
+  Now: (removed)
+- Was: The season record is from the school's record book.
+  Now: (removed)
+- Was: The season record is from the school's record book.
+  Now: (removed)
+- Was: Title seasons follow the record book, listed by the year each season ended. The school's team page lists NEC championships in 2014, 2015, 2016 and 2018.
+  Now: Title seasons are listed by the year each season ended.
+- Was: State champions and record holders from the school's team page and record book.
+  Now: State champions and record holders.
+- Was: the program's first NEC championship in the record book,
+  Now: the program's first NEC championship,
+
+## wrestling/js/results.js
+
+- Was: No team scores in the MIAA's results
+  Now: No team score
+- Was: Tournament places below are from the MIAA's official brackets.
+  Now: (removed)
+
+## basketball/js/data.js (second pass)
+
+- Was: On the school's schedule for Tuesday, Dec. 29 at (2 places)
+  Now: Scheduled for Tuesday, Dec. 29 at
+- Was: averaging 19 points a game (Blue and White Hall of Fame)
+  Now: averaging 19 points a game
+
+## golf/index.html (second pass)
+
+- Was: <span class="pill">Reported matches</span>
+  Now: <span class="pill">Matches with results</span>
+
+## golf/js/data.js (second pass)
+
+- Was: the first clean sweep by a Falcon in a reported match this season
+  Now: the first clean sweep by a Falcon in a match with full results this season
+
+## gymnastics/js/archive.js (second pass)
+
+- Was: "Entered on the schedule as a 127.15–145.55 loss; Danvers scored 146 or more in every other meet that month"
+  Now: ""
+
+## hockey/js/data.js (second pass)
+
+- Was: watchNote: "Gloucester's NFHS Network page lists this 4 p.m. girls game with the opponent as \"Away\". The NFHS Network needs a subscription."
+  Now: watchNote: "The NFHS Network needs a subscription."
+
+## indoor-track/js/data.js (second pass)
+
+- Was: every meet on the school's schedule, the MIAA Division 4 championship (2 places)
+  Now: every meet, the MIAA Division 4 championship
+- Was: No team scoring; every Danvers result is below, from Lancer Timing (2 places)
+  Now: No team scoring; every Danvers result is below
+- Was: "Of the meets on the school's schedule"
+  Now: "Of the meets on file"
+
+## wrestling/js/data.js (second pass)
+
+- Was: The school's schedule has changed this meet more than once: it was listed at Marblehead, then at Triton, and is back at Marblehead
+  Now: This meet has moved more than once, from Marblehead to Triton and back to Marblehead. Check before you go

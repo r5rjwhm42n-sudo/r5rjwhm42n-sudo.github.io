@@ -35,7 +35,7 @@
       <td>${res ? `<b class="pg-res pg-${res.toLowerCase()}">${esc(res)}</b> ${esc(us)}–${esc(them)}` : '<span class="pg-none">—</span>'}</td>
       <td><span class="pg-va">${home ? "vs" : "at"}</span> ${esc(opp)}${tag ? ` <span class="pg-tag">${esc(tag)}</span>` : ""}${note ? `<span class="pg-note">${esc(note)}</span>` : ""}</td>
     </tr>`).join("");
-    sec.querySelector("#pg-note").textContent = [S.note, D.source].filter(Boolean).join(" ");
+    sec.querySelector("#pg-note").textContent = [S.note, D.legend].filter(Boolean).join(" ");
   };
   sec.querySelector(".filters").addEventListener("click", (e) => {
     const chip = e.target.closest(".chip");

@@ -388,7 +388,7 @@
     const extra = first.concat(rest);
     if (!extra.length) return;
     const credits = [...new Set(extra.map((p) => p.credit).filter(Boolean))];
-    if (credits.length) $("#photos .credit").insertAdjacentHTML("beforeend", ` Action shots: ${credits.map((c) => c.startsWith("@") ? `<a href="https://www.instagram.com/${esc(c.slice(1))}/" target="_blank" rel="noopener">${esc(c)}</a> on Instagram` : esc(c)).join(", ")}.`);
+    if (credits.length) $("#photos .credit").insertAdjacentHTML("beforeend", ` Action shots: ${credits.map((c) => c.startsWith("@") ? `<a href="https://www.instagram.com/${esc(c.slice(1))}/" target="_blank" rel="noopener">${esc(c)}</a>` : esc(c)).join(", ")}.`);
     const fig = (p, more) => `<figure class="gal"${more ? " data-more hidden" : ""}>
         <button type="button" data-full="${esc(p.src)}" data-cap="${esc(p.caption)}"><img src="${esc(p.src)}" alt="${esc(p.caption)}" loading="lazy"></button>
         <figcaption><b>${esc(p.team)}</b> ${esc(p.caption)}</figcaption></figure>`;

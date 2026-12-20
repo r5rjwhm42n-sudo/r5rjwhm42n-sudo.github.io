@@ -128,7 +128,8 @@
       body += `<h4>Top Performers</h4><div class="perf">${g.performers.map((p) => `<div class="row"><span class="n">${esc(p.name)}</span><span>${esc(p.line)}</span></div>`).join("")}</div>`;
     }
     if (g.notes?.length) body += `<h4>Notes</h4><ul>${g.notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>`;
-    const srcs = [...(g.sources || []), ...(g.cancelled ? [] : [{ label: g.result ? "Film on Hudl" : "Watch live on Hudl", url: TEAM.links.hudl }])];
+    let srcs = [...(g.sources || []), ...(g.cancelled ? [] : [{ label: g.result ? "Film on Hudl" : "Watch live on Hudl", url: TEAM.links.hudl }])];
+    srcs = (window.dfaLinks || ((l) => l))(srcs);
     if (srcs.length) body += `<h4>Links</h4><div class="srcs">${srcs.map((s) => `<a href="${s.url}" target="_blank" rel="noopener">${esc(s.label)} ↗</a>`).join("")}</div>`;
 
     return `
@@ -201,7 +202,7 @@
         set("[data-live-us]", on ? x.us : record);
         set("[data-live-them]", on ? x.them : (sp.oppRecord || "").split(" · ")[0]);
         set("[data-live-when]", on ? "Live" : when);
-        set("[data-live-line]", on ? `Live${x.status ? ` · ${x.status}` : ""}: Danvers ${x.us}, ${big.opponent} ${x.them} · updated ${x.updated}${x.source ? ` · ${x.source}` : ""}` : sp.blurb);
+        set("[data-live-line]", on ? `Live${x.status ? ` · ${x.status}` : ""}: Danvers ${x.us}, ${big.opponent} ${x.them} · updated ${x.updated}` : sp.blurb);
       };
       const pollLive = async () => {
         try { const r = await fetch(`live.json?t=${Date.now()}`, { cache: "no-store" }); if (r.ok) showLive(await r.json()); } catch (e) { /* offline */ }

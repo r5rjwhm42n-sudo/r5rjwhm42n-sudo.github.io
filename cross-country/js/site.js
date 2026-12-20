@@ -133,7 +133,8 @@
     if (!isDone(m)) body += `<h4>${m.cancelled ? "Cancelled" : stale(m) ? "Meet" : "Race day"}</h4><p>${m.cancelled ? "Originally scheduled for " : ""}${[dateLong(m), timeOf(m)].filter(Boolean).join(" · ")}<br>${esc([m.site, m.distance].filter(Boolean).join(" · "))}</p>`;
     body += SQUADS.map(([k, label]) => squadBlock(m, k, label)).join("");
     if (m.notes?.length) body += `<h4>Notes</h4><ul>${m.notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>`;
-    const srcs = [...(m.sources || []), ...(isDone(m) || m.cancelled ? [] : [{ label: "Falcons Athletics schedule", url: TEAM.links.schedule }])];
+    let srcs = [...(m.sources || []), ...(isDone(m) || m.cancelled ? [] : [{ label: "Falcons Athletics schedule", url: TEAM.links.schedule }])];
+    srcs = (window.dfaLinks || ((l) => l))(srcs);
     if (srcs.length) body += `<h4>Links</h4><div class="srcs">${srcs.map((s) => `<a href="${s.url}" target="_blank" rel="noopener">${esc(s.label)} ↗</a>`).join("")}</div>`;
 
     return `
@@ -371,7 +372,6 @@
           <td>${year}</td>
         </tr>`).join("")}</tbody>
       </table></div>`).join("");
-    $("#alltime-src").href = ALL_TIME_SOURCE;
     $("#standouts").innerHTML = STANDOUTS.map((p) => `
       <article class="card legend">
         <div class="top">

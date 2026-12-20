@@ -367,3 +367,6 @@ table.pg-table td { vertical-align: top; }
 .fx-clamp { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }
 .fx-note-btn { margin: 4px 0 0; padding: 4px 0; border: 0; background: none; color: var(--royal, #18479f); font: 700 13px var(--body, sans-serif); cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
 .fx-note-btn[hidden] { display: none; }
+
+/* a note left empty (its text was only a source) takes no space */
+main p.sub.fine:empty, main p.fine:empty, p.credit:empty { display: none; }

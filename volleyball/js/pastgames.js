@@ -5,7 +5,7 @@ window.PAST_GAMES = {
 "seasons": {
 "2025": {
 "record": "4–16",
-"note": "The scores match the Boston Globe's results.",
+"note": "",
 "rows": [
 [
 "2025-09-01",
@@ -211,7 +211,7 @@ window.PAST_GAMES = {
 },
 "2024": {
 "record": "11–11",
-"note": "The scores match the Boston Globe's results.",
+"note": "",
 "rows": [
 [
 "2024-09-02",
@@ -663,7 +663,7 @@ window.PAST_GAMES = {
 },
 "2022": {
 "record": "5–8",
-"note": "The scores on file add up to 5–8; the record book has 8–14 for the season, so 9 results are missing from the school's schedule.",
+"note": "The season record was 8–14; scores for 9 of those games aren't available.",
 "rows": [
 [
 "2022-09-06",
@@ -799,7 +799,7 @@ window.PAST_GAMES = {
 },
 "2021": {
 "record": "6–12",
-"note": "The scores on file add up to 6–12; the record book has 7–15–1 for the season, so 5 results are missing from the school's schedule.",
+"note": "The season record was 7–15–1; scores for 5 of those games aren't available.",
 "rows": [
 [
 "2021-09-14",
@@ -994,5 +994,6 @@ null,
 ]
 }
 },
-"source": "From the school's ArbiterLive schedules (its official schedule and results), 2021 to 2025. Scrimmages are left out. Scores are sets won. 2024 and 2025 are checked game by game against the Boston Globe's Danvers results."
+"legend": "Scores are sets won.",
+  "source": "From the school's ArbiterLive schedules (its official schedule and results), 2021 to 2025. Scrimmages are left out. Scores are sets won. 2024 and 2025 are checked game by game against the Boston Globe's Danvers results."
 };

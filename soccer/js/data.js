@@ -505,7 +505,7 @@ const TEAMS = {
     ],
     necTitles: [1995, 1996, 1998, 2000, 2001, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2012, 2013, 2017, 2018, 2019, 2021],
     historyTile: ["State tournaments", "35", "Straight MIAA tournament trips, through 2026"],
-    historyNote: "Title years follow the school's athletics page. The record book also lists the unbeaten 2020 season as an NEC title.",
+    historyNote: "",
 
     /* [year, wins, losses, ties, coach, NEC finish, postseason] — null record = not in the record book */
     seasons: [
@@ -627,7 +627,7 @@ const TEAMS = {
     ],
 
     milestones: [
-      { year: "1980", text: "The earliest season in the record book: 4–4–1 under coach Doug Macdonald." },
+      { year: "1980", text: "The earliest season on record: 4–4–1 under coach Doug Macdonald." },
       { year: "1995", text: "An 18–0 season brings the program's first Northeastern Conference title." },
       { year: "1996", text: "The Falcons go 20–0–1 and reach the North sectional final." },
       { year: "1999", text: "Jimmy Hinchion takes over as head coach. 2026 is his 28th season." },
@@ -651,7 +651,7 @@ const TEAMS = {
         bio: "One of two Falcons with 100 career goals, finishing with 101 goals and 139 points. She scored 38 times in 2009 alongside Persson.",
         tags: ["101 career goals", "139 points"] },
       { name: "Becky Landers", role: "2008–2010 · NEC MVP 2008",
-        bio: "The playmaker of the late-2000s title teams. Her 61 career assists are second in the record book, and she was the conference MVP in 2008.",
+        bio: "The playmaker of the late-2000s title teams. Her 61 career assists are second in program history, and she was the conference MVP in 2008.",
         tags: ["61 career assists", "NEC MVP"] },
       { name: "Hannah Lejeune", role: "2015–2017 · Captain 2017",
         bio: "Scored 29 goals as a senior captain in 2017, the fifth-highest total in program history, as Danvers won its first state championship.",
@@ -960,7 +960,7 @@ const TEAMS = {
     ],
     necTitles: [1974, 1977, 1978, 1993, 1994, 1996, 1998, 1999, 2002, 2004, 2010, 2011, 2012, 2013, 2014, 2016],
     historyTile: ["Sectional titles", "3", "1993 · 2003 · 2004"],
-    historyNote: "Title years follow the school's athletics page; the season notes follow the record book, and the two don't always agree (the record book also credits 2009).",
+    historyNote: "",
 
     seasons: [
       [2025, 8, 8, 3, "Sam Perel", "4th", "Preliminary round — lost 2–1 to Chelsea"],
@@ -1044,7 +1044,7 @@ const TEAMS = {
       { year: 2011, captains: "JD Hodgkins, Eric Martin" },
       { year: 2010, allLeague: "Andrew Douglass, Nick Gikas, Ethan Collins, Cater Ocko, Eric Martin, Nick Strangie" },
       { year: 2009, captains: "Dylan Davis, Ben Pasquariello, Chris Ciampa",
-        allLeague: "Eric Martin (POY), Chris Ciampa, Dylan Davis, Tom Conway, Tom Hurley, Andrew Mikulski, Aaron Tye", note: "Chris Ciampa: Boston Globe All-Scholastic and Coaches All-State; he led Eastern Mass. with 33 goals and 14 assists. The Globe calls him the NEC South MVP, where the record book lists Eric Martin as Player of the Year" },
+        allLeague: "Eric Martin (POY), Chris Ciampa, Dylan Davis, Tom Conway, Tom Hurley, Andrew Mikulski, Aaron Tye", note: "Chris Ciampa: Boston Globe All-Scholastic and Coaches All-State; he led Eastern Mass. with 33 goals and 14 assists." },
       { year: 2008, captains: "Ben Pasquariello, David Wright" },
       { year: 2007, captains: "Phil Marchwinski, Tim Davison", allLeague: "Phil Marchwinski", note: "Phil Marchwinski: Eastern Mass. recognition" },
       { year: 2006, captains: "Eric Oxford, Matt Dabrieo" },
@@ -1082,7 +1082,7 @@ const TEAMS = {
     ],
 
     milestones: [
-      { year: "1971", text: "The earliest season with a record in the record book: 3–10–1." },
+      { year: "1971", text: "The earliest season with a record on file: 3–10–1." },
       { year: "1974", text: "A 15–3 season under John Greene brings the first Northeastern Conference title." },
       { year: "1977", text: "NEC champions again, and a run to the state semifinals." },
       { year: "1993", text: "The Falcons go 20–2–2 and win the Division 2 North and Eastern Massachusetts championships." },

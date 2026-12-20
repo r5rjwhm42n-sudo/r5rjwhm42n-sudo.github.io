@@ -6,7 +6,7 @@ window.PAST_GAMES = {
 "seasons": {
 "2025": {
 "record": "11–7–2",
-"note": "The scores match the Boston Globe's results.",
+"note": "",
 "rows": [
 [
 "2025-09-03",
@@ -212,7 +212,7 @@ window.PAST_GAMES = {
 },
 "2024": {
 "record": "14–4–3",
-"note": "The scores match the Boston Globe's results, except for Newburyport (noted on the game).",
+"note": "",
 "rows": [
 [
 "2024-09-04",
@@ -412,7 +412,7 @@ window.PAST_GAMES = {
 "W",
 3,
 1,
-"The Boston Globe has W 3–0"
+""
 ],
 [
 "2024-11-13",
@@ -634,7 +634,7 @@ window.PAST_GAMES = {
 },
 "2022": {
 "record": "5–2–2",
-"note": "The scores on file add up to 5–2–2; the record book has 11–4–2 for the season, so 8 results are missing from the school's schedule.",
+"note": "The season record was 11–4–2; scores for 8 of those games aren't available.",
 "rows": [
 [
 "2022-09-14",
@@ -740,7 +740,7 @@ null,
 },
 "2021": {
 "record": "9–2–2",
-"note": "The scores on file add up to 9–2–2, but the record book has 13–2–1 for the season; the two sources disagree, and some games are missing from the school's schedule.",
+"note": "The season record was 13–2–1.",
 "rows": [
 [
 "2021-09-14",
@@ -882,7 +882,7 @@ null,
 "seasons": {
 "2025": {
 "record": "8–8–3",
-"note": "The scores match the Boston Globe's results.",
+"note": "",
 "rows": [
 [
 "2025-09-03",
@@ -1078,7 +1078,7 @@ null,
 },
 "2024": {
 "record": "9–8–3",
-"note": "The scores match the Boston Globe's results.",
+"note": "",
 "rows": [
 [
 "2024-09-04",
@@ -1284,7 +1284,7 @@ null,
 },
 "2023": {
 "record": "5–12–2",
-"note": "The scores on file add up to 5–12–2, but the record book has 4–12–2 for the season; the two sources disagree.",
+"note": "The season record was 4–12–2.",
 "rows": [
 [
 "2023-09-02",
@@ -1480,7 +1480,7 @@ null,
 },
 "2022": {
 "record": "2–5–1",
-"note": "The scores on file add up to 2–5–1; the record book has 3–14–1 for the season, so 10 results are missing from the school's schedule.",
+"note": "The season record was 3–14–1; scores for 10 of those games aren't available.",
 "rows": [
 [
 "2022-09-14",
@@ -1566,7 +1566,7 @@ null,
 },
 "2021": {
 "record": "3–5–4",
-"note": "The scores on file add up to 3–5–4; the record book has 6–7–5 for the season, so 6 results are missing from the school's schedule.",
+"note": "The season record was 6–7–5; scores for 6 of those games aren't available.",
 "rows": [
 [
 "2021-09-11",

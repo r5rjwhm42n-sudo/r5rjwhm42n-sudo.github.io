@@ -15,7 +15,7 @@ TEAMS["boys"].past.push(...[
     "L",
     29,
     61,
-    "NEC Meet #1 at The Track at New Balance · official team scoring from Lancer Timing (the school's ArbiterLive schedule has 25–61)"
+    "NEC Meet #1 at The Track at New Balance"
    ],
    [
     "2022-12-11",
@@ -25,7 +25,7 @@ TEAMS["boys"].past.push(...[
     "W",
     50,
     43,
-    "NEC Meet #1 at The Track at New Balance · official team scoring from Lancer Timing"
+    "NEC Meet #1 at The Track at New Balance"
    ],
    [
     "2022-12-19",
@@ -35,7 +35,7 @@ TEAMS["boys"].past.push(...[
     "L",
     27,
     59,
-    "Marblehead High School Gym/Field House · A tri-meet with Salem; score from the Marblehead Weekly News"
+    "Marblehead High School Gym/Field House · A tri-meet with Salem"
    ],
    [
     "2022-12-29",
@@ -75,7 +75,7 @@ TEAMS["boys"].past.push(...[
     "W",
     53,
     33,
-    "NEC Meet #2 at The Track at New Balance · official team scoring from Lancer Timing"
+    "NEC Meet #2 at The Track at New Balance"
    ],
    [
     "2023-02-18",
@@ -88,7 +88,7 @@ TEAMS["boys"].past.push(...[
     "Reggie Lewis Center, Boston"
    ]
   ],
-  "note": "Every meet on the school's ArbiterLive schedule; multi-team meets are scored by place. The results on file add up to 2–3–0: the two NEC meets at The Track at New Balance are scored from Lancer Timing's official results, and the Marblehead score is from the Marblehead Weekly News. Division 2 places and points from the MIAA's official results."
+  "note": "Multi-team meets are scored by place."
  },
  {
   "season": "2021–22",
@@ -155,7 +155,7 @@ TEAMS["boys"].past.push(...[
     "Beverly HS Gym"
    ]
   ],
-  "note": "Every meet on the school's ArbiterLive schedule; multi-team meets are scored by place. The results on file add up to 4–2–0."
+  "note": "Multi-team meets are scored by place."
  }
 ]);
 TEAMS["girls"].past.push(...[
@@ -173,7 +173,7 @@ TEAMS["girls"].past.push(...[
     "L",
     33,
     62,
-    "NEC Meet #1 at The Track at New Balance · official team scoring from Lancer Timing (the school's ArbiterLive schedule lists a 29–57 loss to Beverly instead)"
+    "NEC Meet #1 at The Track at New Balance"
    ],
    [
     "2022-12-11",
@@ -183,7 +183,7 @@ TEAMS["girls"].past.push(...[
     "L",
     33,
     62,
-    "NEC Meet #1 at The Track at New Balance · official team scoring from Lancer Timing"
+    "NEC Meet #1 at The Track at New Balance"
    ],
    [
     "2022-12-19",
@@ -193,7 +193,7 @@ TEAMS["girls"].past.push(...[
     "L",
     40,
     46,
-    "A tri-meet at Marblehead with Salem; score from the Marblehead Weekly News"
+    "A tri-meet at Marblehead with Salem"
    ],
    [
     "2022-12-29",
@@ -233,7 +233,7 @@ TEAMS["girls"].past.push(...[
     "W",
     63,
     17,
-    "NEC Meet #2 at The Track at New Balance · official team scoring from Lancer Timing (the school's schedule lists the meet at Swampscott)"
+    "NEC Meet #2 at The Track at New Balance"
    ],
    [
     "2023-02-18",
@@ -246,7 +246,7 @@ TEAMS["girls"].past.push(...[
     "Reggie Lewis Center, Boston"
    ]
   ],
-  "note": "Every meet on the school's ArbiterLive schedule; multi-team meets are scored by place. The results on file add up to 1–4–0: the two NEC meets at The Track at New Balance are scored from Lancer Timing's official results, and the Marblehead score is from the Marblehead Weekly News. Division 2 places and points from the MIAA's official results."
+  "note": "Multi-team meets are scored by place."
  },
  {
   "season": "2021–22",
@@ -323,6 +323,6 @@ TEAMS["girls"].past.push(...[
     "Beverly HS Gym"
    ]
   ],
-  "note": "Every meet on the school's ArbiterLive schedule; multi-team meets are scored by place. The results on file add up to 2–4–0."
+  "note": "Multi-team meets are scored by place."
  }
 ]);

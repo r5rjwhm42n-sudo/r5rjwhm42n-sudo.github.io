@@ -80,7 +80,7 @@ TEAMS["varsity"].past.push(...[
     "Essex Tech JV Field Gym"
    ]
   ],
-  "note": "Every meet on the school's ArbiterLive schedule. The 3–6 record is from the school record book; the results on file add up to 2–3. Tournaments are scored for individuals; several duals have no score on file."
+  "note": "Tournaments are scored for individuals; several duals have no score on file."
  },
  {
   "season": "2021–22",
@@ -151,6 +151,6 @@ TEAMS["varsity"].past.push(...[
     "Triton Regional High School Triton Court 2"
    ]
   ],
-  "note": "Every meet on the school's ArbiterLive schedule. The 10–1 record is from the school record book; the results on file add up to 3–1. Tournaments are scored for individuals; several duals have no score on file."
+  "note": "Tournaments are scored for individuals; several duals have no score on file."
  }
 ]);

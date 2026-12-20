@@ -54,7 +54,7 @@ const TEAMS = {
     heroTitle: "Two straight wins after a 39–31 win at Winthrop",
     preview: "Tryouts began Monday, Nov. 30. After scrimmages against Mystic Valley on Dec. 7 and at Lynn Tech on Dec. 9, the season opened at Salem Academy's Zach Markowitz Memorial Tournament with losses to Marblehead (58–36) and the host Navigators (53–49). The Falcons got their first win, 50–45 at Essex Tech, on Dec. 16, then won their conference opener 39–31 at Winthrop on Dec. 18 to reach 2–2. Next is Excel Academy on Monday, Dec. 28 at Gloucester High's field house. Jabari Clarke is in his fourth season as coach; Danvers went 9–11 last winter.",
     stripTile: ["State titles", 3, "2012 · 2013 · 2015"],
-    scheduleNote: "Dates, times and gyms are from the school's ArbiterLive schedule for 2026–27 and can change; it has the latest.",
+    scheduleNote: "Dates, times and gyms can change.",
     links: {
       school: "https://danverspublicschools.org/dhs/athletics/boys-basketball/",
       schedule: "https://www.arbiterlive.com/Teams?entityId=5538",
@@ -67,7 +67,7 @@ const TEAMS = {
       "Danvers boys basketball has won seven Northeastern Conference titles and three state championships. All three state titles came in a four-year run under coach John Walsh: Division 3 in 2012 and 2013, then Division 2 in 2015, when the Falcons went 27–0.",
       "The Falcons play their home games in the Danvers High School Field House and face Northeastern Conference rivals Beverly, Peabody, Marblehead, Masconomet, Gloucester, Salem, Saugus, Swampscott and Winthrop."
     ],
-    statsNote: "Box scores from the stats the team posts on MaxPreps.",
+    statsNote: "",
     rosterNote: "The 2026–27 roster will be posted after tryouts, which began Monday, Nov. 30.",
     schedule: [
       {
@@ -87,7 +87,7 @@ const TEAMS = {
       { id: 2, date: "2026-12-11T17:00", opponent: "Marblehead", mascot: "Magicians", home: false, league: true, tag: "Markowitz Memorial", site: "Salem Academy Charter School (Read Gymnasium), Salem", result: "L", us: 36, them: 58,
         summary: "Danvers opened the season with a 58–36 Northeastern Conference loss to Marblehead in the semifinals of the Zach Markowitz Memorial Tournament at Salem Academy's Read Gymnasium. Cole Andrews led the Falcons with 11 points and six rebounds, and Matthew McCrea added 8 points and three steals.",
         stats: { "Cole Andrews": { pts: 11, reb: 6, ast: 1, stl: 1, tpm: 3 }, "Matthew McCrea": { pts: 8, ast: 4, stl: 3 }, "Reece Leshin": { pts: 6, reb: 4, blk: 1 }, "Maher Bourote": { pts: 5, reb: 9, ast: 1 }, "Andrew Dos Santos": { pts: 3, reb: 4, tpm: 1 }, "Camden Sillars": { pts: 3, reb: 3, ast: 2, tpm: 1 }, "Miguelangel Mendez Moreno": { stl: 1, blk: 2 }, "Darrian Harris": { reb: 3, ast: 1 }, "Jordan Fernandez": {} },
-        notes: ["A semifinal of the fifth annual Zach Markowitz Memorial Tournament, hosted by Salem Academy; it also counts as a Northeastern Conference game", "Marblehead won the tournament the next day, beating Bishop Fenwick 57–39 in the final", "Tournament name and round from the Boston Globe's scoreboard and The Daily Item"],
+        notes: ["A semifinal of the fifth annual Zach Markowitz Memorial Tournament, hosted by Salem Academy; it also counts as a Northeastern Conference game", "Marblehead won the tournament the next day, beating Bishop Fenwick 57–39 in the final"],
         sources: [{ label: "Box score (MaxPreps)", url: "https://www.maxpreps.com/ma/basketball/game/danvers-vs-marblehead/12-11-2026/?c=714d6fd4-af9a-471d-a247-6bb8fcf9df69&tab=Stats" },
           { label: "Roundup (The Daily Item)", url: "https://itemlive.com/2026/12/11/roundup-clutch-moments-help-saugus-earn-win/" },
           { label: "Marblehead Current", url: "https://marbleheadcurrent.org/2026/12/15/mhs-basketball-magicians-secure-salem-academys-zach-markowitz-memorial-tournament-title-to-begin-new-season/" },
@@ -97,15 +97,15 @@ const TEAMS = {
         stats: { "Cole Andrews": { pts: 14, reb: 6, ast: 3, stl: 2, tpm: 4 }, "Camden Sillars": { pts: 12, ast: 1, stl: 1, tpm: 4 }, "Matthew McCrea": { pts: 6, reb: 9, ast: 6, stl: 1, tpm: 2 }, "Miguelangel Mendez Moreno": { pts: 6, reb: 4, ast: 1, stl: 2 }, "Maher Bourote": { pts: 6, reb: 8, ast: 2, stl: 1 }, "Max Burke": { pts: 3, reb: 2, tpm: 1 }, "Darrian Harris": { pts: 2, reb: 2, stl: 1 }, "Andrew Dos Santos": { reb: 1, ast: 2, blk: 1 }, "Reece Leshin": { reb: 2, ast: 1, stl: 1 } },
         sources: [{ label: "Box score (MaxPreps)", url: "https://www.maxpreps.com/ma/basketball/game/danvers-vs-salem-academy-charter/12-12-2026/?c=08afbe87-bb3c-459b-ad97-556b93bd26c1&tab=Stats" },
           { label: "MaxPreps recap (team stats)", url: "https://www.maxpreps.com/news/8_sOzemdf0GRRTeA13G3Dw/basketball-recap-danvers-comes-up-short-against-salem-academy-charter.htm" }],
-        notes: ["The second day of the Zach Markowitz Memorial Tournament at Salem Academy, after the Dec. 11 semifinal with Marblehead", "Final score from Salem Academy athletics, High School on SI and ArbiterLive"] },
+        notes: ["The second day of the Zach Markowitz Memorial Tournament at Salem Academy, after the Dec. 11 semifinal with Marblehead"] },
       { id: 3, date: "2026-12-16T18:30", opponent: "Essex Tech", mascot: "Hawks", home: false, league: false, site: "Essex Tech, Hathorne", result: "W", us: 50, them: 45,
         stats: { "Miguelangel Mendez Moreno": { pts: 17, reb: 7, ast: 2, stl: 2, blk: 1 }, "Reece Leshin": { pts: 8, reb: 7, ast: 1, stl: 1, blk: 1 }, "Matthew McCrea": { pts: 6, reb: 2, ast: 5, stl: 1 }, "Maher Bourote": { pts: 6, reb: 4, ast: 1, blk: 1 }, "Andrew Dos Santos": { pts: 5, reb: 6, ast: 3, stl: 4, tpm: 1 }, "Cole Andrews": { pts: 4, reb: 1, ast: 2, stl: 2, tpm: 1 }, "Camden Sillars": { pts: 3, reb: 1, tpm: 1 }, "Darrian Harris": { stl: 2 }, "Max Burke": { reb: 1 }, "Adrian Shehu": {} },
         summary: "Danvers earned its first win of the season, beating crosstown Essex Tech 50–45 in Hathorne. Miguelangel Mendez Moreno led the Falcons with 17 points and 7 rebounds, Reece Leshin added 8 points and 7 rebounds, and Andrew Dos Santos had 4 steals.",
-        notes: ["The team's MaxPreps box score adds up to 49 of Danvers' 50 points, so one point isn't credited to a player"],
+        notes: ["One of Danvers' 50 points isn't credited to a player in the box score"],
         sources: [{ label: "Box score (MaxPreps)", url: "https://www.maxpreps.com/ma/basketball/game/danvers-vs-essex-north-shore-agric-and-tech-school-hathorne/12-16-2026/?c=0ec05dc1-d839-45da-b7cf-0ae9aca7c2ff&tab=Stats" }] },
       { id: 4, tickets: { label: "Buy tickets", note: "Winthrop sells tickets online on GoFan.", url: "https://gofan.co/event/7146891?schoolId=MA14553" }, date: "2026-12-18T18:30", opponent: "Winthrop", mascot: "Vikings", home: false, league: true, site: "Winthrop High School, Winthrop", result: "W", us: 39, them: 31,
         summary: "Danvers won its Northeastern Conference opener 39–31 at Winthrop, its second straight win.",
-        notes: ["Score from ArbiterLive; High School on SI has the same score"] },
+        notes: [] },
       { id: 5, date: "2026-12-28T16:30", opponent: "Excel Academy", home: false, league: false, site: "Gloucester High School Field House, Gloucester", result: null, neutral: true, tag: "Holiday tournament",
         notes: ["Opening round of the holiday tournament at Gloucester High; host Gloucester plays Salem Academy at 6 p.m. (Gloucester's NFHS Network schedule)"] },
       {
@@ -117,13 +117,13 @@ const TEAMS = {
         site: "Gloucester High School Field House, Gloucester",
         result: null,
         name: "Game at Gloucester: opponent to be announced",
-        notes: ["On the school's schedule for Tuesday, Dec. 29 at Gloucester High School's field house, with the opponent to be announced", "Day 2 of the holiday tournament: the day before, Danvers plays Excel Academy and Gloucester plays Salem Academy at the same gym"],
+        notes: ["Scheduled for Tuesday, Dec. 29 at Gloucester High School's field house, with the opponent to be announced", "Day 2 of the holiday tournament: the day before, Danvers plays Excel Academy and Gloucester plays Salem Academy at the same gym"],
         neutral: true, tag: "Holiday tournament"
       },
       { id: 7, date: "2027-01-04T19:00", opponent: "Masconomet", mascot: "Chieftains", home: false, league: true, site: "Masconomet Regional High School, Boxford", result: null },
       { id: 8, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, spotlight: { kicker: "Home opener", blurb: "The Falcons' first regular-season game at Danvers High this winter, a Northeastern Conference rematch of the Dec. 11 opener with Marblehead." }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gamd8bba79071", date: "2027-01-07T19:00", opponent: "Marblehead", mascot: "Magicians", home: true, league: true, site: "Danvers High School Gym, Danvers", result: null },
       { id: 9, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gama398c40a0c", watchNote: "The stream opens a few minutes before the start.", date: "2027-01-10T13:00", opponent: "Salem Academy", mascot: "Navigators", home: true, league: false, site: "Danvers High School Gym, Danvers", result: null,
-        notes: ["Changed from Peabody: Danvers' and Salem Academy's ArbiterLive schedules and the NFHS Network all list Salem Academy", "A rematch of the Dec. 12 game at Salem Academy's tournament"] },
+        notes: ["Opponent changed from Peabody to Salem Academy", "A rematch of the Dec. 12 game at Salem Academy's tournament"] },
       { id: 10, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gam1e02327c87", date: "2027-01-12T19:00", opponent: "Salem", mascot: "Witches", home: true, league: true, site: "Danvers High School Gym, Danvers", result: null },
       { id: 11, tickets: { label: "Buy tickets", note: "Beverly sells tickets online on GoFan.", url: "https://gofan.co/event/7099368?schoolId=MA14553" }, date: "2027-01-15T19:00", opponent: "Beverly", mascot: "Panthers", home: false, league: true, site: "Beverly High School, Beverly", result: null },
       { id: 12, date: "2027-01-19T19:00", opponent: "Peabody", mascot: "Tanners", home: false, league: true, site: "Peabody Veterans Memorial High School, Peabody", result: null },
@@ -134,7 +134,7 @@ const TEAMS = {
       { id: 17, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, spotlight: { kicker: "Beverly at Danvers", blurb: "Neighboring Beverly comes to the Danvers High gym for the second meeting of the winter; the first is Jan. 15 at Beverly." }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gamc39c2dd047", date: "2027-02-08T19:00", opponent: "Beverly", mascot: "Panthers", home: true, league: true, site: "Danvers High School Gym, Danvers", result: null },
       { id: 18, date: "2027-02-11T19:00", opponent: "Swampscott", mascot: "Big Blue", home: false, league: true, site: "Swampscott High School, Swampscott", result: null },
       { id: 19, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gam59535d0d8f", watchNote: "The stream opens a few minutes before the start.", date: "2027-02-14T10:00", opponent: "Peabody", mascot: "Tanners", home: true, league: false, site: "Danvers High School Field House, Danvers", result: null,
-        notes: ["Changed from Salem Academy, which has its own home game that afternoon. Peabody's ArbiterLive and the NFHS Network list Peabody; Danvers' ArbiterLive still says Salem Academy", "Non-league; the conference game with Peabody is Jan. 19 at Peabody"] },
+        notes: ["Opponent changed from Salem Academy, which has its own home game that afternoon. Check before you go", "Non-league; the conference game with Peabody is Jan. 19 at Peabody"] },
       { id: 20, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gam11ab4d6927", date: "2027-02-16T19:00", opponent: "Wakefield", mascot: "Warriors", home: true, league: false, site: "Danvers High School Field House, Danvers", result: null }
     ],
     players: [
@@ -158,7 +158,7 @@ const TEAMS = {
         coach: "Jabari Clarke",
         finish: "4th in Lynch",
         captains: "Connor DiTomaso, Luca Tirella, Kyle Sillars",
-        photo: { src: "../images/teams/boys-basketball.jpg", caption: "The 2025–26 Danvers boys basketball team. Photo from the Danvers High School athletics page." },
+        photo: { src: "../images/teams/boys-basketball.jpg", caption: "The 2025–26 Danvers boys basketball team. Photo: Danvers High School Athletics." },
         allStars: "Kyle Sillars, Luca Tirella",
         games: [
           ["2025-12-12", 0, "Marblehead", "NEC", "L", 51, 58, ""],
@@ -263,7 +263,7 @@ const TEAMS = {
           ["2026-02-15", 1, "Salem Academy", "Non-league", "W", 57, 48, ""],
           ["2026-02-17", 1, "Bishop Fenwick", "Non-league", "W", 64, 63, ""]
         ],
-        note: "Game stories from the Boston Globe's high school scoreboard. Open a game to read its story.",
+        note: "Open a game to read its story.",
         keyPlayers: [
           {
             name: "Kyle Sillars",
@@ -374,7 +374,7 @@ const TEAMS = {
           ["2025-02-14", 1, "Bishop Fenwick", "Non-league", "L", 55, 58, "", "Damon Mataragas led the Crusaders (7-10) with 18 points as they picked up a nonleague road win. Nate Alder and Vincent Finocchio netted 11 each."],
           ["2025-02-16", 1, "Salem Academy", "Non-league", "W", 64, 45, ""]
         ],
-        note: "Game stories from the Boston Globe's high school scoreboard. Open a game to read its story.",
+        note: "Open a game to read its story.",
         keyPlayers: [
           { name: "Kevin Ahearn", note: "Captain. 18 points and 6 rebounds in the opener at Bishop Fenwick." },
           { name: "Zach Calabro", note: "Captain. 15 points in each of the wins at Bishop Fenwick and at Winthrop." },
@@ -387,7 +387,7 @@ const TEAMS = {
         coach: "Jabari Clarke",
         finish: "3rd in Dunn",
         captains: "Logan Meteivier, Luke Meteivier, and Michal Kazprzak",
-        note: "The record book lists this season as 8–12; one game isn't in the results on file.",
+        note: "The season record was 8–12; one game's score isn't available.",
         games: [
           ["2023-12-08", 0, "Salem Academy", "Non-league", "L", 53, 54, ""],
           ["2023-12-08", 0, "Salem", "NEC", "L", 53, 54, ""],
@@ -416,7 +416,7 @@ const TEAMS = {
     historyIntro: "Seven conference titles, three state championships and a 27–0 season. The seasons and players behind Danvers boys basketball.",
     banners: [{ year: 2015, label: "Division 2 State Champions" }, { year: 2013, label: "Division 3 State Champions" }, { year: 2012, label: "Division 3 State Champions" }],
     necTitles: [1964, 1975, 2012, 2013, 2014, 2015, 2016],
-    historyNote: "Title years follow the school's team page. The record book also marks 1970 and 2011 as NEC championship seasons and has no entry for 1964. Tournament scores and seeds since 1998 are from the MIAA's bracket archive, with the state semifinals and finals checked against Patch, ESPN Boston and CBS Boston; where the record book understated a run (2011, 2014), the bracket is used.",
+    historyNote: "",
     historyTile: ["Perfect season", "27–0", "2015 · Division 2 state champions"],
     seasons: [
       [2026, 9, 11, 0, "Jabari Clarke", "4th in Lynch", ""],
@@ -490,13 +490,13 @@ const TEAMS = {
       { year: 1997, captains: "Dan Conroy", allLeague: "", note: "" },
       { year: 1996, captains: "Steve Crowe, Brendan Maloy, Ben Gamer", allLeague: "Steve Crowe", note: "" },
       { year: 1994, captains: "Mark Conroy", allLeague: "Mark Conroy", note: "" },
-      { year: 1993, captains: "", allLeague: "Michael Moroney", note: "Captain Michael Moroney, also a Salem News all-star (Blue and White Hall of Fame)" },
+      { year: 1993, captains: "", allLeague: "Michael Moroney", note: "Captain Michael Moroney, also a Salem News all-star" },
       { year: 1978, captains: "Dave Powers", allLeague: "", note: "" },
       { year: 1975, captains: "ED Gieras", allLeague: "", note: "" },
-      { year: 1966, captains: "", allLeague: "Len Elwin", note: "Len Elwin: the first Danvers player named to the Boston Record American's All-Scholastic team, averaging 19 points a game (Blue and White Hall of Fame)" },
+      { year: 1966, captains: "", allLeague: "Len Elwin", note: "Len Elwin: the first Danvers player named to the Boston Record American's All-Scholastic team, averaging 19 points a game" },
       { year: 1970, captains: "Dennis Goode, Dana White, Eddie Weiner", allLeague: "", note: "" }
     ],
-    legendsNote: "From the program's record book.",
+    legendsNote: "",
     legends: [
       {
         name: "Ed Gieras",
@@ -513,7 +513,7 @@ const TEAMS = {
       {
         name: "John Walsh",
         role: "Head coach · 2011–2016",
-        bio: "In six seasons Walsh's teams went 115–22, won six straight conference titles in the record book and brought home three state championships. He was the Boston Globe's Coach of the Year in 2015.",
+        bio: "In six seasons Walsh's teams went 115–22, won six straight conference titles and brought home three state championships. He was the Boston Globe's Coach of the Year in 2015.",
         tags: ["3 state titles", "115–22", "Globe Coach of the Year"]
       }
     ],
@@ -567,7 +567,7 @@ const TEAMS = {
     heroTitle: "Falcons win home opener over Winthrop",
     preview: "The Falcons are 2–1 after a 52–34 win at Peabody on Dec. 11, a 48–46 loss at Melrose on Dec. 14 and a 59–26 win over Winthrop in the home opener on Dec. 18. Next is Hamilton-Wenham at home on Monday, Dec. 28. Last winter Danvers won the Northeastern Conference and set a school record at 19–2.",
     stripTile: ["NEC titles", 5, "Latest in 2026"],
-    scheduleNote: "Dates, times and gyms are from the school's ArbiterLive schedule for 2026–27 and can change; it has the latest.",
+    scheduleNote: "Dates, times and gyms can change.",
     links: {
       school: "https://danverspublicschools.org/dhs/athletics/94341-2/",
       schedule: "https://www.arbiterlive.com/Teams?entityId=5538",
@@ -578,9 +578,9 @@ const TEAMS = {
     staff: [["Head coach", "David Chisholm", "Fifth season · 2026 NEC Coach of the Year"], ["Assistant coaches", "Cheyenne Nessinger, Scott Shairs & Taylor Cross"], ["JV coach", "Patrick Ziemba"]],
     about: [
       "Danvers girls basketball is coming off the best season in program history: 19–2, a Northeastern Conference championship and the conference's Player of the Year in Angie Djoko, who finished her career with 1,001 points.",
-      "The program has won five conference titles in the record book and has four 1,000-point scorers. One of the most anticipated games each winter is the rivalry game with Beverly, when family and friends pack the field house."
+      "The program has won five conference titles and has four 1,000-point scorers. One of the most anticipated games each winter is the rivalry game with Beverly, when family and friends pack the field house."
     ],
-    statsNote: "Box scores from the stats the team posts on MaxPreps.",
+    statsNote: "",
     rosterNote: "The 2026–27 roster will be posted after tryouts, which began Monday, Nov. 30.",
     schedule: [
       { id: 1, date: "2026-12-07T18:00", opponent: "Somerville", mascot: "Highlanders", home: true, league: false, scrimmage: true, site: "Danvers High School, Danvers", result: null },
@@ -596,7 +596,7 @@ const TEAMS = {
           { label: "MaxPreps game report (team stats)", url: "https://www.maxpreps.com/news/bHd2ENiBo0OPNZrvWuFG8A/annabel-boyd-game-report-@-melrose.htm" }] },
       { id: 4, tickets: { label: "Buy tickets", note: "Danvers sells tickets on GoFan: $7 for adults, $5 for students and seniors.", url: "https://gofan.co/event/7166511?schoolId=MA14553" }, spotlight: { kicker: "Home opener", blurb: "The defending Northeastern Conference champions play their first regular-season home game since a 19–2 season, the best in program history." }, watch: "https://www.youtube.com/watch?v=gJqEj8l7y1o", watchBy: "DCAT (YouTube)", watchNote: "Danvers Community Access Television streams the game free on YouTube. The NFHS Network carries it too, with a subscription.", date: "2026-12-18T18:30", opponent: "Winthrop", mascot: "Vikings", home: true, league: true, site: "Danvers High School Gym, Danvers", result: "W", us: 59, them: 26,
         summary: "The defending conference champions won their home opener 59–26 over Winthrop.",
-        notes: ["Score from ArbiterLive; High School on SI has the same score"] },
+        notes: [] },
       { id: 5, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gam80b8b571d4", date: "2026-12-28T17:00", opponent: "Hamilton-Wenham", mascot: "Generals", home: true, league: false, site: "Danvers High School Gym, Danvers", result: null },
       {
         id: 6, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/game9cd295420",
@@ -607,7 +607,7 @@ const TEAMS = {
         site: "Danvers High School, Danvers",
         result: null,
         name: "Home game: opponent to be announced",
-        notes: ["On the school's schedule for Tuesday, Dec. 29 at Danvers High School, with the opponent to be announced", "The day before, Danvers hosts Hamilton-Wenham"]
+        notes: ["Scheduled for Tuesday, Dec. 29 at Danvers High School, with the opponent to be announced", "The day before, Danvers hosts Hamilton-Wenham"]
       },
       { id: 7, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/game6e0c9e927", date: "2027-01-04T18:30", opponent: "Masconomet", mascot: "Chieftains", home: true, league: true, site: "Danvers High School Field House, Danvers", result: null },
       { id: 8, date: "2027-01-07T18:00", opponent: "Marblehead", mascot: "Magicians", home: false, league: true, site: "Marblehead High School, Marblehead", result: null },
@@ -618,7 +618,7 @@ const TEAMS = {
       { id: 13, date: "2027-01-27T18:30", opponent: "Manchester Essex", mascot: "Hornets", home: false, league: false, site: "Manchester Essex Regional High School, Manchester", result: null },
       { id: 14, date: "2027-01-29T18:15", opponent: "Masconomet", mascot: "Chieftains", home: false, league: true, site: "Masconomet Regional High School, Boxford", result: null },
       { id: 15, tickets: { label: "Buy tickets", note: "Saugus sells tickets online on GoFan.", url: "https://gofan.co/event/7142631?schoolId=MA14553" }, date: "2027-02-02T18:00", opponent: "Saugus", mascot: "Sachems", home: false, league: true, site: "Saugus High School, Saugus", result: null },
-      { id: 16, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gamb452f65312", watchNote: "The NFHS Network lists this stream at 6:30, an hour after the 5:30 start on the school's schedule.", date: "2027-02-04T17:30", opponent: "Manchester Essex", mascot: "Hornets", home: true, league: false, site: "Danvers High School Field House, Danvers", result: null },
+      { id: 16, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gamb452f65312", watchNote: "The stream is listed for 6:30, an hour after the 5:30 start.", date: "2027-02-04T17:30", opponent: "Manchester Essex", mascot: "Hornets", home: true, league: false, site: "Danvers High School Field House, Danvers", result: null },
       { id: 17, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gamfdf1588de9", date: "2027-02-05T18:30", opponent: "Marblehead", mascot: "Magicians", home: true, league: true, site: "Danvers High School Gym, Danvers", result: null },
       { id: 18, tickets: { label: "Buy tickets", note: "Beverly sells tickets online on GoFan.", url: "https://gofan.co/event/7099382?schoolId=MA14553" }, date: "2027-02-08T19:00", opponent: "Beverly", mascot: "Panthers", home: false, league: true, site: "Beverly High School, Beverly", result: null },
       { id: 19, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gam4bc419cbde", date: "2027-02-11T18:30", opponent: "Swampscott", mascot: "Big Blue", home: true, league: true, site: "Danvers High School Gym, Danvers", result: null },
@@ -646,7 +646,7 @@ const TEAMS = {
         finish: "NEC Champions",
         post: "Division 2 Round of 32 as the No. 21 seed: lost 51–48 at No. 12 Mansfield",
         captains: "Angie Djoko, Lila Flynn, Kayda Brown",
-        photo: { src: "../images/teams/girls-basketball.jpg", caption: "The 2025–26 Danvers girls basketball team. Photo from the Danvers High School athletics page." },
+        photo: { src: "../images/teams/girls-basketball.jpg", caption: "The 2025–26 Danvers girls basketball team. Photo: Danvers High School Athletics." },
         allStars: "Kayda Brown, Annabel Boyd, Sienna Lynch",
         awards: "Angie Djoko, NEC Player of the Year and Boston Globe All-Scholastic · Dave Chisholm, NEC Coach of the Year · 19–2 is the school record",
         games: [
@@ -823,7 +823,7 @@ const TEAMS = {
             "Katelyn Troilo (25 points) had a 14-point fourth quarter, snagging a steal and free throw in the final seconds to lift the No. 12 Hornets (14-8) past No. 21 Danvers (19-2) and to a first-round home win."
           ]
         ],
-        note: "Game stories from the Boston Globe's high school scoreboard. Open a game to read its story.",
+        note: "Open a game to read its story.",
         keyPlayers: [
           {
             name: "Angie Djoko",
@@ -889,7 +889,7 @@ const TEAMS = {
           ["2025-02-16", 1, "Beverly", "NEC", "W", 45, 20, ""],
           ["2025-02-25", 0, "Holliston", "MIAA tournament", "L", 38, 53, ""]
         ],
-        note: "Game stories from the Boston Globe's high school scoreboard. Open a game to read its story.",
+        note: "Open a game to read its story.",
         keyPlayers: [
           { name: "Angie Djoko", grade: "Jr.", note: "NEC All-Conference and a captain as a junior." },
           { name: "Kyla Moroney", grade: "So.", note: "16 points and 8 rebounds in the 41–40 win at Winthrop." },
@@ -931,7 +931,7 @@ const TEAMS = {
     historyIntro: "Five conference titles, four 1,000-point scorers and a school-record 19–2 season in 2026. The seasons and players behind Danvers girls basketball.",
     banners: [],
     necTitles: [2010, 2011, 2018, 2019, 2026],
-    historyNote: "Title years are the seasons the record book marks as NEC champions. Tournament seeds and scores for every year since 1996 are from the MIAA's bracket archive. In a few years (1996, 2001–2003, 2007, 2009, 2011, 2013, 2016) the record book's season record is one or two games off the MIAA's pre-tournament record plus the tournament games; the record book's figure is shown.",
+    historyNote: "",
     historyTile: ["1,000-point club", 4, "Sherry · Wright · Macdonald · Djoko"],
     seasons: [
       [2026, 19, 2, 0, "Dave Chisholm", "NEC Champions", "Division 2 Round of 32 as the No. 21 seed: lost 51–48 at No. 12 Mansfield"],
@@ -949,18 +949,18 @@ const TEAMS = {
       [2014, 11, 10, 0, "Pat Veilleux", "", "Division 2 North first round as the No. 11 seed: lost 46–33 to No. 6 Pentucket"],
       [2013, 12, 9, 0, "Pat Veilleux", "", "Division 2 North quarterfinals as the No. 5 seed: beat No. 12 Gloucester 50–42, lost 54–47 to No. 4 Wilmington"],
       [2012, 5, 15, 0, "Pat Veilleux", "", ""],
-      [2011, 16, 6, 0, "Pat Veilleux", "NEC Champions", "Division 2 North first round as the No. 4 seed: lost 35–31 to No. 13 Salem (MIAA bracket; the record book lists a second-round loss)"],
+      [2011, 16, 6, 0, "Pat Veilleux", "NEC Champions", "Division 2 North first round as the No. 4 seed: lost 35–31 to No. 13 Salem"],
       [2010, 15, 7, 0, "Pat Veilleux", "NEC Champions", "Division 2 North quarterfinals as the No. 7 seed: beat No. 10 Lynn Classical 44–28, lost 50–37 to No. 2 Reading"],
       [2009, 11, 8, 0, "Pat Veilleux", "2nd", "Division 2 North first round as the No. 13 seed: lost 49–31 to No. 4 Reading"],
       [2008, 12, 9, 0, "Pat Veilleux", "3rd", "Division 2 North first round as the No. 13 seed: lost 52–45 to No. 4 Lincoln-Sudbury"],
       [2007, 11, 9, 0, "Pat Veilleux", "2nd", "Division 2 North first round as the No. 15 seed: lost 65–35 to No. 2 Masconomet"],
       [2006, 6, 14, 0, "Tiffany DeCoff", "", ""],
       [2005, 13, 8, 0, "Tiffany DeCoff", "", "Division 2 North first round as the No. 10 seed: lost 56–42 to No. 7 Reading"],
-      [2004, 12, 9, 0, "Tiffany DeCoff", "", "Division 2 North second round as the No. 12 seed, after a bye: lost 38–27 to No. 5 North Andover (MIAA bracket; the record book lists a loss to Lynn)"],
+      [2004, 12, 9, 0, "Tiffany DeCoff", "", "Division 2 North second round as the No. 12 seed, after a bye: lost 38–27 to No. 5 North Andover"],
       [2003, 11, 9, 0, "Tiffany DeCoff", "", "Division 2 North as the No. 15 seed: beat No. 18 Lincoln-Sudbury 47–44 in the preliminary round, lost 59–30 to No. 2 Salem"],
       [2002, 14, 4, 0, "Paul Moran", "", "Division 2 North first round as the No. 9 seed: lost 49–48 to No. 10 Central Catholic"],
       [2001, 12, 7, 0, "Paul Moran", "", "Division 2 North first round as the No. 12 seed: lost 69–51 to No. 11 Hamilton-Wenham"],
-      [2000, 18, 5, 0, "Paul Moran", "3rd", "Division 2 North semifinals as the No. 6 seed: beat No. 11 North Andover 56–45 and No. 14 Lynn Classical 63–47, lost 55–42 to No. 2 Concord-Carlisle (the record book calls it the quarterfinals)"],
+      [2000, 18, 5, 0, "Paul Moran", "3rd", "Division 2 North semifinals as the No. 6 seed: beat No. 11 North Andover 56–45 and No. 14 Lynn Classical 63–47, lost 55–42 to No. 2 Concord-Carlisle"],
       [1999, 5, 13, 0, "Kevin McLaughlin", "", ""],
       [1998, 14, 5, 0, "Kevin McLaughlin", "", "Division 2 North first round as the No. 8 seed: lost 51–48 in overtime to No. 9 Bishop Fenwick"],
       [1997, 16, 6, 0, "Jen Mscisz", "", "Division 2 North quarterfinals as the No. 6 seed: beat No. 11 Gloucester 61–23, lost 63–48 to No. 3 Masconomet"],
@@ -993,7 +993,7 @@ const TEAMS = {
       { year: 2001, captains: "Sarah Cormier, Lindsay Frederick, Melissa Simbaliaris", allLeague: "Lindsay Frederick", note: "" },
       { year: 2000, captains: "Kim Kasprzyk, Jaime Morgan, Jen Scott", allLeague: "", note: "" }
     ],
-    legendsNote: "The program's 1,000-point scorers, from the record book.",
+    legendsNote: "The program's 1,000-point scorers.",
     legends: [
       { name: "Danielle Sherry", role: "Class of 2008 · 1,202 points", bio: "The program's all-time leading scorer. Sherry also holds the single-game record with 33 points.", tags: ["1,202 career points", "33 in a game"] },
       { name: "Lindsay Wright", role: "Class of 1998 · 1,059 points", bio: "Second on the all-time scoring list, Wright played on teams that reached the state tournament in three straight seasons from 1996 to 1998.", tags: ["1,059 career points"] },
@@ -1023,8 +1023,8 @@ const TEAMS = {
       { kind: "Watch", title: "Live on the NFHS Network", text: "Home games in the Danvers High gym and field house stream live. A subscription is needed.", url: "https://www.nfhsnetwork.com/schools/danvers-high-school-danvers-ma/basketball/girls/varsity", go: "NFHS Network" },
       { kind: "Video", title: "Hudl", text: "The team's Hudl page: livestreams, highlights and game film.", url: "https://fan.hudl.com/usa/ma/danvers/organization/17204/danvers-high-school/team/236438/girls-varsity-basketball", go: "Hudl" },
       { kind: "X", title: "@GBallDanvers", text: "Danvers girls basketball on X.", url: "https://x.com/GBallDanvers", go: "X" },
-      { kind: "Instagram", title: "@danversgirlsbball", text: "Danvers girls basketball's own Instagram, linked from the school's team page.", url: "https://www.instagram.com/danversgirlsbball/", go: "Instagram" },
-      { kind: "Boosters", title: "Girls Basketball Boosters", text: "The Danvers Girls Basketball Boosters' website, linked from the school's team page.", url: "https://www.danversgirlsbasketball.org/", go: "danversgirlsbasketball.org" },
+      { kind: "Instagram", title: "@danversgirlsbball", text: "Danvers girls basketball's own Instagram.", url: "https://www.instagram.com/danversgirlsbball/", go: "Instagram" },
+      { kind: "Boosters", title: "Girls Basketball Boosters", text: "The Danvers Girls Basketball Boosters' website.", url: "https://www.danversgirlsbasketball.org/", go: "danversgirlsbasketball.org" },
       { kind: "Schedule", title: "Official schedule", text: "Every level's games, times and changes on the school's ArbiterLive page.", url: "https://www.arbiterlive.com/Teams?entityId=5538", go: "ArbiterLive" },
       { kind: "Watch", title: "Home games on NFHS Network", text: "Danvers High School streams home games on the NFHS Network.", url: "https://www.nfhsnetwork.com/schools/danvers-high-school-danvers-ma", go: "NFHS Network" },
       { kind: "School", title: "Team page", text: "Coaches, program notes and announcements from Danvers High School.", url: "https://danverspublicschools.org/dhs/athletics/94341-2/", go: "danverspublicschools.org" },

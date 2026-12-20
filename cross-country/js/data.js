@@ -183,7 +183,7 @@ const MEETS = [
     id: 5, date: "2026-10-03T17:00", name: "MSTCA Bay State Invitational", short: "BAY",
     home: false, league: false, site: "Wrentham Developmental Center", distance: "5K",
     headline: "Conklin runs 19:46 under the lights at Bay State",
-    summary: "Under the lights at the MSTCA's Twilight Meet, Grace Conklin ran 19:46.7 to finish 15th in the Varsity A race — the fifth-fastest 5K by a Danvers girl on athletic.net's all-time list. Marcus Morais led the boys in a personal-best 18:00.4, one of four Falcon boys to set a 5K best.",
+    summary: "Under the lights at the MSTCA's Twilight Meet, Grace Conklin ran 19:46.7 to finish 15th in the Varsity A race — the fifth-fastest 5K by a Danvers girl on the all-time list. Marcus Morais led the boys in a personal-best 18:00.4, one of four Falcon boys to set a 5K best.",
     boys: {
       race: "Varsity A 5K · 135 finishers",
       finishers: [
@@ -246,7 +246,7 @@ const MEETS = [
         f("Paige Sherman", null, "22:43"), f("Kylie Walsh", null, "22:48"), f("Makayla Cheung", null, "24:05")
       ]
     },
-    notes: ["Senior Night", "Run on the 2.9-mile home course", "Times from the team's results sheet"],
+    notes: ["Senior Night", "Run on the 2.9-mile home course", ""],
     sources: [{ label: "Boys result on Arbiter Live", url: "https://www.arbiterlive.com/Teams/Schedule/9311100?activeEntityId=5538" }, { label: "Girls result on Arbiter Live", url: "https://www.arbiterlive.com/Teams/Schedule/9311101?activeEntityId=5538" }]
   },
   {
@@ -269,7 +269,7 @@ const MEETS = [
         f("Paige Sherman", null, "23:17"), f("Makayla Cheung", null, "26:49")
       ]
     },
-    notes: ["Final dual meet of the regular season", "The Masconomet boys' first NEC title", "3.03-mile course", "Times from the team's results sheet"],
+    notes: ["Final dual meet of the regular season", "The Masconomet boys' first NEC title", "3.03-mile course", ""],
     sources: [{ label: "Boys result on Arbiter Live", url: "https://www.arbiterlive.com/Teams/Schedule/9311100?activeEntityId=5538" }, { label: "Girls result on Arbiter Live", url: "https://www.arbiterlive.com/Teams/Schedule/9311101?activeEntityId=5538" }, { label: "Salem News roundup, Oct. 21", url: SN + "wednesdays-area-roundup-salem-boys-soccer-claims-first-playoff-berth-in-eight-years/article_7a036899-52f9-4d42-b3e3-91e435916861.html" }]
   },
   {
@@ -429,7 +429,7 @@ const MILESTONES = [
   { year: "1996–98", text: "Three straight NEC titles for the girls." },
   { year: "2000", text: "The girls add a fourth conference crown in five years." },
   { year: "2008", text: "Another NEC championship for the girls." },
-  { year: "2009", text: "Haley Dyer and Rachel Kaczynski are NEC all-stars (from the Boston Globe's All-Scholastics); Dyer's 19:53.8 that fall, as a sophomore, is still sixth on the girls' all-time 5K list." },
+  { year: "2009", text: "Haley Dyer and Rachel Kaczynski are NEC all-stars; Dyer's 19:53.8 that fall, as a sophomore, is still sixth on the girls' all-time 5K list." },
   { year: "2017–18", text: "The girls go back-to-back — and in 2018 the boys join them for a Danvers sweep of the NEC." },
   { year: "2021", text: "The boys win the NEC again." },
   { year: "2022", text: "The boys finish 2nd at the MIAA Division 2 state meet with 120 points, led by Sean Moore in 10th (16:31.37). At the Division 2 championship a week earlier, Shea Nemeskal is 4th (19:20.43) and Emma Eagan 11th (19:46.32), times that rank second and fifth on the girls' all-time list." },

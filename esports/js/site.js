@@ -172,8 +172,9 @@
     }
     body += `<h4>Format</h4><p>${esc(g.name)}: ${esc(g.how)}</p>`;
     if (m.notes?.length) body += `<h4>Notes</h4><ul>${m.notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>`;
-    const srcs = [...(m.sources || []), { label: `${g.short} rulebook`, url: g.rules }, { label: "State league", url: TEAM.links.league }];
-    body += `<h4>Links</h4><div class="srcs">${srcs.map((s) => `<a href="${s.url}" target="_blank" rel="noopener">${esc(s.label)} ↗</a>`).join("")}</div>`;
+    let srcs = [...(m.sources || []), { label: `${g.short} rulebook`, url: g.rules }, { label: "State league", url: TEAM.links.league }];
+    srcs = (window.dfaLinks || ((l) => l))(srcs);
+    if (srcs.length) body += `<h4>Links</h4><div class="srcs">${srcs.map((s) => `<a href="${s.url}" target="_blank" rel="noopener">${esc(s.label)} ↗</a>`).join("")}</div>`;
 
     return `
       <div class="modal-head">
@@ -355,7 +356,7 @@
           ${BOARD.filter(([g]) => g === s.game).map(([, stat, place, name, value]) =>
             `<div class="st-leader"><b>${ord(place)}</b> in the state in ${esc(stat.toLowerCase())}: <strong>${esc(name)}</strong>, ${esc(value)}</div>`).join("")}
         </div>`).join("");
-      $("#standings-note").textContent = "From the MSAA standings on PlayVS, as the team sent them. Opp. win % is the league's strength-of-schedule tiebreaker: how often the Falcons' opponents win.";
+      $("#standings-note").textContent = "Opp. win % is the league's strength-of-schedule tiebreaker: how often the Falcons' opponents win.";
       $("#standings-block").hidden = false;
     }
     $("#leaders").innerHTML = leaders();

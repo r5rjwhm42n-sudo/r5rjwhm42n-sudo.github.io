@@ -201,7 +201,7 @@ const SCHEDULE = [
     format: "match", result: "W", us: 48.5, them: 23.5,
     summary: "Freshman Dom Onorio swept all nine points in his match, and Cole Andrews (8.5–0.5), Austin Patuto and Tommy Surette (both 7–2) also won big as the Falcons moved a game over .500.",
     cards: [["Dom Onorio", 9, 0], ["Cole Andrews", 8.5, 0.5], ["Austin Patuto", 7, 2], ["Tommy Surette", 7, 2], ["Brady Swanton", 5.5, 3.5]],
-    notes: ["Onorio's 9–0 is the first clean sweep by a Falcon in a reported match this season"],
+    notes: ["Onorio's 9–0 is the first clean sweep by a Falcon in a match with full results this season"],
     sources: [
       { label: "Match video on Saugus TV (YouTube)", url: "https://www.youtube.com/watch?v=pMHUKRLupU4" },
       { label: "Salem News roundup, Oct. 7", url: SN + "wednesdays-area-roundup-sullivan-earns-100th-career-point-in-beverly-boys-soccer-win/article_c800b2c7-9306-49f2-b583-622af94054b3.html" },
@@ -310,7 +310,7 @@ const MILESTONES = [
   { year: "1990–93", text: "Three NEC titles in four seasons: 1990, 1992 and 1993." },
   { year: "2005–06", text: "Back-to-back NEC championships, capped by a sectional title in 2006." },
   { year: "2008–11", text: "Four straight NEC championships — the longest run in program history." },
-  { year: "2009", text: "Kyle Larson, Christian Russo and Patrick Saunders are NEC all-stars (from the Boston Globe's All-Scholastics) in the second of four straight title seasons." },
+  { year: "2009", text: "Kyle Larson, Christian Russo and Patrick Saunders are NEC all-stars in the second of four straight title seasons." },
   { year: "2015–18", text: "Four more in a row, with a second sectional title in 2016." },
   { year: "2018", text: "NEC Player of the Year Jared Mscisz shares medalist honors with a 1-under 71 as Danvers wins the Division 2 North tournament with a 305, then finishes second in the state, six shots behind Hopkinton." },
   { year: "2021", text: "Ryan Hayes takes over as head coach." },

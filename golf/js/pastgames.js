@@ -894,5 +894,6 @@ window.PAST_GAMES = {
 ]
 }
 },
-"source": "From the school's ArbiterLive schedules (its official schedule and results), 2021 to 2025. Scores are match-play points unless a match says stroke play. The Boston Globe doesn't post golf results, so these aren't checked against a second source."
+"legend": "Scores are match-play points unless a match says stroke play.",
+  "source": "From the school's ArbiterLive schedules (its official schedule and results), 2021 to 2025. Scores are match-play points unless a match says stroke play. The Boston Globe doesn't post golf results, so these aren't checked against a second source."
 };
