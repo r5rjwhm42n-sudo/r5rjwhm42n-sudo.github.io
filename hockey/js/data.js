@@ -825,8 +825,9 @@ const TEAMS = {
         league: false,
         site: "McVann-O'Keefe Rink, Peabody",
         result: "W", us: 3, them: 1,
-        summary: "The co-op beat Peabody/Lynnfield/North Reading 3–1 at McVann-O'Keefe Rink.",
-        notes: []
+        summary: "The co-op beat Peabody/Lynnfield/North Reading 3–1 at McVann-O'Keefe Rink. Beverly eighth-graders Jeanine Medeiros, Eleanor Medeiros and Danielle Jacques figured in all three goals.",
+        notes: [],
+        sources: [{ label: "Salem News game story", url: "https://www.salemnews.com/sports/newcomers-help-beverly-down-plnr/article_5cabd2cc-7eef-46c0-92b4-37e7386ac4e8.html" }]
       },
       { id: 4, date: "2026-12-23T16:00", opponent: "Grafton", home: false, league: false, site: "Buffone Arena, Worcester", result: null },
       { id: 5, date: "2026-12-26T16:40", opponent: "Masconomet", mascot: "Chieftains", home: false, league: false, site: "Valley Forum, Haverhill", result: null },
