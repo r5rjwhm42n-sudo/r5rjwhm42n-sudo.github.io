@@ -936,5 +936,5 @@ Still in the data files, but not shown on the pages:
   - Also on Gloucester's MaxPreps schedule (Dec. 26, 6 p.m. vs Medfield).
 - New facts and where they came from:
   - Boys basketball Dec. 18 at Winthrop, per-player box score: the MaxPreps box score, which the team entered. The season totals match the MaxPreps season stats page.
-  - Girls basketball Dec. 18 vs Winthrop: MaxPreps game page "Top Performers" (Boyd 17 points; Moroney 7 rebounds, 4 assists). The full box score isn't entered yet.
+  - Girls basketball Dec. 18 vs Winthrop: the game page has no box score, so each line is the MaxPreps season total (3 games, printable team stats) minus the Dec. 11 and Dec. 14 box scores. The lines add up to the 59 points, 28 rebounds and 17 assists MaxPreps lists for the game, and match every player number it published (Boyd 17 points, 5 steals; Murphy 13 points, 6 steals; Moroney 7 rebounds, 4 assists). If a box score is posted later, check it against these.
   - Boys hockey Dec. 19 at Saugus, goals by period (2-1-0 vs 2-1-2): the MaxPreps game page, with the score entered by Saugus.

@@ -55,7 +55,7 @@ const TEAMS = {
     short: "Boys",
     headCoach: "Jabari Clarke",
     heroTitle: "Two straight wins after a 39–31 win at Winthrop",
-    preview: "Tryouts began Monday, Nov. 30. After scrimmages against Mystic Valley on Dec. 7 and at Lynn Tech on Dec. 9, the season opened at Salem Academy's Zach Markowitz Memorial Tournament with losses to Marblehead (58–36) and the host Navigators (53–49). The Falcons got their first win, 50–45 at Essex Tech, on Dec. 16, then won their conference opener 39–31 at Winthrop on Dec. 18 to reach 2–2. Next is Excel Academy on Monday, Dec. 28 at Gloucester High's field house. Jabari Clarke is in his fourth season as coach; Danvers went 9–11 last winter.",
+    preview: "Tryouts began Monday, Nov. 30. After scrimmages against Mystic Valley on Dec. 7 and at Lynn Tech on Dec. 9, the season opened at Salem Academy's Zach Markowitz Memorial Tournament with losses to Marblehead (58–36) and the host Navigators (53–49). The Falcons got their first win, 50–45 at Essex Tech on Dec. 16, then won 39–31 at Winthrop on Dec. 18 to reach 2–2. Next is Excel Academy on Monday, Dec. 28 at Gloucester High's field house. Jabari Clarke is in his fourth season as coach; Danvers went 9–11 last winter.",
     stripTile: ["State titles", 3, "2012 · 2013 · 2015"],
     scheduleNote: "Dates, times and gyms can change.",
     links: {
@@ -167,7 +167,7 @@ const TEAMS = {
         allStars: "Kyle Sillars, Luca Tirella",
         games: [
           ["2025-12-12", 0, "Marblehead", "NEC", "L", 51, 58, ""],
-          ["2025-12-13", 1, "Bishop Fenwick", "Non-league", "L", 51, 63, "", "Rocco Cerrutti led the Shamrocks (1-1) to a nonleague road win with 17 points. Damon Mataragas, Dean Cocchiola, and Jake Bellancini all added 11 points."],
+          ["2025-12-13", 1, "Bishop Fenwick", "Non-league", "L", 51, 63, "", "Rocco Cerrutti led the Shamrocks (1-1) to a non-league road win with 17 points. Damon Mataragas, Dean Cocchiola, and Jake Bellancini all added 11 points."],
           ["2025-12-17", 0, "Wakefield", "Non-league", "W", 63, 49, ""],
           ["2025-12-19", 1, "Winthrop", "NEC", "W", 60, 56, "", "Senior Kyle Sillars scored 23 points to power the Falcons (2-2) to the Northeastern Conference triumph. Connor DiTomaso added 13 points and Randall Martin played solid defense and scored 11."],
           [
@@ -299,7 +299,7 @@ const TEAMS = {
             78,
             61,
             "",
-            "Kyle Sillars put up 18 points, 8 rebounds, and 6 assists, Kevin Ahearn contributed 18 points and 6 rebounds, and Zach Calabro added 15 points and 4 assists, powering the Falcons (1-1) to a nonleague triumph."
+            "Kyle Sillars put up 18 points, 8 rebounds, and 6 assists, Kevin Ahearn contributed 18 points and 6 rebounds, and Zach Calabro added 15 points and 4 assists, powering the Falcons (1-1) to a non-league triumph."
           ],
           ["2024-12-20", 0, "Winthrop", "NEC", "W", 58, 51, "", "Zachary Calabro scored 15 points and Kevin Ahearn tacked on another 10 to help seal a close Northeastern League win for the Falcons (2-1)."],
           [
@@ -311,7 +311,7 @@ const TEAMS = {
             60,
             48,
             "",
-            "Kyle Sillars, Zach Calabro, and Luca Tirella each scored 11 points and Kevin Ahearn added 10, lifting the Falcons (3-1) to a nonleague win. Edward Nyasembi had a game-high 17 points for Prospect Hill."
+            "Kyle Sillars, Zach Calabro, and Luca Tirella each scored 11 points and Kevin Ahearn added 10, lifting the Falcons (3-1) to a non-league win. Edward Nyasembi had a game-high 17 points for Prospect Hill."
           ],
           ["2024-12-27", 1, "Salem Academy", "Non-league", "W", 52, 40, ""],
           ["2024-12-28", 0, "Gloucester", "Tournament", "L", 53, 67, ""],
@@ -376,7 +376,7 @@ const TEAMS = {
             "",
             "Junior guard Connor Chiarello broke the 1,000-point career barrier while leading the Big Blue (10-7, 8-3) to a Northeastern Conference win. Teddy O'Neill contributed with 21 points, and Noah Baskin netted 6 points off the bench."
           ],
-          ["2025-02-14", 1, "Bishop Fenwick", "Non-league", "L", 55, 58, "", "Damon Mataragas led the Crusaders (7-10) with 18 points as they picked up a nonleague road win. Nate Alder and Vincent Finocchio netted 11 each."],
+          ["2025-02-14", 1, "Bishop Fenwick", "Non-league", "L", 55, 58, "", "Damon Mataragas led the Crusaders (7-10) with 18 points as they picked up a non-league road win. Nate Alder and Vincent Finocchio netted 11 each."],
           ["2025-02-16", 1, "Salem Academy", "Non-league", "W", 64, 45, ""]
         ],
         note: "Open a game to read its story.",
@@ -595,13 +595,15 @@ const TEAMS = {
         sources: [{ label: "Box score (MaxPreps)", url: "https://www.maxpreps.com/ma/basketball/girls/game/danvers-vs-peabody-veterans-memorial/12-11-2026/?c=0e2a1ed5-8647-4462-9bad-c10e08da1602&tab=Stats" },
           { label: "Peabody Weekly News roundup", url: "https://peabodyweeklynews.com/2026/12/15/roundup-nunes-in-no-time/" }] },
       { id: 3, date: "2026-12-14T18:00", opponent: "Melrose", mascot: "Red Hawks", home: false, league: false, site: "Melrose Middle School, Melrose", result: "L", us: 46, them: 48,
-        summary: "Danvers lost a 48–46 nonleague game at Melrose, its first loss of the season. Annabel Boyd had 9 points and four steals.",
+        summary: "Danvers lost a 48–46 non-league game at Melrose, its first loss of the season. Kendall Murphy led the Falcons with 11 points, Sienna Lynch had 10, Annabel Boyd had 9 points and 4 steals, and Kyla Moroney pulled down 9 rebounds.",
         stats: { "Kendall Murphy": { pts: 11, reb: 5, ast: 1, stl: 1 }, "Sienna Lynch": { pts: 10, reb: 4, ast: 1, stl: 1, tpm: 2 }, "Annabel Boyd": { pts: 9, reb: 3, ast: 2, stl: 4 }, "Avery Baril": { pts: 6, reb: 2, ast: 2, stl: 1 }, "Kyla Moroney": { pts: 6, reb: 9, ast: 2, stl: 2, blk: 1 }, "Stella Shairs": { pts: 4, reb: 2, ast: 1, blk: 1 }, "Sienna Goldberg": { reb: 2, stl: 1 } },
         sources: [{ label: "Box score (MaxPreps)", url: "https://www.maxpreps.com/ma/basketball/girls/game/danvers-vs-melrose-red-hawks/12-14-2026/?c=22869f35-40cc-4132-a2b1-f4ce187b5013&tab=Stats" },
           { label: "MaxPreps game report (team stats)", url: "https://www.maxpreps.com/news/bHd2ENiBo0OPNZrvWuFG8A/annabel-boyd-game-report-@-melrose.htm" }] },
       { id: 4, tickets: { label: "Buy tickets", note: "Danvers sells tickets on GoFan: $7 for adults, $5 for students and seniors.", url: "https://gofan.co/event/7166511?schoolId=MA14553" }, spotlight: { kicker: "Home opener", blurb: "The defending Northeastern Conference champions play their first regular-season home game since a 19–2 season, the best in program history." }, watch: "https://www.youtube.com/watch?v=gJqEj8l7y1o", watchBy: "DCAT (YouTube)", watchNote: "Danvers Community Access Television streams the game free on YouTube. The NFHS Network carries it too, with a subscription.", date: "2026-12-18T18:30", opponent: "Winthrop", mascot: "Vikings", home: true, league: true, site: "Danvers High School Gym, Danvers", result: "W", us: 59, them: 26,
-        summary: "The defending conference champions beat Winthrop 59–26 in their home opener. Annabel Boyd led the Falcons with 17 points, and Kyla Moroney had 7 rebounds and 4 assists.",
-        notes: [] },
+        stats: { "Annabel Boyd": { pts: 17, reb: 1, ast: 1, stl: 5, blk: 1, tpm: 3 }, "Kendall Murphy": { pts: 13, reb: 4, ast: 4, stl: 6 }, "Kyla Moroney": { pts: 11, reb: 7, ast: 4, stl: 1 }, "Avery Baril": { pts: 8, reb: 3, ast: 3, stl: 6, blk: 1 }, "Sienna Lynch": { pts: 6, reb: 3, ast: 2, stl: 1 }, "Sienna Goldberg": { pts: 3, reb: 2, ast: 2, stl: 5 }, "Stella Shairs": { pts: 1, reb: 3, ast: 1, stl: 2 }, "Raegan Cassidy": { reb: 4, stl: 1 }, "Emma DeCristoforo": { reb: 1 }, "Courtney Godfried": { stl: 1 } },
+        summary: "The defending conference champions beat Winthrop 59–26 in their home opener, coming up with 28 steals. Annabel Boyd led the Falcons with 17 points, three 3-pointers and 5 steals, Kendall Murphy had 13 points and 6 steals, and Kyla Moroney added 11 points and 7 rebounds.",
+        notes: [],
+        sources: [{ label: "MaxPreps recap", url: "https://www.maxpreps.com/news/B_6UPWwUi0OGRnfojBmT6g/basketball-recap-danvers-skates-past-winthrop-with-ease--how-to-watch.htm" }] },
       { id: 5, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gam80b8b571d4", date: "2026-12-28T17:00", opponent: "Hamilton-Wenham", mascot: "Generals", home: true, league: false, site: "Danvers High School Gym, Danvers", result: null },
       {
         id: 6, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/game9cd295420",
@@ -665,7 +667,7 @@ const TEAMS = {
             61,
             44,
             "",
-            "Anchoring the paint with 17 rebounds and 15 points, Angie Djoko powered the visiting Falcons (2-0) to a nonleague victory. Sienna Lynch had a strong game in the backcourt, scoring 14 points and getting her teammates involved with 4 assists."
+            "Anchoring the paint with 17 rebounds and 15 points, Angie Djoko powered the visiting Falcons (2-0) to a non-league victory. Sienna Lynch had a strong game in the backcourt, scoring 14 points and getting her teammates involved with 4 assists."
           ],
           [
             "2025-12-19",
@@ -734,7 +736,7 @@ const TEAMS = {
             54,
             45,
             "",
-            "The Falcons (11-1) pulled away with tough second-half defense to earn their seventh-straight win in a nonleague matchup. Angie Djoko (15 points, 14 rebounds), Kayda Brown (13 points, 6 boards), Annabel Boyd (9 points, 5 assists, 3 steals), Sienna Lynch (9 points, 6 rebounds), and Lila Flynn (6 points, 9 boards, 5 steals) all contributed."
+            "The Falcons (11-1) pulled away with tough second-half defense to earn their seventh-straight win in a non-league matchup. Angie Djoko (15 points, 14 rebounds), Kayda Brown (13 points, 6 boards), Annabel Boyd (9 points, 5 assists, 3 steals), Sienna Lynch (9 points, 6 rebounds), and Lila Flynn (6 points, 9 boards, 5 steals) all contributed."
           ],
           ["2026-01-23", 0, "Gloucester", "NEC", "W", 52, 38, "", "Another big second half kept Danvers unbeaten in the NEC at 11–1. Angie Djoko had 23 points and 9 rebounds, Annabel Boyd 12 points, and Sienna Lynch 8 points and 8 assists."],
           [
@@ -746,7 +748,7 @@ const TEAMS = {
             46,
             25,
             "",
-            "Kayda Brown (16 points, 6 rebounds) knocked down three 3-pointers for the Falcons (12-1) as they cruised to a nonleague home win. Angie Djoko (9 points, 5 rebounds, 6 steals), Stella Shairs (7 points), and Kayla Moroney (5 points, 5 rebounds) contributed to the victory."
+            "Kayda Brown (16 points, 6 rebounds) knocked down three 3-pointers for the Falcons (12-1) as they cruised to a non-league home win. Angie Djoko (9 points, 5 rebounds, 6 steals), Stella Shairs (7 points), and Kayla Moroney (5 points, 5 rebounds) contributed to the victory."
           ],
           ["2026-01-30", 1, "Revere", "Non-league", null, null, null, "Cancelled"],
           [
@@ -769,7 +771,7 @@ const TEAMS = {
             38,
             35,
             "",
-            "Angie Djoko (16 points, 15 rebounds, 7 steals) posted a double-double for the Falcons (14-1) to hold on for the nonleague road win. Sienna Lynch (11 points, six rebounds) and Annabel Boyd (6 points, four assists) helped out."
+            "Angie Djoko (16 points, 15 rebounds, 7 steals) posted a double-double for the Falcons (14-1) to hold on for the non-league road win. Sienna Lynch (11 points, six rebounds) and Annabel Boyd (6 points, four assists) helped out."
           ],
           [
             "2026-02-06",
@@ -861,7 +863,7 @@ const TEAMS = {
             36,
             11,
             "",
-            "Kayda Brown led the team in scoring with 13 points and Jane Koulopoulos had six points as the Falcons (1-1) picked up a nonleague win. Sienna Goldberg had five steals and four points in her first varsity game."
+            "Kayda Brown led the team in scoring with 13 points and Jane Koulopoulos had six points as the Falcons (1-1) picked up a non-league win. Sienna Goldberg had five steals and four points in her first varsity game."
           ],
           [
             "2024-12-20",

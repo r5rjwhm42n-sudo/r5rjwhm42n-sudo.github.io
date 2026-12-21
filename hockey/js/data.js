@@ -228,10 +228,10 @@ const TEAMS = {
             4,
             6,
             "Bourque Arena",
-            "Grady Stickney tallied three goals and assisted on another, Tommy Puorro collected two goals and two assists, and Eli Gaeta made 26 stops for the Red Hawks (2-0) in the nonleague win at Bourque Arena."
+            "Grady Stickney tallied three goals and assisted on another, Tommy Puorro collected two goals and two assists, and Eli Gaeta made 26 stops for the Red Hawks (2-0) in the non-league win at Bourque Arena."
           ],
-          ["2025-12-18", 0, "Essex Tech", "Non-league", "L", 0, 5, "Essex Sports Center", "Ryan Wilson scored two goals in a nonleague win for the Hawks (2-0). Brian Delisio (3 points) and Cam Casey (2 points) contributed."],
-          ["2025-12-23", 1, "Shawsheen Tech", "Non-league", "L", 1, 5, "Chelmsford Forum", "Josh Baker and Justin Thibert score two goals apiece for the Rams (4-1) in a nonleague win. Bode MacKenzie netted his first varsity goal."],
+          ["2025-12-18", 0, "Essex Tech", "Non-league", "L", 0, 5, "Essex Sports Center", "Ryan Wilson scored two goals in a non-league win for the Hawks (2-0). Brian Delisio (3 points) and Cam Casey (2 points) contributed."],
+          ["2025-12-23", 1, "Shawsheen Tech", "Non-league", "L", 1, 5, "Chelmsford Forum", "Josh Baker and Justin Thibert score two goals apiece for the Rams (4-1) in a non-league win. Bode MacKenzie netted his first varsity goal."],
           [
             "2025-12-27",
             1,
@@ -252,7 +252,7 @@ const TEAMS = {
             0,
             4,
             "Stoneham Arena",
-            "John Taylor had a goal and two assists and Jack Simoneau, JP Casey, and Eddie Palmer netted one goal apiece en route to a dominant nonleague victory for the Warriors (3-2) at Stoneham Arena."
+            "John Taylor had a goal and two assists and Jack Simoneau, JP Casey, and Eddie Palmer netted one goal apiece en route to a dominant non-league victory for the Warriors (3-2) at Stoneham Arena."
           ],
           ["2026-01-03", 1, "Beverly", "NEC", "T", 4, 4, "Bourque Arena", "Cooper Dunham's hat trick put Danvers up 4–3 after two periods, but Beverly tied it 29 seconds into the third, and overtime was scoreless. Aiden Hockney also scored, and Evan Morey made 22 saves."],
           [
@@ -268,7 +268,7 @@ const TEAMS = {
           ],
           ["2026-01-10", 0, "Peabody", "NEC", "W", 5, 2, "McVann-O'Keefe Rink", "Connor Dembowski led with two goals as the Falcons (4-4-1) flew to a Northeastern road win at McVann-O'Keefe Memorial Rink."],
           ["2026-01-17", 0, "Marblehead", "NEC", "L", 5, 6, "O'Keefe Center, Salem State"],
-          ["2026-01-19", 0, "Stoneham", "Non-league", "L", 1, 4, "Stoneham Arena", "Cosmo Ciccarello tallied twice as the Spartans (6-5-0) pulled away for a nonleague win at Stoneham Arena."],
+          ["2026-01-19", 0, "Stoneham", "Non-league", "L", 1, 4, "Stoneham Arena", "Cosmo Ciccarello tallied twice as the Spartans (6-5-0) pulled away for a non-league win at Stoneham Arena."],
           [
             "2026-01-21",
             0,
@@ -419,7 +419,7 @@ const TEAMS = {
             0,
             1,
             "Salem Ice Center",
-            "Grady Stickney scored thanks to an assist from Wes Ackerman and Vincenzo Foster stopped all 34 shots he faced for his first career shutout in a nonleague win at Salem Icenter for the Red Hawks (2-1). Cody Sanding turned aside 32 shots for the Falcons (0-2)."
+            "Grady Stickney scored thanks to an assist from Wes Ackerman and Vincenzo Foster stopped all 34 shots he faced for his first career shutout in a non-league win at Salem Icenter for the Red Hawks (2-1). Cody Sanding turned aside 32 shots for the Falcons (0-2)."
           ],
           [
             "2024-12-23",
@@ -455,7 +455,7 @@ const TEAMS = {
             "Overtime · Bourque Arena",
             "Cooper Dunham had a goal and an assist and Gaven Cooper and Josh Henry also scored for the Falcons (1-4-1, 1-2) in a Northeastern Conference win over the Panthers (2-3, 0-2) at Bourque Arena."
           ],
-          ["2025-01-01", 0, "Stoneham", "Non-league", "L", 1, 4, "Stoneham Arena", "Jacob Minsk, Michael Taranto, Dylan Krasco, and Cosmo Ciccarello each scored a goal for the Spartans (2-3) in a nonleague home win at Stoneham Arena."],
+          ["2025-01-01", 0, "Stoneham", "Non-league", "L", 1, 4, "Stoneham Arena", "Jacob Minsk, Michael Taranto, Dylan Krasco, and Cosmo Ciccarello each scored a goal for the Spartans (2-3) in a non-league home win at Stoneham Arena."],
           [
             "2025-01-11",
             0,
@@ -467,7 +467,7 @@ const TEAMS = {
             "Bourque Arena",
             "Seamus Cary netted a hat trick, and Colby Medeiros added two goals for the Falcons (2-5-1) in the Northeastern win at Bourque Arena. \"This was the first game this year we played a full 45 minutes,\" said Danvers coach Bill Sheehan. \"Seamus Cary led the way. His first hat trick. We stressed the whole physicality piece during practice.\""
           ],
-          ["2025-01-15", 0, "Essex Tech", "Non-league", "L", 1, 3, "Essex Sports Center", "Senior Brady Leonard recorded a hat trick with senior Jaydan Vargas assisting on all three scores to lead the Hawks (8-1-1) to a nonleague win at Essex Sports Center."],
+          ["2025-01-15", 0, "Essex Tech", "Non-league", "L", 1, 3, "Essex Sports Center", "Senior Brady Leonard recorded a hat trick with senior Jaydan Vargas assisting on all three scores to lead the Hawks (8-1-1) to a non-league win at Essex Sports Center."],
           ["2025-01-18", 0, "Peabody", "NEC", "T", 5, 5, "McVann-O'Keefe Rink"],
           [
             "2025-01-23",
@@ -492,7 +492,7 @@ const TEAMS = {
             1,
             5,
             "Edge Sports Center",
-            "Sophomore Matthew Savage, senior Charlie Siciliano, and senior James Nichol all scored once en route to a dominant nonleague win for the Buccaneers (13-2) at Edge Sports Center."
+            "Sophomore Matthew Savage, senior Charlie Siciliano, and senior James Nichol all scored once en route to a dominant non-league win for the Buccaneers (13-2) at Edge Sports Center."
           ],
           [
             "2025-02-08",
@@ -506,7 +506,7 @@ const TEAMS = {
             "Senior captain Leo Burdge defended the net to perfection behind two goals from junior London McDonald as the Magicians (14-2-1) grabbed a Northeastern League victory at O'Keefe Athletic Center."
           ],
           ["2025-02-12", 0, "Winthrop", "NEC", "W", 3, 2, "Larsen Rink", "Colby Medeiros tallied three first-period goals to spark the Falcons (5-10-2) who got 18 saves from freshman Foster Bittner in the Northeastern Dunn road win at Larsen Rink."],
-          ["2025-02-14", 1, "Amesbury", "Non-league", "L", 1, 4, "Bourque Arena", "Grady Stickney, Bodie Marcotte, Gavin Stickney, and Colin Brown each picked up a goal for the Redhawks (7-10-1) in a nonleague win. Nick Boothroyd picked up the win in net."],
+          ["2025-02-14", 1, "Amesbury", "Non-league", "L", 1, 4, "Bourque Arena", "Grady Stickney, Bodie Marcotte, Gavin Stickney, and Colin Brown each picked up a goal for the Redhawks (7-10-1) in a non-league win. Nick Boothroyd picked up the win in net."],
           [
             "2025-02-17",
             0,
@@ -865,9 +865,9 @@ const TEAMS = {
         games: [
           ["2025-12-13", 0, "Gloucester", "", "W", 7, 5, "Dorothy Talbot Rink"],
           ["2025-12-20", 1, "Peabody/Lynnfield/North Reading", "", "W", 3, 1, "Bourque Arena", "Asuka Keough scored twice for the Panthers (2-0-0) in the Northeastern win at Endicott."],
-          ["2025-12-23", 1, "Medfield", "", "W", 4, 2, "Bourque Arena", "Zoie Abell scored to break a 2-2 tie for the Panthers (3-0) en route to upsetting No. 13 Medfield in a nonleague win."],
-          ["2025-12-27", 1, "Wakefield", "", "W", 5, 2, "Bourque Arena", "Junior Emily Tibbetts set the tone with an early goal for BDI (4-0) en route to a nonleague win at Endicott College."],
-          ["2025-12-30", 0, "Wakefield", "", "L", 1, 2, "Stoneham Arena", "Olivia Raposa notched a goal and an assist, and Rita Bishop picked up her first varsity tally as the Warriors (3-3) won in nonleague play at Stoneham Arena."],
+          ["2025-12-23", 1, "Medfield", "", "W", 4, 2, "Bourque Arena", "Zoie Abell scored to break a 2-2 tie for the Panthers (3-0) en route to upsetting No. 13 Medfield in a non-league win."],
+          ["2025-12-27", 1, "Wakefield", "", "W", 5, 2, "Bourque Arena", "Junior Emily Tibbetts set the tone with an early goal for BDI (4-0) en route to a non-league win at Endicott College."],
+          ["2025-12-30", 0, "Wakefield", "", "L", 1, 2, "Stoneham Arena", "Olivia Raposa notched a goal and an assist, and Rita Bishop picked up her first varsity tally as the Warriors (3-3) won in non-league play at Stoneham Arena."],
           ["2026-01-03", 1, "Gloucester", "", "W", 5, 2, "Bourque Arena", "Asuka Keough and Emily Tibbetts each tallied a goal and assist and Zoie Abell added two assists for the Panthers (5-1-0) in the Northeast win."],
           [
             "2026-01-07",
@@ -892,7 +892,7 @@ const TEAMS = {
             0,
             3,
             "O'Brien Arena",
-            "Clare McCabe, Millie McDonald, and Claire McCoy (first career) supplied the scoring in a nonleague triumph for the Red & Black (7-5) at O'Brien Arena. Riley Pimentel secured the shutout."
+            "Clare McCabe, Millie McDonald, and Claire McCoy (first career) supplied the scoring in a non-league triumph for the Red & Black (7-5) at O'Brien Arena. Riley Pimentel secured the shutout."
           ],
           [
             "2026-01-22",
@@ -903,7 +903,7 @@ const TEAMS = {
             5,
             2,
             "Bourque Arena",
-            "Avery LeBlanc dished out four assists and Asuka Keough completed a 4-point night with two goals and two assists to lead the Panthers (9-3) to their first Colleen Ritzer Memorial Game win in five years. Meredith Johnston added two goals and an assist during a nonleague home win at Endicott College."
+            "Avery LeBlanc dished out four assists and Asuka Keough completed a 4-point night with two goals and two assists to lead the Panthers (9-3) to their first Colleen Ritzer Memorial Game win in five years. Meredith Johnston added two goals and an assist during a non-league home win at Endicott College."
           ],
           [
             "2026-01-24",
@@ -931,8 +931,8 @@ const TEAMS = {
           ["2026-02-03", 1, "Stoneham/Wilmington", "", "W", 6, 1, "Bourque Arena"],
           ["2026-02-07", 0, "Newburyport", "", "W", 4, 2, "Graf Rink"],
           ["2026-02-11", 1, "Winthrop", "", "W", 7, 1, "Bourque Arena", "Asuka Keough scored a hat trick to power the Panthers (14-3-0) to the Northeastern win, clinching the league title at Endicott."],
-          ["2026-02-14", 0, "Melrose", "", "L", 3, 4, "Flynn Memorial Rink", "Grace Doyle fired in a hat trick to power the Red Hawks (9-8-1) to the nonleague win at Flynn Memorial Rink."],
-          ["2026-02-16", 0, "Woburn", "", "L", 1, 3, "O'Brien Arena", "Aislin Grammer, Nora Kennedy, and Avery Tapp provided the scoring in a nonleague win for the No. 17 Tanners (14-5-0) at O'Brien Arena."],
+          ["2026-02-14", 0, "Melrose", "", "L", 3, 4, "Flynn Memorial Rink", "Grace Doyle fired in a hat trick to power the Red Hawks (9-8-1) to the non-league win at Flynn Memorial Rink."],
+          ["2026-02-16", 0, "Woburn", "", "L", 1, 3, "O'Brien Arena", "Aislin Grammer, Nora Kennedy, and Avery Tapp provided the scoring in a non-league win for the No. 17 Tanners (14-5-0) at O'Brien Arena."],
           [
             "2026-02-26",
             0,
@@ -969,7 +969,7 @@ const TEAMS = {
             2,
             4,
             "Breakaway Ice Center",
-            "Lucy Irwin led the way with two goals and one assist and Angie Cardillo tallied one goal and one assist to lead the Rams (1-0) to a nonleague win at Breakaway Ice Center. Sofia Powers also scored a goal and Sofia FloresQuero notched three assists in the winning effort."
+            "Lucy Irwin led the way with two goals and one assist and Angie Cardillo tallied one goal and one assist to lead the Rams (1-0) to a non-league win at Breakaway Ice Center. Sofia Powers also scored a goal and Sofia FloresQuero notched three assists in the winning effort."
           ],
           [
             "2024-12-21",
@@ -991,7 +991,7 @@ const TEAMS = {
             2,
             8,
             "Hallenborg Memorial Pavilion",
-            "Giovanna Gulinello logged a hat trick and added an assist, Kara Gambale provided a goal and two helpers, and Aly Roark and AJ Caterino scored their first varsity goals for the Lions (5-0-0) in the nonleague win at Hallenborg Pavilion. Nine players found their way onto the scoresheet for Billerica/Chelmsford."
+            "Giovanna Gulinello logged a hat trick and added an assist, Kara Gambale provided a goal and two helpers, and Aly Roark and AJ Caterino scored their first varsity goals for the Lions (5-0-0) in the non-league win at Hallenborg Pavilion. Nine players found their way onto the scoresheet for Billerica/Chelmsford."
           ],
           [
             "2024-12-27",
@@ -1024,7 +1024,7 @@ const TEAMS = {
             3,
             6,
             "Armstrong Arena",
-            "Jordan Berry lit the lamp twice and Sabrina Andrews, Abigail Gabriel, Ava Grennell, and Emerson Spinale each tacked on a score to lift Plymouth (4-2) to a nonleague win at Armstrong Arena."
+            "Jordan Berry lit the lamp twice and Sabrina Andrews, Abigail Gabriel, Ava Grennell, and Emerson Spinale each tacked on a score to lift Plymouth (4-2) to a non-league win at Armstrong Arena."
           ],
           [
             "2025-01-04",
@@ -1075,7 +1075,7 @@ const TEAMS = {
           ["2025-01-25", 1, "Peabody/Lynnfield/North Reading", "", "L", 0, 3, "Bourque Arena"],
           ["2025-01-29", 0, "Medford/Malden", "", "L", 1, 2, "LoConte Rink", "Alessandra Madarese provided a goal and assist and Sarah Aborn added the other tally for the Mustangs (5-9-0) in the Northeastern win at LoConte Rink."],
           ["2025-02-01", 0, "Marblehead", "", "W", 9, 3, "O'Keefe Center, Salem State", "Meredith Johnston and Bradie Arnold each tallied hat tricks for the Panthers (5-10-0) in the Northeastern win at O'Keefe Athletic Center."],
-          ["2025-02-05", 1, "Melrose", "", "W", 4, 3, "Overtime · Bourque Arena", "Morgan Linskey netted the winner in overtime for the Panthers (6-10-0) in a nonleague triumph at Endicott College. Asuka Keough scored twice for Beverly/Danvers."],
+          ["2025-02-05", 1, "Melrose", "", "W", 4, 3, "Overtime · Bourque Arena", "Morgan Linskey netted the winner in overtime for the Panthers (6-10-0) in a non-league triumph at Endicott College. Asuka Keough scored twice for Beverly/Danvers."],
           [
             "2025-02-08",
             1,
