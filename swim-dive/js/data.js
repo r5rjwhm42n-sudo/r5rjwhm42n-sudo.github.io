@@ -44,7 +44,7 @@ const TEAMS = {
     short: "Varsity",
     headCoach: "Meghan Beaulieu",
     heroTitle: "Falcons open with a 99–85 win at Peabody",
-    preview: "The co-ed swimming and diving team opened with a 99–85 win at Peabody on Thursday, Dec. 17. Next is the NEC diving meet at the Peabody YMCA on Saturday, Dec. 19, then a dual at Marblehead on Wednesday, Dec. 23. Three home meets at St. John's Prep follow in January.",
+    preview: "The co-ed swimming and diving team opened with a 99–85 win at Peabody on Thursday, Dec. 17. Next is a dual at Marblehead on Wednesday, Dec. 23. Three home meets at St. John's Prep follow in January.",
     stripTile: ["State tournament", "D2 North", "Boys and girls · MIAA"],
     noScheduleNote: "This winter's meets haven't been posted yet. Practice began Monday, Nov. 30 at St. John's Prep.",
     scheduleNote: "The schedule can change. The NEC meet and the MIAA state meets follow for swimmers and divers who qualify.",

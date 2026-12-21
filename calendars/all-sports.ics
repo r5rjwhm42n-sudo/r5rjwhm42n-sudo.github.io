@@ -2602,10 +2602,14 @@ UID:gymnastics-2@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261220T120000
 DURATION:PT2H
-SUMMARY:Danvers Gymnastics vs Masconomet
+SUMMARY:Danvers Gymnastics vs Masconomet (L 128–135.45)
 LOCATION:Yellow Jackets Gymnastics\, Peabody
-DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
- alconsathletics.org/gymnastics/#schedule
+DESCRIPTION:Northeastern Conference\nFinal: Danvers 128\, Masconomet 135.45
+ \nMasconomet won the Falcons' home opener 135.45–128. Senior Delainy Mur
+ phy won the all-around with a 36.95\, taking first on vault (9.4)\, tying 
+ for first on floor (9.3) and finishing second on bars (9.45) and beam (8.8
+ ).\nSchedule and results: https://danversfalconsathletics.org/gymnastics/#
+ schedule
 URL:https://danversfalconsathletics.org/gymnastics/#schedule
 END:VEVENT
 BEGIN:VEVENT
