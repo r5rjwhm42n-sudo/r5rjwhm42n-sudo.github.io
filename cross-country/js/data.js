@@ -436,7 +436,7 @@ const MILESTONES = [
   { year: "2023", text: "The boys win the MIAA 2B divisional meet (71 points, with William Conklin, Jonathan Rooney and Sean Moore 5th, 6th and 7th), then the MIAA Division II state championship with 92 points: Moore 4th in 16:10.90, Rooney 10th and Conklin 12th." },
   { year: "2024", text: "Will Conklin is named NEC Boys Cross Country Runner of the Year and runs 15:53.1, the fastest 5K on the program's all-time list. He is 2nd at the Division 2B meet that November and 4th at the MIAA Meet of Champions (15:57.77), and the girls place 4th at Division 2B with 144 points." },
   { year: "2025", text: "The girls go 5–2 and win the NEC Lynch Division. Grace Conklin is named NEC All-Conference. At the MIAA's Division 2 meet the girls are 6th with 209 points, led by Conklin in 8th (20:53.44) and Madyson Danish in 15th, and Conklin runs 19:55.28 for 24th at the Meet of Champions." },
-  { year: "2026", text: "Marcus Morais wins two races, at Salem and at home against Saugus/Winthrop, and the boys take a 28–29 thriller at Salem, their first dual-meet win since 2024. Grace Conklin makes the All-NEC team for the second straight year, then runs 19:36.3 at the Division 2 meet, fourth on the girls' all-time 5K list, to qualify for the MIAA state meet as an individual. She finishes 34th at the MIAA Meet of Champions on Nov. 21 (20:44.17). Conklin and Madyson Danish are named Salem News all-stars." }
+  { year: "2026", text: "Marcus Morais wins two races, at Salem and at home against Saugus/Winthrop, and the boys take a 28–29 thriller at Salem, their first dual-meet win since 2024. Grace Conklin makes the All-NEC team for the second straight year, then runs 19:36.3 at the Division 2 meet, fourth on the girls' all-time 5K list, to qualify for the MIAA state meet as an individual. She finishes 34th at the MIAA Meet of Champions on Nov. 21 (20:44.17). Conklin, Madyson Danish and Marcus Morais are named Salem News all-stars." }
 ];
 
 const STANDOUTS = [
@@ -464,6 +464,7 @@ const STANDOUTS = [
    --------------------------------------------------------------------- */
 const src = (id) => MEETS.find((m) => m.id === id).sources[0].url;
 const NEWS = [
+  { title: "Morais named a Salem News all-star", sub: "All-stars", date: "Dec. 21, 2026", url: SN + "salem-news-2026-boys-cross-country-all-star-team/article_6bf31d7e-648d-4f4f-9728-f9ad31cc1c07.html" },
   { title: "Conklin, Danish named Salem News all-stars", sub: "All-stars", date: "Dec. 18, 2026", url: SN + "salem-news-2026-girls-cross-country-all-star-team/article_13d7bd24-a4ff-4d1f-9cd9-105b2b7cbb17.html" },
   { title: "Conklin named All-NEC again", sub: "All-conference", date: "Nov. 4, 2026", url: SN + "beverlys-corbett-mascos-hamlin-named-nec-cross-country-runners-of-the-year/article_7a7115d9-9bef-4c13-8381-171422d7676a.html" },
   { title: "NEC Championship Meet", sub: "Meet roundup", date: "Oct. 31, 2026", url: src(7) },
