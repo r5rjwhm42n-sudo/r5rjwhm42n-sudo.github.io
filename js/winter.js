@@ -149,7 +149,12 @@
     }));
     return { ...p, pos: p.pos || [], totals, games: t.games, log };
   });
-  const logLine = (line) => STATS.filter(([key]) => line[key]).map(([key, , word]) => plural(line[key], word)).join(", ") || "Played";
+  // "two 3-pointers", not "2 3-pointers": spell out a count that sits next to a word starting with a digit
+  const NUMWORD = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"];
+  const logLine = (line) => STATS.filter(([key]) => line[key]).map(([key, , word]) => {
+    const s = plural(line[key], word);
+    return /^\d/.test(word) && NUMWORD[line[key]] ? s.replace(/^\d+/, NUMWORD[line[key]]) : s;
+  }).join(", ") || "Played";
   const hasStats = PLAYERS.some((p) => Object.keys(p.totals).length);
 
   /* ---------- Top bar, header, schedule strip ---------- */
