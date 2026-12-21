@@ -2,6 +2,9 @@
    DANVERS FALCONS WRESTLING — SITE DATA
    ---------------------------------------------------------------------
    This is the ONLY file you need to edit to update the site.
+   No visible text says where information came from: no "per the Salem
+   News", "according to MaxPreps" or "(X's schedule)" in summaries,
+   notes or captions. Sources go only in a game's sources array.
    Anything set to null (or left as an empty list) is simply left off
    the site until it is known.
 

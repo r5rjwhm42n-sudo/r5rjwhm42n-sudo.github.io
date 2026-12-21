@@ -2,6 +2,9 @@
    DANVERS FALCONS BASKETBALL — SITE DATA (boys and girls)
    ---------------------------------------------------------------------
    This is the ONLY file you need to edit to update the site.
+   No visible text says where information came from: no "per the Salem
+   News", "according to MaxPreps" or "(X's schedule)" in summaries,
+   notes or captions. Sources go only in a game's sources array.
    Anything set to null (or left as an empty list) is simply left off
    the site until it is known.
 
@@ -104,10 +107,12 @@ const TEAMS = {
         notes: ["One of Danvers' 50 points isn't credited to a player in the box score"],
         sources: [{ label: "Box score (MaxPreps)", url: "https://www.maxpreps.com/ma/basketball/game/danvers-vs-essex-north-shore-agric-and-tech-school-hathorne/12-16-2026/?c=0ec05dc1-d839-45da-b7cf-0ae9aca7c2ff&tab=Stats" }] },
       { id: 4, tickets: { label: "Buy tickets", note: "Winthrop sells tickets online on GoFan.", url: "https://gofan.co/event/7146891?schoolId=MA14553" }, date: "2026-12-18T18:30", opponent: "Winthrop", mascot: "Vikings", home: false, league: true, site: "Winthrop High School, Winthrop", result: "W", us: 39, them: 31,
-        summary: "Danvers won its Northeastern Conference opener 39–31 at Winthrop, its second straight win.",
-        notes: [] },
+        stats: { "Cole Andrews": { pts: 12, reb: 3, tpm: 2 }, "Maher Bourote": { pts: 6, reb: 7, stl: 3 }, "Matthew McCrea": { pts: 5, reb: 3, ast: 4, stl: 3, tpm: 1 }, "Miguelangel Mendez Moreno": { pts: 5, reb: 8 }, "Reece Leshin": { pts: 4, reb: 3, ast: 1, stl: 1 }, "Camden Sillars": { pts: 3, stl: 1, tpm: 1 }, "Andrew Dos Santos": { pts: 2, reb: 3, ast: 1 }, "Max Burke": { pts: 2, ast: 2, stl: 2 }, "Adrian Shehu": {} },
+        summary: "Danvers won its Northeastern Conference opener 39–31 at Winthrop, its second straight win. Cole Andrews led the Falcons with 12 points and two 3-pointers, Maher Bourote had 6 points, 7 rebounds and 3 steals, Miguelangel Mendez Moreno pulled down 8 rebounds, and Matthew McCrea added 4 assists and 3 steals.",
+        notes: [],
+        sources: [{ label: "Box score (MaxPreps)", url: "https://www.maxpreps.com/ma/basketball/game/danvers-vs-winthrop/12-18-2026/?c=52cdb6e6-d31e-4ab7-a1fb-73af2e3d94d1&tab=Stats" }] },
       { id: 5, date: "2026-12-28T16:30", opponent: "Excel Academy", home: false, league: false, site: "Gloucester High School Field House, Gloucester", result: null, neutral: true, tag: "Holiday tournament",
-        notes: ["Opening round of the holiday tournament at Gloucester High; host Gloucester plays Salem Academy at 6 p.m. (Gloucester's NFHS Network schedule)"] },
+        notes: ["Opening round of the holiday tournament at Gloucester High; host Gloucester plays Salem Academy at 6 p.m."] },
       {
         id: 6,
         date: "2026-12-29T16:30",
@@ -595,7 +600,7 @@ const TEAMS = {
         sources: [{ label: "Box score (MaxPreps)", url: "https://www.maxpreps.com/ma/basketball/girls/game/danvers-vs-melrose-red-hawks/12-14-2026/?c=22869f35-40cc-4132-a2b1-f4ce187b5013&tab=Stats" },
           { label: "MaxPreps game report (team stats)", url: "https://www.maxpreps.com/news/bHd2ENiBo0OPNZrvWuFG8A/annabel-boyd-game-report-@-melrose.htm" }] },
       { id: 4, tickets: { label: "Buy tickets", note: "Danvers sells tickets on GoFan: $7 for adults, $5 for students and seniors.", url: "https://gofan.co/event/7166511?schoolId=MA14553" }, spotlight: { kicker: "Home opener", blurb: "The defending Northeastern Conference champions play their first regular-season home game since a 19–2 season, the best in program history." }, watch: "https://www.youtube.com/watch?v=gJqEj8l7y1o", watchBy: "DCAT (YouTube)", watchNote: "Danvers Community Access Television streams the game free on YouTube. The NFHS Network carries it too, with a subscription.", date: "2026-12-18T18:30", opponent: "Winthrop", mascot: "Vikings", home: true, league: true, site: "Danvers High School Gym, Danvers", result: "W", us: 59, them: 26,
-        summary: "The defending conference champions won their home opener 59–26 over Winthrop.",
+        summary: "The defending conference champions won their home opener 59–26 over Winthrop. Annabel Boyd led the Falcons with 17 points, and Kyla Moroney had 7 rebounds and 4 assists.",
         notes: [] },
       { id: 5, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gam80b8b571d4", date: "2026-12-28T17:00", opponent: "Hamilton-Wenham", mascot: "Generals", home: true, league: false, site: "Danvers High School Gym, Danvers", result: null },
       {

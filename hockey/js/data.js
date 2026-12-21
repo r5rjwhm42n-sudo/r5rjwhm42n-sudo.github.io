@@ -3,6 +3,9 @@
    boys, and the girls co-op team with Beverly and Ipswich
    ---------------------------------------------------------------------
    This is the ONLY file you need to edit to update the site.
+   No visible text says where information came from: no "per the Salem
+   News", "according to MaxPreps" or "(X's schedule)" in summaries,
+   notes or captions. Sources go only in a game's sources array.
    Anything set to null (or left as an empty list) is simply left off
    the site until it is known.
 
@@ -82,7 +85,8 @@ const TEAMS = {
       { id: 2, spotlight: { kicker: "Crosstown game", blurb: "After Monday's 2–2 overtime tie with Somerville, the Falcons look for their first win against Essex Tech, whose campus is also in Danvers." }, date: "2026-12-16T18:30", opponent: "Essex Tech", mascot: "Hawks", home: false, league: false, site: "Essex Sports Center, Middleton", result: "L", us: 0, them: 8,
         summary: "Essex Tech beat the Falcons 8–0 at the Essex Sports Center in Middleton, two days after Danvers opened with a 2–2 tie against Somerville." },
       { id: 3, tickets: { label: "Buy tickets", note: "Saugus sells tickets online on GoFan.", url: "https://gofan.co/event/7142652?schoolId=MA14553" }, date: "2026-12-19T19:30", opponent: "Saugus", mascot: "Sachems", home: false, league: true, site: "Kasabuski Rink, Saugus", result: "L", us: 3, them: 5,
-        summary: "Saugus beat the Falcons 5–3 in the Northeastern Conference opener at Kasabuski Rink.",
+        line: { us: [2, 1, 0], them: [2, 1, 2] },
+        summary: "Saugus beat the Falcons 5–3 in the Northeastern Conference opener at Kasabuski Rink. The teams were tied 2–2 after one period and 3–3 after two before Saugus scored twice in the third.",
         notes: [] },
       { id: 4, tickets: { label: "Buy tickets", note: "Danvers sells tickets on GoFan: $7 for adults, $5 for students and seniors.", url: "https://gofan.co/event/7166540?schoolId=MA14553" }, spotlight: { kicker: "Conference home opener", blurb: "The Falcons host Winthrop at Bourque Arena in their first Northeastern Conference home game, three days before the Cape Ann Savings Bank Holiday Tournament." }, date: "2026-12-23T15:30", opponent: "Winthrop", mascot: "Vikings", home: true, league: true, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },
       {
@@ -97,7 +101,7 @@ const TEAMS = {
         result: null,
         neutral: true,
         tag: "Cape Ann Savings Bank Holiday Tournament",
-        notes: ["First round of the Cape Ann Savings Bank Holiday Tournament at Gloucester's Talbot Rink", "Host Gloucester plays Medfield in the other first-round game at 6 p.m. (Gloucester's NFHS Network schedule)", "A championship or consolation game follows on Sunday, Dec. 27"]
+        notes: ["First round of the Cape Ann Savings Bank Holiday Tournament at Gloucester's Talbot Rink", "Host Gloucester plays Medfield in the other first-round game at 6 p.m.", "A championship or consolation game follows on Sunday, Dec. 27"]
       },
       {
         id: 6,

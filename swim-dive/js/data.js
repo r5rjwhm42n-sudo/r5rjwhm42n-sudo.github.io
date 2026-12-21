@@ -2,6 +2,9 @@
    DANVERS FALCONS SWIM & DIVE — SITE DATA
    ---------------------------------------------------------------------
    This is the ONLY file you need to edit to update the site.
+   No visible text says where information came from: no "per the Salem
+   News", "according to MaxPreps" or "(X's schedule)" in summaries,
+   notes or captions. Sources go only in a game's sources array.
    Anything set to null (or left as an empty list) is simply left off
    the site until it is known.
 
@@ -86,7 +89,7 @@ const TEAMS = {
         resultsNote: "Places from coach Meghan Beaulieu's meet recap, which doesn't include times.",
         notes: [],
         sources: [{ label: "Coach Meghan Beaulieu's meet recap", url: null }] },
-      { id: 9, date: "2026-12-19T13:00", name: "NEC diving meet", opponent: "Gloucester and six more teams", home: false, league: true, site: "Peabody YMCA, Peabody", result: null, notes: ["The Northeastern Conference diving meet at the Torigian Family YMCA in Peabody, with seven teams"] },
+      { id: 9, date: "2026-12-19T13:00", name: "NEC diving meet", opponent: "Gloucester and six more teams", home: false, league: true, site: "Peabody YMCA, Peabody", result: null, resultNote: "Score not posted yet", notes: ["The Northeastern Conference diving meet at the Torigian Family YMCA in Peabody, with seven teams"] },
       { id: 2, date: "2026-12-23T16:00", opponent: "Marblehead", mascot: "Magicians", home: false, league: true, site: "Lynch/van Otterloo YMCA, Marblehead", result: null },
       { id: 3, date: "2027-01-06T19:00", opponent: "Swampscott", mascot: "Big Blue", home: false, league: true, site: "Jewish Community Center, Marblehead", result: null },
       { id: 4, date: "2027-01-07T20:00", opponent: "Hamilton-Wenham", mascot: "Generals", home: false, league: true, site: "Gordon College, Wenham", result: null },

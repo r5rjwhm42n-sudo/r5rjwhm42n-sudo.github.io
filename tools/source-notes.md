@@ -923,3 +923,18 @@ Still in the data files, but not shown on the pages:
 
 - Was: The school's schedule has changed this meet more than once: it was listed at Marblehead, then at Triton, and is back at Marblehead
   Now: This meet has moved more than once, from Marblehead to Triton and back to Marblehead. Check before you go
+
+## Dec. 21, 2026 update
+
+- basketball/js/data.js (boys, Dec. 28 Excel Academy):
+  - Was: "...host Gloucester plays Salem Academy at 6 p.m. (Gloucester's NFHS Network schedule)"
+  - Now: "...host Gloucester plays Salem Academy at 6 p.m."
+  - Also on Gloucester's MaxPreps schedule (Dec. 28, 6 p.m. vs Salem Academy Charter).
+- hockey/js/data.js (boys, Dec. 26 Cape Ann Savings Bank Holiday Tournament):
+  - Was: "Host Gloucester plays Medfield in the other first-round game at 6 p.m. (Gloucester's NFHS Network schedule)"
+  - Now: "Host Gloucester plays Medfield in the other first-round game at 6 p.m."
+  - Also on Gloucester's MaxPreps schedule (Dec. 26, 6 p.m. vs Medfield).
+- New facts and where they came from:
+  - Boys basketball Dec. 18 at Winthrop, per-player box score: the MaxPreps box score, which the team entered. The season totals match the MaxPreps season stats page.
+  - Girls basketball Dec. 18 vs Winthrop: MaxPreps game page "Top Performers" (Boyd 17 points; Moroney 7 rebounds, 4 assists). The full box score isn't entered yet.
+  - Boys hockey Dec. 19 at Saugus, goals by period (2-1-0 vs 2-1-2): the MaxPreps game page, with the score entered by Saugus.
