@@ -262,6 +262,8 @@ table.sheet td:first-child { color: var(--muted); font-weight: 700; }
 table.sheet tbody tr:hover td { background: #f3f6fd; }
 @media (max-width: 560px) {
   table.box { font-size: 13.5px; }
+  .leader > div:last-child { min-width: 0; }
+  .leader .who { font-size: clamp(22px, 7vw, 28px); overflow-wrap: anywhere; }
   table.box th, table.box td { padding: 6px 5px; }
   table.sheet th { padding: 0; }
   .modal-body table.full td:first-child { min-width: 104px; max-width: 104px; white-space: normal; line-height: 1.2; }
