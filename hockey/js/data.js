@@ -16,6 +16,7 @@
      result: "W" / "L" / "T" (null until it's played), us, them
      line:   { us: [1, 2, 0], them: [0, 1, 1] }   goals by period (a 4th number = overtime)
      stats:  { "Player Name": { g: 2, a: 1 }, "Goalie Name": { sv: 27 } }   adds up into the roster
+     goals:  [["1st", "4:40", "them", "Scorer", "Assist, Assist"], ...]   every goal in order ("us" or "them"), with the time into the period
      summary: a short recap    notes: ["bullet", ...]    sources: [{ label, url }]
      watch: the game's own stream page (an NFHS Network event, a Hudl broadcast) · watchNote: a line under
             its Watch button. It shows as Live stream before and Replay after; replay: (replayBy:) overrides.
@@ -86,7 +87,18 @@ const TEAMS = {
         watch: "https://www.youtube.com/watch?v=y8Sjg31ztoA", watchBy: "DCAT (YouTube)",
         watchNote: "Danvers Community Access Television streams the game live on YouTube; the same video is the replay afterward." },
       { id: 2, spotlight: { kicker: "Crosstown game", blurb: "After Monday's 2–2 overtime tie with Somerville, the Falcons look for their first win against Essex Tech, whose campus is also in Danvers." }, date: "2026-12-16T18:30", opponent: "Essex Tech", mascot: "Hawks", home: false, league: false, site: "Essex Sports Center, Middleton", result: "L", us: 0, them: 8,
-        summary: "Essex Tech beat the Falcons 8–0 at the Essex Sports Center in Middleton, two days after Danvers opened with a 2–2 tie against Somerville. Sophomore Marco Terranova scored his first varsity goal and senior goalie Logan Prifti had his first varsity shutout for the Hawks." },
+        summary: "Essex Tech beat the Falcons 8–0 at the Essex Sports Center in Middleton, two days after Danvers opened with a 2–2 tie against Somerville. Braydon Connors had two goals and two assists for the Hawks, sophomore Marco Terranova scored his first varsity goal, and senior goalie Logan Prifti stopped all 12 Danvers shots for his first varsity shutout.",
+        line: { us: [0, 0, 0], them: [3, 4, 1] },
+        goals: [
+          ["1st", "4:40", "them", "Ryan Wilson", "Chase Austin, Tyler McMahon"],
+          ["1st", "9:25", "them", "Joe Dresser", "Braydon Connors"],
+          ["1st", "13:49", "them", "Liam Foti", "Tyler McMahon"],
+          ["2nd", "0:27", "them", "Braydon Connors", "Ryan Wilson"],
+          ["2nd", "8:10", "them", "Chase Austin", "Tyler McMahon"],
+          ["2nd", "12:17", "them", "Braydon Connors", "Ryan Wilson"],
+          ["2nd", "13:42", "them", "Marco Terranova", "Andre Rosales, Griffin Weir"],
+          ["3rd", "5:07", "them", "Chase Austin", "Braydon Connors"]
+        ] },
       { id: 3, tickets: { label: "Buy tickets", note: "Saugus sells tickets online on GoFan.", url: "https://gofan.co/event/7142652?schoolId=MA14553" }, date: "2026-12-19T19:30", opponent: "Saugus", mascot: "Sachems", home: false, league: true, site: "Kasabuski Rink, Saugus", result: "L", us: 3, them: 5,
         line: { us: [2, 1, 0], them: [2, 1, 2] },
         summary: "Saugus beat the Falcons 5–3 in the Northeastern Conference opener at Kasabuski Rink. The teams were tied 2–2 after one period and 3–3 after two before Saugus scored twice in the third.",

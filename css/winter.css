@@ -284,3 +284,8 @@ table.sheet tbody tr:hover td { background: #f3f6fd; }
   table.sheet td:nth-child(2) { min-width: 118px; max-width: 118px; white-space: normal; line-height: 1.2; }
 }
 @media (max-width: 350px) { table.back th, table.back td { padding-left: 5px; padding-right: 5px; } table.back th { letter-spacing: .02em; } }
+/* a hockey popup's goals: period over the time, scorer over the team and assists, running score */
+.goal-list small { display: block; font-size: 13px; font-weight: 400; line-height: 1.4; letter-spacing: 0; text-transform: none; color: var(--muted); font-variant-numeric: tabular-nums; }
+.modal-body .goal-list .row .q { flex: none; width: 52px; min-width: 52px; }
+.goal-list .by { flex: 1; min-width: 0; }
+.goal-list .run { flex: none; font-family: var(--display); font-weight: 800; font-size: 20px; white-space: nowrap; }

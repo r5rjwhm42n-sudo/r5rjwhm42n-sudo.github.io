@@ -981,3 +981,5 @@ Still in the data files, but not shown on the pages:
 - Owen Swanton isn't on the 2026-27 boys hockey team (the site owner says he changed schools). Don't list him as returning; his 2025-26 results and honors stay.
 - Hockey player stats checked on Dec. 22 and not posted anywhere: MaxPreps (Danvers, Saugus, Beverly: "Player Stats Not Entered"), MyHockeyLive (the stat columns are blank for all 13 seasons of both teams), Globe game reports and daily leaders, The Daily Item.
 - "Late flurry not enough as GHS girls fall to Beverly" is the 7-5 game of Dec. 13, 2025, not the Dec. 11, 2026 opener.
+- Boys hockey at Essex Tech, Dec. 16: goals, times, assists, period scores and Prifti's 12 saves are from the Neutral Zone box score (neutralzone.com/masshs-boys/box-score/?game_id=9509). MyHockeyLive's team sheet says 5-1; the Boston Globe and Neutral Zone both have 8-0, so 8-0 stays. Danvers' own goalie saves aren't listed. Neutral Zone has no Danvers scorers for 2026-27 yet and asks automated readers to wait five minutes between pages.
+- masshshockey.com's robots.txt turns away automated readers, so it isn't used. YouTube asks for a bot check from here.

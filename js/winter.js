@@ -397,6 +397,14 @@
           <tr><td>${esc(US)}</td>${g.line.us.map((n) => `<td>${n}</td>`).join("")}<td>${g.us}</td></tr>
           <tr><td>${esc(g.opponent)}</td>${g.line.them.map((n) => `<td>${n}</td>`).join("")}<td>${g.them}</td></tr></table>`;
     }
+    /* goals: [[period, time into it, "us" | "them", scorer, assists], ...] with the running score, Danvers first */
+    if (g.goals?.length) {
+      let us = 0, them = 0;
+      body += `<h4>Goals</h4><div class="plays goal-list">${g.goals.map(([per, at, side, who, from]) => {
+        if (side === "us") us++; else them++;
+        return `<div class="row"><span class="q">${esc(per)}<small>${esc(at)}</small></span><span class="by"><b>${esc(who)}</b><small>${esc(side === "us" ? US : g.opponent)}${from ? ` · ${from.includes(",") ? "Assists" : "Assist"}: ${esc(from)}` : ""}</small></span><span class="run">${us}–${them}</span></div>`;
+      }).join("")}</div>`;
+    }
     const lines = Object.entries(g.stats || {});
     if (g.box) body += `<h4>${esc(US)} ${esc(S.boxTitle)}</h4>${BOX.popup(g)}`;
     else if (lines.length) {
