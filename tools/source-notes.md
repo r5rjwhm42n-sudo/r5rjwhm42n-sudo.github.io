@@ -968,3 +968,8 @@ Still in the data files, but not shown on the pages:
 - 2025 lines: Wise 20 of 38, 403 yards, 5 TD and Zach Fultz 200 carries, 1,120 yards, 16 TD are the "returning leaders" in the Salem News 2026 preview. Its opener story gives Fultz's 1,120 as "a year ago". No 2025 interception number was found.
 - Opener: Tim Nikiforov's 21 yards and Matt Nikiforov's 8 add up to Wise's 29. Three of the 28 completions (17 yards) have no named receiver.
 - The rushing chart and the season story's rushing bars use season totals only. Not every game has a published yardage line, so don't go back to per-game bars.
+- Basketball box scores (box: in basketball/js/data.js, Dec. 22): each game's "Stats" tab on MaxPreps, which the team enters. Shooting, offensive and defensive rebounds, turnovers, fouls, deflections.
+  - Checked: each player's makes give the points on file, offensive plus defensive rebounds give the rebounds on file, each game's players add up to its team line, and the games add up to the season sheet (590 comparisons, no differences).
+  - Girls Dec. 18 vs Winthrop: the Stats tab says "No Stats", so the line is the season sheet minus Dec. 11 and Dec. 14. Fouls and deflections for that game aren't known, so the girls have no deflections high.
+  - Kendall Murphy's fouls are blank on Dec. 11 and Dec. 14, so they show as a dash.
+  - Not listed anywhere: quarter scores, minutes.

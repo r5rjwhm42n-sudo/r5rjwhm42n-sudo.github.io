@@ -237,6 +237,19 @@ table.box { width: 100%; border-collapse: collapse; font-variant-numeric: tabula
 table.box th, table.box td { padding: 6px 8px; text-align: center; border-bottom: 1px solid var(--line); white-space: nowrap; }
 table.box th { font-size: 12px; letter-spacing: .08em; color: var(--muted); }
 table.box tr.tot td { border-top: 2px solid var(--line); border-bottom: 0; font-weight: 700; color: var(--royal); }
+table.full td:first-child, table.full th:first-child { text-align: left; font-weight: 700; position: sticky; left: 0; background: var(--white); }
+table.full td:first-child, table.sheet td:nth-child(2) { background-clip: padding-box; }  /* a sticky name cell keeps its row line */
+table.full tbody tr:hover td { background: #f3f6fd; }
+table.full .linkish { padding: 6px 0; border: 0; background: none; font: inherit; font-weight: 700; color: var(--royal); cursor: pointer; text-align: left; }
+table.full .linkish:hover { text-decoration: underline; }
+.tile .d .holder { display: block; }
+.tile .d .holder + .holder { margin-top: 6px; }
+.modal-body table.full { font-size: 14px; }
+.modal-body table.full th, .modal-body table.full td { padding: 6px 4px; }
+.modal-body table.full th { letter-spacing: .04em; }
+.modal-body table.full td:first-child { max-width: 150px; white-space: normal; line-height: 1.2; }
+.modal-body .box-key { margin-top: 8px; font-size: 13px; color: var(--muted); }
+.player-log .shoot { display: block; margin-top: 2px; font-size: 13px; color: var(--muted); }
 table.sheet th { padding: 0; }
 table.sheet th button { width: 100%; min-height: 40px; padding: 9px 6px; border: 0; background: none; font: inherit; font-size: 12px; font-weight: 700; letter-spacing: .06em; color: var(--muted); cursor: pointer; white-space: nowrap; }
 table.sheet th button:hover { color: var(--royal); }
@@ -251,5 +264,6 @@ table.sheet tbody tr:hover td { background: #f3f6fd; }
   table.box { font-size: 13.5px; }
   table.box th, table.box td { padding: 6px 5px; }
   table.sheet th { padding: 0; }
+  .modal-body table.full td:first-child { min-width: 104px; max-width: 104px; white-space: normal; line-height: 1.2; }
   table.sheet td:nth-child(2) { min-width: 118px; max-width: 118px; white-space: normal; line-height: 1.2; }
 }

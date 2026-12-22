@@ -439,6 +439,20 @@
     .game .opp .opp-badge { width: 38px; height: 38px; font-size: 15px; margin: -6px 10px 0 0; }
     .modal-head h2 .opp-badge { margin: -6px 12px 0 0; }
     .scoreline .team .opp-badge { order: 2; }
+    /* on a phone each logo sits over its team's name, so a long name wraps instead of running off the popup */
+    @media (max-width: 560px) {
+      .modal .scoreline { grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 8px; align-items: start; }
+      .modal .scoreline .team, .modal .scoreline .team:last-child { flex-direction: column; justify-content: flex-start; text-align: center; gap: 7px; min-width: 0; font-size: clamp(14px, 4.4vw, 18px); line-height: 1.05; }
+      .modal .scoreline .team img, .modal .scoreline .team .opp-badge { display: grid; order: -1; width: 42px; height: 42px; flex: none; }
+      .modal .scoreline .nums { font-size: clamp(34px, 11vw, 46px); }
+      .modal .scoreline .nums i { margin: 0 4px; }
+      .modal .modal-head h2 { overflow-wrap: break-word; }
+      .modal-body table.line th, .modal-body table.line td { padding-left: 4px; padding-right: 4px; }
+      .modal-body table.line { font-size: clamp(14px, 4.2vw, 16px); }
+      .modal-body .plays .row > * { min-width: 0; }
+      .modal-body .plays .row .q { flex: 0 1 auto; white-space: normal; max-width: 36%; }
+      .modal-body .plays .row .sc { flex: none; }
+    }
     .dfa-btn svg, .dfa-share svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex: none; }
     .dfa-share { display: inline-flex; align-items: center; gap: 8px; margin-top: 16px; font: 800 16px/1 var(--display); letter-spacing: .1em; text-transform: uppercase;
       padding: 10px 17px 9px; border: 0; border-radius: 4px; background: #f0b429; color: #0b1f4d; cursor: pointer;

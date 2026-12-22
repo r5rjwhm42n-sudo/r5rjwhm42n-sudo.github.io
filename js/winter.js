@@ -102,6 +102,7 @@
   const placing = (g) => `${g.place}${g.score != null ? ` · ${g.score}` : ""}`;
   const plural = (n, word) => `${n} ${word}${n === 1 ? "" : word.endsWith("s") ? "es" : "s"}`;
   const cap = (s) => s[0].toUpperCase() + s.slice(1);
+  const slash = (name) => esc(name).replace(/\//g, "/<wbr>");   // a co-op name may wrap after its slashes
   const last = (name) => name.split(" ").slice(1).join(" ") || name;
   const initials = (name) => name.split(" ").map((w) => w[0]).join("").slice(0, 2);
   const tile = ([k, v, d]) => `<div class="card tile"><div class="k">${k}</div><div class="v count ${String(v).length > 8 ? "long" : ""}">${v}</div><div class="d">${String(d).replace(/([A-Za-z])\/([A-Za-z])/g, "$1/<wbr>$2")}</div></div>`;   // a co-op name ("Hamilton-Wenham/Manchester Essex") may wrap after its slash
@@ -218,6 +219,66 @@
     };
   })();
 
+  /* ---------- Basketball's full box scores (a game's box: in data.js): the game popup, the player cards,
+     the single-game highs and the team's numbers game by game ---------- */
+  const BOX = (() => {
+    const K = ["fgm", "fga", "tpm", "tpa", "ftm", "fta", "oreb", "dreb", "to", "pf", "defl"];
+    const rowsOf = (g) => Object.entries(g.box || {}).map(([name, r]) => {
+      const st = g.stats?.[name] || {};
+      return { name, ...Object.fromEntries(K.map((k, i) => [k, r[i] ?? null])), ast: st.ast || 0, stl: st.stl || 0, blk: st.blk || 0 };
+    });
+    const pts = (x) => 2 * x.fgm + x.tpm + x.ftm, reb = (x) => x.oreb + x.dreb;
+    const add = (list, name) => ({ name, ...Object.fromEntries([...K, "ast", "stl", "blk"].map((k) => [k, list.some((x) => x[k] == null) ? null : list.reduce((n, x) => n + x[k], 0)])) });
+    const made = (m, a) => (a ? `${m}–${a}` : "0–0"), pct = (m, a) => (a ? `${Math.round((m / a) * 100)}%` : "—"), val = (v) => v ?? "—";
+    const games = played.filter((g) => g.box);
+    const table = (head, body, foot) => `<table class="box full"><thead><tr>${head.map((h) => `<th>${h}</th>`).join("")}</tr></thead>
+        <tbody>${body.map((r) => `<tr>${r.map((v) => `<td>${v}</td>`).join("")}</tr>`).join("")}</tbody>
+        <tfoot><tr class="tot">${foot.map((v) => `<td>${v}</td>`).join("")}</tr></tfoot></table>`;
+    return {
+      games,
+      /* the popup's box score */
+      popup: (g) => {
+        const rows = rowsOf(g).sort((a, b) => pts(b) - pts(a) || reb(b) - reb(a));
+        const fouls = rows.some((x) => x.pf != null), defl = rows.some((x) => x.defl != null);
+        const line = (x) => [esc(x.name), pts(x), made(x.fgm, x.fga), made(x.tpm, x.tpa), made(x.ftm, x.fta), reb(x), `${x.oreb}–${x.dreb}`, x.ast, x.stl, x.blk, x.to, ...(fouls ? [val(x.pf)] : []), ...(defl ? [val(x.defl)] : [])];
+        const team = add(rows, "Player totals");
+        return `<div class="table-scroll">${table(["Player", "PTS", "FG", "3PT", "FT", "REB", "O–D", "AST", "STL", "BLK", "TO", ...(fouls ? ["PF"] : []), ...(defl ? ["DFL"] : [])], rows.map(line), line(team))}</div>
+          <p class="fine box-key">Shooting: ${[["field goals", team.fgm, team.fga], ["3-pointers", team.tpm, team.tpa], ["free throws", team.ftm, team.fta]].map(([w, m, a]) => `${pct(m, a)} on ${w}`).join(", ")}. O–D is offensive and defensive rebounds, TO turnovers${fouls ? ", PF fouls" : ""}${defl ? ", DFL deflections" : ""}.${g.boxNote ? ` ${esc(g.boxNote)}` : ""}</p>`;
+      },
+      /* a player card's second line for a game */
+      line: (g, name) => {
+        const x = rowsOf(g).find((r) => r.name === name);
+        const part = (m, a, w) => (a ? `<span class="nw">${m}–${a} ${w}</span>` : "");
+        return x ? [part(x.fgm, x.fga, "FG"), part(x.tpm, x.tpa, "3PT"), part(x.ftm, x.fta, "FT"), x.to ? `<span class="nw">${plural(x.to, "turnover")}</span>` : ""].filter(Boolean).join(" · ") : "";
+      },
+      show: () => {
+        const highs = $("#highs"), team = $("#team-games");
+        if (highs) {
+          const all = played.flatMap((g) => Object.entries(g.stats || {}).map(([name, s]) => ({ g, name, ...s, ...(rowsOf(g).find((x) => x.name === name) || {}) })));
+          const CATS = [["Points", (x) => x.pts], ["Rebounds", (x) => x.reb], ["Assists", (x) => x.ast], ["Steals", (x) => x.stl], ["3-pointers", (x) => x.tpm], ["Free throws made", (x) => x.ftm], ["Blocks", (x) => x.blk], ...(all.every((x) => x.defl != null) ? [["Deflections", (x) => x.defl]] : [])];   // deflections only once every game lists them
+          const list = CATS.map(([title, f]) => {
+            const best = Math.max(0, ...all.map((x) => f(x) || 0)), top = all.filter((x) => best && f(x) === best);
+            const at = (x) => `${esc(x.name)}, ${vs(x.g)} ${esc(x.g.opponent)}`;
+            return best && !(best === 1 && top.length > 2) ? tile([title, best, top.length > 2 ? `${plural(top.length, "time")}: ${[...new Set(top.map((x) => x.name))].map((n) => [n, top.filter((x) => x.name === n).length]).sort((a, b) => b[1] - a[1]).map(([n, k]) => `<span class="nw">${esc(last(n))}${k > 1 ? ` (${k})` : ""}</span>`).join(", ")}` : top.map((x) => `<span class="holder">${at(x)}</span>`).join("")]) : "";
+          }).filter(Boolean);
+          hide(highs, !list.length);
+          highs.innerHTML = list.join("");
+        }
+        if (team) {
+          hide(team, !games.length);
+          if (!games.length) return;
+          const sums = games.map((g) => add(rowsOf(g), g));
+          const line = (x) => [made(x.fgm, x.fga), pct(x.fgm, x.fga), made(x.tpm, x.tpa), pct(x.tpm, x.tpa), made(x.ftm, x.fta), pct(x.ftm, x.fta), x.oreb, x.dreb, reb(x), x.ast, x.stl, x.blk, x.to];
+          const us = games.reduce((n, g) => n + g.us, 0), them = games.reduce((n, g) => n + g.them, 0);
+          team.innerHTML = table(["Opponent", "Score", "FG", "FG%", "3PT", "3P%", "FT", "FT%", "OREB", "DREB", "REB", "AST", "STL", "BLK", "TO"],
+            sums.map((x) => [`<button class="linkish" data-game="${x.name.id}">${vs(x.name)} ${esc(x.name.opponent)}</button>`, `<span class="nw">${x.name.result} ${x.name.us}–${x.name.them}</span>`, ...line(x)]),
+            ["Season", `${us}–${them}`, ...line(add(sums, ""))]);
+          $("#team-games-asof").textContent = `Through ${plural(games.length, S.game)} · tap a game for its box score`;
+        }
+      }
+    };
+  })();
+
   /* ---------- Top bar, header, schedule strip ---------- */
   const NAV = [["index.html", "Home"], ["schedule.html", "Schedule"], ["stats.html", "Stats"],
                ["history.html", "History"], ["media.html", "Media"]]   // past seasons are a section of History, as on the fall sites
@@ -308,11 +369,11 @@
   function gameModal(g) {
     const head = g.result && scored(g)
       ? `<div class="scoreline">
-           <div class="team"><img src="${LOGO}" alt="">${esc(US)}</div>
+           <div class="team"><img src="${LOGO}" alt=""><span>${slash(US)}</span></div>
            <div class="nums">${g.us}<i>–</i>${g.them}</div>
-           <div class="team">${esc(g.opponent)}</div>
+           <div class="team"><span>${slash(g.opponent)}</span></div>
          </div>`
-      : `<h2>${vs(g)} ${esc(who(g))} ${esc(multi(g) ? "" : g.mascot || "")}</h2>`;
+      : `<h2>${vs(g)} ${slash(who(g))} ${esc(multi(g) ? "" : g.mascot || "")}</h2>`;
     let body = "";
     if (g.result && !scored(g)) body += `<h4>Result</h4><p>${outcome[g.result]}${g.resultNote ? ` · ${esc(g.resultNote)}` : ""}</p>${g.unofficial ? `<p class="unofficial">${esc(g.unofficial)}</p>` : ""}`;
     if (g.summary) body += `<h4>Recap</h4><p>${esc(g.summary)}</p>`;
@@ -337,7 +398,8 @@
           <tr><td>${esc(g.opponent)}</td>${g.line.them.map((n) => `<td>${n}</td>`).join("")}<td>${g.them}</td></tr></table>`;
     }
     const lines = Object.entries(g.stats || {});
-    if (lines.length) {
+    if (g.box) body += `<h4>${esc(US)} ${esc(S.boxTitle)}</h4>${BOX.popup(g)}`;
+    else if (lines.length) {
       const first = STATS[0][0];
       body += `<h4>${esc(US)} ${esc(S.boxTitle)}</h4><div class="perf">${lines.sort((a, b) => (b[1][first] || 0) - (a[1][first] || 0)).map(([name, line]) =>
         `<div class="row"><span class="n">${esc(name)}</span><span>${esc(logLine(line))}</span></div>`).join("")}</div>`;
@@ -399,7 +461,7 @@
   function leaders() {
     const bestOf = (key) => Math.max(...PLAYERS.map((p) => p.totals[key] || 0), 0);
     /* categories nobody has yet stay off, and so does one where a crowd shares a single (a dozen athletes with one PR) */
-    return STATS.filter(([key]) => bestOf(key) && !(bestOf(key) === 1 && PLAYERS.filter((p) => p.totals[key] === 1).length > 3)).slice(0, 3).map(([key, title]) => {
+    return STATS.filter(([key]) => bestOf(key) && !(bestOf(key) === 1 && PLAYERS.filter((p) => p.totals[key] === 1).length > 3)).slice(0, S.leaderCount || 3).map(([key, title]) => {
       const best = Math.max(...PLAYERS.map((p) => p.totals[key] || 0), 0);
       const top = PLAYERS.filter((p) => best && p.totals[key] === best);
       const shown = top.length ? tied(top) : "";
@@ -621,6 +683,7 @@
       hide(chart, !spec || !(played.length || MEETS.length));
     }
     SHEET.show();
+    BOX.show();
 
     /* until this winter's roster is out, last winter's returning standouts: returning: [{ name, grade, note }] */
     if ((T.returning || []).length && !$("#returning")) {
@@ -680,7 +743,7 @@
           </div>` : played.some((g) => p.games[g.id]) ? `<div class="player-log">
             ${SHEET.line(p.name) ? `<div class="row"><span class="opp">Season shooting</span><span>${SHEET.line(p.name)}</span></div>` : ""}
             ${played.filter((g) => p.games[g.id]).map((g) =>
-              `<div class="row"><span class="opp">${vs(g)} ${esc(g.opponent)}</span><span>${esc(logLine(p.games[g.id]))}</span></div>`).join("")}
+              `<div class="row"><span class="opp">${vs(g)} ${esc(g.opponent)}</span><span>${esc(logLine(p.games[g.id]))}${BOX.line(g, p.name) ? `<small class="shoot">${BOX.line(g, p.name)}</small>` : ""}</span></div>`).join("")}
           </div>` : S.logNote && boxes(p).length ? `<div class="player-log"><div class="row"><span class="note">${esc(S.logNote)}</span></div></div>` : ""}
         </article>`).join("") : `<div class="empty card" style="grid-column:1/-1">No ${esc(S.players)} match.</div>`;
     };

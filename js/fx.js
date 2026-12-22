@@ -535,7 +535,7 @@
   /* ---------- Wide tables and charts: a fade at the edge and "Swipe for more" when they run off the screen, keyboard
      scrolling, and charts of past seasons start at the latest years ---------- */
   (function scrollers() {
-    const boxes = () => [...document.querySelectorAll("main .table-scroll, main .st-scroll")];
+    const boxes = () => [...document.querySelectorAll("main .table-scroll, main .st-scroll, dialog[open] .table-scroll")];
     const label = (el) => (el.closest("section")?.querySelector("h2, h3")?.textContent || "Table").trim();
     const edge = (el) => el.classList.toggle("fx-more", el.scrollLeft + el.clientWidth < el.scrollWidth - 4);
     const charts = new WeakSet();
