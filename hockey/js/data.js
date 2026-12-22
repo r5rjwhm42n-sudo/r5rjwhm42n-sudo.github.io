@@ -39,6 +39,7 @@ const SPORT = {
   key: "hockey", name: "Hockey", season: "2026–27",
   game: "game", games: "games", players: "players", start: "Puck Drop",
   scoreWord: "Goals", lineTitle: "Score by Period", periods: ["1st", "2nd", "3rd"], boxTitle: "Scoring",
+  gamesBox: false,   // no lineups are posted, so a card doesn't count the games a player has been in
   stats: [["g", "Goals", "goal"], ["a", "Assists", "assist"], ["sv", "Saves", "save"]],
   groups: { Forwards: ["F", "C", "LW", "RW"], Defense: ["D"], Goalies: ["G"] },
   ties: true, spanYears: true
@@ -85,7 +86,7 @@ const TEAMS = {
         watch: "https://www.youtube.com/watch?v=y8Sjg31ztoA", watchBy: "DCAT (YouTube)",
         watchNote: "Danvers Community Access Television streams the game live on YouTube; the same video is the replay afterward." },
       { id: 2, spotlight: { kicker: "Crosstown game", blurb: "After Monday's 2–2 overtime tie with Somerville, the Falcons look for their first win against Essex Tech, whose campus is also in Danvers." }, date: "2026-12-16T18:30", opponent: "Essex Tech", mascot: "Hawks", home: false, league: false, site: "Essex Sports Center, Middleton", result: "L", us: 0, them: 8,
-        summary: "Essex Tech beat the Falcons 8–0 at the Essex Sports Center in Middleton, two days after Danvers opened with a 2–2 tie against Somerville." },
+        summary: "Essex Tech beat the Falcons 8–0 at the Essex Sports Center in Middleton, two days after Danvers opened with a 2–2 tie against Somerville. Sophomore Marco Terranova scored his first varsity goal and senior goalie Logan Prifti had his first varsity shutout for the Hawks." },
       { id: 3, tickets: { label: "Buy tickets", note: "Saugus sells tickets online on GoFan.", url: "https://gofan.co/event/7142652?schoolId=MA14553" }, date: "2026-12-19T19:30", opponent: "Saugus", mascot: "Sachems", home: false, league: true, site: "Kasabuski Rink, Saugus", result: "L", us: 3, them: 5,
         line: { us: [2, 1, 0], them: [2, 1, 2] },
         summary: "Saugus beat the Falcons 5–3 in the Northeastern Conference opener at Kasabuski Rink. The teams were tied 2–2 after one period and 3–3 after two before Saugus scored twice in the third.",
@@ -177,25 +178,25 @@ const TEAMS = {
       { name: "Foster Bittner", num: 1, pos: ["G"], grade: "Jr.", captain: false },
       { name: "Mason Cooper", num: 2, pos: [], grade: "Fr.", captain: false },
       { name: "Tyler Monteiro", num: 4, pos: [], grade: "Fr.", captain: false },
-      { name: "Connor Dembowski", num: 6, pos: ["F"], grade: "Jr.", captain: false },
-      { name: "Brady Swanton", num: 7, pos: [], grade: "So.", captain: false },
+      { name: "Connor Dembowski", num: 6, pos: ["F"], grade: "Jr.", captain: false, last: { g: 3, a: 1, rows: [["Winthrop, Jan. 7", "Goal and assist · first varsity goal"], ["Peabody, Jan. 10", "2 goals"]] } },
+      { name: "Brady Swanton", num: 7, pos: [], grade: "So.", captain: false, last: { g: 1, a: 0, rows: [["Triton/Pentucket, Feb. 16", "1 goal · first career goal"]] } },
       { name: "Keegan Crowley", num: 8, pos: [], grade: "Sr.", captain: false },
       { name: "Austin Patuto", num: 9, pos: [], grade: "Sr.", captain: false },
       { name: "Drew Carlson", num: 10, pos: [], grade: "Fr.", captain: false },
-      { name: "Colby Medeiros", num: 11, pos: ["F"], grade: "Sr.", captain: false },
+      { name: "Colby Medeiros", num: 11, pos: ["F"], grade: "Sr.", captain: false, last: { g: 1, a: 2, rows: [["Masconomet, Jan. 21", "1 goal · the game-winner"], ["Westfield, Feb. 25", "2 assists in the state tournament win"]] } },
       { name: "Douglas Kwiatek", num: 12, pos: [], grade: "Fr.", captain: false },
-      { name: "Lucas Silva", num: 13, pos: [], grade: "So.", captain: false },
-      { name: "Aiden Hockney", num: 15, pos: [], grade: "Jr.", captain: false },
+      { name: "Lucas Silva", num: 13, pos: [], grade: "So.", captain: false, last: { pts: 1, rows: [["Peabody, Feb. 5", "First career point"]] } },
+      { name: "Aiden Hockney", num: 15, pos: ["D"], grade: "Jr.", captain: false, last: { g: 3, a: 2, rows: [["Triton/Pentucket, Dec. 27", "Goal and 2 assists"], ["Beverly, Jan. 3", "1 goal"], ["Winthrop, Jan. 7", "1 goal"]] } },
       { name: "Cooper Spencer", num: 16, pos: [], grade: "Fr.", captain: false },
-      { name: "Hunter DeDominicis", num: 17, pos: [], grade: "Sr.", captain: false },
-      { name: "Reardon Zaccaria", num: 18, pos: [], grade: "Sr.", captain: false },
+      { name: "Hunter DeDominicis", num: 17, pos: [], grade: "Sr.", captain: false, last: { g: 1, a: 1, rows: [["Gloucester, Jan. 24", "1 assist"], ["Triton/Pentucket, Feb. 16", "1 goal · first career goal"]] } },
+      { name: "Reardon Zaccaria", num: 18, pos: [], grade: "Sr.", captain: false, last: { g: 1, a: 0, rows: [["Peabody, Feb. 5", "1 goal · first career goal"]] } },
       { name: "Raymond McCarthy", num: 19, pos: [], grade: "So.", captain: false },
       { name: "Louis Picariello", num: 20, pos: [], grade: "Fr.", captain: false },
-      { name: "Anthony Sheehan", num: 21, pos: [], grade: "So.", captain: false },
+      { name: "Anthony Sheehan", num: 21, pos: [], grade: "So.", captain: false, last: { g: 3, a: 1, rows: [["Peabody, Feb. 5", "1 goal · first career goal"], ["Masconomet, Feb. 13", "1 goal"], ["Triton/Pentucket, Feb. 16", "Goal and assist"]] } },
       { name: "Joshua Despres", num: 22, pos: [], grade: "Jr.", captain: false },
       { name: "Reid Brotherton", num: 23, pos: [], grade: "Fr.", captain: false },
       { name: "Mason Allen", num: 29, pos: ["G"], grade: "Fr.", captain: false },
-      { name: "Cody Standring", num: 30, pos: ["G"], grade: "Sr.", captain: false }
+      { name: "Cody Standring", num: 30, pos: ["G"], grade: "Sr.", captain: false, last: { title: "2024–25", rows: [["Gloucester, Jan. 29, 2025", "19 saves"]] } }
     ],
     past: [
       {
@@ -243,7 +244,7 @@ const TEAMS = {
             9,
             0,
             "Chelmsford Forum",
-            "Thomas Fish netted a hat trick with one assist and Evan Morey turned in a 16-save shutout as the Falcons (2-3) won the consolation game of the Lions Tournament at Chelmsford Forum. Defenseman Aidan Hockney added a goal and a pair of assists."
+            "Thomas Fish netted a hat trick with one assist and Evan Morey turned in a 16-save shutout as the Falcons (2-3) won the consolation game of the Lions Tournament at Chelmsford Forum. Defenseman Aiden Hockney added a goal and a pair of assists."
           ],
           [
             "2025-12-31",
@@ -266,7 +267,7 @@ const TEAMS = {
             5,
             1,
             "Bourque Arena",
-            "Senior Cooper Dunham tallied two goals, while junior Owen Swanton, and sophomores Aidan Hockney and Connor Dembowski added a goal a piece in a Northeastern Conference win for the Falcons (3-4-1) at Endicott College. Dembowski's goal was his first at the varsity level."
+            "Senior Cooper Dunham tallied two goals, while junior Owen Swanton, and sophomores Aiden Hockney and Connor Dembowski added a goal a piece in a Northeastern Conference win for the Falcons (3-4-1) at Endicott College. Dembowski's goal was his first at the varsity level."
           ],
           ["2026-01-10", 0, "Peabody", "NEC", "W", 5, 2, "McVann-O'Keefe Rink", "Connor Dembowski led with two goals as the Falcons (4-4-1) flew to a Northeastern road win at McVann-O'Keefe Memorial Rink."],
           ["2026-01-17", 0, "Marblehead", "NEC", "L", 5, 6, "O'Keefe Center, Salem State"],
@@ -785,12 +786,7 @@ const TEAMS = {
       { src: "images/action/skating-up-ice.jpg", caption: "Skating up the ice", credit: "@danversfalconsathletics" },
       { src: "images/action/together-at-the-bench.jpg", caption: "The Falcons together at the bench", credit: "@danversfalconsathletics" }
     ],
-    returning: [
-      { name: "Owen Swanton", grade: "Sr.", note: "NEC All-Star last winter and the overtime hero against Gloucester." },
-      { name: "Connor Dembowski", grade: "Jr.", note: "Two goals at Peabody as a sophomore." },
-      { name: "Aidan Hockney", grade: "Jr.", note: "A defenseman with a goal and two assists against Triton last winter." }
-    ],
-    returningNote: "Picked from last winter's results and game stories."
+    returnersNote: "Not full-season totals. A dash means it isn't known whether the point was a goal or an assist."
   },
 
   /* ====================== GIRLS (co-op with Beverly and Ipswich) ====================== */
@@ -819,7 +815,7 @@ const TEAMS = {
       { id: 1, date: "2026-12-11T18:00", opponent: "Gloucester", mascot: "Fishermen", home: true, league: true, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: "W", us: 2, them: 1,
         summary: "The Danvers–Beverly–Ipswich co-op opened its season with a 2–1 win over Gloucester at Bourque Arena." },
       { id: 2, date: "2026-12-16T19:00", opponent: "St. Mary's", mascot: "Spartans", home: false, league: false, site: "Connery Memorial Rink, Lynn", result: "L", us: 2, them: 5,
-        summary: "St. Mary's beat the Danvers–Beverly–Ipswich co-op 5–2 at Connery Memorial Rink in Lynn, the co-op's first loss after a season-opening win over Gloucester.",
+        summary: "St. Mary's beat the Danvers–Beverly–Ipswich co-op 5–2 at Connery Memorial Rink in Lynn, the co-op's first loss after a season-opening win over Gloucester. Emma Doucette had a hat trick, and Effie Parsons and Claire Fitzgerald also scored for the Spartans.",
         notes: [],
         sources: [{ label: "Roundup (The Daily Item)", url: "https://itemlive.com/2026/12/16/roundup-lynn-english-is-on-the-board/" }] },
       {
@@ -856,7 +852,7 @@ const TEAMS = {
     ],
     /* players named in this winter's game stories; the rest join once the co-op's roster is out */
     players: [
-      { name: "Zoie Abell", num: null, pos: [], grade: "Fr.", captain: false },
+      { name: "Zoie Abell", num: null, pos: ["F"], grade: "Fr.", captain: false, last: { g: 4, a: 3, rows: [["Medfield, Dec. 23", "1 goal · the go-ahead goal"], ["Gloucester, Jan. 3", "2 assists"], ["Medford/Malden, Jan. 7", "1 goal"], ["Masconomet, Jan. 17", "2 goals"], ["Winthrop, Feb. 11", "1 assist in the league-title win"]] } },
       { name: "Danielle Jacques", num: null, pos: [], grade: "8th gr.", captain: false },
       { name: "Eleanor Medeiros", num: null, pos: [], grade: "8th gr.", captain: false },
       { name: "Jeanine Medeiros", num: null, pos: [], grade: "8th gr.", captain: false }
@@ -1210,11 +1206,10 @@ const TEAMS = {
     news: [],
     photos: [],
     returning: [
-      { name: "Asuka Keough", grade: "Sr.", note: "NEHL All-Conference and a Boston Globe All-Scholastic honorable mention last winter." },
-      { name: "Avery LeBlanc", grade: "Jr.", note: "NEHL All-Star last winter, with four assists against Andover." },
-      { name: "Emily Tibbetts", grade: "Sr.", note: "Scored against Wakefield/Wilmington and Gloucester last winter." }
+      { name: "Asuka Keough", grade: "Sr.", note: "NEHL All-Conference and a Boston Globe All-Scholastic honorable mention last winter, with at least 11 goals and 7 assists and a hat trick in the league-title win over Winthrop." },
+      { name: "Avery LeBlanc", grade: "Jr.", note: "NEHL All-Star last winter, with at least 11 assists, four of them against Andover." },
+      { name: "Emily Tibbetts", grade: "Sr.", note: "Scored against Wakefield/Wilmington and Gloucester last winter, with an assist against Gloucester." }
     ],
-    returningNote: "Picked from last winter's results and game stories.",
     returningTitle: "Returning Panthers to watch",
     division: "MIAA Division 1"
   }

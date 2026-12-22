@@ -213,6 +213,14 @@ table.records.results small.flag { font-family: var(--body, inherit); font-size:
   #filters .chip-row::-webkit-scrollbar { display: none; }
   #filters .chip { flex: none; min-height: 40px; }
 }
+@media (max-width: 720px) { #filters .chip-row.fold { flex-wrap: wrap; overflow: visible; -webkit-mask-image: none; mask-image: none; } }
+/* players with no numbers yet: one short row each */
+.also { grid-column: 1 / -1; }
+.also ul { list-style: none; margin: 10px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 8px 20px; }
+.also li { display: flex; align-items: center; gap: 12px; min-height: 46px; padding: 6px 14px; }
+.also .n { flex: none; min-width: 28px; font-family: var(--display); font-weight: 800; font-size: 22px; line-height: 1; color: var(--royal); text-align: center; }
+.also .who { font-family: var(--display); font-weight: 700; font-size: 19px; line-height: 1.15; text-transform: uppercase; }
+.also .meta { margin-left: auto; flex: none; font-size: 13px; font-weight: 600; color: var(--muted); }
 /* a roster card's stat boxes: 3 + 2 on a narrow phone so each label stays readable */
 @media (max-width: 400px) {
   .player-stats { grid-template-columns: repeat(auto-fit, minmax(84px, 1fr)); }
@@ -249,6 +257,9 @@ table.full .linkish:hover { text-decoration: underline; }
 .modal-body table.full th { letter-spacing: .04em; }
 .modal-body table.full td:first-child { max-width: 150px; white-space: normal; line-height: 1.2; }
 .modal-body .box-key { margin-top: 8px; font-size: 13px; color: var(--muted); }
+.player-log.last { border-top: 1px solid var(--line); background: #f8f9fc; }
+.player-log.last h4 { margin: 0 0 4px; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+table.back small { color: var(--muted); font-weight: 600; }
 .player-log .shoot { display: block; margin-top: 2px; font-size: 13px; color: var(--muted); }
 table.sheet th { padding: 0; }
 table.sheet th button { width: 100%; min-height: 40px; padding: 9px 6px; border: 0; background: none; font: inherit; font-size: 12px; font-weight: 700; letter-spacing: .06em; color: var(--muted); cursor: pointer; white-space: nowrap; }
@@ -263,9 +274,13 @@ table.sheet tbody tr:hover td { background: #f3f6fd; }
 @media (max-width: 560px) {
   table.box { font-size: 13.5px; }
   .leader > div:last-child { min-width: 0; }
+  table.back th, table.back td { padding-left: 10px; padding-right: 10px; }
+  table.back th:last-child, table.back td:last-child { display: none; }
+  table.back td:first-child { white-space: normal; }
   .leader .who { font-size: clamp(22px, 7vw, 28px); overflow-wrap: anywhere; }
   table.box th, table.box td { padding: 6px 5px; }
   table.sheet th { padding: 0; }
   .modal-body table.full td:first-child { min-width: 104px; max-width: 104px; white-space: normal; line-height: 1.2; }
   table.sheet td:nth-child(2) { min-width: 118px; max-width: 118px; white-space: normal; line-height: 1.2; }
 }
+@media (max-width: 350px) { table.back th, table.back td { padding-left: 5px; padding-right: 5px; } table.back th { letter-spacing: .02em; } }

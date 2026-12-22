@@ -580,7 +580,7 @@
         all.forEach((x, i) => x.classList.toggle("fx-cut", cut && !open && i >= n));
         btn.hidden = !cut;
         btn.setAttribute("aria-expanded", String(open));
-        btn.textContent = open ? "Show fewer" : `Show all ${all.length}${word ? ` ${word}` : ""}`;
+        btn.textContent = open ? "Show fewer" : `Show all ${all.reduce((sum, x) => sum + (+x.dataset.count || 1), 0)}${word ? ` ${word}` : ""}`;   // data-count: a block that holds several
       };
       btn.addEventListener("click", () => {
         open = !open;

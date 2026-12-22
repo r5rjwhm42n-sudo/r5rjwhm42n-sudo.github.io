@@ -973,3 +973,11 @@ Still in the data files, but not shown on the pages:
   - Girls Dec. 18 vs Winthrop: the Stats tab says "No Stats", so the line is the season sheet minus Dec. 11 and Dec. 14. Fouls and deflections for that game aren't known, so the girls have no deflections high.
   - Kendall Murphy's fouls are blank on Dec. 11 and Dec. 14, so they show as a dash.
   - Not listed anywhere: quarter scores, minutes.
+- Last winter's numbers on player cards (last: in data.js, Dec. 22):
+  - Hockey: only goals and assists named in a 2025-26 Boston Globe game report or a Salem News story; the site says they aren't season totals. Salem News only: Dembowski's assist Jan. 7, Hockney's goal Jan. 3, Sheehan's, DeDominicis' and Brady Swanton's Feb. 16 lines, Abell's assist Feb. 11, Medeiros' Jan. 21 goal as the game-winner. Cody Standring's 19 saves: Salem News and Gloucester Times box score, Jan. 29, 2025.
+  - Lucas Silva's first career point (Feb. 5): the report doesn't say whether it was a goal or an assist.
+  - Girls: Keough 11 G 7 A, LeBlanc 11 A, Tibbetts 2 G 1 A are counts from the Globe reports, so "at least".
+  - Basketball: MaxPreps team stats, 2025-26. Each player's makes match the points and OREB + DREB match the rebounds. The 2024-25 girls page doesn't add up for some players, so it wasn't used.
+- Owen Swanton isn't on the 2026-27 boys hockey team (the site owner says he changed schools). Don't list him as returning; his 2025-26 results and honors stay.
+- Hockey player stats checked on Dec. 22 and not posted anywhere: MaxPreps (Danvers, Saugus, Beverly: "Player Stats Not Entered"), MyHockeyLive (the stat columns are blank for all 13 seasons of both teams), Globe game reports and daily leaders, The Daily Item.
+- "Late flurry not enough as GHS girls fall to Beverly" is the 7-5 game of Dec. 13, 2025, not the Dec. 11, 2026 opener.

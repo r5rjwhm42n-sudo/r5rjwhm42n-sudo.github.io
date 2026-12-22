@@ -31,6 +31,7 @@
      videos: [{ title, sub, season (the winter, as 2025–26), len: "Replay" or "Highlights", url, by }]
 
    A PLAYER on a roster: { name, num, pos: ["G"], grade: "Sr.", captain: true }
+     last: { rows: [[label, text], ...] }   last winter's numbers, under this winter's on the player's card
    A TEAM's sheet: the season stat sheet (shooting, rebounds, turnovers), as of its through: date
 
    PAST SEASONS list each game as
@@ -168,16 +169,16 @@ const TEAMS = {
       "Darrian Harris": [3, 1, 5, 0, 1, 0, 0, 1, 4, 1, 3, 0, 2]
     } },
     players: [
-      { name: "Andrew Dos Santos", num: 1, pos: ["SG", "SF"], grade: "Sr.", captain: false },
-      { name: "Matthew McCrea", num: 2, pos: ["PG"], grade: "Jr.", captain: false },
+      { name: "Andrew Dos Santos", num: 1, pos: ["SG", "SF"], grade: "Sr.", captain: false, last: { rows: [["13 games", "1.2 points, 0.8 rebounds a game"], ["Totals", "15 points, 10 rebounds, 2 assists, 2 steals, 1 block"], ["Shooting", "6–20 FG · 1–7 3PT · 2–6 FT"]] } },
+      { name: "Matthew McCrea", num: 2, pos: ["PG"], grade: "Jr.", captain: false, last: { rows: [["19 games", "2.1 points, 1.9 rebounds a game"], ["Totals", "39 points, 36 rebounds, 28 assists, 8 steals"], ["Shooting", "14–47 FG · 7–28 3PT · 4–7 FT"]] } },
       { name: "Jordan Fernandez", num: 3, pos: ["G"], grade: "Sr.", captain: false },
-      { name: "Cole Andrews", num: 4, pos: ["SG"], grade: "Sr.", captain: false },
+      { name: "Cole Andrews", num: 4, pos: ["SG"], grade: "Sr.", captain: false, last: { rows: [["16 games", "0.9 points, 1.4 rebounds a game"], ["Totals", "15 points, 22 rebounds, 4 assists, 1 steal, 1 block"], ["Shooting", "6–24 FG · 1–11 3PT · 2–4 FT"]] } },
       { name: "Max Burke", num: 10, pos: ["G"], grade: "So.", captain: false },
-      { name: "Miguelangel Mendez Moreno", num: 11, pos: ["SF", "PF"], grade: "Jr.", captain: false },
+      { name: "Miguelangel Mendez Moreno", num: 11, pos: ["SF", "PF"], grade: "Jr.", captain: false, last: { rows: [["13 games", "2.8 points, 1.5 rebounds a game"], ["Totals", "37 points, 19 rebounds, 11 assists, 3 steals, 4 blocks"], ["Shooting", "15–37 FG · 1–6 3PT · 6–8 FT"]] } },
       { name: "Adrian Shehu", num: 12, pos: ["G"], grade: "So.", captain: false },
       { name: "Camden Sillars", num: 15, pos: ["G", "F"], grade: "Fr.", captain: false },
-      { name: "Reece Leshin", num: 20, pos: ["SF"], grade: "So.", captain: false },
-      { name: "Maher Bourote", num: 21, pos: [], grade: "Jr.", captain: false },
+      { name: "Reece Leshin", num: 20, pos: ["SF"], grade: "So.", captain: false, last: { rows: [["3 games", "0.7 points, 1.3 rebounds a game"], ["Totals", "2 points, 4 rebounds, 2 blocks"], ["Shooting", "1–3 FG · 0–1 3PT"]] } },
+      { name: "Maher Bourote", num: 21, pos: [], grade: "Jr.", captain: false, last: { rows: [["18 games", "3.2 points, 2.1 rebounds a game"], ["Totals", "57 points, 38 rebounds, 4 assists, 6 steals, 1 block"], ["Shooting", "26–62 FG · 0–3 3PT · 5–10 FT"]] } },
       { name: "Elliot Esslinger", num: 23, pos: ["G", "F"], grade: "Sr.", captain: false },
       { name: "Darrian Harris", num: 24, pos: ["F", "G"], grade: "Jr.", captain: false }
     ],
@@ -676,16 +677,16 @@ const TEAMS = {
       "Annabel Boyd": [3, 16, 35, 8, 18, 1, 3, 1, 5, 5, 16, 1, 8]
     } },
     players: [
-      { name: "Sienna Lynch", num: 1, pos: ["PF", "PG"], grade: "Jr." },
-      { name: "Avery Baril", num: 2, pos: ["PG"], grade: "So." },
+      { name: "Sienna Lynch", num: 1, pos: ["PF", "PG"], grade: "Jr.", last: { rows: [["21 games", "5.6 points, 3.5 rebounds a game"], ["Totals", "117 points, 74 rebounds, 40 assists, 41 steals, 22 blocks"], ["Shooting", "42–131 FG · 11–47 3PT · 22–45 FT"]] } },
+      { name: "Avery Baril", num: 2, pos: ["PG"], grade: "So.", last: { rows: [["15 games", "1.9 points, 0.5 rebounds a game"], ["Totals", "29 points, 7 rebounds, 5 assists, 6 steals, 1 block"], ["Shooting", "10–33 FG · 4–16 3PT · 5–10 FT"]] } },
       { name: "Courtney Godfried", num: 4, pos: ["PG"], grade: "So." },
-      { name: "Sienna Goldberg", num: 5, pos: ["SG", "PF"], grade: "Sr." },
-      { name: "Kyla Moroney", num: 10, pos: ["PF", "C"], grade: "Sr." },
-      { name: "Stella Shairs", num: 11, pos: ["SG", "PF"], grade: "So." },
-      { name: "Kendall Murphy", num: 12, pos: ["SG", "PF"], grade: "Sr." },
+      { name: "Sienna Goldberg", num: 5, pos: ["SG", "PF"], grade: "Sr.", last: { rows: [["18 games", "1.4 points, 0.8 rebounds a game"], ["Totals", "25 points, 15 rebounds, 14 assists, 17 steals"], ["Shooting", "10–34 FG · 2–7 3PT · 3–8 FT"]] } },
+      { name: "Kyla Moroney", num: 10, pos: ["PF", "C"], grade: "Sr.", last: { rows: [["21 games", "2.8 points, 2.8 rebounds a game"], ["Totals", "58 points, 58 rebounds, 10 assists, 17 steals, 5 blocks"], ["Shooting", "22–66 FG · 1–5 3PT · 13–19 FT"]] } },
+      { name: "Stella Shairs", num: 11, pos: ["SG", "PF"], grade: "So.", last: { rows: [["20 games", "2.5 points, 1.2 rebounds a game"], ["Totals", "50 points, 24 rebounds, 7 assists, 11 steals"], ["Shooting", "19–50 FG · 7–26 3PT · 5–9 FT"]] } },
+      { name: "Kendall Murphy", num: 12, pos: ["SG", "PF"], grade: "Sr.", last: { rows: [["21 games", "4.5 points, 2.6 rebounds a game"], ["Totals", "95 points, 55 rebounds, 40 assists, 24 steals, 2 blocks"], ["Shooting", "38–120 FG · 7–37 3PT · 12–23 FT"]] } },
       { name: "Emma DeCristoforo", num: 13, pos: ["PG"], grade: "Fr." },
       { name: "Raegan Cassidy", num: 15, pos: ["PF", "PG"], grade: "So." },
-      { name: "Annabel Boyd", num: 20, pos: ["PG"], grade: "Sr." },
+      { name: "Annabel Boyd", num: 20, pos: ["PG"], grade: "Sr.", last: { rows: [["20 games", "7.0 points, 2.0 rebounds a game"], ["Totals", "140 points, 40 rebounds, 43 assists, 51 steals, 2 blocks"], ["Shooting", "53–210 FG · 15–97 3PT · 19–34 FT"]] } },
       { name: "Rylee Sheppard", pos: ["Manager"], grade: "Sr." }
     ],
     past: [
@@ -1107,7 +1108,6 @@ const TEAMS = {
       { name: "Kyla Moroney", grade: "Sr.", note: "A 16-point, 8-rebound game at Winthrop as a sophomore." },
       { name: "Stella Shairs", grade: "So.", note: "16 points, 7 rebounds and 5 steals against Salem as a freshman." }
     ],
-    returningNote: "Picked from last winter's results and game stories.",
     division: "MIAA Division 2"
   }
 };

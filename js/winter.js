@@ -685,6 +685,17 @@
     SHEET.show();
     BOX.show();
 
+    /* a table of last winter's scorers who are back: players with last: { g, a, rows } */
+    const lastPts = (p) => p.last.pts ?? p.last.g + p.last.a;   // pts: a point that isn't known to be a goal or an assist
+    const back = PLAYERS.filter((p) => p.last && (p.last.g != null || p.last.pts)).sort((x, y) => lastPts(y) - lastPts(x) || (y.last.g || 0) - (x.last.g || 0));
+    if (back.length > 1 && !$("#returners")) {
+      $("#filters").insertAdjacentHTML("beforebegin", `<div class="returning" id="returners">
+        <h3 class="keys-h">Back from last winter</h3>
+        <div class="card table-scroll"><table class="records back"><thead><tr><th>Player</th><th>Goals</th><th>Assists</th><th>Points</th><th>Best game</th></tr></thead>
+          <tbody>${back.map((p) => { const top = p.last.rows.find(([, text]) => /2 goals|hat trick|2 assists/.test(text)) || p.last.rows[p.last.rows.length - 1]; return `<tr><td><b>${esc(p.name)}</b>${p.grade ? ` <small>${esc(p.grade)}</small>` : ""}</td><td class="yr">${p.last.g ?? "–"}</td><td class="yr">${p.last.a ?? "–"}</td><td class="yr">${lastPts(p)}</td><td>${esc(top[1].split(" · ")[0])} vs ${esc(top[0])}</td></tr>`; }).join("")}</tbody></table></div>
+        ${T.returnersNote ? `<p class="sub fine">${esc(T.returnersNote)}</p>` : ""}</div>`);
+    }
+
     /* until this winter's roster is out, last winter's returning standouts: returning: [{ name, grade, note }] */
     if ((T.returning || []).length && !$("#returning")) {
       $("#filters").insertAdjacentHTML("beforebegin", `<div class="returning" id="returning">
@@ -710,19 +721,23 @@
     const chips = [...(order.length > 1 ? order : []), ...(PLAYERS.some((p) => p.captain) ? ["Captains"] : [])];
     let q = "", active = "All";
     /* the chips sit in one row that swipes sideways on a phone, so the roster still starts on the first screen */
-    $("#filters").innerHTML = (chips.length ? `<div class="chip-row">${["All", ...chips].map((grp) => `<button class="chip" aria-pressed="${grp === "All"}" data-group="${esc(grp)}">${esc(grp)}</button>`).join("")}</div>` : "")
+    $("#filters").innerHTML = (chips.length ? `<div class="chip-row ${chips.length < 6 ? "fold" : ""}">${["All", ...chips].map((grp) => `<button class="chip" aria-pressed="${grp === "All"}" data-group="${esc(grp)}">${esc(grp)}</button>`).join("")}</div>` : "")
       + `<input class="search" type="search" placeholder="Search ${esc(S.players)}…" aria-label="Search ${esc(S.players)}">`;
     const gamesOf = (p) => Math.max(Object.keys(p.games).length, SHEET.gp(p.name));
     const boxes = (p) => [
-      ...(MEET && p.log.length ? [[cap(p.log.length === 1 ? S.game : S.games), p.log.length]] : !MEET && gamesOf(p) ? [[cap(gamesOf(p) === 1 ? S.game : S.games), gamesOf(p)]] : []),
-      ...STATS.filter(([key]) => p.totals[key]).map(([key, title, , short]) => [short || title, p.totals[key]])
+      ...(MEET && p.log.length ? [[cap(p.log.length === 1 ? S.game : S.games), p.log.length]] : !MEET && S.gamesBox !== false && gamesOf(p) ? [[cap(gamesOf(p) === 1 ? S.game : S.games), gamesOf(p)]] : []),
+      ...STATS.filter(([key]) => p.totals[key]).map(([key, title, one, short]) => [short || (p.totals[key] === 1 && one ? cap(one) : title), p.totals[key]])
     ].slice(0, 5);   // one row of boxes, as on the fall cards; every number is still in the game-by-game log
     const meetLine = (rows) => rows.map(([event, , place, mark, flag]) =>   // a mark ("41-06.50 PR") never splits across lines
       `${esc(event)}: ${[esc(place), mark ? `<span class="nw">${esc([mark, flag].filter(Boolean).join(" "))}</span>` : ""].filter(Boolean).join(" · ")}`).join("<br>");
     const draw = () => {
       const list = PLAYERS.filter((p) => p.name.toLowerCase().includes(q) &&
         (active === "All" || (active === "Captains" ? p.captain : groupOf(p).includes(active))));
-      box.innerHTML = list.length ? list.map((p) => `
+      const whole = (s) => String(s).replace(/\d+(?:–\d+)+/g, '<span class="nw">$&</span>');   // a record or score ("5–0") never splits across lines
+      /* once some players have numbers, the rest are short rows under them instead of cards with nothing in them */
+      const full = (p) => boxes(p).length || (p.lines || []).length || p.log.length || p.last;
+      const rest = PLAYERS.some(full) ? list.filter((p) => !full(p)) : [];
+      box.innerHTML = list.length ? list.filter((p) => !rest.includes(p)).map((p) => `
         <article class="card player">
           <div class="player-top">
             <div class="jersey ${p.num == null ? "unknown" : ""}">${p.num ?? esc(initials(p.name))}</div>
@@ -737,15 +752,21 @@
           </div>
           ${boxes(p).length ? `<div class="player-stats">${boxes(p).map(([k, n]) => `<div><b>${n}</b><span>${esc(k)}</span></div>`).join("")}</div>` : ""}
           ${(p.lines || []).length ? `<div class="player-log">
-            ${p.lines.map(([label, text]) => `<div class="row"><span class="opp">${esc(label)}</span><span>${esc(text)}</span></div>`).join("")}
+            ${p.lines.map(([label, text]) => `<div class="row"><span class="opp">${esc(label)}</span><span>${whole(esc(text))}</span></div>`).join("")}
           </div>` : p.log.length ? `<div class="player-log">
-            ${p.log.map(([g, rows]) => `<div class="row"><span class="opp">${vs(g)} ${esc(who(g))}</span><span>${meetLine(rows)}</span></div>`).join("")}
+            ${p.log.map(([g, rows]) => `<div class="row"><span class="opp">${vs(g)} ${esc(who(g))}</span><span>${whole(meetLine(rows))}</span></div>`).join("")}
           </div>` : played.some((g) => p.games[g.id]) ? `<div class="player-log">
-            ${SHEET.line(p.name) ? `<div class="row"><span class="opp">Season shooting</span><span>${SHEET.line(p.name)}</span></div>` : ""}
+            ${SHEET.line(p.name) ? `<div class="row"><span class="opp">Season shooting</span><span>${whole(SHEET.line(p.name))}</span></div>` : ""}
             ${played.filter((g) => p.games[g.id]).map((g) =>
-              `<div class="row"><span class="opp">${vs(g)} ${esc(g.opponent)}</span><span>${esc(logLine(p.games[g.id]))}${BOX.line(g, p.name) ? `<small class="shoot">${BOX.line(g, p.name)}</small>` : ""}</span></div>`).join("")}
+              `<div class="row"><span class="opp">${vs(g)} ${esc(g.opponent)}</span><span>${esc(logLine(p.games[g.id]))}${BOX.line(g, p.name) ? `<small class="shoot">${whole(BOX.line(g, p.name))}</small>` : ""}</span></div>`).join("")}
           </div>` : S.logNote && boxes(p).length ? `<div class="player-log"><div class="row"><span class="note">${esc(S.logNote)}</span></div></div>` : ""}
-        </article>`).join("") : `<div class="empty card" style="grid-column:1/-1">No ${esc(S.players)} match.</div>`;
+          ${p.last ? `<div class="player-log last"><h4>${esc(p.last.title || "Last winter")}</h4>
+            ${p.last.rows.map(([label, text]) => `<div class="row"><span class="opp">${esc(label).replace(/\//g, "/<wbr>")}</span><span>${whole(esc(text))}</span></div>`).join("")}
+          </div>` : ""}
+        </article>`).join("") + (rest.length ? `<div class="also" data-count="${rest.length}">
+          <h3 class="keys-h">${list.length > rest.length ? "Also on the roster" : "On the roster"}</h3>
+          <ul>${rest.map((p) => `<li class="card">${p.num == null ? "" : `<b class="n">${p.num}</b>`}<span class="who">${esc(p.name)}</span><span class="meta">${[...p.pos, p.grade, p.captain ? "Captain" : ""].filter(Boolean).map(esc).join(" · ")}</span></li>`).join("")}</ul></div>` : "")
+        : `<div class="empty card" style="grid-column:1/-1">No ${esc(S.players)} match.</div>`;
     };
     $("#filters").addEventListener("click", (e) => {
       const chip = e.target.closest(".chip");
