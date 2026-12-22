@@ -402,6 +402,8 @@ figure { margin: 0; }
   .banner { min-width: 0; }
   table.records.compact td, table.records.compact td:last-child { white-space: normal; }
   table.records.compact th, table.records.compact td { padding: 8px 3px; font-size: 13px; }
+  table.records.compact td b { white-space: nowrap; }
+  table.records.compact td small { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
