@@ -265,6 +265,38 @@
     }
   }
 
+  /* ---------- PASSING ---------- */
+  function passing() {
+    const { passer, seasons, best } = PASSING, s = seasons[0];
+    const pct = (x) => (x.comp / x.att * 100).toFixed(1), each = (x) => (x.yds / x.att).toFixed(1);
+    const day = (g) => new Date(g.date).toLocaleDateString("en-US", { month: "short", day: "numeric" });
+    /* every touchdown pass, from the scoring plays */
+    const tds = played.flatMap((g) => (g.scoring || []).map((p) => p.play.match(/^(.+?) (\d+) pass from (.+?)(?= \(|,|$)/))
+      .filter((m) => m && m[3] === passer).map((m) => ({ g, to: m[1], yds: +m[2] })));
+    const long = [...tds].sort((a, b) => b.yds - a.yds)[0];
+    const top = [...PLAYERS].sort((a, b) => statOf(b, "Rec") - statOf(a, "Rec"))[0];
+    const rating = (8.4 * s.yds + 330 * s.td + 100 * s.comp - 200 * s.int) / s.att;
+    $("#passing-who").textContent = `${passer} · through ${YARDS_THROUGH}`;
+    $("#passing-tiles").innerHTML = [
+      ["Completions", `${s.comp}/${s.att}`, `${pct(s)}% complete`],
+      ["Passing yards", s.yds, `${each(s)} per attempt`],
+      ["Touchdown passes", s.td, `One every ${(s.att / s.td).toFixed(1)} throws`],
+      ["Interceptions", s.int, `${(s.td / s.int).toFixed(1)} TD passes per interception`],
+      ["Yards per completion", (s.yds / s.comp).toFixed(1), `On ${s.comp} completions`],
+      ["Longest touchdown", long.yds, `Yards, to ${long.to}`],
+      ["Passer rating", rating.toFixed(1), "College formula"],
+      ["Top target", statOf(top, "Rec"), `Catches by ${top.name}, ${statOf(top, "Rec TD")} for touchdowns`]
+    ].map(tile).join("");
+    $("#passing-best").innerHTML = best.map((x) => {
+      const g = played.find((y) => y.id === x.id);
+      return `<div class="card tile"><div class="k">${vs(g)} ${esc(g.opponent)} · ${day(g)}</div><div class="v">${esc(x.line)}</div><div class="d">${esc(x.note)}</div></div>`;
+    }).join("");
+    $("#passing-tds").innerHTML = tds.map((x) => `<tr><td><b>${esc(x.to)}</b></td><td class="n">${x.yds}</td><td>${esc(x.g.opponent)}</td><td>${day(x.g)}</td></tr>`).join("");
+    const all = seasons.reduce((a, x) => ({ comp: a.comp + x.comp, att: a.att + x.att, yds: a.yds + x.yds, td: a.td + x.td }), { comp: 0, att: 0, yds: 0, td: 0 });
+    $("#passing-years").innerHTML = [...seasons.map((x) => [x.year, x]), [`${seasons.length} seasons`, all]].map(([label, x]) =>
+      `<tr${x === all ? ' class="sum"' : ""}><td><b>${label}</b>${x === s ? `<small>Through ${YARDS_THROUGH}</small>` : ""}</td><td class="n">${x.comp}/${x.att}</td><td class="n">${pct(x)}%</td><td class="n">${num(x.yds)}</td><td class="n">${each(x)}</td><td class="n">${x.td}</td></tr>`).join("");
+  }
+
   /* ---------- STATS ---------- */
   function stats() {
     const n = played.length || 1;
@@ -277,24 +309,29 @@
     ].map(tile).join("");
     $("#leaders").innerHTML = leaders();
 
-    const yds = (p, g) => +(((p.log[g.id] || "").match(/(\d+)\s*(?:rushing )?yds/) || [])[1] || 0);
-    const rushers = PLAYERS.filter((p) => statOf(p, "Rush Yds") > 0).sort((a, b) => statOf(b, "Rush Yds") - statOf(a, "Rush Yds"));
-    const max = Math.max(...rushers.map((p) => statOf(p, "Rush Yds")), 1);
-    const rest = (p) => statOf(p, "Rush Yds") - played.reduce((n, g) => n + yds(p, g), 0);   // season yards from games with no line of their own
-    const slim = (n) => (n / max < 0.025 ? " tiny" : n / max < 0.065 ? " slim" : "");   // too narrow for its number (slim: only on a phone)
-    $("#rushing").innerHTML = `
-      <div class="legend-row"><span><i class="s1"></i><i class="s3"></i>Each block is one game, in schedule order</span>${rushers.some((p) => rest(p) > 0) ? `<span><i class="s-rest"></i>Yards not listed by game</span>` : ""}</div>
-      ${rushers.map((p) => {
-        const total = statOf(p, "Rush Yds");
-        return `<div class="bar-row">
-          <div class="nm">${esc(p.name)}<small>${p.pos.join(" / ")}</small></div>
-          <div class="bar-track"><div class="bar-fill" style="--w:${(total / max * 100).toFixed(1)}%">
-            ${played.filter((g) => yds(p, g)).map((g, i) => `<span class="s${i % 2 ? 3 : 1}${slim(yds(p, g))}" style="flex:${yds(p, g)}" title="${yds(p, g)} yds ${vs(g)} ${esc(g.opponent)}">${yds(p, g)}</span>`).join("")}
-            ${rest(p) > 0 ? `<span class="s-rest${slim(rest(p))}" style="flex:${rest(p)}" title="${rest(p)} yds in the season total that aren't listed by game">${rest(p)}</span>` : ""}
-          </div></div>
-          <div class="tot">${num(total)}<small>${statOf(p, "Rush TD")} TD</small></div>
-        </div>`;
-      }).join("")}`;
+    /* season totals, one solid bar per player */
+    const totals = (label, line, td) => {
+      const list = PLAYERS.filter((p) => statOf(p, label) > 0).sort((a, b) => statOf(b, label) - statOf(a, label));
+      const max = Math.max(...list.map((p) => statOf(p, label)), 1);
+      return list.map((p) => `<div class="bar-row">
+          <div class="nm">${esc(p.name)}<small>${line(p)}</small></div>
+          <div class="bar-track"><div class="bar-fill" style="--w:${(statOf(p, label) / max * 100).toFixed(1)}%"><span class="s2" style="flex:1"></span></div></div>
+          <div class="tot">${num(statOf(p, label))}<small>${statOf(p, td)} TD</small></div>
+        </div>`).join("");
+    };
+    const count = (n, one, many) => `${n} ${n === 1 ? one : many}`;
+    /* catches in the passer's line that no published list credits to a receiver */
+    const uncredited = () => {
+      const s = PASSING.seasons[0], sum = (label) => PLAYERS.reduce((n, p) => n + statOf(p, label), 0);
+      const n = s.comp - sum("Rec"), y = s.yds - sum("Rec Yds");
+      return n > 0 ? `<p class="sub fine">${count(n, "catch", "catches")} for ${y} yards ${n === 1 ? "isn't" : "aren't"} credited to a receiver.</p>` : "";
+    };
+    $("#rushing").innerHTML = totals("Rush Yds", (p) => `${count(statOf(p, "Carries"), "carry", "carries")} · ${(statOf(p, "Rush Yds") / statOf(p, "Carries")).toFixed(1)} per carry`, "Rush TD")
+      + (typeof RUSHING_NOTE !== "undefined" ? `<p class="sub fine">${esc(RUSHING_NOTE)}</p>` : "");
+    $("#receiving").innerHTML = totals("Rec Yds", (p) => `${count(statOf(p, "Rec"), "catch", "catches")} · ${(statOf(p, "Rec Yds") / statOf(p, "Rec")).toFixed(1)} per catch`, "Rec TD") + uncredited();
+    $("#rushing-asof").textContent = `Yards through ${YARDS_THROUGH}`;
+    $("#receiving-asof").textContent = `Through ${YARDS_THROUGH}`;
+    passing();
 
     const groupOf = (p) => Object.keys(POSITION_GROUPS).filter((grp) => p.pos.some((x) => POSITION_GROUPS[grp].includes(x)));
     const groups = ["All", ...Object.keys(POSITION_GROUPS).filter((grp) => PLAYERS.some((p) => groupOf(p).includes(grp)))];

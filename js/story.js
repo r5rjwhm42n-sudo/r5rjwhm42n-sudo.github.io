@@ -54,8 +54,9 @@
       per = (g) => Object.fromEntries(Object.entries(g.raw.stats || {}).map(([n, line]) => [n, +line[st[0]] || 0]));
     } else if (SPORT === "football") {
       label = "Rushing yards";
-      const yds = (line) => +((line.match(/\d+ car, (\d+) yds/) || line.match(/(\d+) rushing yds/) || [])[1] || 0);
-      per = (g) => Object.fromEntries(PLAYERS.map((p) => [p.name, p.log?.[g.id] ? yds(p.log[g.id]) : 0]));
+      /* yardage isn't known for every game, so the bars show season totals from the start */
+      const all = Object.fromEntries(PLAYERS.map((p) => [p.name, (p.stats.find((s) => s[0] === "Rush Yds") || [])[1] || 0]));
+      return games.length && sum(all) ? { label, fixed: true, steps: games.map(() => all) } : null;
     } else if (SPORT === "soccer" || SPORT === "field-hockey") {
       label = "Goals";
       per = (g) => Object.fromEntries((g.raw.scorers || []).map(([n, k]) => [n, k || 1]));
@@ -68,6 +69,8 @@
       for (const [n, v] of Object.entries(per(g))) total[n] = (total[n] || 0) + v;
       return { ...total };
     });
+    /* the last step shows the official season totals where a player has them */
+    if (SPORT === "volleyball" && steps.length) PLAYERS.forEach((p) => { const k = (p.totals || p.stats || {}).k; if (k != null) steps[steps.length - 1][p.name] = k; });
     return steps.length && sum(steps[steps.length - 1]) ? { label, steps } : null;
   }
 
@@ -228,7 +231,7 @@
   };
   function drawBars(n) {
     if (!bars || !R) return;
-    const totals = n ? R.steps[n - 1] : {};
+    const totals = n ? R.steps[n - 1] : R.fixed ? R.steps[0] : {};
     const top = Object.entries(totals).filter(([, v]) => v > 0).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, TOPN);
     const peak = Math.max(1, ...Object.values(R.steps[R.steps.length - 1]));   // bars grow toward the season's final leader
     const seen = new Set();
@@ -247,7 +250,7 @@
       row.style.setProperty("--r", rank);
       row.style.setProperty("--w", `${(v / peak) * 100}%`);
       row.classList.toggle("lead", rank === 0);
-      row.querySelector("b").textContent = v;
+      row.querySelector("b").textContent = v.toLocaleString("en-US");
       row.classList.add("on");
     });
     bars.querySelectorAll(".st-bar").forEach((row) => { if (!seen.has(row.dataset.n)) { row.classList.remove("on"); row.style.setProperty("--r", TOPN); } });
@@ -265,7 +268,7 @@
     nowEl.innerHTML = g ? `${esc(md(g.date))} · ${esc(g.title)} <em class="${g.result}">${g.result} ${esc(g.score)}</em>` : "Ready";
     if (formEl) formEl.innerHTML = `<span>Last 5</span>${games.slice(Math.max(0, n - 5), n).map((x) => `<i class="${x.result}">${x.result}</i>`).join("")}`;
     drawBars(n);
-    if (raceAt) raceAt.textContent = n ? `After ${S.unit} ${n}` : "Season leaders";
+    if (raceAt) raceAt.textContent = R.fixed ? (typeof YARDS_THROUGH !== "undefined" ? `Through ${YARDS_THROUGH}` : "Season totals") : n ? `After ${S.unit} ${n}` : "Season leaders";
   }
   function play() {
     clearInterval(timer);

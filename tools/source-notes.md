@@ -964,3 +964,7 @@ Still in the data files, but not shown on the pages:
 - soccer/js/data.js (girls), not found: three of the seven goals and the assists at Gloucester on Oct. 28; no goalie saves were published for either team.
 - Checked again on Dec. 22: basketball (21 players) and volleyball (15 players) against the stat pages, every column; football, field hockey and girls hockey against the Globe box scores. No differences.
 - Not reachable from the update sessions: the soccer boosters' site (danversfalconsoccer.com), which has posted goalie saves in past seasons, and the Saugus Advocate's weekly roundups (advocatenews.net).
+- Football passing section: Nate Wise's season line (28 of 38, 460, 9 TD, 2 INT) is the Salem News table before the semifinal, so it runs through Nov. 13. All nine touchdown passes are in the scoring plays. Tewksbury picked off two more passes on Nov. 20; no source names who threw them.
+- 2025 lines: Wise 20 of 38, 403 yards, 5 TD and Zach Fultz 200 carries, 1,120 yards, 16 TD are the "returning leaders" in the Salem News 2026 preview. Its opener story gives Fultz's 1,120 as "a year ago". No 2025 interception number was found.
+- Opener: Tim Nikiforov's 21 yards and Matt Nikiforov's 8 add up to Wise's 29. Three of the 28 completions (17 yards) have no named receiver.
+- The rushing chart and the season story's rushing bars use season totals only. Not every game has a published yardage line, so don't go back to per-game bars.

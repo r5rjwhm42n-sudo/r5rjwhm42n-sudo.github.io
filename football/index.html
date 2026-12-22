@@ -83,8 +83,29 @@
 </div></section>
 
 <section class="block"><div class="wrap">
-  <div class="section-head"><h2>Rushing</h2><span class="pill">Yards by game</span></div>
+  <div class="section-head"><h2>Rushing</h2><span class="pill" id="rushing-asof"></span></div>
   <div class="card chart" id="rushing"></div>
+</div></section>
+
+<section class="block"><div class="wrap">
+  <div class="section-head"><h2>Passing</h2><span class="pill" id="passing-who"></span></div>
+  <div class="strip" id="passing-tiles"></div>
+  <div class="grid g3 pass-best" id="passing-best"></div>
+  <div class="grid g2 pass-tables">
+    <div class="card"><h3>Touchdown passes</h3><div class="table-scroll"><table class="records compact">
+      <thead><tr><th>To</th><th class="n">Yards</th><th>Opponent</th><th>Date</th></tr></thead>
+      <tbody id="passing-tds"></tbody>
+    </table></div></div>
+    <div class="card"><h3>Season by season</h3><div class="table-scroll"><table class="records compact">
+      <thead><tr><th>Year</th><th class="n">C/A</th><th class="n">Pct</th><th class="n">Yards</th><th class="n"><abbr title="Yards per attempt">Avg</abbr></th><th class="n">TD</th></tr></thead>
+      <tbody id="passing-years"></tbody>
+    </table></div></div>
+  </div>
+</div></section>
+
+<section class="block"><div class="wrap">
+  <div class="section-head"><h2>Receiving</h2><span class="pill" id="receiving-asof"></span></div>
+  <div class="card chart" id="receiving"></div>
 </div></section>
 
 <section class="block"><div class="wrap">

@@ -236,7 +236,7 @@ const SCHEDULE = [
       { q: "1st", play: "Jack Houston 2 run", score: null },
       { q: "1st half", play: "Zach Fultz 1 run", score: null },
       { q: "1st half", play: "Zach Fultz 4 run", score: null },
-      { q: "1st half", play: "Nate Wise 11 pass to Jack Houston", score: "28–0 at half" },
+      { q: "1st half", play: "Jack Houston 11 pass from Nate Wise", score: "28–0 at half" },
       { q: "4th", play: "Evan Kaciqi 25 run", score: "35–0" }
     ],
     performers: [
@@ -500,9 +500,9 @@ const SCHEDULE = [
    pos:   list of positions, e.g. ["RB","LB"]  ([] = TBD)
    grade: "Sr." | "Jr." | "So." | "Fr." | null
    stats: [ [label, value], ... ] season totals
-   log:   { gameId: "stat line" } per-game breakdown. The rushing chart reads
-          the first "<number> yds" in each line, so write rushing yards first
-          and use "yards" (not "yds") for passing and receiving.
+   log:   { gameId: "stat line" } per-game breakdown. Write "yds" for rushing
+          and "yards" for passing and receiving. The rushing and receiving
+          charts use only the season totals in stats, never these lines.
 
    NOTE: No official stat sheet is published for 2026. Carries, rushing,
    passing and receiving totals are the newspaper's updated Danvers table
@@ -513,7 +513,30 @@ const SCHEDULE = [
    Defensive numbers are from game stories, so they're PARTIAL.
    Replace with the team's official numbers when you get them.
    --------------------------------------------------------------------- */
+const YARDS_THROUGH = "Nov. 13";   // the last game counted in the rushing, passing and receiving yards
 const STATS_AS_OF = "Touchdowns and points: all 11 games · yardage: through Nov. 13 · defense: partial";
+
+/* ---------------------------------------------------------------------
+   PASSING
+   seasons: the passer's season lines, newest first. This season's line has to
+            match his stats in PLAYERS below.
+   best:    his best games, only ones with a published line.
+   The list of touchdown passes is read from the scoring plays in SCHEDULE
+   ("<receiver> <yards> pass from <passer>").
+   --------------------------------------------------------------------- */
+const PASSING = {
+  passer: "Nate Wise",
+  seasons: [
+    { year: 2026, comp: 28, att: 38, yds: 460, td: 9, int: 2 },
+    { year: 2025, comp: 20, att: 38, yds: 403, td: 5 }
+  ],
+  best: [
+    { id: 11, line: "5-for-5", note: "110 yards and 3 touchdowns in the quarterfinal" },
+    { id: 5, line: "120 yards", note: "A career high at the time, with 2 touchdowns" },
+    { id: 6, line: "5-for-6", note: "43 yards and a touchdown" }
+  ]
+};
+const RUSHING_NOTE = "Zach Fultz ran for 1,120 yards and 16 touchdowns in 2025, so this was his second straight 1,000-yard season.";
 
 const PLAYERS = [
   { name: "Zach Fultz", num: 9, pos: ["RB", "DB"], grade: "Jr.", captain: false,
@@ -539,7 +562,7 @@ const PLAYERS = [
            8: "66-yard punt return TD, his first varsity touchdown · 30-yd FG · 2 extra points",
            10: "2 extra points", 11: "4 extra points", 12: "Extra point" } },
   { name: "Matt Nikiforov", num: 6, pos: ["FB", "LB"], grade: "Sr.", captain: false,
-    stats: [["Rush TD", 1], ["Rec", 1], ["Fum Rec", 1]],
+    stats: [["Rush TD", 1], ["Rec", 1], ["Rec Yds", 8], ["Fum Rec", 1]],
     log: { 1: "1 catch for 8 yards · lead blocker for three 100-yard rushers", 5: "1-yd TD run, his first career touchdown",
            6: "Fumble recovery" } },
   { name: "Nick Xerras", num: 10, pos: ["DE"], grade: "Sr.", captain: true,
