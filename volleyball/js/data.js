@@ -614,6 +614,9 @@ const SCHEDULE = [
    grade: "Sr." | "Jr." | "So." | "Fr." | null
    totals: { sp, k, a, b, d, as, att, e, r } — official season numbers.
            Leave it out and the site adds them up from the box lines above.
+           (2026: the final season totals differ from the match box scores by
+           a few digs, receptions and attempts, so the totals are used.)
+   serve:  [serving points, serve %] for the season
 
    Names, numbers, grades and positions are from the team's MaxPreps
    roster; captains are from the Salem News preview (Sept. 11).
@@ -621,20 +624,20 @@ const SCHEDULE = [
 const STATS_AS_OF = "Season complete: all 21 matches (through Nov. 5, 2026)";
 
 const PLAYERS = [
-  { name: "Gabrielle Lindeman", num: 3, pos: ["OH"], grade: "Sr.", captain: true },
-  { name: "Lauren Garofalo", num: 1, pos: ["OH"], grade: "Jr.", captain: true },
-  { name: "Kendall Murphy", num: 12, pos: ["MB"], grade: "Sr.", captain: true },
-  { name: "Hadley Brown", num: 4, pos: ["L"], grade: "Sr.", captain: false },
-  { name: "Hannah Tersolo", num: 7, pos: ["S"], grade: "Jr.", captain: false },
-  { name: "Brooke Bernard", num: 9, pos: ["OPP", "MB"], grade: "So.", captain: false },
-  { name: "Gracie Monteiro", num: 16, pos: ["OPP", "S"], grade: "Jr.", captain: false },
-  { name: "Lila Osborne", num: 15, pos: ["S", "DS"], grade: "So.", captain: false },
-  { name: "Tess Crowley", num: 11, pos: ["OH"], grade: "Jr.", captain: false },
-  { name: "Sienna Lynch", num: 2, pos: ["MB"], grade: "Jr.", captain: false },
-  { name: "Emma Coffin", num: 8, pos: ["OPP", "OH"], grade: "Sr.", captain: false },
+  { name: "Gabrielle Lindeman", num: 3, pos: ["OH"], grade: "Sr.", captain: true, totals: { sp: 72, k: 133, a: 63, b: 3, d: 294, as: 8, att: 458, e: 45, r: 350 }, serve: [157, 91.9] },
+  { name: "Lauren Garofalo", num: 1, pos: ["OH"], grade: "Jr.", captain: true, totals: { sp: 76, k: 119, a: 64, b: 3, d: 222, as: 11, att: 474, e: 82, r: 306 }, serve: [155, 90.4] },
+  { name: "Kendall Murphy", num: 12, pos: ["MB"], grade: "Sr.", captain: true, totals: { sp: 73, k: 74, a: 26, b: 26, d: 64, as: 6, att: 241, e: 20, r: 4 }, serve: [89, 85.8] },
+  { name: "Hadley Brown", num: 4, pos: ["L"], grade: "Sr.", captain: false, totals: { sp: 75, k: 13, a: 56, b: 0, d: 271, as: 39, att: 70, e: 22, r: 519 }, serve: [122, 75.4] },
+  { name: "Hannah Tersolo", num: 7, pos: ["S"], grade: "Jr.", captain: false, totals: { sp: 76, k: 8, a: 44, b: 0, d: 194, as: 299, att: 35, e: 2, r: 1 }, serve: [180, 95.8] },
+  { name: "Brooke Bernard", num: 9, pos: ["OPP", "MB"], grade: "So.", captain: false, totals: { sp: 73, k: 98, a: 13, b: 24, d: 53, as: 4, att: 315, e: 47, r: 5 }, serve: [32, 83.6] },
+  { name: "Gracie Monteiro", num: 16, pos: ["OPP", "S"], grade: "Jr.", captain: false, totals: { sp: 76, k: 68, a: 1, b: 6, d: 49, as: 3, att: 215, e: 42, r: 2 }, serve: [12, 92.0] },
+  { name: "Lila Osborne", num: 15, pos: ["S", "DS"], grade: "So.", captain: false, totals: { sp: 65, k: 7, a: 29, b: 3, d: 136, as: 165, att: 55, e: 13, r: 2 }, serve: [76, 82.8] },
+  { name: "Tess Crowley", num: 11, pos: ["OH"], grade: "Jr.", captain: false, totals: { sp: 48, k: 35, a: 4, b: 0, d: 61, as: 0, att: 130, e: 14, r: 68 }, serve: [18, 74.4] },
+  { name: "Sienna Lynch", num: 2, pos: ["MB"], grade: "Jr.", captain: false, totals: { sp: 39, k: 32, a: 2, b: 14, d: 24, as: 1, att: 125, e: 17, r: 1 }, serve: [18, 85.2] },
+  { name: "Emma Coffin", num: 8, pos: ["OPP", "OH"], grade: "Sr.", captain: false, serve: [12, 77.8] },
   { name: "Hannah Laskin", num: 13, pos: ["DS"], grade: "So.", captain: false, totals: { sp: 8, k: 0, a: 0, b: 0, d: 3, as: 0, att: 0, e: 0, r: 5 } },
   { name: "Ellie Lindeman", num: 14, pos: ["MB", "OPP"], grade: "So.", captain: false },
-  { name: "Isabelle Maffei", num: 17, pos: ["L"], grade: "So.", captain: false },
+  { name: "Isabelle Maffei", num: 17, pos: ["L"], grade: "So.", captain: false, totals: { sp: 4, k: 0, a: 0, b: 0, d: 4, as: 0, att: 0, e: 0, r: 4 } },
   { name: "Isabella DeSouza", num: 20, pos: ["S"], grade: "Sr.", captain: false }
 ];
 

@@ -26,6 +26,8 @@
      videos: [{ title, sub, season (the winter, as 2025–26), len: "Replay" or "Highlights", url, by }]
 
    A PLAYER on a roster: { name, num, pos: ["F"], grade: "Sr.", captain: true }
+   A team in its own league sets league: "Northeast Hockey League" and leagueShort: "NEHL";
+   league: true then marks that league's games. rosterMore: a line under a roster that's still partial.
 
    PAST SEASONS list each game as
      [date, home (1/0), opponent, type, result, us, them, note]
@@ -797,7 +799,7 @@ const TEAMS = {
     short: "Girls (co-op)",
     teamName: "Beverly/Danvers/Ipswich",
     league: "Northeast Hockey League",
-    noLeague: true,
+    leagueShort: "NEHL",   // its league: true games count here, not in the NEC
     headCoach: "Chris LeBlanc",
     heroTitle: "Co-op beats Peabody/Lynnfield/North Reading, 3–1",
     preview: "Danvers girls skate on a co-op varsity team with Beverly and Ipswich, and after a scrimmage against Masconomet on Dec. 6, the season opened Friday, Dec. 11 with a 2–1 win over Gloucester at Bourque Arena, followed by a 5–2 loss at St. Mary's on Dec. 16 and a 3–1 win at Peabody/Lynnfield/North Reading on Dec. 19. Next is Grafton at Buffone Arena in Worcester on Wednesday, Dec. 23. Last winter the team went 15–6 and won the Northeast Hockey League.",
@@ -814,7 +816,7 @@ const TEAMS = {
     schedule: [
       { id: 21, date: "2026-12-06T17:30", opponent: "Masconomet", mascot: "Chieftains", home: true, league: false, scrimmage: true, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null,
         name: "Scrimmage vs. Masconomet", notes: ["A preseason scrimmage at Bourque Arena, five days before the opener", "Not counted in the record"] },
-      { id: 1, date: "2026-12-11T18:00", opponent: "Gloucester", mascot: "Fishermen", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: "W", us: 2, them: 1,
+      { id: 1, date: "2026-12-11T18:00", opponent: "Gloucester", mascot: "Fishermen", home: true, league: true, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: "W", us: 2, them: 1,
         summary: "The Danvers–Beverly–Ipswich co-op opened its season with a 2–1 win over Gloucester at Bourque Arena." },
       { id: 2, date: "2026-12-16T19:00", opponent: "St. Mary's", mascot: "Spartans", home: false, league: false, site: "Connery Memorial Rink, Lynn", result: "L", us: 2, them: 5,
         summary: "St. Mary's beat the Danvers–Beverly–Ipswich co-op 5–2 at Connery Memorial Rink in Lynn, the co-op's first loss after a season-opening win over Gloucester.",
@@ -826,32 +828,40 @@ const TEAMS = {
         opponent: "Peabody/Lynnfield/North Reading",
         mascot: "Tanners",
         home: false,
-        league: false,
+        league: true,
         site: "McVann-O'Keefe Rink, Peabody",
         result: "W", us: 3, them: 1,
-        summary: "The co-op beat Peabody/Lynnfield/North Reading 3–1 at McVann-O'Keefe Rink. Beverly eighth-graders Jeanine Medeiros, Eleanor Medeiros and Danielle Jacques figured in all three goals.",
+        summary: "The co-op beat Peabody/Lynnfield/North Reading 3–1 at McVann-O'Keefe Rink. Beverly eighth-grader Jeanine Medeiros scored twice, Danvers freshman Zoie Abell had two assists, and eighth-graders Eleanor Medeiros and Danielle Jacques also figured in the scoring.",
+        stats: { "Jeanine Medeiros": { g: 2 }, "Zoie Abell": { a: 2 }, "Eleanor Medeiros": {}, "Danielle Jacques": {} },
         notes: [],
-        sources: [{ label: "Salem News game story", url: "https://www.salemnews.com/sports/newcomers-help-beverly-down-plnr/article_5cabd2cc-7eef-46c0-92b4-37e7386ac4e8.html" }]
+        sources: [{ label: "Boston Globe box score", url: "https://www.bostonglobe.com/sports/high-schools/story/?season=202627&sport=girls-hockey&id=20261219-1-beverly-peabody" }, { label: "Salem News game story", url: "https://www.salemnews.com/sports/newcomers-help-beverly-down-plnr/article_5cabd2cc-7eef-46c0-92b4-37e7386ac4e8.html" }]
       },
       { id: 4, date: "2026-12-23T16:00", opponent: "Grafton", home: false, league: false, site: "Buffone Arena, Worcester", result: null },
-      { id: 5, date: "2026-12-26T16:40", opponent: "Masconomet", mascot: "Chieftains", home: false, league: false, site: "Valley Forum, Haverhill", result: null },
+      { id: 5, date: "2026-12-26T16:40", opponent: "Masconomet", mascot: "Chieftains", home: false, league: true, site: "Valley Forum, Haverhill", result: null },
       { id: 6, tickets: { label: "Buy tickets", note: "Beverly sells the co-op's home games online on GoFan.", url: "https://gofan.co/event/7149839?schoolId=MA14507" }, date: "2026-12-30T14:00", opponent: "Woburn", mascot: "Tanners", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },
       { id: 7, tickets: { label: "Buy tickets", note: "Beverly sells the co-op's home games online on GoFan.", url: "https://gofan.co/event/7149837?schoolId=MA14507" }, date: "2027-01-02T14:00", opponent: "Wakefield", mascot: "Warriors", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },
-      { id: 8, watch: "https://www.nfhsnetwork.com/events/gloucester-high-school-gloucester-ma/gam03e4a2b5f2", watchNote: "The NFHS Network needs a subscription.", date: "2027-01-06T16:00", opponent: "Gloucester", mascot: "Fishermen", home: false, league: false, site: "Dorothy Talbot Rink, Gloucester", result: null },
+      { id: 8, watch: "https://www.nfhsnetwork.com/events/gloucester-high-school-gloucester-ma/gam03e4a2b5f2", watchNote: "The NFHS Network needs a subscription.", date: "2027-01-06T16:00", opponent: "Gloucester", mascot: "Fishermen", home: false, league: true, site: "Dorothy Talbot Rink, Gloucester", result: null },
       { id: 9, date: "2027-01-09T16:00", opponent: "Brookline", mascot: "Warriors", home: false, league: false, site: "Walter Brown Arena, Boston", result: null },
       { id: 10, tickets: { label: "Buy tickets", note: "Beverly sells the co-op's home games online on GoFan.", url: "https://gofan.co/event/7149840?schoolId=MA14507" }, date: "2027-01-11T19:30", opponent: "Melrose", mascot: "Red Hawks", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },
-      { id: 11, tickets: { label: "Buy tickets", note: "Beverly sells the co-op's home games online on GoFan.", url: "https://gofan.co/event/7149841?schoolId=MA14507" }, date: "2027-01-13T16:30", opponent: "Medford/Malden", mascot: "Mustangs", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },
-      { id: 12, tickets: { label: "Buy tickets", note: "Beverly sells the co-op's home games online on GoFan.", url: "https://gofan.co/event/7149842?schoolId=MA14507" }, date: "2027-01-16T18:00", opponent: "Winthrop", mascot: "Vikings", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },
-      { id: 13, tickets: { label: "Buy tickets", note: "Beverly sells the co-op's home games online on GoFan.", url: "https://gofan.co/event/7149843?schoolId=MA14507" }, date: "2027-01-20T17:30", opponent: "Masconomet", mascot: "Chieftains", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },
+      { id: 11, tickets: { label: "Buy tickets", note: "Beverly sells the co-op's home games online on GoFan.", url: "https://gofan.co/event/7149841?schoolId=MA14507" }, date: "2027-01-13T16:30", opponent: "Medford/Malden", mascot: "Mustangs", home: true, league: true, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },
+      { id: 12, tickets: { label: "Buy tickets", note: "Beverly sells the co-op's home games online on GoFan.", url: "https://gofan.co/event/7149842?schoolId=MA14507" }, date: "2027-01-16T18:00", opponent: "Winthrop", mascot: "Vikings", home: true, league: true, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },
+      { id: 13, tickets: { label: "Buy tickets", note: "Beverly sells the co-op's home games online on GoFan.", url: "https://gofan.co/event/7149843?schoolId=MA14507" }, date: "2027-01-20T17:30", opponent: "Masconomet", mascot: "Chieftains", home: true, league: true, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },
       { id: 14, date: "2027-01-23T12:10", opponent: "Bishop Fenwick", mascot: "Crusaders", home: false, league: false, site: "Essex Sports Center, Middleton", result: null },
-      { id: 15, date: "2027-01-27T19:00", opponent: "Medford/Malden", mascot: "Mustangs", home: false, league: false, site: "LoConte Rink, Medford", result: null },
-      { id: 16, date: "2027-02-03T19:30", opponent: "Marblehead", mascot: "Magicians", home: false, league: false, site: "O'Keefe Center, Salem State University, Salem", result: null },
-      { id: 17, tickets: { label: "Buy tickets", note: "Winthrop sells tickets online on GoFan, where it lists the co-op as Beverly.", url: "https://gofan.co/event/7147943?schoolId=MA14784" }, date: "2027-02-06T13:00", opponent: "Winthrop", mascot: "Vikings", home: false, league: false, site: "Larsen Rink, Winthrop", result: null },
-      { id: 18, tickets: { label: "Buy tickets", note: "Beverly sells the co-op's home games online on GoFan.", url: "https://gofan.co/event/7149844?schoolId=MA14507" }, date: "2027-02-10T19:30", opponent: "Newburyport", mascot: "Clippers", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },
-      { id: 19, tickets: { label: "Buy tickets", note: "Beverly sells the co-op's home games online on GoFan.", url: "https://gofan.co/event/7149845?schoolId=MA14507" }, date: "2027-02-13T18:00", opponent: "Peabody/Lynnfield/North Reading", mascot: "Tanners", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },
+      { id: 15, date: "2027-01-27T19:00", opponent: "Medford/Malden", mascot: "Mustangs", home: false, league: true, site: "LoConte Rink, Medford", result: null },
+      { id: 16, date: "2027-02-03T19:30", opponent: "Marblehead", mascot: "Magicians", home: false, league: true, site: "O'Keefe Center, Salem State University, Salem", result: null },
+      { id: 17, tickets: { label: "Buy tickets", note: "Winthrop sells tickets online on GoFan, where it lists the co-op as Beverly.", url: "https://gofan.co/event/7147943?schoolId=MA14784" }, date: "2027-02-06T13:00", opponent: "Winthrop", mascot: "Vikings", home: false, league: true, site: "Larsen Rink, Winthrop", result: null },
+      { id: 18, tickets: { label: "Buy tickets", note: "Beverly sells the co-op's home games online on GoFan.", url: "https://gofan.co/event/7149844?schoolId=MA14507" }, date: "2027-02-10T19:30", opponent: "Newburyport", mascot: "Clippers", home: true, league: true, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },
+      { id: 19, tickets: { label: "Buy tickets", note: "Beverly sells the co-op's home games online on GoFan.", url: "https://gofan.co/event/7149845?schoolId=MA14507" }, date: "2027-02-13T18:00", opponent: "Peabody/Lynnfield/North Reading", mascot: "Tanners", home: true, league: true, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },
       { id: 20, tickets: { label: "Buy tickets", note: "Andover sells tickets online on GoFan.", url: "https://gofan.co/event/7161628?schoolId=MA14486" }, date: "2027-02-17T14:45", opponent: "Andover", mascot: "Golden Warriors", home: false, league: false, site: "Breakaway Ice Center, Tewksbury", result: null }
     ],
-    players: [],
+    /* players named in this winter's game stories; the rest join once the co-op's roster is out */
+    players: [
+      { name: "Zoie Abell", num: null, pos: [], grade: "Fr.", captain: false },
+      { name: "Danielle Jacques", num: null, pos: [], grade: "8th gr.", captain: false },
+      { name: "Eleanor Medeiros", num: null, pos: [], grade: "8th gr.", captain: false },
+      { name: "Jeanine Medeiros", num: null, pos: [], grade: "8th gr.", captain: false }
+    ],
+    rosterMore: "The rest of the co-op's 2026–27 roster will be added once it's posted.",
     past: [
       {
         season: "2025–26",

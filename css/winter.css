@@ -214,7 +214,12 @@ table.records.results small.flag { font-family: var(--body, inherit); font-size:
   #filters .chip { flex: none; min-height: 40px; }
 }
 /* a roster card's stat boxes: 3 + 2 on a narrow phone so each label stays readable */
-@media (max-width: 400px) { .player-stats { grid-template-columns: repeat(auto-fit, minmax(84px, 1fr)); } }
+@media (max-width: 400px) {
+  .player-stats { grid-template-columns: repeat(auto-fit, minmax(84px, 1fr)); }
+  .player-stats:has(> :nth-child(5):last-child) { grid-template-columns: repeat(6, 1fr); }   /* five boxes: three, then two */
+  .player-stats:has(> :nth-child(5):last-child) > div { grid-column: span 2; }
+  .player-stats:has(> :nth-child(5):last-child) > :nth-child(n+4) { grid-column: span 3; border-top: 1px solid var(--line); }
+}
 /* a long tile value ("619–410–125") stays on one line on a narrow phone; winter.js shrinks it to fit its tile */
 @media (max-width: 400px) { .strip > .tile .v.long:not(:has(.words)) { font-size: 24px; } }
 @media (max-width: 720px) {   /* chips above, the search box below at full width */
@@ -226,3 +231,25 @@ table.records.results small.flag { font-family: var(--body, inherit); font-size:
 /* the hero scoreboard's name column may shrink below its longest word, so the card keeps to the page width on a
    phone; winter.js then shrinks the names and scores until each name fits */
 #scoreboard .sb-row .nm { min-width: 0; }
+
+/* basketball's season stat sheet: the volleyball page's table (its styles.css), with the name column held in place */
+table.box { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: 14.5px; }
+table.box th, table.box td { padding: 6px 8px; text-align: center; border-bottom: 1px solid var(--line); white-space: nowrap; }
+table.box th { font-size: 12px; letter-spacing: .08em; color: var(--muted); }
+table.box tr.tot td { border-top: 2px solid var(--line); border-bottom: 0; font-weight: 700; color: var(--royal); }
+table.sheet th { padding: 0; }
+table.sheet th button { width: 100%; min-height: 40px; padding: 9px 6px; border: 0; background: none; font: inherit; font-size: 12px; font-weight: 700; letter-spacing: .06em; color: var(--muted); cursor: pointer; white-space: nowrap; }
+table.sheet th button:hover { color: var(--royal); }
+table.sheet th button.down::after { content: " ▾"; }
+table.sheet th button.up::after { content: " ▴"; }
+table.sheet th button.down, table.sheet th button.up { color: var(--royal); }
+table.sheet td:nth-child(2), table.sheet th:nth-child(2) { text-align: left; font-weight: 700; position: sticky; left: 0; background: var(--white); }
+table.sheet th:nth-child(2) button { text-align: left; }
+table.sheet td:first-child { color: var(--muted); font-weight: 700; }
+table.sheet tbody tr:hover td { background: #f3f6fd; }
+@media (max-width: 560px) {
+  table.box { font-size: 13.5px; }
+  table.box th, table.box td { padding: 6px 5px; }
+  table.sheet th { padding: 0; }
+  table.sheet td:nth-child(2) { min-width: 118px; max-width: 118px; white-space: normal; line-height: 1.2; }
+}

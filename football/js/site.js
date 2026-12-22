@@ -121,7 +121,7 @@
         ? `<h4>Line Score</h4><p>Halftime: Danvers ${g.half[0]}, ${esc(g.opponent)} ${g.half[1]}</p>`
         : "";
       body += g.scoring
-        ? `<h4>Scoring Summary</h4><div class="plays">${g.scoring.map((s) => `<div class="row"><span class="q">${esc(s.q)}</span><span>${esc(s.play)}</span>${s.score ? `<span class="sc">${esc(s.score)}</span>` : ""}</div>`).join("")}</div>`
+        ? `<h4>Scoring Summary</h4><div class="plays">${g.scoring.map((s) => `<div class="row"><span class="q">${esc(s.q)}</span><span>${esc(s.play)}</span><span class="sc">${s.score ? esc(s.score) : `<span role="img" aria-label="score not known">—</span>`}</span></div>`).join("")}</div>${g.scoringNote ? `<p class="sub fine">${esc(g.scoringNote)}</p>` : ""}`
         : "";
     }
     if (g.performers?.length) {
@@ -155,12 +155,13 @@
     dlg.showModal();
   });
 
+  const num = (v) => (typeof v === "number" ? v.toLocaleString("en-US") : v);
   const statOf = (p, label) => (p.stats.find((s) => s[0] === label) || [])[1] || 0;
   function leaders() {
     const top = (label) => [...PLAYERS].sort((a, b) => statOf(b, label) - statOf(a, label))[0];
     return [["Rush Yds", "Rushing yards"], ["Rush TD", "Rushing touchdowns"], ["FG Made", "Field goals"]].map(([label, title]) => {
       const p = top(label);
-      return `<div class="card leader"><div class="big count">${statOf(p, label)}</div><div><div class="cat">${title}</div><div class="who">${esc(p.name)}</div></div></div>`;
+      return `<div class="card leader"><div class="big count">${num(statOf(p, label))}</div><div><div class="cat">${title}</div><div class="who">${esc(p.name)}</div></div></div>`;
     }).join("");
   }
 
@@ -279,16 +280,19 @@
     const yds = (p, g) => +(((p.log[g.id] || "").match(/(\d+)\s*(?:rushing )?yds/) || [])[1] || 0);
     const rushers = PLAYERS.filter((p) => statOf(p, "Rush Yds") > 0).sort((a, b) => statOf(b, "Rush Yds") - statOf(a, "Rush Yds"));
     const max = Math.max(...rushers.map((p) => statOf(p, "Rush Yds")), 1);
+    const rest = (p) => statOf(p, "Rush Yds") - played.reduce((n, g) => n + yds(p, g), 0);   // season yards from games with no line of their own
+    const slim = (n) => (n / max < 0.025 ? " tiny" : n / max < 0.065 ? " slim" : "");   // too narrow for its number (slim: only on a phone)
     $("#rushing").innerHTML = `
-      <div class="legend-row">${played.map((g, i) => `<span><i class="s${i % 6 + 1}"></i>${vs(g)} ${esc(g.opponent)}</span>`).join("")}</div>
+      <div class="legend-row"><span><i class="s1"></i><i class="s3"></i>Each block is one game, in schedule order</span>${rushers.some((p) => rest(p) > 0) ? `<span><i class="s-rest"></i>Yards not listed by game</span>` : ""}</div>
       ${rushers.map((p) => {
         const total = statOf(p, "Rush Yds");
         return `<div class="bar-row">
           <div class="nm">${esc(p.name)}<small>${p.pos.join(" / ")}</small></div>
           <div class="bar-track"><div class="bar-fill" style="--w:${(total / max * 100).toFixed(1)}%">
-            ${played.map((g, i) => yds(p, g) ? `<span class="s${i % 6 + 1}" style="flex:${yds(p, g)}" title="${yds(p, g)} yds ${vs(g)} ${esc(g.opponent)}">${yds(p, g)}</span>` : "").join("")}
+            ${played.filter((g) => yds(p, g)).map((g, i) => `<span class="s${i % 2 ? 3 : 1}${slim(yds(p, g))}" style="flex:${yds(p, g)}" title="${yds(p, g)} yds ${vs(g)} ${esc(g.opponent)}">${yds(p, g)}</span>`).join("")}
+            ${rest(p) > 0 ? `<span class="s-rest${slim(rest(p))}" style="flex:${rest(p)}" title="${rest(p)} yds in the season total that aren't listed by game">${rest(p)}</span>` : ""}
           </div></div>
-          <div class="tot">${total}<small>${statOf(p, "Rush TD")} TD</small></div>
+          <div class="tot">${num(total)}<small>${statOf(p, "Rush TD")} TD</small></div>
         </div>`;
       }).join("")}`;
 
@@ -316,7 +320,7 @@
               </div>
             </div>
           </div>
-          ${p.stats.length ? `<div class="player-stats">${p.stats.map(([k, v]) => `<div><b>${v}</b><span>${k}</span></div>`).join("")}</div>` : ""}
+          ${p.stats.length ? `<div class="player-stats">${p.stats.map(([k, v]) => `<div><b>${num(v)}</b><span>${k}</span></div>`).join("")}</div>` : ""}
           ${Object.keys(p.log).length ? `<div class="player-log">
             ${Object.entries(p.log).map(([id, line]) => {
               const g = SCHEDULE.find((x) => x.id === +id);

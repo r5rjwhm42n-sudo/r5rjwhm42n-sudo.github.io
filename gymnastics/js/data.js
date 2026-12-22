@@ -12,7 +12,7 @@
      id, date ("2026-12-18T19:30", Eastern time), opponent, mascot,
      home (true/false), league (true = NEC meet), site (the gym)
      result: "W" / "L" / "T" (null until it's held), us, them    team scores (128.45)
-     stats:  { "Gymnast Name": { aa: 34.2 } }                    adds up into the roster
+     results: [["Vault", "Gymnast Name", "1st", "9.4"], ...]     event, gymnast, place, score; adds up into the roster
      summary: a short recap    notes: ["bullet", ...]    sources: [{ label, url }]
      watch: the game's own stream page (an NFHS Network event, a Hudl broadcast) · watchNote: a line under
             its Watch button. It shows as Live stream before and Replay after; replay: (replayBy:) overrides.
@@ -31,7 +31,7 @@
 const SPORT = {
   key: "gymnastics", name: "Gymnastics", season: "2026–27",
   game: "meet", games: "meets", players: "gymnasts", start: "Start Time",
-  scoreWord: "Team score", lineTitle: "", periods: [], boxTitle: "Scores",
+  scoreWord: "Team score", lineTitle: "", periods: [], boxTitle: "Scores", markTitle: "Score",
   stats: [],
   ties: false, spanYears: true
 };
@@ -65,6 +65,13 @@ const TEAMS = {
         sources: [{ label: "Salem News roundup", url: "https://www.salemnews.com/sports/fridays-area-roundup-beverly-gymnasts-capture-two-opening-night-wins/article_1e006bb4-4c69-499c-9aed-b04e7eed5389.html" }] },
       { id: 2, date: "2026-12-20T12:00", opponent: "Masconomet", mascot: "Chieftains", home: true, league: true, site: "Yellow Jackets Gymnastics, Peabody", result: "L", us: 128, them: 135.45,
         summary: "Masconomet won the Falcons' home opener 135.45–128. Senior Delainy Murphy won the all-around with a 36.95, taking first on vault (9.4), tying for first on floor (9.3) and finishing second on bars (9.45) and beam (8.8).",
+        results: [
+          ["All-around", "Delainy Murphy", "1st", "36.95"],
+          ["Vault", "Delainy Murphy", "1st", "9.4"],
+          ["Bars", "Delainy Murphy", "2nd", "9.45"],
+          ["Beam", "Delainy Murphy", "2nd", "8.8"],
+          ["Floor", "Delainy Murphy", "1st (tie)", "9.3"]
+        ],
         notes: [],
         sources: [{ label: "Danvers Falcons results on X", url: "https://x.com/WeAreDanvers/status/2134762513057108155" }] },
       { id: 3, date: "2027-01-03T14:00", opponent: "Hamilton-Wenham", mascot: "Generals", home: true, league: false, site: "Yellow Jackets Gymnastics, Peabody", result: null },

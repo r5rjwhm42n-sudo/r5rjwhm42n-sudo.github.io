@@ -57,11 +57,11 @@ DTSTART;TZID=America/New_York:20261216T190000
 DURATION:PT1H45M
 SUMMARY:Danvers Girls Hockey at St. Mary's (L 2–5)
 LOCATION:Connery Memorial Rink\, Lynn
-DESCRIPTION:Northeast Hockey League\nFinal: Danvers 2\, St. Mary's 5\nSt. M
- ary's beat the Danvers–Beverly–Ipswich co-op 5–2 at Connery Memorial
-  Rink in Lynn\, the co-op's first loss after a season-opening win over Glo
- ucester.\nSchedule and results: https://danversfalconsathletics.org/hockey
- /?team=girls#schedule
+DESCRIPTION:Non-league\nFinal: Danvers 2\, St. Mary's 5\nSt. Mary's beat th
+ e Danvers–Beverly–Ipswich co-op 5–2 at Connery Memorial Rink in Lynn
+ \, the co-op's first loss after a season-opening win over Gloucester.\nSch
+ edule and results: https://danversfalconsathletics.org/hockey/?team=girls#
+ schedule
 URL:https://danversfalconsathletics.org/hockey/?team=girls#schedule
 END:VEVENT
 BEGIN:VEVENT
@@ -73,9 +73,10 @@ SUMMARY:Danvers Girls Hockey at Peabody/Lynnfield/North Reading (W 3–1)
 LOCATION:McVann-O'Keefe Rink\, Peabody
 DESCRIPTION:Northeast Hockey League\nFinal: Danvers 3\, Peabody/Lynnfield/N
  orth Reading 1\nThe co-op beat Peabody/Lynnfield/North Reading 3–1 at Mc
- Vann-O'Keefe Rink. Beverly eighth-graders Jeanine Medeiros\, Eleanor Medei
- ros and Danielle Jacques figured in all three goals.\nSchedule and results
- : https://danversfalconsathletics.org/hockey/?team=girls#schedule
+ Vann-O'Keefe Rink. Beverly eighth-grader Jeanine Medeiros scored twice\, D
+ anvers freshman Zoie Abell had two assists\, and eighth-graders Eleanor Me
+ deiros and Danielle Jacques also figured in the scoring.\nSchedule and res
+ ults: https://danversfalconsathletics.org/hockey/?team=girls#schedule
 URL:https://danversfalconsathletics.org/hockey/?team=girls#schedule
 END:VEVENT
 BEGIN:VEVENT
@@ -85,8 +86,8 @@ DTSTART;TZID=America/New_York:20261223T160000
 DURATION:PT1H45M
 SUMMARY:Danvers Girls Hockey at Grafton
 LOCATION:Buffone Arena\, Worcester
-DESCRIPTION:Northeast Hockey League\nSchedule and results: https://danversf
- alconsathletics.org/hockey/?team=girls#schedule
+DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
+ cs.org/hockey/?team=girls#schedule
 URL:https://danversfalconsathletics.org/hockey/?team=girls#schedule
 END:VEVENT
 BEGIN:VEVENT
@@ -107,8 +108,8 @@ DTSTART;TZID=America/New_York:20261230T140000
 DURATION:PT1H45M
 SUMMARY:Danvers Girls Hockey vs Woburn
 LOCATION:Raymond J. Bourque Arena\, Endicott College\, Beverly
-DESCRIPTION:Northeast Hockey League\nSchedule and results: https://danversf
- alconsathletics.org/hockey/?team=girls#schedule
+DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
+ cs.org/hockey/?team=girls#schedule
 URL:https://danversfalconsathletics.org/hockey/?team=girls#schedule
 END:VEVENT
 BEGIN:VEVENT
@@ -118,8 +119,8 @@ DTSTART;TZID=America/New_York:20270102T140000
 DURATION:PT1H45M
 SUMMARY:Danvers Girls Hockey vs Wakefield
 LOCATION:Raymond J. Bourque Arena\, Endicott College\, Beverly
-DESCRIPTION:Northeast Hockey League\nSchedule and results: https://danversf
- alconsathletics.org/hockey/?team=girls#schedule
+DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
+ cs.org/hockey/?team=girls#schedule
 URL:https://danversfalconsathletics.org/hockey/?team=girls#schedule
 END:VEVENT
 BEGIN:VEVENT
@@ -140,8 +141,8 @@ DTSTART;TZID=America/New_York:20270109T160000
 DURATION:PT1H45M
 SUMMARY:Danvers Girls Hockey at Brookline
 LOCATION:Walter Brown Arena\, Boston
-DESCRIPTION:Northeast Hockey League\nSchedule and results: https://danversf
- alconsathletics.org/hockey/?team=girls#schedule
+DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
+ cs.org/hockey/?team=girls#schedule
 URL:https://danversfalconsathletics.org/hockey/?team=girls#schedule
 END:VEVENT
 BEGIN:VEVENT
@@ -151,8 +152,8 @@ DTSTART;TZID=America/New_York:20270111T193000
 DURATION:PT1H45M
 SUMMARY:Danvers Girls Hockey vs Melrose
 LOCATION:Raymond J. Bourque Arena\, Endicott College\, Beverly
-DESCRIPTION:Northeast Hockey League\nSchedule and results: https://danversf
- alconsathletics.org/hockey/?team=girls#schedule
+DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
+ cs.org/hockey/?team=girls#schedule
 URL:https://danversfalconsathletics.org/hockey/?team=girls#schedule
 END:VEVENT
 BEGIN:VEVENT
@@ -195,8 +196,8 @@ DTSTART;TZID=America/New_York:20270123T121000
 DURATION:PT1H45M
 SUMMARY:Danvers Girls Hockey at Bishop Fenwick
 LOCATION:Essex Sports Center\, Middleton
-DESCRIPTION:Northeast Hockey League\nSchedule and results: https://danversf
- alconsathletics.org/hockey/?team=girls#schedule
+DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
+ cs.org/hockey/?team=girls#schedule
 URL:https://danversfalconsathletics.org/hockey/?team=girls#schedule
 END:VEVENT
 BEGIN:VEVENT
@@ -261,8 +262,8 @@ DTSTART;TZID=America/New_York:20270217T144500
 DURATION:PT1H45M
 SUMMARY:Danvers Girls Hockey at Andover
 LOCATION:Breakaway Ice Center\, Tewksbury
-DESCRIPTION:Northeast Hockey League\nSchedule and results: https://danversf
- alconsathletics.org/hockey/?team=girls#schedule
+DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
+ cs.org/hockey/?team=girls#schedule
 URL:https://danversfalconsathletics.org/hockey/?team=girls#schedule
 END:VEVENT
 END:VCALENDAR

@@ -159,11 +159,13 @@ const SCHEDULE = [
     ],
     summary: "Danvers trailed 8–0 after a quarter and 14–10 at halftime, then outscored Reading 27–6 after the break. The ground game produced five rushing touchdowns: Jack Houston and Zach Fultz both cleared 100 yards, and Colby Medeiros added a 36-yard field goal and an interception in a non-league road win.",
     performers: [
-      { name: "Jack Houston", line: "135 rushing yds, 2 TD" },
-      { name: "Zach Fultz", line: "101 rushing yds, 3 TD" },
-      { name: "Colby Medeiros", line: "36-yd FG · interception" }
+      { name: "Jack Houston", line: "22 carries, 136 yds, 2 TD · interception" },
+      { name: "Zach Fultz", line: "19 carries, 101 yds, 3 TD · 1 catch, 7 yds" },
+      { name: "Colby Medeiros", line: "36-yd FG · 4 extra points · interception" },
+      { name: "Nick Xerras", line: "Recovered a bad snap" }
     ],
     notes: [
+      "The defense forced five turnovers, and Jack Houston's interception set up the first touchdown",
       "First time trailing at halftime this season",
       "Danvers went ahead 10–8 late in the second quarter before Reading retook the lead",
       "Reading's touchdown early in the fourth (conversion failed) cut it to 23–20, and Danvers answered to lead 30–20 with nine minutes left"
@@ -172,6 +174,7 @@ const SCHEDULE = [
       { label: "Danvers Falcons live updates on X", url: "https://x.com/WeAreDanvers/status/2103629294874309060" },
       { label: "MaxPreps box score", url: "https://www.maxpreps.com/ma/football/game/danvers-vs-reading-memorial/9-25-2026/?c=f11d41e9-7f18-40d5-bd55-eef839236282" },
       { label: "Boston Globe roundup", url: "https://www.bostonglobe.com/2026/09/25/sports/miaa-high-school-football-scores-week-3/" },
+      { label: "Salem News recap", url: "https://www.cnhi.com/rss_feed/unbeaten-danvers-feasts-on-turnovers-to-top-reading/" },
       { label: "MaxPreps recap", url: "https://www.maxpreps.com/news/jNgJBQqC9kmjtMIKO3zvCQ/football-recap-higher-ranked-danvers-takes-care-of-reading-memorial.htm" }
     ]
   },
@@ -206,7 +209,7 @@ const SCHEDULE = [
       { name: "Jack Houston", line: "TD catches of 15 and 11 yards" },
       { name: "Zach Fultz", line: "125 rushing yds, 2 TD" },
       { name: "Matt Nikiforov", line: "1-yd TD run, his first career touchdown" },
-      { name: "Colby Medeiros", line: "40-yd FG on the last play of the half" },
+      { name: "Colby Medeiros", line: "40-yd FG on the last play of the half · 5 extra points" },
       { name: "DeDominicis, Capece, Mimo", line: "One fumble recovery each" }
     ],
     notes: [
@@ -271,7 +274,7 @@ const SCHEDULE = [
       { q: "3rd", play: "Danvers touchdown (the scorer isn't in the published box score)", score: "41–0" }
     ],
     performers: [
-      { name: "Jack Houston", line: "32-yd TD run · 2 TD catches" },
+      { name: "Jack Houston", line: "187 yards of offense · 32-yd TD run · 2 TD catches" },
       { name: "Nate Wise", line: "2 TD passes to Houston · 1-yd TD run" },
       { name: "Nick Xerras", line: "41-yard interception return for a TD" }
     ],
@@ -294,14 +297,15 @@ const SCHEDULE = [
     summary: "Danvers clinched the NEC Dunn Division title and a perfect 7–0 regular season. Zach Fultz scored on the opening drive, Peabody went ahead 14–10 on Drake Dixon's 3-yard run late in the third quarter, and four minutes later senior Colby Medeiros returned a punt 66 yards for his first varsity touchdown. The defense held the Tanners scoreless the rest of the way, with senior captain Nick Xerras stopping two fourth-down tries in the final quarter.",
     scoring: [
       { q: "1st", play: "Zach Fultz 4 run, on the opening drive (Colby Medeiros kick)", score: "7–0" },
-      { q: "2nd", play: "Colby Medeiros field goal", score: null },
+      { q: "2nd", play: "Colby Medeiros 30 field goal", score: null },
       { q: "2nd", play: "Peabody: Dominik Mercier pass to Mark Mendonca", score: null },
       { q: "3rd · 5:35", play: "Peabody: Drake Dixon 3 run", score: "10–14" },
       { q: "3rd", play: "Colby Medeiros 66 punt return (Medeiros kick)", score: "17–14" }
     ],
     performers: [
-      { name: "Colby Medeiros", line: "66-yd punt return TD (his first varsity TD) · FG · 2 extra points" },
-      { name: "Zach Fultz", line: "4-yd TD run on the opening drive" },
+      { name: "Colby Medeiros", line: "66-yd punt return TD (his first varsity TD) · 30-yd FG · 2 extra points" },
+      { name: "Zach Fultz", line: "14 carries, 96 yds, 4-yd TD run on the opening drive" },
+      { name: "Jack Houston", line: "15 carries, 68 yds · 1 catch, 8 yds" },
       { name: "Nick Xerras", line: "Two fourth-down stops in the 4th: a sack with 7:06 left and a tipped pass at the line with 2:01 left" }
     ],
     tag: "NEC Title Game",
@@ -386,12 +390,27 @@ const SCHEDULE = [
       lost: "Final"
     },
     summary: "Danvers won a wild MIAA Division 4 quarterfinal 40–35 over No. 6 Tantasqua Regional at Deering Stadium, and the unbeaten Falcons are one win from the first state final in school history. Nate Wise hit Zach Fultz for a 53-yard touchdown with 38 seconds left to win it, and Jack Houston intercepted a Tantasqua pass on the final play to seal it. Houston scored three touchdowns, Fultz ran for 161 yards, and Wise went 5-for-5 for 110 yards and three touchdown passes.",
+    quarters: { us: [7, 14, 0, 19], them: [7, 7, 7, 14] },
+    scoringNote: "Danvers trailed 35–34 before the winning catch. The order of the other 4th-quarter touchdowns isn't confirmed, so their running scores are blank.",
+    scoring: [
+      { q: "1st", play: "Tantasqua: Jonathan Solari 22 pass (kick good)", score: "0–7" },
+      { q: "1st", play: "Jack Houston 23 run (Colby Medeiros kick)", score: "7–7" },
+      { q: "2nd", play: "Jack Houston 11 run (Colby Medeiros kick)", score: "14–7" },
+      { q: "2nd", play: "Tantasqua: Sean Allen 2 run (kick good)", score: "14–14" },
+      { q: "2nd", play: "Nate Wise 1 run (Colby Medeiros kick)", score: "21–14" },
+      { q: "3rd", play: "Tantasqua: Sean Allen 2 run (kick good)", score: "21–21" },
+      { q: "4th", play: "Tim Nikiforov 8 pass from Nate Wise (Colby Medeiros kick)", score: null },
+      { q: "4th", play: "Jack Houston 22 pass from Nate Wise (conversion failed)", score: null },
+      { q: "4th", play: "Tantasqua: Sean Allen 32 run (kick good)", score: null },
+      { q: "4th", play: "Tantasqua: 4-yard touchdown pass (kick good)", score: null },
+      { q: "4th · 0:38", play: "Zach Fultz 53 pass from Nate Wise (rush failed)", score: "40–35" }
+    ],
     performers: [
       { name: "Zach Fultz", line: "161 rushing yds · 53-yd game-winning TD catch with 0:38 left" },
-      { name: "Jack Houston", line: "3 TD (23-yd run, 22-yd catch) · game-sealing interception on the final play" },
+      { name: "Jack Houston", line: "3 TD (runs of 23 and 11 yds, 22-yd catch) · game-sealing interception on the final play" },
       { name: "Nate Wise", line: "5-of-5 passing, 110 yds, 3 TD" },
       { name: "Tim Nikiforov", line: "8-yd TD catch" },
-      { name: "Colby Medeiros", line: "Extra points" }
+      { name: "Colby Medeiros", line: "4 extra points" }
     ],
     tag: "State Tournament",
     notes: ["A 40–35 win over No. 6 Tantasqua sends Danvers to the MIAA Division 4 semifinals at 9–0", "Wise to Fultz for 53 yards with 38 seconds left won it; Houston's interception on the last play sealed it", "Danvers is one win from the first state final (Super Bowl) appearance in school history", "Danvers was flagged 8 times for 80 yards", "Tantasqua's 35 points are the most Danvers has allowed this season, topping Bedford's 27 a week earlier", "The win ended Tantasqua's three-game winning streak; the Warriors finish their season against Shepherd Hill on Thanksgiving", "Next: No. 2 Tewksbury (9–1), a 49–14 winner over Shepherd Hill, in the semifinals"],
@@ -401,6 +420,7 @@ const SCHEDULE = [
       { label: "MaxPreps final", url: "https://www.maxpreps.com/ma/football/game/danvers-vs-tantasqua-regional-fiskdale/11-13-2026/?c=40762c35-8a74-435e-ad4e-2d92f6fca15e" },
       { label: "MaxPreps recap", url: "https://www.maxpreps.com/news/v1g6ZTiuFkaIIXniaoingw/football-recap-tantasqua-regionals-three-game-winning-streak-comes-to-an-end.htm" },
       { label: "Boston Globe scoreboard, Nov. 13", url: "https://www.bostonglobe.com/sports/high-schools/football/scoreboard/?date=2026-11-13" },
+      { label: "Boston Globe box score", url: "https://www.bostonglobe.com/sports/high-schools/story/?season=202627&sport=football&id=20261113-1-tantasqua-danvers" },
       { label: "Globe Top 20, Nov. 9", url: "https://www.bostonglobe.com/2026/11/09/sports/eastern-mass-football-globe-top-20/" },
       { label: "MaxPreps game preview", url: "https://www.maxpreps.com/news/6xgxQ_iE6Eyo_8DAU7WYRw/football-preview-tantasqua-regional-and-danvers-both-bring-winning-streaks-into-this-one--official-tickets.htm" },
       { label: "MIAA Division 4 bracket", url: "https://www.miaa.net/miaa-football-2026-division-4-state-tournament" },
@@ -443,6 +463,7 @@ const SCHEDULE = [
       { label: "MIAA Division 4 bracket", url: "https://www.miaa.net/miaa-football-2026-division-4-state-tournament" },
       { label: "Boston Globe scoreboard and recap", url: "https://www.bostonglobe.com/sports/high-schools/football/scoreboard/?date=2026-11-20" },
       { label: "Boston Globe box score", url: "https://www.bostonglobe.com/sports/high-schools/story/?season=202627&sport=football&id=20261120-1-danvers-tewksbury" },
+      { label: "Salem News preview and season stats", url: "https://www.salemnews.com/sports/a-super-bowl-berth-awaits-danvers-tewksbury-battle-in-division-4-state-semifinals/article_09ba7604-21d5-40f2-bb9f-7d541ca74656.html" },
       { label: "Full-game replay on TewksburyTV (YouTube)", url: "https://www.youtube.com/watch?v=Pz8kCjTdcXg" },
       { label: "MaxPreps game page", url: "https://www.maxpreps.com/ma/football/game/danvers-vs-tewksbury-memorial/11-20-2026/?c=0fc7b1ed-76d0-4913-8d3c-5c14e6dc985f" },
       { label: "Tewksbury 49, Shepherd Hill 14 (MaxPreps)", url: "https://www.maxpreps.com/ma/football/game/shepherd-hill-regional-dudley-vs-tewksbury-memorial/11-13-2026/?c=a25582ba-4d94-459c-9793-03ecf523088e" }
@@ -483,47 +504,47 @@ const SCHEDULE = [
           the first "<number> yds" in each line, so write rushing yards first
           and use "yards" (not "yds") for passing and receiving.
 
-   NOTE: No official stat sheet is published for 2026 yet. Rushing totals
-   for Fultz and Houston and Wise's passing line are from the newspaper's
-   area leaders (Thursday, Oct. 29). Houston's receiving yards and
-   Kaciqi's rushing yards are from the Boston Globe notebook of Oct. 26.
-   Both cover six games; everything else was compiled from newspaper box
-   scores and recaps, so it is PARTIAL. Touchdown and points totals are
-   complete through the semifinal (Nov. 20), checked against the Boston
-   Globe's scoring summaries.
+   NOTE: No official stat sheet is published for 2026. Carries, rushing,
+   passing and receiving totals are the newspaper's updated Danvers table
+   before the semifinal (nine games, through Nov. 13). Tim Nikiforov's
+   receiving line adds his 8-yard touchdown catch of Nov. 13, which that
+   table leaves out. Touchdown and points totals are complete through all
+   11 games, checked against the Boston Globe's scoring summaries.
+   Defensive numbers are from game stories, so they're PARTIAL.
    Replace with the team's official numbers when you get them.
    --------------------------------------------------------------------- */
-const STATS_AS_OF = "Touchdowns and points through all 11 games (Danvers didn't score on Thanksgiving) · yardage through Oct. 23";
+const STATS_AS_OF = "Touchdowns and points: all 11 games · yardage: through Nov. 13 · defense: partial";
 
 const PLAYERS = [
   { name: "Zach Fultz", num: 9, pos: ["RB", "DB"], grade: "Jr.", captain: false,
-    stats: [["Carries", 99], ["Rush Yds", 646], ["Rush TD", 16], ["Rec TD", 1], ["Points", 106]],
-    log: { 1: "14 car, 121 yds, 23-yd TD run", 2: "56 rushing yds, TD runs of 1 and 2 yards", 3: "101 rushing yds, 3 TD",
-           5: "125 rushing yds, 2 TD", 6: "15 car, 179 yds, TD runs of 1 and 4 yards", 8: "4-yd TD run on the opening drive", 10: "137 rushing yds, 3 TD runs in the 2nd quarter, 22 points", 11: "161 rushing yds · 53-yd game-winning TD catch from Nate Wise with 38 seconds left", 12: "46-yd TD run, Danvers' only score" } },
+    stats: [["Carries", 158], ["Rush Yds", 1047], ["Rush TD", 16], ["Rec", 3], ["Rec Yds", 71], ["Rec TD", 1], ["Points", 106]],
+    log: { 1: "14 car, 121 yds, 23-yd TD run", 2: "56 rushing yds, TD runs of 1 and 2 yards", 3: "19 car, 101 yds, 3 TD · 1 catch for 7 yards",
+           5: "125 rushing yds, 2 TD", 6: "15 car, 179 yds, TD runs of 1 and 4 yards", 8: "14 car, 96 yds, 4-yd TD run on the opening drive", 10: "137 rushing yds, 3 TD runs in the 2nd quarter, 22 points", 11: "161 rushing yds · 53-yd game-winning TD catch from Nate Wise with 38 seconds left", 12: "46-yd TD run, Danvers' only score" } },
   { name: "Jack Houston", num: 5, pos: ["RB", "LB"], grade: "Sr.", captain: true,
-    stats: [["Carries", 86], ["Rush Yds", 577], ["Rush TD", 6], ["Rec Yds", 231], ["Rec TD", 7], ["Points", 78]],
-    log: { 1: "16 car, 106 yds", 2: "79 rushing yds · 2 catches for 45 yards", 3: "135 rushing yds, 2 TD",
+    stats: [["Carries", 126], ["Rush Yds", 801], ["Rush TD", 6], ["Rec", 19], ["Rec Yds", 335], ["Rec TD", 7], ["INT", 2], ["Points", 78]],
+    log: { 1: "16 car, 106 yds", 2: "79 rushing yds · 2 catches for 45 yards", 3: "22 car, 136 yds, 2 TD · interception",
            5: "TD catches of 15 and 11 yards from Nate Wise", 6: "59 rushing yds, 2-yd TD run · 11-yard TD catch",
-           7: "32-yd TD run · 2 TD catches from Nate Wise", 10: "Go-ahead TD catch in the 4th quarter", 11: "3 TD, among them a 23-yd run and a 22-yd catch · interception on the final play" } },
+           7: "187 yards of offense · 32-yd TD run · 2 TD catches from Nate Wise", 8: "15 car, 68 yds · 1 catch for 8 yards", 10: "Go-ahead TD catch in the 4th quarter", 11: "TD runs of 23 and 11 yards · 22-yard TD catch · interception on the final play" } },
   { name: "Evan Kaciqi", num: 26, pos: ["RB", "DB"], grade: "So.", captain: false,
-    stats: [["Rush Yds", 295], ["Rush TD", 2]],
-    log: { 1: "21 car, 114 yds, 1-yd TD run (varsity debut)", 6: "12 car, 111 yds, 25-yd TD run" } },
+    stats: [["Carries", 45], ["Rush Yds", 311], ["Rush TD", 2]],
+    log: { 1: "21 car, 114 yds, 1-yd TD run (varsity debut)", 6: "12 car, 111 yds, 25-yd TD run", 8: "3 car, 20 yds" } },
   { name: "Nate Wise", num: 2, pos: ["QB"], grade: "Sr.", captain: true,
-    stats: [["Comp/Att", "20/29"], ["Pass Yds", 294], ["Pass TD", 9], ["Rush TD", 2]],
-    log: { 1: "3 car, 13 yds · 2-of-4 passing for 29 yards", 5: "120 passing yards (career high), 2 TD",
-           6: "5-of-6 passing for 43 yards, TD", 7: "2 TD passes to Jack Houston · 1-yd TD run", 10: "18-yard go-ahead TD pass to Jack Houston in the 4th quarter", 11: "5-of-5 passing for 110 yards, 3 TD · 1-yd TD run" } },
+    stats: [["Comp/Att", "28/38"], ["Pass Yds", 460], ["Pass TD", 9], ["INT Thrown", 2], ["Carries", 39], ["Rush Yds", 108], ["Rush TD", 2]],
+    log: { 1: "3 car, 13 yds · 2-of-4 passing for 29 yards", 3: "5 car, 5 yds · 1-of-2 passing for 7 yards", 5: "120 passing yards (career high), 2 TD",
+           6: "5-of-6 passing for 43 yards, TD", 7: "2 TD passes to Jack Houston · 1-yd TD run", 8: "3 car, 2 yds · 1-of-2 passing for 8 yards", 10: "18-yard go-ahead TD pass to Jack Houston in the 4th quarter", 11: "5-of-5 passing for 110 yards, 3 TD · 1-yd TD run" } },
   { name: "Colby Medeiros", num: 11, pos: ["K"], grade: "Sr.", captain: true,
     stats: [["FG Made", 5], ["Long FG", 40], ["INT", 1], ["Punt Ret TD", 1]],
-    log: { 1: "19-yd FG · extra point", 2: "35-yd FG · onside kick to open the 2nd half", 3: "36-yd FG · interception",
-           5: "40-yd FG on the last play of the half", 6: "5-for-5 on extra points",
-           8: "66-yard punt return TD, his first varsity touchdown · FG · 2 extra points" } },
+    log: { 1: "19-yd FG · extra point", 2: "35-yd FG · 2 extra points · onside kick to open the 2nd half", 3: "36-yd FG · 4 extra points · interception",
+           5: "40-yd FG on the last play of the half · 5 extra points", 6: "5-for-5 on extra points",
+           8: "66-yard punt return TD, his first varsity touchdown · 30-yd FG · 2 extra points",
+           10: "2 extra points", 11: "4 extra points", 12: "Extra point" } },
   { name: "Matt Nikiforov", num: 6, pos: ["FB", "LB"], grade: "Sr.", captain: false,
     stats: [["Rush TD", 1], ["Rec", 1], ["Fum Rec", 1]],
     log: { 1: "1 catch for 8 yards · lead blocker for three 100-yard rushers", 5: "1-yd TD run, his first career touchdown",
            6: "Fumble recovery" } },
   { name: "Nick Xerras", num: 10, pos: ["DE"], grade: "Sr.", captain: true,
-    stats: [["Blocked Punts", 1], ["INT", 1], ["Def TD", 1], ["Sacks", 1]],
-    log: { 2: "Blocked punt in the 4th quarter", 6: "Pressure off the edge all night", 7: "41-yard interception return for a TD",
+    stats: [["Blocked Punts", 1], ["INT", 1], ["Def TD", 1], ["Sacks", 1], ["Fum Rec", 1]],
+    log: { 2: "Blocked punt in the 4th quarter", 3: "Recovered a bad snap", 6: "Pressure off the edge all night", 7: "41-yard interception return for a TD",
            8: "Late sack on Dominik Mercier to force 3rd-and-long" } },
   { name: "Hunter DeDominicis", num: 8, pos: ["DE", "OL"], grade: "Sr.", captain: true,
     stats: [["Fum Rec", 1]],
@@ -559,7 +580,7 @@ const PLAYERS = [
   { name: "Aidan McClearn", num: 7, pos: [], grade: "Sr.", captain: false, stats: [], log: {} },
   { name: "Dimitri Spyropoulos", num: 12, pos: [], grade: "Sr.", captain: false, stats: [], log: {} },
   { name: "Wesley Medeiros", num: 13, pos: [], grade: "So.", captain: false, stats: [], log: {} },
-  { name: "Tyler Moody", num: 14, pos: [], grade: "Jr.", captain: false, stats: [], log: {} },
+  { name: "Tyler Moody", num: 14, pos: [], grade: "Jr.", captain: false, stats: [["Carries", 2], ["Rush Yds", 16]], log: {} },
   { name: "Jack Hueter", num: 16, pos: [], grade: "So.", captain: false, stats: [], log: {} },
   { name: "Adrian Shehu", num: 19, pos: [], grade: "So.", captain: false, stats: [], log: {} },
   { name: "Max Burke", num: 21, pos: [], grade: "So.", captain: false, stats: [], log: {} },
@@ -573,7 +594,7 @@ const PLAYERS = [
   { name: "Bradley Wilson", num: 74, pos: [], grade: "So.", captain: false, stats: [], log: {} },
   { name: "Cullin Oak", num: 76, pos: [], grade: "So.", captain: false, stats: [], log: {} },
   { name: "Hunter Stewart", num: 77, pos: [], grade: "So.", captain: false, stats: [], log: {} },
-  { name: "Jaden Weiner", num: null, pos: [], grade: "Jr.", captain: false, stats: [], log: {} }
+  { name: "Jaden Weiner", num: null, pos: [], grade: "Jr.", captain: false, stats: [["Carries", 8], ["Rush Yds", 35]], log: {} }
 ];
 
 /* Position → group used by the filter buttons on the Stats page */
@@ -805,7 +826,7 @@ const MILESTONES = [
   { year: "2004–05", text: "Back-to-back NEC championships." },
   { year: "2019", text: "A 9–2 season and a perfect 4–0 league record deliver another NEC title." },
   { year: "2023", text: "An 8–4 run carries Danvers to the MIAA Division 5 Final Four." },
-  { year: "2026", text: "A perfect 7–0 regular season and the NEC Dunn Division title, clinched 17–14 at Peabody on Colby Medeiros's 66-yard punt return. Wins over Bedford (30–27) and Tantasqua (40–35) put the Falcons in the Division 4 semifinals, where Tewksbury won 28–7. Gloucester won the Thanksgiving game 7–0, and the Falcons finished 9–2. The nine wins tie the school record, matching 1927, 1932, 1941, 2016 and 2019. Zach Fultz, Jack Houston, Colby Medeiros, Matt Nikiforov and Nick Xerras make the Salem News all-star team." }
+  { year: "2026", text: "A perfect 7–0 regular season and the NEC Dunn Division title, clinched 17–14 at Peabody on Colby Medeiros's 66-yard punt return. Wins over Bedford (30–27) and Tantasqua (40–35) put the Falcons in the Division 4 semifinals, where Tewksbury won 28–7. Gloucester won the Thanksgiving game 7–0, and the Falcons finished 9–2. The nine wins tie the school record, matching 1927, 1932, 1941, 2016 and 2019. Zach Fultz ran for more than 1,000 yards. He, Jack Houston, Colby Medeiros, Matt Nikiforov and Nick Xerras make the Salem News all-star team." }
 ];
 
 const LEGENDS = [

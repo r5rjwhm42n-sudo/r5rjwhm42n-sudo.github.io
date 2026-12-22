@@ -162,6 +162,7 @@ function feeds(root) {
     return keys.map((k) => {
       const T = d.TEAMS[k], key = keys.length > 1 ? `${k}-${dir}` : dir;
       const list = games(key, T.label, dir, T.schedule.map((g) => (g.name ? { ...g, opponent: g.name } : g)), minutes, keys.length > 1 ? `?team=${k}` : "");
+      if (T.leagueShort) list.forEach((e) => { if (e.lines[0] === "Northeastern Conference") e.lines[0] = T.league; });
       if (T.noLeague) list.forEach((e) => { if (e.lines[0] === "Non-league") e.lines[0] = T.league || null; });
       return [key, `Danvers ${T.label}`, list];
     });

@@ -311,7 +311,7 @@
 
     const statBoxes = (p) => [
       ...(p.points ? [["Goals", p.goals], ["Assists", p.assists], ["Points", p.points]] : []),
-      ...(p.inGoal ? [["Saves", p.saves], ["Games", p.inGoal]] : []),
+      ...(p.inGoal ? [["Saves", p.saves], ...(p.totals?.sv == null ? [["Games", p.inGoal]] : [])] : []),   // a season save total can cover games with no line of their own
       ...(p.shutouts ? [["Shutouts", p.shutouts]] : [])
     ];
     const draw = () => {

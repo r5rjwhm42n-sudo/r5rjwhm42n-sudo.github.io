@@ -30,6 +30,7 @@
    A WRESTLER in the lineup: { name, pos: ["138"], grade: "Sr.", captain: true }
      totals: { w: 3 }   wins from meets with no bout-by-bout results (a team recap with records only);
                         added to the wins in the meets' stats
+     lines: [["Dec. 12 at Barnstable", "4–0 at 132 pounds"], ...]   his log on the card, for a meet with records only
 
    Sources: the school's record book and team page, and the Falcons
    athletics site (schedule).
@@ -71,6 +72,8 @@ const TEAMS = {
       "Wrestling is an individual sport and a team sport at once: every bout is one-on-one, and every result adds to the team score. Home meets are at Danvers High School, 60 Cabot Road."
     ],
     rosterNote: "The 2026–27 lineup will be posted once the team is set.",
+    statsAsOf: "Team: through Dec. 19 · wrestlers: through Dec. 16",
+    statsNote: "Individual results from the Dec. 19 home quad haven't been posted yet.",
     schedule: [
       {
         id: 1,
@@ -226,19 +229,19 @@ const TEAMS = {
       { name: "Sabatino Bozzella", num: null, pos: [], grade: "Sr.", captain: false },
       { name: "Hassan Elessawy", num: null, pos: [], grade: "So.", captain: false },
       { name: "Timothy Flewelling", num: null, pos: [], grade: "Sr.", captain: false },
-      { name: "Dylan Kinney", num: null, pos: ["285"], grade: "Sr.", captain: false, totals: { w: 3 } },
+      { name: "Dylan Kinney", num: null, pos: ["285"], grade: "Sr.", captain: false, totals: { w: 3 }, lines: [["Dec. 12 at Barnstable", "3–1 at 285 pounds"]] },
       { name: "Colby Lessard", num: null, pos: [], grade: "So.", captain: false },
       { name: "Jack Malyerck", num: null, pos: [], grade: "Sr.", captain: false },
-      { name: "Drew McMahon", num: null, pos: ["215"], grade: "Sr.", captain: false, totals: { w: 4 } },
-      { name: "Ian McMahon", num: null, pos: ["190"], grade: "Sr.", captain: false, totals: { w: 5 } },
+      { name: "Drew McMahon", num: null, pos: ["215"], grade: "Sr.", captain: false, totals: { w: 4 }, lines: [["Dec. 12 at Barnstable", "4–0 at 215 pounds"]] },
+      { name: "Ian McMahon", num: null, pos: ["190"], grade: "Sr.", captain: false, totals: { w: 5 }, lines: [["Dec. 12 at Barnstable", "4–0 at 190 pounds"], ["Dec. 16 at Saugus/Peabody", "Won by pin at 215 pounds, 5–0 on the season"]] },
       { name: "Jack Moreschi", num: null, pos: [], grade: "So.", captain: false },
-      { name: "Joseph Moreschi", num: null, pos: ["126"], grade: "Sr.", captain: false, totals: { w: 2 } },
+      { name: "Joseph Moreschi", num: null, pos: ["126"], grade: "Sr.", captain: false, totals: { w: 2 }, lines: [["Dec. 12 at Barnstable", "2–2 at 126 pounds"]] },
       { name: "Kyle Norbaka", num: null, pos: [], grade: "So.", captain: false },
       { name: "Parker Parente", num: null, pos: [], grade: "8th gr.", captain: false },
-      { name: "Odin Prudente", num: null, pos: ["106"], grade: "Fr.", captain: false, totals: { w: 3 } },
+      { name: "Odin Prudente", num: null, pos: ["106"], grade: "Fr.", captain: false, totals: { w: 3 }, lines: [["Dec. 12 at Barnstable", "3–1 at 106 pounds"]] },
       { name: "Heudys Ruiz Del Jesus", num: null, pos: [], grade: "Jr.", captain: false },
       { name: "Evan Sewyck", num: null, pos: [], grade: "Jr.", captain: false },
-      { name: "Cameron Stewart", num: null, pos: ["132"], grade: "Jr.", captain: true, totals: { w: 4 } }
+      { name: "Cameron Stewart", num: null, pos: ["132"], grade: "Jr.", captain: true, totals: { w: 4 }, lines: [["Dec. 12 at Barnstable", "4–0 at 132 pounds"]] }
     ],
     pastIntro: "The last three winters: each season's record, coach, captains and honors.",
     past: [

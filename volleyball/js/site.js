@@ -63,7 +63,7 @@
     return { ...p, line: t, sets: t.sp, kills: t.k, aces: t.a, blocks: t.b, digs: t.d, assists: t.as, receptions: t.r,
              hit: hitVal(t), points: t.k + t.a + t.b, games: t.games };
   });
-  const TOTALS = played.reduce((t, g) => add(t, { ...teamLine(g), sp: g.us + g.them }), blank());
+  const TOTALS = { ...ROSTER.reduce((t, p) => add(t, p.line), blank()), sp: played.reduce((n, g) => n + g.us + g.them, 0) };
   const logLine = (x) => ["k", "a", "b", "d", "as", "r"].filter((key) => x[key]).map((key) => `${x[key]} ${LABELS[key]}`).join(" · ") || "Played";
   const streak = (() => {
     const last = played[played.length - 1];
@@ -321,11 +321,14 @@
       ["sp", "SP", (p) => p.sets], ["k", "K", (p) => p.kills], ["ks", "K/S", (p) => p.kills / (p.sets || 1), "", 1],
       ["e", "E", (p) => p.line.e], ["att", "ATT", (p) => p.line.att], ["hit", "HIT", (p) => p.hit ?? -9, "", 3],
       ["a", "A", (p) => p.aces], ["b", "B", (p) => p.blocks], ["d", "D", (p) => p.digs], ["ds", "D/S", (p) => p.digs / (p.sets || 1), "", 1],
-      ["as", "AST", (p) => p.assists], ["r", "R", (p) => p.receptions], ["pts", "PTS", (p) => p.points]
+      ["as", "AST", (p) => p.assists], ["r", "R", (p) => p.receptions],
+      ["svp", "SV PTS", (p) => p.serve?.[0] ?? -1], ["svpct", "SV%", (p) => p.serve?.[1] ?? -1], ["pts", "PTS", (p) => p.points]
     ];
     const show = (col, p) => {
       const v = col[2](p);
       if (col[0] === "hit") return pct3(p.hit);
+      if (v === -1) return p.name === "Player totals" && col[0] === "svp" ? ROSTER.reduce((n, x) => n + (x.serve?.[0] || 0), 0) : "—";
+      if (col[0] === "svpct") return `${v.toFixed(1)}%`;
       return col[4] ? v.toFixed(col[4]) : esc(v);
     };
     let sortKey = "pts", sortDir = -1;
@@ -335,7 +338,7 @@
         const x = col[2](a), y = col[2](b);
         return (typeof x === "string" ? String(x).localeCompare(y) : x - y) * sortDir || b.points - a.points;
       });
-      const team = { num: "", name: "Team", sets: TOTALS.sp, kills: TOTALS.k, aces: TOTALS.a, blocks: TOTALS.b, digs: TOTALS.d,
+      const team = { num: "", name: "Player totals", sets: TOTALS.sp, kills: TOTALS.k, aces: TOTALS.a, blocks: TOTALS.b, digs: TOTALS.d,
                      assists: TOTALS.as, receptions: TOTALS.r, points: TOTALS.k + TOTALS.a + TOTALS.b, hit: hitVal(TOTALS), line: TOTALS };
       $("#sheet").innerHTML = `<table class="box sheet">
         <thead><tr>${SHEET.map((c) => `<th><button data-sort="${c[0]}" class="${c[0] === sortKey ? (sortDir < 0 ? "down" : "up") : ""}">${c[1]}</button></th>`).join("")}</tr></thead>

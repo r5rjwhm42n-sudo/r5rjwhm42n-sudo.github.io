@@ -27,6 +27,7 @@
      videos: [{ title, sub, season (the winter, as 2025–26), len: "Replay" or "Highlights", url, by }]
 
    A PLAYER on a roster: { name, num, pos: ["G"], grade: "Sr.", captain: true }
+   A TEAM's sheet: the season stat sheet (shooting, rebounds, turnovers), as of its through: date
 
    PAST SEASONS list each game as
      [date, home (1/0), opponent, type, result, us, them, note]
@@ -70,7 +71,7 @@ const TEAMS = {
       "Danvers boys basketball has won seven Northeastern Conference titles and three state championships. All three state titles came in a four-year run under coach John Walsh: Division 3 in 2012 and 2013, then Division 2 in 2015, when the Falcons went 27–0.",
       "The Falcons play their home games in the Danvers High School Field House and face Northeastern Conference rivals Beverly, Peabody, Marblehead, Masconomet, Gloucester, Salem, Saugus, Swampscott and Winthrop."
     ],
-    statsNote: "",
+    statsNote: "One point in the Dec. 16 win at Essex Tech isn't credited to a player.",
     rosterNote: "The 2026–27 roster will be posted after tryouts, which began Monday, Nov. 30.",
     schedule: [
       {
@@ -142,6 +143,22 @@ const TEAMS = {
         notes: ["Opponent changed from Salem Academy, which has its own home game that afternoon. Check before you go.", "Non-league; the conference game with Peabody is Jan. 19 at Peabody"] },
       { id: 20, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gam11ab4d6927", date: "2027-02-16T19:00", opponent: "Wakefield", mascot: "Warriors", home: true, league: false, site: "Danvers High School Field House, Danvers", result: null }
     ],
+    /* season stat sheet, one row a player: games, field goals made and tried, 3-pointers made and tried,
+       free throws made and tried, offensive and defensive rebounds, assists, steals, blocks, turnovers.
+       Replace the rows and through: together after a game. */
+    sheet: { through: "2026-12-18", games: 4, rows: {
+      "Andrew Dos Santos": [4, 3, 26, 2, 17, 2, 2, 4, 10, 6, 4, 1, 12],
+      "Matthew McCrea": [4, 8, 31, 3, 15, 6, 8, 3, 11, 19, 8, 0, 12],
+      "Jordan Fernandez": [1, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0],
+      "Cole Andrews": [4, 15, 37, 10, 25, 1, 2, 4, 12, 6, 5, 0, 5],
+      "Max Burke": [3, 2, 3, 1, 1, 0, 0, 1, 2, 2, 2, 0, 2],
+      "Miguelangel Mendez Moreno": [4, 9, 38, 0, 9, 10, 15, 3, 16, 3, 5, 3, 11],
+      "Adrian Shehu": [2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1],
+      "Camden Sillars": [4, 7, 18, 7, 18, 0, 0, 3, 1, 3, 2, 0, 2],
+      "Reece Leshin": [4, 8, 18, 0, 1, 2, 4, 8, 8, 3, 3, 2, 4],
+      "Maher Bourote": [4, 8, 26, 0, 2, 7, 15, 7, 21, 4, 4, 1, 2],
+      "Darrian Harris": [3, 1, 5, 0, 1, 0, 0, 1, 4, 1, 3, 0, 2]
+    } },
     players: [
       { name: "Andrew Dos Santos", num: 1, pos: ["SG", "SF"], grade: "Sr.", captain: false },
       { name: "Matthew McCrea", num: 2, pos: ["PG"], grade: "Jr.", captain: false },
@@ -632,6 +649,21 @@ const TEAMS = {
       { id: 20, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gamd508dfe5d2", spotlight: { kicker: "Rivalry game", blurb: "Beverly at Danvers, one of the most anticipated games of the girls basketball winter." }, date: "2027-02-14T12:00", opponent: "Beverly", mascot: "Panthers", home: true, league: true, site: "Danvers High School Gym, Danvers", result: null },
       { id: 21, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, date: "2027-02-16T17:00", opponent: "Greater Lawrence Tech", mascot: "Reggies", home: true, league: false, site: "Danvers High School Field House, Danvers", result: null }
     ],
+    /* season stat sheet, one row a player: games, field goals made and tried, 3-pointers made and tried,
+       free throws made and tried, offensive and defensive rebounds, assists, steals, blocks, turnovers.
+       Replace the rows and through: together after a game. */
+    sheet: { through: "2026-12-18", games: 3, rows: {
+      "Sienna Lynch": [3, 7, 26, 2, 11, 5, 6, 6, 16, 7, 5, 1, 1],
+      "Avery Baril": [3, 8, 23, 0, 4, 1, 2, 5, 3, 8, 7, 1, 9],
+      "Courtney Godfried": [2, 0, 0, 0, 0, 0, 2, 0, 0, 0, 1, 0, 1],
+      "Sienna Goldberg": [3, 1, 8, 0, 0, 1, 2, 1, 4, 2, 6, 0, 7],
+      "Kyla Moroney": [3, 10, 21, 0, 0, 5, 9, 10, 13, 7, 4, 1, 7],
+      "Stella Shairs": [3, 5, 21, 3, 11, 3, 6, 1, 7, 4, 2, 1, 9],
+      "Kendall Murphy": [3, 12, 25, 1, 7, 7, 10, 5, 7, 7, 8, 0, 6],
+      "Emma DeCristoforo": [2, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0],
+      "Raegan Cassidy": [2, 1, 5, 0, 2, 0, 0, 1, 3, 0, 1, 0, 0],
+      "Annabel Boyd": [3, 16, 35, 8, 18, 1, 3, 1, 5, 5, 16, 1, 8]
+    } },
     players: [
       { name: "Sienna Lynch", num: 1, pos: ["PF", "PG"], grade: "Jr." },
       { name: "Avery Baril", num: 2, pos: ["PG"], grade: "So." },

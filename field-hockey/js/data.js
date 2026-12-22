@@ -345,10 +345,11 @@ const SCHEDULE = [
   { id: 15, date: "2026-10-20T19:00", opponent: "Saugus", mascot: "Sachems", home: false, league: true, site: "Serino Field, Saugus",
     result: "W", us: 6, them: 2,
     quarters: null,
-    summary: "The Falcons scored six times under the lights at Serino Field to sweep the season series with Saugus, getting back above .500 overall and to .500 in the conference. Freshman Zoie Abell had a hat trick, and Kyla Moroney scored twice and set up two more.",
-    scorers: [["Zoie Abell", 3], ["Kyla Moroney", 2]], assists: [["Kyla Moroney", 2]],
+    summary: "The Falcons scored six times under the lights at Serino Field to sweep the season series with Saugus, getting back above .500 overall and to .500 in the conference. Freshman Zoie Abell had a hat trick, Kyla Moroney scored twice and set up two more, and junior Elizabeth Sher had the other goal.",
+    scorers: [["Zoie Abell", 3], ["Kyla Moroney", 2], ["Elizabeth Sher", 1]], assists: [["Kyla Moroney", 2]],
     notes: ["Second meeting — Danvers won 2–1 at home on Sept. 17", "Saugus' Senior Night"],
     sources: [
+      { label: "Boston Globe box score", url: "https://www.bostonglobe.com/sports/high-schools/story/?season=202627&sport=field-hockey&id=20261020-1-danvers-saugus" },
       { label: "Globe Schools Insider, Oct. 21 (stat leaders)", url: "https://www.bostonglobe.com/2026/10/21/sports/globe-schools-insider-takeaways-highlights/" },
       { label: "Full-game replay on Saugus TV (YouTube)", url: "https://www.youtube.com/watch?v=gyVKz-9KcqY" },
       { label: "Salem News roundup, Oct. 20", url: "https://www.salemnews.com/sports/tuesdays-area-roundup-beverly-danvers-fenwick-field-hockey-all-score-big-wins/article_2c88f6e2-5712-4e03-ba8b-e2041bd6252f.html" },
@@ -381,10 +382,13 @@ const SCHEDULE = [
   { id: 18, date: "2026-10-30T16:00", opponent: "Masconomet", mascot: "Chieftains", home: false, league: true, site: "Boxford Commons turf field, Boxford",
     result: "W", us: 3, them: 1,
     quarters: null,
-    summary: "The Falcons closed the regular season with a 3–1 win at Boxford Commons, turning the score around on Masconomet after the Chieftains won by the same margin at Deering Stadium on Oct. 6. The win evened Danvers at 8–8–2.",
-    scorers: [], assists: [["Kyla Moroney", 2]],
-    notes: ["Regular-season finale", "Second meeting — Masconomet won 3–1 on Oct. 6", "Masconomet fell to 9–7–2"],
+    summary: "The Falcons closed the regular season with a 3–1 win at Boxford Commons, turning the score around on Masconomet after the Chieftains won by the same margin at Deering Stadium on Oct. 6. Captain Kyla Moroney had a goal and two assists, Mia Calabro and Elizabeth Sher each scored, and Eva Selaya-Mendez made eight saves. The win evened Danvers at 8–8–2.",
+    scorers: [["Kyla Moroney", 1], ["Mia Calabro", 1], ["Elizabeth Sher", 1]], assists: [["Kyla Moroney", 2]],
+    saves: [["Eva Selaya-Mendez", 8]],
+    standouts: ["Lia Chiarenza"],
+    notes: ["Regular-season finale", "Lia Chiarenza made two defensive saves", "The eight saves gave Selaya-Mendez 120 for the season", "Second meeting — Masconomet won 3–1 on Oct. 6", "Masconomet fell to 9–7–2"],
     sources: [
+      { label: "Boston Globe box score", url: "https://www.bostonglobe.com/sports/high-schools/story/?season=202627&sport=field-hockey&id=20261030-1-danvers-masconomet" },
       { label: "Globe Schools Insider, Oct. 31 (stat leaders)", url: "https://www.bostonglobe.com/2026/10/31/sports/globe-schools-insider-takeaways-highlights/" },
       { label: "MaxPreps box score", url: MP + "danvers-vs-masconomet-regional-boxford/10-30-2026/?c=9392ca63-588e-406f-bc6b-698388ee4941" },
       { label: "Danvers Field Hockey on Instagram", url: "https://www.instagram.com/p/DfIobbtNLgN/" }
@@ -417,7 +421,7 @@ const SCHEDULE = [
            it out and the site adds them up from the game recaps above.
    Names in the game lists above must match these names exactly.
    --------------------------------------------------------------------- */
-const STATS_AS_OF = "Through 17 games (Oct. 27, 2026)";
+const STATS_AS_OF = "Regular season: all 18 games (through Oct. 30, 2026)";
 
 const PLAYERS = [
   { name: "Ellie Barnes", num: 0, pos: ["GK"], grade: "Fr.", captain: false },
@@ -438,7 +442,7 @@ const PLAYERS = [
   { name: "Addie Moore", num: 23, pos: ["F", "M"], grade: "Sr.", captain: true },
   { name: "Caden Diozzi", num: 25, pos: ["D"], grade: "Sr.", captain: false },
   { name: "Delia Smith", num: 26, pos: ["D"], grade: "Sr.", captain: false },
-  { name: "Eva Selaya-Mendez", num: 99, pos: ["GK"], grade: "So.", captain: false }
+  { name: "Eva Selaya-Mendez", num: 99, pos: ["GK"], grade: "So.", captain: false, totals: { sv: 120 } }
 ];
 
 /* ---------------------------------------------------------------------

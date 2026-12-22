@@ -938,3 +938,29 @@ Still in the data files, but not shown on the pages:
   - Boys basketball Dec. 18 at Winthrop, per-player box score: the MaxPreps box score, which the team entered. The season totals match the MaxPreps season stats page.
   - Girls basketball Dec. 18 vs Winthrop: the game page has no box score, so each line is the MaxPreps season total (3 games, printable team stats) minus the Dec. 11 and Dec. 14 box scores. The lines add up to the 59 points, 28 rebounds and 17 assists MaxPreps lists for the game, and match every player number it published (Boyd 17 points, 5 steals; Murphy 13 points, 6 steals; Moroney 7 rebounds, 4 assists). If a box score is posted later, check it against these.
   - Boys hockey Dec. 19 at Saugus, goals by period (2-1-0 vs 2-1-2): the MaxPreps game page, with the score entered by Saugus.
+
+## Dec. 22, 2026 update (individual stats, every sport)
+
+- football/js/data.js:
+  - Carries, rushing, passing and receiving totals: the Salem News table "UPDATED DANVERS STATS" in its semifinal preview, nine games, through the Nov. 13 quarterfinal. Fultz's 1,047 yards match the Globe's 653 through six games plus 96, 137 and 161.
+  - Tim Nikiforov: that table has 1 catch for 21 yards. The Globe box score has his 8-yard touchdown catch on Nov. 13, so the site keeps 2 catches, 29 yards.
+  - Game lines for Sept. 25 (Reading) and Oct. 30 (Peabody): the Salem News box scores. Houston at Reading is 136 yards there and 135 in the Globe. The site uses 136, from the box score that also has his 22 carries.
+  - Still in conflict: Medeiros's punt return at Peabody is 66 yards in the Globe (used) and 60 in the Salem News; Fultz's touchdown run there is 4 yards in the Globe (used) and 5 in the Salem News.
+  - Extra points by game: the Globe scoring summaries that name Colby Medeiros. The five against Salem name no kicker, so there is no season total on the site.
+  - Tantasqua scoring plays: the Globe box score, plus Houston's 22-yard catch from the Salem News. The Globe leaves that touchdown out. It has to be in the 4th quarter (Danvers had 21 after three and the other 4th-quarter scores add up to 13), but its place in the order isn't known, so the running scores in that quarter are blank until the last one. Don't fill them in without a source for the order.
+  - Not found: yardage for the Tewksbury and Thanksgiving games, and who scored Danvers' 3rd-quarter touchdown against Salem.
+- field-hockey/js/data.js:
+  - Oct. 20 at Saugus (sixth goal) and Oct. 30 at Masconomet (scorers, saves): Globe box scores. The Globe gives Selaya-Mendez 120 saves for the season; the games with a posted number add up to 105.
+  - Not found: Danvers' second goal at Ipswich on Sept. 21; saves on Oct. 20, 21 and 27 and in the Nov. 5 playoff game.
+- volleyball/js/data.js: season totals and serving numbers are the final MaxPreps stats page (Nov. 12). They differ from the sum of the match box scores by up to four on a few numbers.
+- basketball/js/data.js: sheet: is the MaxPreps printable team stats (Dec. 19). Every player's points and rebounds, worked out from the makes, match the box scores. The boys' player points add up to 173 of 174: the Essex Tech box score is one point short of the final. Fouls are left off, since the girls' player fouls add up to 42 and the team line says 45.
+- gymnastics/js/data.js: Delainy Murphy's Dec. 20 scores are from the Falcons' results post. The four events add up to her 36.95.
+- wrestling/js/data.js: records at Barnstable are from the coach's results; Ian McMahon's Dec. 16 pin is from the coach's results email and the Salem News.
+- hockey/js/data.js (girls):
+  - Dec. 19 goals and assists: the Globe box score and its Dec. 20 leaders list. It spells the name "Janine Medeiros"; the Salem News has "Jeanine" (used). Confirm with the team.
+  - League games: marked on ArbiterLive, and they match the co-op's 2-0 league record on MyHockeyLive.
+  - Not found: scorers on Dec. 11 and Dec. 16, and the third goal on Dec. 19.
+- hockey/js/data.js (boys), not found: the second goal against Somerville, all three goals at Saugus, and every goalie's saves. ArbiterLive has the Winthrop game on Dec. 23 (used); MyHockeyLive has it on Jan. 8.
+- soccer/js/data.js (girls), not found: three of the seven goals and the assists at Gloucester on Oct. 28; no goalie saves were published for either team.
+- Checked again on Dec. 22: basketball (21 players) and volleyball (15 players) against the stat pages, every column; football, field hockey and girls hockey against the Globe box scores. No differences.
+- Not reachable from the update sessions: the soccer boosters' site (danversfalconsoccer.com), which has posted goalie saves in past seasons, and the Saugus Advocate's weekly roundups (advocatenews.net).
