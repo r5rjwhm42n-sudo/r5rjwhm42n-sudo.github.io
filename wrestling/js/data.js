@@ -161,14 +161,14 @@ const TEAMS = {
       {
         id: 7, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gam1cb06311b8",
         date: "2027-01-02T09:00",
-        name: "Home quad meet: Foxborough and two more teams",
-        opponent: "Foxborough and two more teams",
+        name: "Home quad meet: Foxborough, Malden Catholic and one more team",
+        opponent: "Foxborough, Malden Catholic and one more team",
         home: true,
         league: false,
         tag: "Home quad",
         site: "Danvers High School (Vye Gym), Danvers",
         result: null,
-        notes: ["A Saturday-morning quad meet in the Vye Gym at Danvers High: the Falcons wrestle Foxborough and two other teams", "The other two teams haven't been listed yet"]
+        notes: ["A Saturday-morning quad meet in the Vye Gym at Danvers High: the Falcons wrestle Foxborough, Malden Catholic and one other team"]
       },
       { id: 8, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gam1b345ca22c", date: "2027-01-06T17:30", opponent: "Salem", mascot: "Witches", home: true, league: true, site: "Danvers High School (Vye Gym), Danvers", result: null },
       {
