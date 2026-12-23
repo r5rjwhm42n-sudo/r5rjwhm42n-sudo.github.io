@@ -225,7 +225,8 @@
 
   /* ---------- Today's game ----------
      A winter game with spotlight: {...} in its data.js gets a bar at the top of the front page, on the day of the game
-     only: the start time, then Live now with its stream, then the final and the replay. Gone the next day. */
+     only: the start time, then Live now with its stream, then the final and the replay. Gone the next day.
+     Live now lasts two hours for hockey and basketball and three for a meet; until the score is in it just says Today. */
   function renderGameBar(events) {
     const box = $("#game-bar");
     if (!box) return;
@@ -234,11 +235,12 @@
       .sort((a, b) => a.final - b.final || new Date(a.date) - new Date(b.date))[0];   // one still to play before a final
     if (!e) { box.hidden = true; return; }
     const start = new Date(e.date).getTime();
+    const end = start + (/^(hockey|basketball)$/.test(e.sport) ? 2 : 3) * HOUR;
     const page = e.href.replace(/#.*$/, `#g=${e.id}`);
     const by = e.watchBy || (/youtu/.test(e.watch || "") ? "YouTube" : /nfhsnetwork/.test(e.watch || "") ? "the NFHS Network" : /hudl/.test(e.watch || "") ? "Hudl" : "");
     const draw = () => {
-      const t = Date.now(), live = !e.final && t >= start && t < start + 3 * HOUR, over = e.final || t >= start + 3 * HOUR;
-      const verb = e.final || over ? "Watch the replay" : live ? "Watch live" : "Watch";
+      const t = Date.now(), live = !e.final && t >= start && t < end, over = e.final || t >= end;
+      const verb = e.final ? "Watch the replay" : live ? "Watch live" : "Watch";
       box.innerHTML = `<div class="wrap gb-in">
         <span class="gb-flag${live ? " live" : ""}">${live ? "Live now" : e.final ? "Final" : over ? "Today" : `Today ${esc(timeOf(e))}`}</span>
         <span class="gb-logos" aria-hidden="true"><img src="images/falcons-logo.png" alt="">${window.DFA?.hasColors(e.opponent) ? DFA.badge(e.opponent, "gb-opp") : ""}</span>
@@ -247,7 +249,7 @@
       </div>`;
     };
     draw();
-    [start, start + 3 * HOUR].forEach((t) => { if (t > Date.now()) setTimeout(draw, t - Date.now() + 500); });   // turns over at the start without a reload
+    [start, end].forEach((t) => { if (t > Date.now()) setTimeout(draw, t - Date.now() + 500); });   // turns over at the start without a reload
     box.hidden = false;
   }
 
