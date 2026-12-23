@@ -42,7 +42,7 @@
     tournament: !!g.tournament,
     summary: g.summary || null,
     tickets: g.tickets || null,
-    watch: g.watch || null
+    watch: g.replay || g.watch || null, watchBy: (g.replay ? g.replayBy : g.watchBy) || null, spotlight: !!g.spotlight, id: g.id
   });
   const record = (list, ties) => {
     const n = (r) => list.filter((e) => e.result === r).length;
@@ -193,6 +193,7 @@
     const FINALS = finalsOf(RESULT_ITEMS.filter(listed));
 
     renderTicker(FINALS.slice(0, 16), UPCOMING.slice(0, 12));
+    renderGameBar(EVENTS);
     renderHeroStats(S, UPCOMING);
     renderCards(S);
     renderWeek(UPCOMING.slice(0, 8));
@@ -220,6 +221,34 @@
     $("#ticker-track").innerHTML = `<div class="tk-run">${one}</div>${calm ? "" : `<div class="tk-run" aria-hidden="true">${one.replace(/<a /g, '<a tabindex="-1" ')}</div>`}`;
     $("#ticker-track").style.setProperty("--dur", `${Math.max(40, items.length * 5)}s`);
     bar.hidden = false;
+  }
+
+  /* ---------- Today's game ----------
+     A winter game with spotlight: {...} in its data.js gets a bar at the top of the front page, on the day of the game
+     only: the start time, then Live now with its stream, then the final and the replay. Gone the next day. */
+  function renderGameBar(events) {
+    const box = $("#game-bar");
+    if (!box) return;
+    const today = new Date(NOW).toDateString();
+    const e = events.filter((x) => x.spotlight && !x.off && !x.dateTbd && new Date(x.date).toDateString() === today)
+      .sort((a, b) => a.final - b.final || new Date(a.date) - new Date(b.date))[0];   // one still to play before a final
+    if (!e) { box.hidden = true; return; }
+    const start = new Date(e.date).getTime();
+    const page = e.href.replace(/#.*$/, `#g=${e.id}`);
+    const by = e.watchBy || (/youtu/.test(e.watch || "") ? "YouTube" : /nfhsnetwork/.test(e.watch || "") ? "the NFHS Network" : /hudl/.test(e.watch || "") ? "Hudl" : "");
+    const draw = () => {
+      const t = Date.now(), live = !e.final && t >= start && t < start + 3 * HOUR, over = e.final || t >= start + 3 * HOUR;
+      const verb = e.final || over ? "Watch the replay" : live ? "Watch live" : "Watch";
+      box.innerHTML = `<div class="wrap gb-in">
+        <span class="gb-flag${live ? " live" : ""}">${live ? "Live now" : e.final ? "Final" : over ? "Today" : `Today ${esc(timeOf(e))}`}</span>
+        <span class="gb-logos" aria-hidden="true"><img src="images/falcons-logo.png" alt="">${window.DFA?.hasColors(e.opponent) ? DFA.badge(e.opponent, "gb-opp") : ""}</span>
+        <a class="gb-main" href="${esc(page)}"><b>${esc(e.team)} ${esc(e.title)}${e.final ? ` · ${esc(resText(e))}` : ""}</b>${e.site ? `<small>${esc(e.site)}</small>` : ""}</a>
+        ${e.watch ? `<a class="gb-watch" href="${esc(e.watch)}" target="_blank" rel="noopener"><span aria-hidden="true">▶</span> ${verb}${by ? `<span class="gb-by"> on ${esc(by)}</span>` : ""}</a>` : ""}
+      </div>`;
+    };
+    draw();
+    [start, start + 3 * HOUR].forEach((t) => { if (t > Date.now()) setTimeout(draw, t - Date.now() + 500); });   // turns over at the start without a reload
+    box.hidden = false;
   }
 
   /* ---------- Hero numbers ---------- */

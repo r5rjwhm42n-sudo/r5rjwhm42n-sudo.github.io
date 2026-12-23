@@ -87,6 +87,30 @@ button { font: inherit; color: inherit; cursor: pointer; }
 @media (max-width: 350px) { .site-header .with-news .brand-text { font-size: 17px; } }
 
 /* ---------- Newsletter strip (newest Athletic Department newsletter) ---------- */
+/* today's game: royal and white, on game day only */
+.game-bar { background: linear-gradient(100deg, var(--navy), var(--royal)); color: #fff; position: relative; z-index: 2; }
+.game-bar[hidden] { display: none; }
+.game-bar .gb-in { display: flex; align-items: center; gap: 16px; padding-top: 14px; padding-bottom: 14px; }
+.gb-flag { flex: none; background: #fff; color: var(--royal); font-family: var(--display); font-weight: 700; font-size: 15px; letter-spacing: .08em; text-transform: uppercase; padding: 5px 11px; border-radius: 3px; white-space: nowrap; }
+.gb-flag.live::before { content: ""; display: inline-block; width: 9px; height: 9px; margin-right: 7px; border-radius: 50%; background: #d42a2a; vertical-align: 1px; animation: gb-pulse 1.6s ease-in-out infinite; }
+@keyframes gb-pulse { 50% { opacity: .3; } }
+.gb-logos { flex: none; display: flex; align-items: center; gap: 6px; }
+.gb-logos > img { width: 44px; height: 44px; object-fit: contain; background: #fff; border-radius: 50%; padding: 5px; }
+.game-bar .gb-opp { width: 44px; height: 44px; }
+.gb-main { flex: 1; min-width: 0; color: #fff; text-decoration: none; }
+.gb-main:hover b { text-decoration: underline; text-underline-offset: 3px; }
+.gb-main b { display: block; font-family: var(--display); font-weight: 700; font-size: 27px; line-height: 1.1; text-transform: uppercase; }
+.gb-main small { display: block; margin-top: 3px; font-size: 14.5px; color: rgba(255,255,255,.86); }
+.gb-watch { flex: none; background: #fff; color: var(--royal); font-family: var(--display); font-weight: 700; font-size: 19px; letter-spacing: .03em; text-transform: uppercase; text-decoration: none; padding: 12px 20px; border-radius: 4px; transition: background .15s; }
+.gb-watch:hover { background: #e6edfb; }
+.game-bar a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+@media (max-width: 760px) {
+  .game-bar .gb-in { flex-wrap: wrap; gap: 10px 12px; }
+  .gb-main { flex: 1 1 100%; }
+  .gb-main b { font-size: 23px; }
+  .gb-watch { flex: 1 1 100%; text-align: center; }
+}
+@media (prefers-reduced-motion: reduce) { .gb-flag.live::before { animation: none; } }
 .news-strip { display: block; background: var(--white); border-bottom: 1px solid var(--line); color: var(--ink); text-decoration: none; position: relative; z-index: 2; transition: background .15s; }
 .news-strip:hover { background: #f7f9fd; }
 .news-strip .wrap { display: flex; align-items: center; gap: 14px; padding-top: 9px; padding-bottom: 9px; }

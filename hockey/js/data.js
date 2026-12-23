@@ -105,7 +105,7 @@ const TEAMS = {
         notes: [] },
       { id: 4, tickets: { label: "Buy tickets", note: "Danvers sells tickets on GoFan: $7 for adults, $5 for students and seniors.", url: "https://gofan.co/event/7166540?schoolId=MA14553" }, spotlight: { kicker: "Conference home opener", blurb: "The Falcons host Winthrop at Bourque Arena in their first Northeastern Conference home game, three days before the Cape Ann Savings Bank Holiday Tournament." }, date: "2026-12-23T15:30", opponent: "Winthrop", mascot: "Vikings", home: true, league: true, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null,
         watch: "https://www.youtube.com/watch?v=74L6dp8p-CA", watchBy: "DCAT (YouTube)",
-        watchNote: "DCAT streams the game live on YouTube. Its title there says Somerville, but the date and time are for this game." },
+        watchNote: "Free on YouTube. The same video is the replay afterward." },
       {
         id: 5,
         date: "2026-12-26T16:00",
