@@ -97,10 +97,12 @@ UID:boys-hockey-4@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261223T153000
 DURATION:PT1H45M
-SUMMARY:Danvers Boys Hockey vs Winthrop
+SUMMARY:Danvers Boys Hockey vs Winthrop (L 1–3)
 LOCATION:Raymond J. Bourque Arena\, Endicott College\, Beverly
-DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
- alconsathletics.org/hockey/?team=boys#schedule
+DESCRIPTION:Northeastern Conference\nFinal: Danvers 1\, Winthrop 3\nWinthro
+ p beat the Falcons 3–1 at Bourque Arena in Danvers' first conference hom
+ e game of the season.\nSchedule and results: https://danversfalconsathleti
+ cs.org/hockey/?team=boys#schedule
 URL:https://danversfalconsathletics.org/hockey/?team=boys#schedule
 END:VEVENT
 BEGIN:VEVENT
