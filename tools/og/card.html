@@ -83,9 +83,9 @@
       }
     }
     const nx = upcoming(games.filter((g) => g.opponent || g.name));
-    title = "Every Falcon.<br>Every score.";
+    title = "Winter Sports";
     sub = "Danvers Falcons Team Sites";
-    small = `Danvers High School · Winter ${label}`;
+    small = `Danvers High School · ${label}`;
     facts = [["Teams", "6 sports"], wins ? ["Wins this winter", `${wins}`] : null, nx && ["Next up", nx.label, `${nx.name || `${nx.home ? "vs" : "at"} ${nx.opponent}`} · ${day(nx.date)}`]].filter(Boolean);
     mosaic = ["girls-basketball", "boys-hockey", "wrestling", "girls-indoor-track"];
   } else if (sport === "hub") {
@@ -99,9 +99,9 @@
       if (s === "cross-country") ["boys", "girls"].forEach((k) => (wins += d.MEETS.filter((m) => m[k]?.result === "W").length));
     }
     const nx = upcoming(games.filter((g) => g.opponent || g.tournament));
-    title = "Every Falcon.<br>Every score.";
+    title = "Fall Sports";
     sub = "Danvers Falcons Team Sites";
-    small = "Danvers High School · Fall 2026";
+    small = "Danvers High School · 2026";
     facts = [["Teams", "7 sports"], ["Wins this fall", `${wins}`], nx && ["Next up", `${nx.label}`, `${nx.tournament ? nx.opponent : `${nx.home ? "vs" : "at"} ${nx.opponent}`} · ${day(nx.date)}`]].filter(Boolean);
     mosaic = ["football", "girls-soccer", "volleyball", "field-hockey"];
   } else if (WINTER[sport]) {
