@@ -131,13 +131,13 @@ const TEAMS = {
         home: false,
         league: false,
         timeTbd: true,
-        site: "Site to be announced",
+        site: "Dorothy Talbot Rink, Gloucester",
         result: null,
         name: "Holiday Tournament: final round",
         tournament: true,
         neutral: true,
         tag: "Cape Ann Savings Bank Holiday Tournament",
-        notes: ["The championship or consolation game of the Cape Ann Savings Bank Holiday Tournament", "The opponent, time and rink depend on Saturday's results; Gloucester's NFHS Network schedule has the host playing at 4 p.m. that day"]
+        notes: ["The championship or consolation game of the Cape Ann Savings Bank Holiday Tournament", "The opponent and time depend on Saturday's results. Host Gloucester plays at 4 p.m. that day"]
       },
       { id: 7, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, date: "2026-12-30T12:00", opponent: "Swampscott", mascot: "Big Blue", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },
       { id: 8, watch: "https://www.nfhsnetwork.com/events/gloucester-high-school-gloucester-ma/gama949bc443e", date: "2027-01-06T18:00", opponent: "Gloucester", mascot: "Fishermen", home: false, league: true, site: "Dorothy Talbot Rink, Gloucester", result: null },
