@@ -55,8 +55,8 @@ const TEAMS = {
     label: "Wrestling",
     short: "Varsity",
     headCoach: "Tom Savage",
-    heroTitle: "Two wins at the home quad",
-    preview: "The Falcons are 2–6 after a home quad on Dec. 19, where they beat East Boston 60–18 and Essex Tech/Masconomet 48–36 for their first wins and fell 42–37 to Triton. They went 0–4 at Barnstable on Dec. 12 and lost 69–12 to Saugus/Peabody on Dec. 16. They wrestled at Marshfield on Dec. 23. Next is a home quad with Foxborough and Malden Catholic on Saturday, Jan. 2.",
+    heroTitle: "Back home for a quad on Jan. 2",
+    preview: "The Falcons got their first two wins at a home quad on Dec. 19, where they beat East Boston 60–18 and Essex Tech/Masconomet 48–36 and fell 42–37 to Triton. They went 0–4 at Barnstable on Dec. 12 and lost 69–12 to Saugus/Peabody on Dec. 16. At Marshfield on Dec. 23, they fell 63–18 to Scituate. Next is a home quad with Foxborough and Malden Catholic on Saturday, Jan. 2.",
     stripTile: ["State champions", 13, "7 wrestlers · 2015 to 2024"],
     scheduleNote: "Tournaments are added as they're announced, and times can change.",
     links: {
@@ -72,7 +72,7 @@ const TEAMS = {
       "Wrestling is an individual sport and a team sport at once: every bout is one-on-one, and every result adds to the team score. Home meets are at Danvers High School, 60 Cabot Road."
     ],
     rosterNote: "The 2026–27 lineup will be posted once the team is set.",
-    statsAsOf: "Team: through Dec. 19 · wrestlers: through Dec. 16",
+    statsAsOf: "Team: through Dec. 23 · wrestlers: through Dec. 16",
     statsNote: "Individual results from the Dec. 19 home quad haven't been posted yet.",
     schedule: [
       {
@@ -146,17 +146,22 @@ const TEAMS = {
         tag: "Home quad",
         notes: ["Quad meet at Danvers High: the Falcons wrestle Triton, Essex Tech/Masconomet and East Boston", "Each dual counts in the team record"]
       },
+      { id: 21, date: "2026-12-23T12:30", opponent: "Scituate", home: false, neutral: true, league: false, site: "Marshfield High School, Marshfield",
+        result: "L", us: 18, them: 63,
+        summary: "Scituate beat the Falcons 63–18 at a holiday-week meet at Marshfield High School.",
+        notes: ["Part of a meet at Marshfield High School with six teams; each dual counts in the record"],
+        sources: [{ label: "Boston Globe scoreboard", url: "https://www.bostonglobe.com/sports/high-schools/scoreboard/?sport=boys-wrestling" }] },
       {
         id: 6,
         date: "2026-12-23T12:30",
         name: "Meet at Marshfield",
-        opponent: "Marshfield and four more teams",
+        opponent: "Marshfield and three more teams",
         home: false,
         league: false,
         tournament: true,
         site: "Marshfield High School, Marshfield",
         result: null, resultNote: "Scores to come",
-        notes: ["A holiday-week meet at Marshfield High School with Marshfield and four other teams", "Starts at 12:30 PM"]
+        notes: ["A holiday-week meet at Marshfield High School with Marshfield, Scituate and three other teams", "Starts at 12:30 PM"]
       },
       {
         id: 7, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gam1cb06311b8",

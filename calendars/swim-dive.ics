@@ -57,10 +57,12 @@ UID:swim-dive-2@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261223T160000
 DURATION:PT2H
-SUMMARY:Danvers Swim & Dive at Marblehead
+SUMMARY:Danvers Swim & Dive at Marblehead (L 78–97)
 LOCATION:Lynch/van Otterloo YMCA\, Marblehead
-DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
- alconsathletics.org/swim-dive/#schedule
+DESCRIPTION:Northeastern Conference\nFinal: Danvers 78\, Marblehead 97\nMar
+ blehead beat the Falcons 97–78 at the Lynch/van Otterloo YMCA. Danvers i
+ s 1–1 after two conference road meets.\nSchedule and results: https://da
+ nversfalconsathletics.org/swim-dive/#schedule
 URL:https://danversfalconsathletics.org/swim-dive/#schedule
 END:VEVENT
 BEGIN:VEVENT

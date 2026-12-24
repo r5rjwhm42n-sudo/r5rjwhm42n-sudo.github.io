@@ -151,6 +151,18 @@ DESCRIPTION:Non-league\nFinal: Danvers 60\, East Boston 18\nThe Falcons rol
 URL:https://danversfalconsathletics.org/wrestling/#schedule
 END:VEVENT
 BEGIN:VEVENT
+UID:wrestling-21@danversfalconsathletics.org
+DTSTAMP:20260801T000000Z
+DTSTART;TZID=America/New_York:20261223T123000
+DURATION:PT2H30M
+SUMMARY:Danvers Wrestling vs Scituate (L 18–63)
+LOCATION:Marshfield High School\, Marshfield
+DESCRIPTION:Non-league\nFinal: Danvers 18\, Scituate 63\nScituate beat the 
+ Falcons 63–18 at a holiday-week meet at Marshfield High School.\nSchedul
+ e and results: https://danversfalconsathletics.org/wrestling/#schedule
+URL:https://danversfalconsathletics.org/wrestling/#schedule
+END:VEVENT
+BEGIN:VEVENT
 UID:wrestling-6@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261223T123000
