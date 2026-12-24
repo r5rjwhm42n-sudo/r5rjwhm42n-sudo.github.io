@@ -851,8 +851,9 @@ const TEAMS = {
         sources: [{ label: "Boston Globe box score", url: "https://www.bostonglobe.com/sports/high-schools/story/?season=202627&sport=girls-hockey&id=20261219-1-beverly-peabody" }, { label: "Salem News game story", url: "https://www.salemnews.com/sports/newcomers-help-beverly-down-plnr/article_5cabd2cc-7eef-46c0-92b4-37e7386ac4e8.html" }]
       },
       { id: 4, date: "2026-12-23T16:00", opponent: "Grafton", home: false, league: false, site: "Buffone Arena, Worcester", result: "W", us: 6, them: 0,
-        summary: "The co-op shut out Grafton 6–0 at Buffone Arena in Worcester for its second straight win.",
-        sources: [{ label: "ArbiterLive", url: "https://www.arbiterlive.com/Teams/Schedule/11393446?activeEntityId=5538" }, { label: "MyHockeyLive", url: "https://www.myhockeylive.com/miaa/schedules/4397-beverly-danvers-ipswich" }] },
+        summary: "The co-op shut out Grafton 6–0 at Buffone Arena in Worcester for its second straight win. Eighth-grader Danielle Jacques scored three goals.",
+        stats: { "Danielle Jacques": { g: 3 } },
+        sources: [{ label: "Boston Globe hockey leaders", url: "https://www.bostonglobe.com/2026/12/24/sports/globe-schools-insider-highlights-takeaways/" }, { label: "ArbiterLive", url: "https://www.arbiterlive.com/Teams/Schedule/11393446?activeEntityId=5538" }, { label: "MyHockeyLive", url: "https://www.myhockeylive.com/miaa/schedules/4397-beverly-danvers-ipswich" }] },
       { id: 5, date: "2026-12-26T16:40", opponent: "Masconomet", mascot: "Chieftains", home: false, league: true, site: "Valley Forum, Haverhill", result: null },
       { id: 6, tickets: { label: "Buy tickets", note: "Beverly sells the co-op's home games online on GoFan.", url: "https://gofan.co/event/7149839?schoolId=MA14507" }, date: "2026-12-30T14:00", opponent: "Woburn", mascot: "Tanners", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },
       { id: 7, tickets: { label: "Buy tickets", note: "Beverly sells the co-op's home games online on GoFan.", url: "https://gofan.co/event/7149837?schoolId=MA14507" }, date: "2027-01-02T14:00", opponent: "Wakefield", mascot: "Warriors", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },
