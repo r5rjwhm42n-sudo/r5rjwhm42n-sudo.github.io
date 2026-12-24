@@ -60,9 +60,16 @@ const TEAMS = {
     rosterNote: "The 2026–27 roster will be posted once the team is set.",
     schedule: [
       { id: 1, date: "2026-12-18T19:30", opponent: "Beverly", mascot: "Panthers", home: false, league: true, site: "Sterling YMCA, Beverly", result: "L", us: 128.1, them: 131.15,
-        summary: "Beverly won the season opener 131.15–128.1 on its depth, with key second- and third-place finishes. Marblehead also competed and scored 126.65.",
+        summary: "Beverly won the season opener 131.15–128.1 on its depth, with key second- and third-place finishes. Senior Delainy Murphy had the top all-around score of the meet (36.05) and won vault and bars, and eighth-grader Cali Wiley won beam. Marblehead also competed and scored 126.65.",
+        results: [
+          ["All-around", "Delainy Murphy", "1st", "36.05"],
+          ["Vault", "Delainy Murphy", "1st", "9.55"],
+          ["Bars", "Delainy Murphy", "1st", "8.9"],
+          ["Beam", "Cali Wiley", "1st", "8.7"],
+          ["Floor", "Cali Wiley", "2nd", "8.7"]
+        ],
         notes: [],
-        sources: [{ label: "Salem News roundup", url: "https://www.salemnews.com/sports/fridays-area-roundup-beverly-gymnasts-capture-two-opening-night-wins/article_1e006bb4-4c69-499c-9aed-b04e7eed5389.html" }] },
+        sources: [{ label: "Danvers Falcons results on X", url: "https://x.com/WeAreDanvers" }, { label: "Salem News roundup", url: "https://www.salemnews.com/sports/fridays-area-roundup-beverly-gymnasts-capture-two-opening-night-wins/article_1e006bb4-4c69-499c-9aed-b04e7eed5389.html" }] },
       { id: 2, date: "2026-12-20T12:00", opponent: "Masconomet", mascot: "Chieftains", home: true, league: true, site: "Yellow Jackets Gymnastics, Peabody", result: "L", us: 128, them: 135.45,
         summary: "Masconomet won the Falcons' home opener 135.45–128. Senior Delainy Murphy won the all-around with a 36.95, taking first on vault (9.4), tying for first on floor (9.3) and finishing second on bars (9.45) and beam (8.8).",
         results: [
