@@ -121,6 +121,7 @@ const TEAMS = {
         result: null,
         neutral: true,
         tag: "Cape Ann Savings Bank Holiday Tournament",
+        spotlight: { kicker: "Holiday tournament", blurb: "The Falcons and Marblehead meet in the first round at Talbot Rink in Gloucester. The winner plays for the title on Sunday, Dec. 27." },
         notes: ["First round of the Cape Ann Savings Bank Holiday Tournament at Gloucester's Talbot Rink", "Host Gloucester plays Medfield in the other first-round game at 6 p.m.", "A championship or consolation game follows on Sunday, Dec. 27"]
       },
       {
