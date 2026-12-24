@@ -813,8 +813,8 @@ const TEAMS = {
     league: "Northeast Hockey League",
     leagueShort: "NEHL",   // its league: true games count here, not in the NEC
     headCoach: "Chris LeBlanc",
-    heroTitle: "Co-op beats Peabody/Lynnfield/North Reading, 3–1",
-    preview: "Danvers girls skate on a co-op varsity team with Beverly and Ipswich, and after a scrimmage against Masconomet on Dec. 6, the season opened Friday, Dec. 11 with a 2–1 win over Gloucester at Bourque Arena, followed by a 5–2 loss at St. Mary's on Dec. 16 and a 3–1 win at Peabody/Lynnfield/North Reading on Dec. 19. Next is Grafton at Buffone Arena in Worcester on Wednesday, Dec. 23. Last winter the team went 15–6 and won the Northeast Hockey League.",
+    heroTitle: "Co-op shuts out Grafton, 6–0",
+    preview: "Danvers girls skate on a co-op varsity team with Beverly and Ipswich, and after a scrimmage against Masconomet on Dec. 6, the season opened Friday, Dec. 11 with a 2–1 win over Gloucester at Bourque Arena, followed by a 5–2 loss at St. Mary's on Dec. 16, a 3–1 win at Peabody/Lynnfield/North Reading on Dec. 19 and a 6–0 win over Grafton in Worcester on Dec. 23. Next is Masconomet at the Valley Forum in Haverhill on Saturday, Dec. 26. Last winter the team went 15–6 and won the Northeast Hockey League.",
     stripTile: ["Co-op since", "2005", "Danvers · Beverly · Ipswich"],
     scheduleNote: "The co-op team's schedule can change. Home games are at Bourque Arena.",
     links: { school: "https://danverspublicschools.org/dhs/athletics/girls-hockey/", watch: "https://www.nfhsnetwork.com/schools/danvers-high-school-danvers-ma" },
@@ -848,7 +848,9 @@ const TEAMS = {
         notes: [],
         sources: [{ label: "Boston Globe box score", url: "https://www.bostonglobe.com/sports/high-schools/story/?season=202627&sport=girls-hockey&id=20261219-1-beverly-peabody" }, { label: "Salem News game story", url: "https://www.salemnews.com/sports/newcomers-help-beverly-down-plnr/article_5cabd2cc-7eef-46c0-92b4-37e7386ac4e8.html" }]
       },
-      { id: 4, date: "2026-12-23T16:00", opponent: "Grafton", home: false, league: false, site: "Buffone Arena, Worcester", result: null },
+      { id: 4, date: "2026-12-23T16:00", opponent: "Grafton", home: false, league: false, site: "Buffone Arena, Worcester", result: "W", us: 6, them: 0,
+        summary: "The co-op shut out Grafton 6–0 at Buffone Arena in Worcester for its second straight win.",
+        sources: [{ label: "ArbiterLive", url: "https://www.arbiterlive.com/Teams/Schedule/11393446?activeEntityId=5538" }, { label: "MyHockeyLive", url: "https://www.myhockeylive.com/miaa/schedules/4397-beverly-danvers-ipswich" }] },
       { id: 5, date: "2026-12-26T16:40", opponent: "Masconomet", mascot: "Chieftains", home: false, league: true, site: "Valley Forum, Haverhill", result: null },
       { id: 6, tickets: { label: "Buy tickets", note: "Beverly sells the co-op's home games online on GoFan.", url: "https://gofan.co/event/7149839?schoolId=MA14507" }, date: "2026-12-30T14:00", opponent: "Woburn", mascot: "Tanners", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },
       { id: 7, tickets: { label: "Buy tickets", note: "Beverly sells the co-op's home games online on GoFan.", url: "https://gofan.co/event/7149837?schoolId=MA14507" }, date: "2027-01-02T14:00", opponent: "Wakefield", mascot: "Warriors", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },

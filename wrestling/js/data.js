@@ -56,7 +56,7 @@ const TEAMS = {
     short: "Varsity",
     headCoach: "Tom Savage",
     heroTitle: "Two wins at the home quad",
-    preview: "The Falcons are 2–6 after a home quad on Dec. 19, where they beat East Boston 60–18 and Essex Tech/Masconomet 48–36 for their first wins and fell 42–37 to Triton. They went 0–4 at Barnstable on Dec. 12 and lost 69–12 to Saugus/Peabody on Dec. 16. Next is a meet at Marshfield on Wednesday, Dec. 23.",
+    preview: "The Falcons are 2–6 after a home quad on Dec. 19, where they beat East Boston 60–18 and Essex Tech/Masconomet 48–36 for their first wins and fell 42–37 to Triton. They went 0–4 at Barnstable on Dec. 12 and lost 69–12 to Saugus/Peabody on Dec. 16. They wrestled at Marshfield on Dec. 23. Next is a home quad with Foxborough and Malden Catholic on Saturday, Jan. 2.",
     stripTile: ["State champions", 13, "7 wrestlers · 2015 to 2024"],
     scheduleNote: "Tournaments are added as they're announced, and times can change.",
     links: {
@@ -155,7 +155,7 @@ const TEAMS = {
         league: false,
         tournament: true,
         site: "Marshfield High School, Marshfield",
-        result: null,
+        result: null, resultNote: "Scores to come",
         notes: ["A holiday-week meet at Marshfield High School with Marshfield and four other teams", "Starts at 12:30 PM"]
       },
       {
