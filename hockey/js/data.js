@@ -112,7 +112,7 @@ const TEAMS = {
         watchNote: "The full game, free on YouTube." },
       {
         id: 5,
-        date: "2026-12-26T16:00",
+        date: "2026-12-26T15:00",
         opponent: "Marblehead",
         mascot: "Magicians",
         home: false,
@@ -123,7 +123,7 @@ const TEAMS = {
         neutral: true,
         tag: "Cape Ann Savings Bank Holiday Tournament",
         spotlight: { kicker: "Holiday tournament", blurb: "The Falcons and Marblehead meet in the first round at Talbot Rink in Gloucester. The winner plays for the title on Sunday, Dec. 27." },
-        notes: ["First round of the Cape Ann Savings Bank Holiday Tournament at Gloucester's Talbot Rink", "Host Gloucester plays Medfield in the other first-round game at 6 p.m.", "A championship or consolation game follows on Sunday, Dec. 27"]
+        notes: ["Moved up an hour, from 4 p.m. to 3 p.m.", "First round of the Cape Ann Savings Bank Holiday Tournament at Gloucester's Talbot Rink", "Host Gloucester plays Medfield in the other first-round game at 6 p.m.", "A championship or consolation game follows on Sunday, Dec. 27"]
       },
       {
         id: 6,
@@ -138,7 +138,7 @@ const TEAMS = {
         tournament: true,
         neutral: true,
         tag: "Cape Ann Savings Bank Holiday Tournament",
-        notes: ["The championship or consolation game of the Cape Ann Savings Bank Holiday Tournament", "The opponent and time depend on Saturday's results. Host Gloucester plays at 4 p.m. that day"]
+        notes: ["The championship or consolation game of the Cape Ann Savings Bank Holiday Tournament", "The opponent and time depend on Saturday's results. Host Gloucester plays at 3 p.m. that day"]
       },
       { id: 7, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, date: "2026-12-30T12:00", opponent: "Swampscott", mascot: "Big Blue", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },
       { id: 8, watch: "https://www.nfhsnetwork.com/events/gloucester-high-school-gloucester-ma/gama949bc443e", date: "2027-01-06T18:00", opponent: "Gloucester", mascot: "Fishermen", home: false, league: true, site: "Dorothy Talbot Rink, Gloucester", result: null },
