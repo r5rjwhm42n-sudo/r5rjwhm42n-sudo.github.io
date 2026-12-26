@@ -471,6 +471,10 @@ const TEAMS = {
       { year: "2024", text: "Adam Guzofski wins the Division 3 state championship at 285 pounds and qualifies for All-States." }
     ],
     videos: [
+      { title: "Danvers at Saugus/Peabody", sub: "Full meet replay · Jan. 22, 2025 · Loss 21–54", season: "2024–25", len: "Replay", url: "https://www.youtube.com/watch?v=u4xveiqPTlU", by: "Saugus TV (YouTube)" },
+      { title: "Danvers vs. Marblehead/Swampscott", sub: "Full meet replay · Jan. 8, 2025 · Loss 18–66", season: "2024–25", len: "Replay", url: "https://www.youtube.com/watch?v=BKvmqShyYsI", by: "MHTV (YouTube)" },
+      { title: "Danvers at Saugus/Peabody", sub: "Full meet replay · Jan. 5, 2023", season: "2022–23", len: "Replay", url: "https://www.youtube.com/watch?v=KPYVM4Eieig", by: "Saugus TV (YouTube)" },
+      { title: "Danvers at Saugus", sub: "Full meet replay · Jan. 13, 2022", season: "2021–22", len: "Replay", url: "https://www.youtube.com/watch?v=0NKFRiJKAfo", by: "Saugus TV (YouTube)" },
       { title: "Danvers vs. Salem", sub: "Full meet replay · June 14, 2021", season: "2020–21", len: "Replay", url: "https://www.youtube.com/watch?v=RPHJ-LXXD4A", by: "DCAT (YouTube)" },
       { title: "Danvers vs. Saugus", sub: "Full meet replay · June 2, 2021", season: "2020–21", len: "Replay", url: "https://www.youtube.com/watch?v=3IkQSgFYsnA", by: "DCAT (YouTube)" },
       { title: "Danvers vs. Triton", sub: "Full meet replay · May 13, 2021", season: "2020–21", len: "Replay", url: "https://www.youtube.com/watch?v=JCVBerw6qYE", by: "DCAT (YouTube)" }
