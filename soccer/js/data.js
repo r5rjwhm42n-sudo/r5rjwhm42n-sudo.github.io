@@ -321,6 +321,7 @@ const TEAMS = {
         ] },
 
       { id: 10, date: "2026-10-02T16:00", opponent: "Bishop Fenwick", mascot: "Crusaders", home: false, league: false, site: "Donaldson Field, Peabody",
+        replay: "https://www.youtube.com/watch?v=1kOguAwHM2o", replayBy: "Bishop Fenwick Athletics (YouTube)",
         result: "T", us: 2, them: 2,
         halves: null,
         summary: "Rylee Sullivan scored with five minutes left to earn a draw on the road. Emma Sutherland had put Danvers ahead in the 12th minute, and the Falcons held a big edge in shots on goal.",
@@ -456,6 +457,7 @@ const TEAMS = {
 
       { id: 107, date: "2026-11-09T18:00", opponent: "Westwood", mascot: "Wolverines", home: false, league: false,
         postseason: true, round: "Round of 32", site: "Westwood High School, Westwood",
+        replay: "https://www.youtube.com/watch?v=1x_TmOs_D0c", replayBy: "Westwood Media Center (YouTube)",
         result: "L", us: 0, them: 1,
         halves: null,
         summary: "The Falcons' season ended at Westwood, where the 14th-seeded Wolverines won 1–0 in the MIAA Division 2 Round of 32. Danvers finishes 8–7–4.",

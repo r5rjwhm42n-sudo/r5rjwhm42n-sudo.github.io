@@ -136,6 +136,7 @@ const SCHEDULE = [
     ],
     notes: ["Melrose held to 136 yards, 3.7 per play"],
     sources: [
+      { label: "Full-game replay on Melrose High TV (YouTube)", url: "https://www.youtube.com/watch?v=POVpm-NKl6Q" },
       { label: "Danvers Falcons live updates on X", url: "https://x.com/WeAreDanvers/status/2101111710316695852" },
       { label: "Salem News roundup", url: "https://www.salemnews.com/sports/friday-football-roundup-danvers-st-johns-prep-earn-big-road-wins/article_4d9c0799-dc34-4429-8822-55c36ca84e8d.html" },
       { label: "MaxPreps recap", url: "https://www.maxpreps.com/news/uySKp6oB8EOg49Tp-axluw/football-recap-danvers-handles-melrose.htm" }
@@ -893,6 +894,7 @@ const VIDEOS = [
   { title: "Danvers vs. Salem", sub: "Full-Game Replay · Oct. 23", season: 2026, len: "Replay", by: "DCAT (YouTube)", url: "https://www.youtube.com/watch?v=cmhsONsWyNk" },
   { title: "Danvers vs. Beverly", sub: "Full-Game Replay · Oct. 9", season: 2026, len: "Replay", by: "DCAT (YouTube)", url: "https://www.youtube.com/watch?v=oPuOQaoCMaw" },
   { title: "Danvers at Reading", sub: "Full-Game Replay · Sept. 25", season: 2026, len: "Replay", by: "RCTV (YouTube)", url: "https://www.youtube.com/watch?v=u0Un_Jc0xd4" },
+  { title: "Danvers at Melrose", sub: "Full-Game Replay · Sept. 18", season: 2026, len: "Replay", by: "Melrose High TV (YouTube)", url: "https://www.youtube.com/watch?v=POVpm-NKl6Q" },
   { title: "Danvers vs. Concord-Carlisle", sub: "Full-Game Replay · Sept. 10", season: 2026, len: "Replay", by: "DCAT (YouTube)", url: "https://www.youtube.com/watch?v=MQH2xTfdNwE" },
   { title: "Danvers at Concord-Carlisle", sub: "Game Recap", season: 2025, len: "1:42", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YTliMDBiNmM2NzUyOTZjZmI1MGZlZGE%3D" },
   { title: "Danvers vs. Peabody", sub: "Game Recap", season: 2025, len: "1:41", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2OThmYTBhOWE2NmUzZGMxZWMxMzBjMjY%3D" },
@@ -909,6 +911,7 @@ const VIDEOS = [
   { title: "Danvers vs. Peabody", sub: "Game Recap", season: 2024, len: "1:23", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NzIyNWQ5YTJkMGJhMzI4N2ZmNDQ0ZmI%3D" },
   { title: "Danvers vs. Masconomet", sub: "Game Recap", season: 2024, len: "1:40", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NzBiMTlkNDE2MmI1ZmMyMTM4MmIyMGY%3D" },
   { title: "Danvers vs. Reading", sub: "Game Recap", season: 2024, len: "1:43", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NmVmNzgwODAzMzhjMmExYWIyZjBiODg%3D" },
+  { title: "Danvers at Gloucester", sub: "Thanksgiving Full-Game Replay · Nov. 28, 2024", season: 2024, len: "Replay", by: "Cape Ann LIVE! (YouTube)", url: "https://www.youtube.com/watch?v=J065hh94Z_Q" },
   { title: "Danvers vs. Marblehead", sub: "Full-Game Replay · Nov. 1, 2024", season: 2024, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "5u_ItYdtDak" },
   { title: "Danvers at Peabody", sub: "Full-Game Replay · Oct. 25, 2024", season: 2024, len: "Replay", by: "Peabody TV (YouTube)", url: "https://www.youtube.com/watch?v=Ny2UwrYdeM0" },
   { title: "Danvers vs. Beverly", sub: "Full-Game Replay · Oct. 4, 2024", season: 2024, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "Vac-fU8nyVE" },

@@ -811,6 +811,7 @@ const TEAMS = {
       { title: "Danvers vs. Masconomet", sub: "Full game replay · Jan. 25, 2025 · Win 6–3", season: "2024–25", len: "Replay", url: DCAT + "LFPFiPmGKjI", by: "DCAT (YouTube)" },
       { title: "Danvers vs. Masconomet", sub: "Jan. 25, 2025 · Win 6–3", season: "2024–25", len: "Highlights", url: BOYS_REEL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2Nzk4YWZiZDNjNWM3YzQ0Zjg3NWQ2ZTE%3D" },
       { title: "Danvers vs. Winthrop", sub: "Full game replay · Jan. 23, 2025 · Loss 1–3", season: "2024–25", len: "Replay", url: DCAT + "hWTo15r991Y", by: "DCAT (YouTube)" },
+      { title: "Danvers at Peabody", sub: "Full game replay · Jan. 18, 2025 · Tie 5–5", season: "2024–25", len: "Replay", url: "https://www.youtube.com/watch?v=FeQ11GZnQ7A", by: "Swampscott Big Blue Athletics (YouTube)" },
       { title: "Danvers at Beverly", sub: "Full game replay · Jan. 11, 2025 · Win 5–2", season: "2024–25", len: "Replay", url: "https://www.youtube.com/watch?v=QjZwobtf0L0", by: "BevCam (YouTube)" },
       { title: "Danvers at Beverly", sub: "Full game replay · Dec. 30, 2024 · Win 3–2", season: "2024–25", len: "Replay", url: DCAT + "pBmmFb_5CMg", by: "DCAT (YouTube)" },
       { title: "Danvers vs. Lowell Catholic", sub: "Dec. 28, 2024 · Tie 4–4", season: "2024–25", len: "Highlights", url: BOYS_REEL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NzcxNGQ3ODc1N2ZmMjE3ZTQ5MzQyNzU%3D" },

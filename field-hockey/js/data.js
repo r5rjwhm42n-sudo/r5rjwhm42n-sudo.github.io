@@ -233,6 +233,7 @@ const SCHEDULE = [
     ],
     notes: ["Fenwick came in at 6–1"],
     sources: [
+      { label: "Full-game replay on Bishop Fenwick Athletics (YouTube)", url: "https://www.youtube.com/watch?v=nep3-lIF6-w" },
       { label: "Salem News roundup, Sept. 29", url: null },
       { label: "MaxPreps box score", url: MP + "bishop-fenwick-peabody-vs-danvers/9-29-2026/?c=2e34ecf1-cf89-4404-a931-9ab560ee06af" }
     ] },
@@ -704,6 +705,11 @@ const REEL = (id) => HUDL_TEAM + "/watch?hr=" + id + "&ot=TEAM&oi=356796";   // 
 /* DCAT (Danvers Community Access Television) full games on YouTube: free to watch */
 const DCAT = "https://www.youtube.com/watch?v=";
 const VIDEOS = [
+  { title: "Danvers at East Longmeadow", sub: "State Tournament Full-Game Replay · Nov. 5", season: 2026, len: "Replay", by: "East Longmeadow Cable Access TV (YouTube)", url: "https://www.youtube.com/watch?v=v3s-Vyq0TkM" },
+  { title: "Danvers at Saugus", sub: "Full-Game Replay · Oct. 20", season: 2026, len: "Replay", by: "Saugus TV (YouTube)", url: "https://www.youtube.com/watch?v=gyVKz-9KcqY" },
+  { title: "Danvers at Swampscott", sub: "Full-Game Replay · Oct. 15", season: 2026, len: "Replay", by: "Swampscott Big Blue Athletics (YouTube)", url: "https://www.youtube.com/watch?v=T4iu4bF6mT4" },
+  { title: "Danvers at Swampscott", sub: "Full-Game Replay · Oct. 2", season: 2026, len: "Replay", by: "Swampscott Big Blue Athletics (YouTube)", url: "https://www.youtube.com/watch?v=ideMqUE3kNE" },
+  { title: "Danvers at Bishop Fenwick", sub: "Full-Game Replay · Sept. 29", season: 2026, len: "Replay", by: "Bishop Fenwick Athletics (YouTube)", url: "https://www.youtube.com/watch?v=nep3-lIF6-w" },
   { title: "Kyla Moroney", sub: "Player Highlights", season: 2025, len: "0:40", url: REEL("SGlnaGxpZ2h0UmVlbFN1bW1hcnk2OTA4ZWU1ODBjMDJjYzc4OGU3MjkxMWU%3D") },
   { title: "Danvers at Marblehead", sub: "Game Highlights", season: 2025, len: "0:40", url: REEL("SGlnaGxpZ2h0UmVlbFN1bW1hcnk2OTA3ZmI0MDYwMzFmNmZlMjRiYmMwYzc%3D") },
   { title: "Danvers at Marblehead", sub: "Full-Game Replay · Oct. 20, 2025", season: 2025, len: "Replay", by: "MHTV (YouTube)", url: "https://www.youtube.com/watch?v=X15yo60R1rY" },
