@@ -701,17 +701,44 @@ const RECORDS = {
    --------------------------------------------------------------------- */
 const WATCH = HUDL_TEAM + "/watch?b=";                                      // full-game livestream replays
 const REEL = (id) => HUDL_TEAM + "/watch?hr=" + id + "&ot=TEAM&oi=356796";   // highlight reels
+/* DCAT (Danvers Community Access Television) full games on YouTube: free to watch */
+const DCAT = "https://www.youtube.com/watch?v=";
 const VIDEOS = [
   { title: "Kyla Moroney", sub: "Player Highlights", season: 2025, len: "0:40", url: REEL("SGlnaGxpZ2h0UmVlbFN1bW1hcnk2OTA4ZWU1ODBjMDJjYzc4OGU3MjkxMWU%3D") },
   { title: "Danvers at Marblehead", sub: "Game Highlights", season: 2025, len: "0:40", url: REEL("SGlnaGxpZ2h0UmVlbFN1bW1hcnk2OTA3ZmI0MDYwMzFmNmZlMjRiYmMwYzc%3D") },
+  { title: "Danvers vs. Auburn", sub: "State Tournament Full-Game Replay · Nov. 2, 2023", season: 2023, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "MlvBnr6LVCw" },
+  { title: "Danvers vs. Gloucester", sub: "Full-Game Replay · Oct. 24, 2023", season: 2023, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "2vrqKNpLLQc" },
+  { title: "Danvers vs. St. Mary's", sub: "Full-Game Replay · Oct. 21, 2023", season: 2023, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "WITRsDpnkrM" },
+  { title: "Danvers vs. Saugus", sub: "Full-Game Replay · Oct. 16, 2023", season: 2023, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "aMaNBmtS1-c" },
+  { title: "Danvers vs. Manchester Essex", sub: "Full-Game Replay · Oct. 3, 2023", season: 2023, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "ZX_-ZplAMG8" },
+  { title: "Danvers vs. Masconomet", sub: "Full-Game Replay · Sept. 22, 2023", season: 2023, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "IP-ko2Qcc1o" },
+  { title: "Danvers vs. Marblehead", sub: "Full-Game Replay · Sept. 18, 2023", season: 2023, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "jjtVGshUCxs" },
+  { title: "Danvers vs. Peabody", sub: "Full-Game Replay · Sept. 14, 2023", season: 2023, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "Pl2FbqpbnXI" },
+  { title: "Danvers vs. Somerset", sub: "State Tournament Full-Game Replay · Nov. 8, 2022", season: 2022, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "M8nUFzVVdVk" },
+  { title: "Danvers vs. Hingham", sub: "Full-Game Replay · Nov. 4, 2022", season: 2022, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "mM7-OFewthA" },
   { title: "Danvers vs. Westwood", sub: "Tournament Highlights", season: 2021, len: "3:54", url: REEL("SGlnaGxpZ2h0UmVlbFN1bW1hcnk2MThlODg4NzE5YWYyMjBjYThjNGRhZjA%3D") },
+  { title: "Danvers vs. Dartmouth", sub: "Full-Game Replay · Nov. 8, 2021", season: 2021, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "8JHbDdApoCE" },
+  { title: "Danvers vs. Beverly", sub: "Full-Game Replay · Nov. 19, 2020", season: 2020, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "cGpcNbv9SkE" },
+  { title: "Danvers vs. Marblehead", sub: "Full-Game Replay · Nov. 16, 2020", season: 2020, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "g0QlTIH1aiQ" },
+  { title: "Danvers vs. Swampscott", sub: "Full-Game Replay · Nov. 5, 2020", season: 2020, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "Lf_uNr79bLE" },
+  { title: "Danvers vs. Gloucester", sub: "Full-Game Replay · Nov. 2, 2020", season: 2020, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "58dXViMzG6E" },
+  { title: "Danvers vs. Masconomet", sub: "Full-Game Replay · Oct. 19, 2020", season: 2020, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "prWYr2CgLrM" },
   { title: "Danvers vs. Central Catholic", sub: "Game Highlights", season: 2019, len: "2:17", url: REEL("SGlnaGxpZ2h0UmVlbFN1bW1hcnk1ZDdhZTk2MGMxMWIyMTE2NjQxODQ4NjM%3D") },
   { title: "Danvers vs. Gloucester", sub: "Game Highlights", season: 2019, len: "2:13", url: REEL("SGlnaGxpZ2h0UmVlbFN1bW1hcnk1ZDdhY2ZjMGY1NmEyZDExNDg0MDc3MDQ%3D") },
   { title: "Marblehead at Danvers", sub: "Game Highlights", season: 2019, len: "1:07", url: REEL("SGlnaGxpZ2h0UmVlbFN1bW1hcnk1ZDczMzI0NWMxMjQyYTE0YjAyZjY5ZmI%3D") },
   { title: "Danvers vs. Manchester Essex", sub: "Scrimmage Highlights", season: 2019, len: "2:01", url: REEL("SGlnaGxpZ2h0UmVlbFN1bW1hcnk1ZDZhYWY1ZGYzMWNkMzA1NjAyODRhNmE%3D") },
+  { title: "Danvers vs. Gloucester", sub: "Full-Game Replay · Nov. 3, 2019", season: 2019, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "ZD3UmQiWdJM" },
   { title: "Danvers vs. North Andover", sub: "Game Highlights", season: 2018, len: "1:58", url: REEL("SGlnaGxpZ2h0UmVlbFN1bW1hcnk1YmM2OGRkN2EwMjJhYzA0YzBiZTQzZjc%3D") },
   { title: "Danvers vs. Marblehead", sub: "Game Highlights", season: 2018, len: "3:17", url: REEL("SGlnaGxpZ2h0UmVlbFN1bW1hcnk1YmI2MTJhNDY2NTY2MjBhZDgwZDJkYmY%3D") },
-  { title: "Danvers vs. Malden", sub: "Game Highlights", season: 2018, len: "1:14", url: REEL("SGlnaGxpZ2h0UmVlbFN1bW1hcnk1YmFmOTZjMjlhOWMwYjBlMzBiYWQ0OGY%3D") }
+  { title: "Danvers vs. Malden", sub: "Game Highlights", season: 2018, len: "1:14", url: REEL("SGlnaGxpZ2h0UmVlbFN1bW1hcnk1YmFmOTZjMjlhOWMwYjBlMzBiYWQ0OGY%3D") },
+  { title: "Danvers vs. Newburyport", sub: "Full-Game Replay · Nov. 1, 2018", season: 2018, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "vgymoG54JPY" },
+  { title: "Danvers vs. Lowell", sub: "Full-Game Replay · Oct. 25, 2018", season: 2018, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "Q7U2ioYzb8E" },
+  { title: "Danvers vs. Swampscott", sub: "Full-Game Replay · Oct. 9, 2018", season: 2018, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "RctqeRYmbRA" },
+  { title: "Danvers vs. Peabody", sub: "Full-Game Replay · Oct. 5, 2018", season: 2018, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "X-w5r2r1BvE" },
+  { title: "Danvers vs. Beverly", sub: "Full-Game Replay · Oct. 3, 2018", season: 2018, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "ZnCI4mgOHck" },
+  { title: "Danvers vs. Marblehead", sub: "Full-Game Replay · Oct. 1, 2018", season: 2018, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "ey9IrN7L5LE" },
+  { title: "Danvers vs. Wilmington", sub: "Full-Game Replay · Sept. 24, 2018", season: 2018, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "f8wnBYT9TNw" },
+  { title: "Danvers vs. Everett", sub: "Full-Game Replay · Sept. 21, 2018", season: 2018, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "CWstTaJShao" }
 ];
 
 /* credit shows under the Photos grid; the first photo is also the home page backdrop and link preview */

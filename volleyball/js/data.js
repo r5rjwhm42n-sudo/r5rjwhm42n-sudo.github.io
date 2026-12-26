@@ -788,6 +788,8 @@ const RECORDS = {
    --------------------------------------------------------------------- */
 const HL = HUDL_TEAM + "/watch?ot=TEAM&oi=752824&hr=";   // highlight / recap videos
 const RP = HUDL_TEAM + "/watch?b=";                        // full-match livestream replays
+/* DCAT (Danvers Community Access Television) full games on YouTube: free to watch */
+const DCAT = "https://www.youtube.com/watch?v=";
 const VIDEOS = [
   { title: "Danvers at Notre Dame Academy", sub: "MIAA Round of 32 Replay · Nov. 5", season: 2026, len: "Replay", url: "https://www.nfhsnetwork.com/events/notre-dame-academy-worcester-worcester-ma/gam2b29c4f396" },
   { title: "Danvers at Beverly", sub: "Full-Match Replay · Oct. 19", season: 2026, len: "Replay", by: "BevCam (YouTube)", url: "https://www.youtube.com/watch?v=f7tc1weMt7c" },
@@ -804,6 +806,8 @@ const VIDEOS = [
   { title: "Danvers vs. Andover", sub: "Highlights · Oct. 9", season: 2025, len: "1:38", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2OTAxMmI1YzQ0NmNmYWQ2ZjA0Y2FiMDU%3D" },
   { title: "Danvers vs. Bishop Fenwick", sub: "Highlights · Sept. 5", season: 2025, len: "1:38", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2OGJjNTJmOWM2MWFjMWZiZGEzNzczYTA%3D" },
   { title: "Danvers vs. Peabody", sub: "Highlights · Sept. 3", season: 2025, len: "1:38", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2OGMyMjk2NGE1NjQwZDFmZGRmY2NlOGU%3D" },
+  { title: "Danvers vs. Bishop Fenwick", sub: "Full-Match Replay · Oct. 24, 2025", season: 2025, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "trevUX8kGS4" },
+  { title: "Danvers vs. Peabody", sub: "Full-Match Replay · Sept. 3, 2025", season: 2025, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "5uw26RdDRGA" },
   { title: "Danvers vs. Taconic", sub: "Tournament Highlights · Nov. 1", season: 2024, len: "1:38", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NzYyYjA3MDZiNWE5ZDA4MGQzYTY4NDQ%3D" },
   { title: "Danvers vs. Billerica", sub: "Highlights · Oct. 25", season: 2024, len: "1:38", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NzFkZGUxOWVmNTQ2MDk1NGZlYjM5ZWM%3D" },
   { title: "Danvers vs. Marblehead", sub: "Highlights · Oct. 22", season: 2024, len: "1:38", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NzFiNTQ4NDYyN2FlM2NhNjdkNWM0OTU%3D" },
@@ -812,7 +816,28 @@ const VIDEOS = [
   { title: "Danvers vs. Ipswich", sub: "Highlights · Oct. 18", season: 2024, len: "1:38", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NzE4ZDc1MGZiNDliNDAzYjBiNWZkMTg%3D" },
   { title: "Danvers vs. Masconomet", sub: "Highlights · Oct. 16", season: 2024, len: "1:38", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NzEwZTcwZGI4MGMyYzFhZjdiY2EzYzY%3D" },
   { title: "Danvers vs. Beverly", sub: "Highlights · Oct. 7", season: 2024, len: "1:38", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NzIzM2I2NjNlNmQwMWYyYzI4YWZjZjY%3D" },
-  { title: "Danvers vs. Saugus", sub: "Highlights · Sept. 6", season: 2024, len: "1:38", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NzI1ZmRmMWI2NmNjNDBmNzkyODkzMjk%3D" }
+  { title: "Danvers vs. Saugus", sub: "Highlights · Sept. 6", season: 2024, len: "1:38", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NzI1ZmRmMWI2NmNjNDBmNzkyODkzMjk%3D" },
+  { title: "Danvers vs. Marblehead", sub: "Full-Match Replay · Oct. 22, 2024", season: 2024, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "XEQV6UAWbEk" },
+  { title: "Danvers vs. Peabody", sub: "Full-Match Replay · Oct. 1, 2024", season: 2024, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "AKjdsqQObZI" },
+  { title: "Danvers vs. Beverly", sub: "Full-Match Replay · Sept. 10, 2024", season: 2024, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "ukkzzYcQaDY" },
+  { title: "Danvers vs. Barnstable", sub: "Full-Match Replay · Sept. 3, 2024", season: 2024, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "M0KnZKQ6BVI" },
+  { title: "Danvers vs. Reading", sub: "Full-Match Replay · Oct. 27, 2023", season: 2023, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "TEQ8Dy52jOE" },
+  { title: "Danvers vs. Peabody", sub: "Full-Match Replay · Oct. 18, 2023", season: 2023, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "4RQu99dXK-U" },
+  { title: "Danvers vs. Saugus", sub: "Full-Match Replay · Sept. 26, 2023", season: 2023, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "pWZq5b0UA6s" },
+  { title: "Danvers vs. Dennis-Yarmouth", sub: "Full-Match Replay · Sept. 11, 2023", season: 2023, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "eWk214fu0ZQ" },
+  { title: "Danvers vs. Masconomet", sub: "Full-Match Replay · Sept. 5, 2023", season: 2023, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "o5Ilce-6M8g" },
+  { title: "Danvers vs. Somerset", sub: "Full-Match Replay · Nov. 2, 2022", season: 2022, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "Zt4Lxc2q6rY" },
+  { title: "Danvers vs. Agawam", sub: "Full-Match Replay · Nov. 3, 2021", season: 2021, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "o-cilPqB4xs" },
+  { title: "Danvers vs. Swampscott", sub: "Full-Match Replay · April 20, 2021", season: 2020, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "CtNUFeYhnFA" },
+  { title: "Danvers vs. Peabody", sub: "Full-Match Replay · April 20, 2021", season: 2020, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "Fyys7d0MWt4" },
+  { title: "Danvers vs. Salem", sub: "Full-Match Replay · April 8, 2021", season: 2020, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "z4OQsh7w7hs" },
+  { title: "Danvers vs. Masconomet", sub: "Full-Match Replay · March 30, 2021", season: 2020, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "MMqmG9mlkgs" },
+  { title: "Danvers vs. Marblehead", sub: "Full-Match Replay · March 23, 2021", season: 2020, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "YKg6Am1ewHM" },
+  { title: "Danvers vs. Beverly", sub: "Full-Match Replay · March 16, 2021", season: 2020, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "9gkBufBnAaI" },
+  { title: "Danvers vs. Canton", sub: "Full-Match Replay · Nov. 16, 2019", season: 2019, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "i-wVBvfJaCM" },
+  { title: "Danvers vs. Dennis-Yarmouth", sub: "Full-Match Replay · Nov. 13, 2019", season: 2019, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "qfXuv60ZRM0" },
+  { title: "Danvers vs. Lynnfield", sub: "Full-Match Replay · Nov. 9, 2019", season: 2019, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "iUukl5mZVxs" },
+  { title: "Danvers vs. Bedford", sub: "Full-Match Replay · Nov. 7, 2019", season: 2019, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "xieuCn3W4aY" }
 ];
 
 /* credit shows under the Photos grid; the first photo is also the home page backdrop and link preview */
