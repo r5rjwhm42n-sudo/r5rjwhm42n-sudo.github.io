@@ -121,6 +121,8 @@ const TEAMS = {
         id: 5,
         date: "2026-12-26T15:00",
         opponent: "Marblehead",
+        watch: "https://www.nfhsnetwork.com/events/gloucester-high-school-gloucester-ma/gam1540af331b",
+        watchNote: "Live on NFHS Network. You need a subscription to watch.",
         mascot: "Magicians",
         home: false,
         league: false,
