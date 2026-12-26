@@ -278,7 +278,8 @@ const SCHEDULE = [
     performers: [
       { name: "Jack Houston", line: "187 yards of offense · 32-yd TD run · 2 TD catches" },
       { name: "Nate Wise", line: "2 TD passes to Houston · 1-yd TD run" },
-      { name: "Nick Xerras", line: "41-yard interception return for a TD" }
+      { name: "Nick Xerras", line: "41-yard interception return for a TD" },
+      { name: "Julian Capece", line: "Held Jeremiah Barahona, Salem's all-time leading receiver, to 26 yards" }
     ],
     notes: [
       "Senior Night at Deering Stadium",
@@ -287,6 +288,7 @@ const SCHEDULE = [
     sources: [
       { label: "Salem News recap", url: "https://www.salemnews.com/sports/unbeaten-danvers-football-pitches-third-straight-shutout-hammers-salem/article_c6f8caf9-e058-4b62-8e4b-de3e94a209ac.html" },
       { label: "Boston Globe roundup", url: "https://www.bostonglobe.com/2026/10/23/sports/eastern-mass-football-st-johns-shrewsbury/" },
+      { label: "Globe football notebook on Danvers", url: "https://www.bostonglobe.com/2026/10/26/sports/high-school-football-danvers/" },
       { label: "Full-game replay on DCAT (YouTube)", url: "https://www.youtube.com/watch?v=cmhsONsWyNk" },
       { label: "Danvers Falcons final score on X", url: "https://x.com/WeAreDanvers/status/2113792959753900212" },
       { label: "Danvers Falcons halftime update on X", url: "https://x.com/WeAreDanvers/status/2113776620670517517" },
@@ -375,6 +377,7 @@ const SCHEDULE = [
       { label: "Danvers Falcons final score on X", url: "https://x.com/WeAreDanvers/status/2118892918195007890" },
       { label: "Danvers Falcons fourth-quarter updates on X", url: "https://x.com/WeAreDanvers/status/2118884101331566614" },
       { label: "Salem News recap", url: "https://www.salemnews.com/sports/fultzs-3-tds-late-scoring-pass-to-houston-help-unbeaten-danvers-fend-off-bedford-in/article_9ee03880-4780-4181-a35d-141cf63aa4b2.html" },
+      { label: "Boston Globe roundup", url: "https://www.bostonglobe.com/2026/11/06/sports/miaa-playoff-football-scores-recaps/" },
       { label: "MIAA Division 4 bracket", url: "https://www.miaa.net/miaa-football-2026-division-4-state-tournament" },
       { label: "Bedford's last game (MaxPreps)", url: "https://www.maxpreps.com/news/dfoe0HM3N0uRjdKP0slKdg/football-recap-bedford-handles-acton-boxborough.htm" },
       { label: "Globe Top 20, Nov. 2", url: "https://www.bostonglobe.com/2026/11/02/sports/eastern-mass-football-and-globe-top-20/" },
@@ -422,6 +425,7 @@ const SCHEDULE = [
       { label: "MaxPreps final", url: "https://www.maxpreps.com/ma/football/game/danvers-vs-tantasqua-regional-fiskdale/11-13-2026/?c=40762c35-8a74-435e-ad4e-2d92f6fca15e" },
       { label: "MaxPreps recap", url: "https://www.maxpreps.com/news/v1g6ZTiuFkaIIXniaoingw/football-recap-tantasqua-regionals-three-game-winning-streak-comes-to-an-end.htm" },
       { label: "Boston Globe scoreboard, Nov. 13", url: "https://www.bostonglobe.com/sports/high-schools/football/scoreboard/?date=2026-11-13" },
+      { label: "Boston Globe roundup", url: "https://www.bostonglobe.com/2026/11/13/sports/miaa-football-playoffs-quarterfinals-scores-recaps/" },
       { label: "Boston Globe box score", url: "https://www.bostonglobe.com/sports/high-schools/story/?season=202627&sport=football&id=20261113-1-tantasqua-danvers" },
       { label: "Globe Top 20, Nov. 9", url: "https://www.bostonglobe.com/2026/11/09/sports/eastern-mass-football-globe-top-20/" },
       { label: "MaxPreps game preview", url: "https://www.maxpreps.com/news/6xgxQ_iE6Eyo_8DAU7WYRw/football-preview-tantasqua-regional-and-danvers-both-bring-winning-streaks-into-this-one--official-tickets.htm" },
@@ -458,11 +462,13 @@ const SCHEDULE = [
       "Tewksbury led 21–7 at halftime",
       "Vinny Lacount's return opened the scoring",
       "Tewksbury (10–1) plays No. 5 Walpole for the Division 4 title; Walpole beat No. 1 Scituate, the two-time defending champion, 29–28",
+      "Tewksbury intercepted two passes, the second with 3:29 left",
       "Zach Fultz's 46-yard run cut it to 14–7 in the 2nd quarter; Tewksbury scored again before the half and shut Danvers out the rest of the way",
       "Danvers closed its season on Thanksgiving at Gloucester, a 7–0 loss"
     ],
     sources: [
       { label: "MIAA Division 4 bracket", url: "https://www.miaa.net/miaa-football-2026-division-4-state-tournament" },
+      { label: "Boston Globe game story", url: "https://www.bostonglobe.com/2026/11/20/sports/danvers-tewksbury-miaa-football-semifinals/" },
       { label: "Boston Globe scoreboard and recap", url: "https://www.bostonglobe.com/sports/high-schools/football/scoreboard/?date=2026-11-20" },
       { label: "Boston Globe box score", url: "https://www.bostonglobe.com/sports/high-schools/story/?season=202627&sport=football&id=20261120-1-danvers-tewksbury" },
       { label: "Salem News preview and season stats", url: "https://www.salemnews.com/sports/a-super-bowl-berth-awaits-danvers-tewksbury-battle-in-division-4-state-semifinals/article_09ba7604-21d5-40f2-bb9f-7d541ca74656.html" },
@@ -479,17 +485,20 @@ const SCHEDULE = [
     performers: [
       { name: "Danvers defense", line: "Held Gloucester to one touchdown and kept it scoreless after halftime" }
     ],
-    summary: "One play decided the 78th Thanksgiving meeting. Gloucester quarterback Cole Mosley-Wynn found Tanner Smith for a 22-yard touchdown in the second quarter, Fode Kaba added the kick, and neither team scored again. The Fishermen (9–1) won on Thanksgiving for the second year in a row, and Danvers finished its season 9–2.",
+    summary: "One play decided the 78th Thanksgiving meeting. Gloucester quarterback Cole Mosley-Wynn found Tanner Smith for a 22-yard touchdown in the second quarter, Fode Kaba added the kick, and neither team scored again. Danvers got to the Gloucester 20 with one second left, but the last pass was knocked down in the end zone. Both teams finished 9–2.",
     tag: "Thanksgiving",
     notes: [
       "Thanksgiving Day rivalry, played every Thanksgiving morning since 1964; this was the 78th Thanksgiving meeting",
       "Scoreless after one quarter and 7–0 Gloucester at halftime",
+      "Danvers lost a fumble in the 2nd quarter and threw an interception in the 4th",
       "Danvers was shut out for the first time this season",
       "Gloucester's second straight Thanksgiving win over Danvers, after a 27–7 win at Danvers last year",
       "Gloucester leads the all-time series 48–28–2",
       "Danvers finishes 9–2: a perfect regular season, the NEC Dunn Division title and a trip to the Division 4 semifinals"
     ],
     sources: [
+      { label: "Boston Globe game story", url: "https://www.bostonglobe.com/2026/11/26/sports/danvers-gloucester-football/" },
+      { label: "The Gillnetter (Gloucester High) game story", url: "https://thegillnetter.com/22197/sports/turkey-day-victory-fishermen-slide-past-danvers-in-7-0-battle/" },
       { label: "Boston Globe box score", url: "https://www.bostonglobe.com/sports/high-schools/story/?season=202627&sport=football&id=20261126-1-danvers-gloucester" },
       { label: "Boston Globe Thanksgiving live blog", url: "https://www.bostonglobe.com/2026/11/26/sports/massachusetts-thanksgiving-football-live-scores/" },
       { label: "Full-game replay on Cape Ann LIVE! (YouTube)", url: "https://www.youtube.com/watch?v=-5I3Yt7j_xY" },
@@ -585,7 +594,7 @@ const PLAYERS = [
     log: { 5: "Fumble recovery", 6: "Fumble recovery on 4th-and-goal at the 7" } },
   { name: "Julian Capece", num: 20, pos: ["DB"], grade: "Jr.", captain: false,
     stats: [["Fum Rec", 1]],
-    log: { 5: "Fumble recovery" } },
+    log: { 5: "Fumble recovery", 7: "Held Salem's Jeremiah Barahona to 26 receiving yards" } },
   { name: "Juan Martinez", num: 0, pos: [], grade: "Jr.", captain: false,
     stats: [["Onside Rec", 1]],
     log: { 2: "Recovered the onside kick to open the 2nd half", 5: "Nearly blocked a punt" } },
