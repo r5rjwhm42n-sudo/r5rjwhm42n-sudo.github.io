@@ -470,6 +470,11 @@ const TEAMS = {
       { year: "2023", text: "Joseph Baker wins the Division 3 North title at 160 pounds, places 4th at the Division 3 state meet and 6th at All-States." },
       { year: "2024", text: "Adam Guzofski wins the Division 3 state championship at 285 pounds and qualifies for All-States." }
     ],
+    videos: [
+      { title: "Danvers vs. Salem", sub: "Full meet replay · June 14, 2021", season: "2020–21", len: "Replay", url: "https://www.youtube.com/watch?v=RPHJ-LXXD4A", by: "DCAT (YouTube)" },
+      { title: "Danvers vs. Saugus", sub: "Full meet replay · June 2, 2021", season: "2020–21", len: "Replay", url: "https://www.youtube.com/watch?v=3IkQSgFYsnA", by: "DCAT (YouTube)" },
+      { title: "Danvers vs. Triton", sub: "Full meet replay · May 13, 2021", season: "2020–21", len: "Replay", url: "https://www.youtube.com/watch?v=JCVBerw6qYE", by: "DCAT (YouTube)" }
+    ],
     follow: [
       { kind: "Schedule", title: "Official schedule", text: "Every meet, time and change on the school's ArbiterLive page.", url: "https://www.arbiterlive.com/Teams?entityId=5538", go: "ArbiterLive" },
       { kind: "Watch", title: "Live on the NFHS Network", text: "Home meets in the Vye Gym stream live, as does the Jan. 13 dual at Gloucester. A subscription is needed.", url: "https://www.nfhsnetwork.com/schools/danvers-high-school-danvers-ma/wrestling", go: "NFHS Network" },

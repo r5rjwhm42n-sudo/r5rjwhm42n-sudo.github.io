@@ -164,6 +164,7 @@ const TEAMS = {
         scrimmage: true, result: null, notes: [] },
 
       { id: 1, date: "2026-09-08T18:30", opponent: "Marblehead", mascot: "Magicians", home: true, league: true, site: HOME,
+        replay: "https://www.youtube.com/watch?v=nmokQ5llhEA", replayBy: "DCAT (YouTube)",
         result: "T", us: 2, them: 2,
         halves: { us: [2, 0], them: [2, 0] },
         summary: "The Falcons twice came back from a goal down in the first half of the season opener but couldn't find a winner despite a 20–7 edge in shots. Mia St. Pierre scored from a tough angle and Emma Sutherland got the second equalizer.",
@@ -182,6 +183,7 @@ const TEAMS = {
         ] },
 
       { id: 2, date: "2026-09-14T16:30", opponent: "Winthrop", mascot: "Vikings", home: true, league: true, site: HOME,
+        replay: "https://www.youtube.com/watch?v=_R8wSeXgP0c", replayBy: "DCAT (YouTube)",
         result: "W", us: 9, them: 1,
         halves: { us: [5, 4], them: [0, 1] },
         summary: "Mia St. Pierre and Rylee Sullivan both had hat tricks, and Emma Sutherland added two goals and two assists as Danvers rolled to its first win.",
