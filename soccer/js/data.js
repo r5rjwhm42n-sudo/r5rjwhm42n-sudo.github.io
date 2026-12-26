@@ -686,6 +686,10 @@ const TEAMS = {
        credit shows under the Photos grid; the first photo is also the home page backdrop.
        ----------------------------------------------------------------- */
     videos: [
+      { title: "Danvers at Westwood", sub: "State Tournament Recap", season: 2026, len: "1:02", url: GIRLS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YWY0YTZkNTIyMTdjNTI0Yjk4YTc2NjE%3D" },
+      { title: "Danvers vs. Peabody", sub: "Game Recap", season: 2026, len: "1:02", url: GIRLS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YWU0ODFmYmMxMzZmZmJlNmI0MGUxYmU%3D" },
+      { title: "Danvers vs. Masconomet", sub: "Game Recap", season: 2026, len: "1:41", url: GIRLS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YWRjMmU2MGY1MTc0YzZhNGIwN2E2YTM%3D" },
+      { title: "Danvers at Salem", sub: "Game Recap", season: 2026, len: "1:10", url: GIRLS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YWU0NzEyOGMxMzZmZmJlNmI0MDY1Y2Y%3D" },
       { title: "Danvers vs. Beverly", sub: "Game Recap", season: 2026, len: "1:17", url: GIRLS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YWQwYzg0YjkyMTNhY2YxMDlmN2RlNDU%3D" },
       { title: "Danvers vs. Lynnfield", sub: "Game Recap", season: 2026, len: "1:34", url: GIRLS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YWNkNDQzM2U0N2VmMzkwYmY3MjBhMzU%3D" },
       { title: "Danvers at Bishop Fenwick", sub: "Game Recap", season: 2026, len: "1:25", url: GIRLS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YWMyNmY1Y2U1N2Q2YTZiOWI0OTRkYTk%3D" },

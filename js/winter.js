@@ -103,6 +103,8 @@
   const wrapped = (g) => !g.timeTbd && Date.now() > new Date(g.date).getTime() + LIVE_FOR;
   const watchVerb = (g) => (wrapped(g) ? "Watch" : "Watch live");
   const replayOf = (g) => (g.replay ? { url: g.replay, by: g.replayBy || host(g.replay) } : g.watch && isOver(g) ? { url: g.watch, by: watchBy(g) } : null);
+  /* highlights: a short recap video of the game (Hudl), beside or instead of a full replay */
+  const clipOf = (g) => (g.highlights && !g.cancelled ? { url: g.highlights, by: host(g.highlights) } : null);
   const sameDay = (g) => new Date(g.date).toDateString() === new Date().toDateString();
   const placing = (g) => `${g.place}${g.score != null ? ` · ${g.score}` : ""}`;
   const plural = (n, word) => `${n} ${word}${n === 1 ? "" : word.endsWith("s") ? "es" : "s"}`;
@@ -362,7 +364,7 @@
             <span class="tag">${kind(g)}</span>
             ${g.tag ? `<span class="tag">${esc(g.tag)}</span>` : ""}
             ${g.spotlight && !isOver(g) && !g.cancelled ? `<span class="tag big">${esc(g.spotlight.kicker || "Big game")}</span>` : ""}
-            ${streams(g) ? `<span class="tag watch" title="${wrapped(g) ? "Video" : "Live"} on ${esc(watchBy(g))}"><span aria-hidden="true">▶</span> ${wrapped(g) ? "Video" : "Live stream"}</span>` : replayOf(g) ? `<span class="tag watch" title="Replay on ${esc(replayOf(g).by)}"><span aria-hidden="true">▶</span> Replay</span>` : ""}
+            ${streams(g) ? `<span class="tag watch" title="${wrapped(g) ? "Video" : "Live"} on ${esc(watchBy(g))}"><span aria-hidden="true">▶</span> ${wrapped(g) ? "Video" : "Live stream"}</span>` : replayOf(g) ? `<span class="tag watch" title="Replay on ${esc(replayOf(g).by)}"><span aria-hidden="true">▶</span> Replay</span>` : clipOf(g) ? `<span class="tag watch" title="Highlights on ${esc(clipOf(g).by)}"><span aria-hidden="true">▶</span> Highlights</span>` : ""}
             <span>${esc(g.site || "")}</span>
           </div>
         </div>
@@ -388,12 +390,14 @@
     else if (!g.result) body += `<h4>${g.scrimmage ? "Scrimmage" : esc(S.start)}</h4><p>${esc([dayOf(g, dateLong), startOf(g) || "Time to be announced"].filter(Boolean).join(" · "))}${g.site ? `<br>${esc(g.site)}` : ""}</p>`;
     if (g.spotlight?.blurb && !isOver(g) && !g.cancelled) body += `<h4>${esc(g.spotlight.kicker || "Preview")}</h4><p>${esc(g.spotlight.blurb)}</p>`;
     /* the stream (or, once it's over, the replay) gets a button of its own, as on the fall sites */
-    const rp = replayOf(g);
+    const rp = replayOf(g), clip = clipOf(g);
     if (streams(g)) {
       const note = g.watchNote || `The stream opens a few minutes before the start.${/nfhsnetwork/.test(g.watch) ? " The NFHS Network needs a subscription." : ""}`;
       body += `<h4>Watch</h4><p class="watch-row"><a class="btn btn-watch" href="${esc(g.watch)}" target="_blank" rel="noopener"><span aria-hidden="true">▶</span> ${watchVerb(g)} on ${esc(watchBy(g))}</a><small>${esc(note)}</small></p>`;
     }
-    else if (rp && !g.cancelled) body += `<h4>Watch</h4><p class="watch-row"><a class="btn btn-watch" href="${esc(rp.url)}" target="_blank" rel="noopener"><span aria-hidden="true">▶</span> Full replay on ${esc(rp.by)}</a></p>`;
+    else if ((rp || clip) && !g.cancelled) body += `<h4>Watch</h4><p class="watch-row">${[
+      rp && `<a class="btn btn-watch" href="${esc(rp.url)}" target="_blank" rel="noopener"><span aria-hidden="true">▶</span> Full replay on ${esc(rp.by)}</a>`,
+      clip && `<a class="btn btn-watch" href="${esc(clip.url)}" target="_blank" rel="noopener"><span aria-hidden="true">▶</span> Highlights on ${esc(clip.by)}</a>`].filter(Boolean).join(" ")}</p>`;
     /* tickets: { label, note, url } on a game that sells them */
     if (g.tickets && !isOver(g) && !g.cancelled) body += `<h4>Tickets</h4><p class="watch-row"><a class="btn btn-watch" href="${esc(g.tickets.url)}" target="_blank" rel="noopener">${esc(g.tickets.label || "Buy tickets")}</a>${g.tickets.note ? `<small>${esc(g.tickets.note)}</small>` : ""}</p>`;
     if (g.field?.length) body += `<h4>The Field</h4><div class="srcs">${g.field.map((n) => `<span class="tag">${esc(n)}</span>`).join("")}</div>`;
@@ -432,6 +436,7 @@
     let srcs = [
       ...(streams(g) ? [{ label: `${watchVerb(g)} on ${watchBy(g)}`, url: g.watch }] : []),
       ...(rp && !g.cancelled ? [{ label: `Full replay on ${rp.by}`, url: rp.url }] : []),
+      ...(clip ? [{ label: `Highlights on ${clip.by}`, url: clip.url }] : []),
       ...(g.sources || []),
     ];
     srcs = (window.dfaLinks || ((l) => l))(srcs);
@@ -510,7 +515,7 @@
         <div class="btn-row">
           ${watchBtn(todayStream)}
           <button class="btn ${todayStream ? "btn-ghost" : "btn-primary"}" data-game="${prev.id}">${todayStream ? `Last ${S.game} recap` : `${cap(S.game)} recap`}</button>
-          ${todayStream ? "" : replayOf(prev) ? `<a class="btn btn-ghost" href="${esc(replayOf(prev).url)}" target="_blank" rel="noopener"><span aria-hidden="true">▶</span> Replay</a>` : `<a class="btn btn-ghost" href="#schedule">Full schedule</a>`}
+          ${todayStream ? "" : replayOf(prev) ? `<a class="btn btn-ghost" href="${esc(replayOf(prev).url)}" target="_blank" rel="noopener"><span aria-hidden="true">▶</span> Replay</a>` : clipOf(prev) ? `<a class="btn btn-ghost" href="${esc(clipOf(prev).url)}" target="_blank" rel="noopener"><span aria-hidden="true">▶</span> Highlights</a>` : `<a class="btn btn-ghost" href="#schedule">Full schedule</a>`}
         </div>`;
       /* a result posted before its score shows W / L in place of the points */
       const mark = (r) => ({ W: "W", L: "L", T: "T" }[r] || "");
@@ -1086,9 +1091,13 @@
     const onNow = (g) => NOW >= new Date(g.date).getTime() - 10 * 6e4 && NOW <= new Date(g.date).getTime() + LIVE_FOR;
     const ahead = all.filter((g) => streams(g) && new Date(g.date).getTime() > NOW - 3 * 36e5).sort((a, b) => new Date(a.date) - new Date(b.date));
     const film = [
-      ...all.filter((g) => replayOf(g) && !g.cancelled).sort((a, b) => new Date(b.date) - new Date(a.date)).map((g) => ({
-        title: multi(g) ? who(g) : `${US} ${vs(g)} ${g.opponent}`, season: S.season, len: "Replay", url: replayOf(g).url, by: replayOf(g).by,
-        sub: `${g.scrimmage ? "Scrimmage" : `Full ${S.game}`} replay · ${dayOf(g, dateShort)}${g.result ? ` · ${outcome[g.result]} ${scoreOf(g)}`.trimEnd() : ""}` })),
+      ...all.filter((g) => (replayOf(g) || clipOf(g)) && !g.cancelled).sort((a, b) => new Date(b.date) - new Date(a.date)).flatMap((g) => {
+        const card = { title: multi(g) ? who(g) : `${US} ${vs(g)} ${g.opponent}`, season: S.season };
+        const when = `${dayOf(g, dateShort)}${g.result ? ` · ${outcome[g.result]} ${scoreOf(g)}`.trimEnd() : ""}`;
+        return [
+          replayOf(g) && { ...card, len: "Replay", ...replayOf(g), sub: `${g.scrimmage ? "Scrimmage" : `Full ${S.game}`} replay · ${when}` },
+          clipOf(g) && { ...card, len: "Highlights", ...clipOf(g), sub: when }].filter(Boolean);
+      }),
       ...(T.videos || [])
     ];
     const watchHtml = `
@@ -1119,8 +1128,8 @@
     $("#game-film").hidden = !film.length;
     if (film.length) {
       const seasons = [...new Set(film.map((v) => v.season))];
-      let active = "All";
-      $("#video-filters").innerHTML = seasons.length > 1 ? ["All", ...seasons].map((s) => `<button class="chip" aria-pressed="${s === "All"}" data-season="${esc(s)}">${esc(s)}</button>`).join("") : "";
+      let active = film.length > 24 ? seasons[0] : "All";   // a long list opens on the latest season
+      $("#video-filters").innerHTML = seasons.length > 1 ? ["All", ...seasons].map((s) => `<button class="chip" aria-pressed="${s === active}" data-season="${esc(s)}">${esc(s)}</button>`).join("") : "";
       const draw = () => {
         $("#videos").innerHTML = film.filter((v) => active === "All" || v.season === active).map((v) => `
           <a class="card lift video" href="${esc(v.url)}" target="_blank" rel="noopener">

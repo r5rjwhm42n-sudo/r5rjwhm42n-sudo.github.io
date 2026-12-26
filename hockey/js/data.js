@@ -20,6 +20,7 @@
      summary: a short recap    notes: ["bullet", ...]    sources: [{ label, url }]
      watch: the game's own stream page (an NFHS Network event, a Hudl broadcast) · watchNote: a line under
             its Watch button. It shows as Live stream before and Replay after; replay: (replayBy:) overrides.
+     highlights: a short recap video of the game (Hudl); it gets its own button and a card on the media page
      spotlight: { kicker, blurb, oppRecord } leads the home page and the hub banner for the week before
      tickets: { label, note, url } for a game sold online (the host school's GoFan event)
 
@@ -50,6 +51,9 @@ const SCHOOL = {
   school: "Danvers High School", name: "Danvers Falcons", location: "Danvers, MA",
   conference: "Northeastern Conference", athletics: "https://www.danversfalconsathletics.com/"
 };
+
+/* Hudl's short recap videos: add a video's id to the end */
+const BOYS_REEL = "https://fan.hudl.com/usa/ma/danvers/organization/17204/danvers-high-school/team/193846/boys-varsity-ice-hockey/watch?ot=TEAM&oi=193846&hr=";
 
 const TEAMS = {
   /* ================================ BOYS ================================ */
@@ -779,7 +783,25 @@ const TEAMS = {
       { year: "2026", text: "The Falcons win a state tournament game at Westfield and reach the Division 3 Round of 16. Cooper Dunham joins the 100-point club." }
     ],
     videos: [
+      { title: "Danvers vs. Marblehead", sub: "Feb. 10, 2026 · Loss 3–4", season: "2025–26", len: "Highlights", url: BOYS_REEL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2OThlZjRkOWNiNDlmMzkxOGI2OTlmZGU%3D" },
+      { title: "Danvers vs. Peabody", sub: "Feb. 5, 2026 · Win 6–1", season: "2025–26", len: "Highlights", url: BOYS_REEL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2OThmMTkxNDhkMWVlMTBiM2FiMzhkZDA%3D" },
+      { title: "Danvers vs. Gloucester", sub: "Jan. 24, 2026 · Win 2–1", season: "2025–26", len: "Highlights", url: BOYS_REEL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2OTc5NmI2ZmI0NDhhOTRiM2E4MDQyMmE%3D" },
+      { title: "Danvers at Masconomet", sub: "Jan. 21, 2026 · Win 3–1", season: "2025–26", len: "Highlights", url: BOYS_REEL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2OTcyZjE5YmY3MDZhM2JhNDhmMTlhZjM%3D" },
+      { title: "Danvers at Peabody", sub: "Jan. 10, 2026 · Win 5–2", season: "2025–26", len: "Highlights", url: BOYS_REEL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2OTcyNTUwNWY3MDZhM2JhNDhlZWMxMDg%3D" },
+      { title: "Danvers vs. Winthrop", sub: "Jan. 7, 2026 · Win 5–1", season: "2025–26", len: "Highlights", url: BOYS_REEL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2OTYxMTY4YTZkMWE5M2NlZjVkZDZjNDQ%3D" },
+      { title: "Danvers vs. Beverly", sub: "Jan. 3, 2026 · Tie 4–4", season: "2025–26", len: "Highlights", url: BOYS_REEL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2OTVkZmQwNGQxNWVmZmQ0MDEwODZlM2M%3D" },
+      { title: "Danvers vs. Amesbury", sub: "Dec. 16, 2025 · Loss 4–6", season: "2025–26", len: "Highlights", url: BOYS_REEL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2OTVjZjgwOTFjMDAxNmEwYTYyNGUwYjI%3D" },
       { title: "Danvers at Gloucester", sub: "Season opener · Dec. 13, 2025 · Win 5–2", season: "2025–26", len: "Replay", url: "https://www.nfhsnetwork.com/events/gloucester-high-school-gloucester-ma/gam3025839a53" },
+      { title: "Danvers vs. Masconomet", sub: "Jan. 25, 2025 · Win 6–3", season: "2024–25", len: "Highlights", url: BOYS_REEL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2Nzk4YWZiZDNjNWM3YzQ0Zjg3NWQ2ZTE%3D" },
+      { title: "Danvers vs. Lowell Catholic", sub: "Dec. 28, 2024 · Tie 4–4", season: "2024–25", len: "Highlights", url: BOYS_REEL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NzcxNGQ3ODc1N2ZmMjE3ZTQ5MzQyNzU%3D" },
+      { title: "Danvers vs. Gloucester", sub: "Dec. 14, 2024 · Loss 4–5", season: "2024–25", len: "Highlights", url: BOYS_REEL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NzYwMjYxNmYxMDI0ZTg5MzhiM2EyOTk%3D" },
+      { title: "Danvers vs. Wakefield", sub: "Feb. 19, 2024 · Win 5–4", season: "2023–24", len: "Highlights", url: BOYS_REEL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NWQ0Zjc2NzkwZjliYzBjY2MwYjNmMTY%3D" },
+      { title: "Danvers at Marblehead", sub: "Feb. 10, 2024 · Tie 3–3", season: "2023–24", len: "Highlights", url: BOYS_REEL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NWM4ZGJhMjBjNTQxMjExMDBmMmVmNDg%3D" },
+      { title: "Danvers vs. Swampscott", sub: "Jan. 27, 2024 · Win 6–0", season: "2023–24", len: "Highlights", url: BOYS_REEL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NWI3ODZjMWMxMWIxYjA5ZjRiM2NhZTc%3D" },
+      { title: "Danvers at Masconomet", sub: "Jan. 24, 2024 · Win 6–5", season: "2023–24", len: "Highlights", url: BOYS_REEL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NWI0ZjE5N2JlZTBmNDExOTBmNzU2ZDg%3D" },
+      { title: "Danvers vs. Marblehead", sub: "Jan. 10, 2024 · Win 3–0", season: "2023–24", len: "Highlights", url: BOYS_REEL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NWExOTFmOWQ0NWZkMjE3OGM4NTYzZjE%3D" },
+      { title: "Danvers vs. Lowell Catholic", sub: "Dec. 20, 2023 · Tie 4–4", season: "2023–24", len: "Highlights", url: BOYS_REEL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NTg1NDNjMzJhYTdhYzA2ZDQyYTQ2MzU%3D" },
+      { title: "Danvers vs. Masconomet", sub: "Dec. 13, 2023 · Win 4–2", season: "2023–24", len: "Highlights", url: BOYS_REEL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NTdiNjNiMzk2ODEyNjBhMTg2ZTc2NDk%3D" },
       { title: "Danvers vs. Lincoln-Sudbury", sub: "MIAA Division 2 North first round · Feb. 25, 2020 · Loss 5–3", season: "2019–20", len: "Replay", url: "https://www.nfhsnetwork.com/events/mhl/gamd406707000" },
       { title: "Danvers vs. North Andover", sub: "MIAA Division 2 North quarterfinal · March 2, 2018 · Loss 5–2", season: "2017–18", len: "Replay", url: "https://www.nfhsnetwork.com/events/mhl/gam7b0ce9c2ab" }
     ],
