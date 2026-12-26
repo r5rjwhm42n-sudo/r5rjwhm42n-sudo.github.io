@@ -104,8 +104,8 @@ DESCRIPTION:Northeastern Conference\nFinal: Danvers 1\, Winthrop 3\nWinthro
  p beat the Falcons 3–1 at Bourque Arena in Danvers' first conference hom
  e game of the season. The teams were tied 1–1 after one period before th
  e Vikings scored twice in the second\, and neither side scored in the thir
- d.\nSchedule and results: https://danversfalconsathletics.org/hockey/?team
- =boys#schedule
+ d. Joe Pumphret had a goal and two assists for Winthrop.\nSchedule and res
+ ults: https://danversfalconsathletics.org/hockey/?team=boys#schedule
 URL:https://danversfalconsathletics.org/hockey/?team=boys#schedule
 END:VEVENT
 BEGIN:VEVENT
@@ -113,10 +113,14 @@ UID:boys-hockey-5@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261226T150000
 DURATION:PT1H45M
-SUMMARY:Danvers Boys Hockey vs Marblehead
+SUMMARY:Danvers Boys Hockey vs Marblehead (W 3–0)
 LOCATION:Dorothy Talbot Rink\, Gloucester
-DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
- cs.org/hockey/?team=boys#schedule
+DESCRIPTION:Non-league\nFinal: Danvers 3\, Marblehead 0\nThe Falcons got th
+ eir first win of the season and reached the tournament final\, shutting ou
+ t Marblehead 3–0 at Talbot Rink. Keegan Crowley\, Aiden Hockney and Drew
+  Carlson scored\, and Foster Bittner made 18 saves for the shutout.\nSched
+ ule and results: https://danversfalconsathletics.org/hockey/?team=boys#sch
+ edule
 URL:https://danversfalconsathletics.org/hockey/?team=boys#schedule
 END:VEVENT
 BEGIN:VEVENT
@@ -124,7 +128,8 @@ UID:boys-hockey-6@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-SUMMARY:Danvers Boys Hockey vs Holiday Tournament: final round
+SUMMARY:Danvers Boys Hockey vs Holiday Tournament final: Gloucester or Medf
+ ield
 LOCATION:Dorothy Talbot Rink\, Gloucester
 DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
  cs.org/hockey/?team=boys#schedule
