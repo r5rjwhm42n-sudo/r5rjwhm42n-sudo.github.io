@@ -104,7 +104,7 @@ const TEAMS = {
         headline: "Stewart, McMahons unbeaten as Falcons open 0–4 at Barnstable",
         summary: "Middleboro beat the Falcons 56–24 at Barnstable. Danvers went 0–4 at the meet, also losing 36–35 to Carver, 48–35 to Upper Cape Tech and 48–36 to Barnstable. On the day, junior captain Cameron Stewart (132) and brothers Ian (190) and Drew McMahon (215) went 4–0, Odin Prudente (106) and Dylan Kinney (285) went 3–1, and Joseph Moreschi (126) went 2–2.",
         notes: ["One of four duals at a Saturday meet at Barnstable High School with Barnstable, Carver, Middleboro and Upper Cape Tech; each counts in the record"] },
-      { id: 2, date: "2026-12-16T17:30", opponent: "Saugus/Peabody", home: false, league: true, site: "Saugus High School, Saugus", result: "L", us: 12, them: 69,
+      { id: 2, replay: "https://www.youtube.com/watch?v=YGy-6dLc_F8", replayBy: "Saugus TV (YouTube)", date: "2026-12-16T17:30", opponent: "Saugus/Peabody", home: false, league: true, site: "Saugus High School, Saugus", result: "L", us: 12, them: 69,
         headline: "Ian McMahon pins at 215 as Falcons fall to Saugus/Peabody",
         summary: "The Saugus/Peabody co-op beat the Falcons 69–12 at Saugus High School in Danvers' Northeastern Conference opener. Senior Ian McMahon bumped up to the 215-pound class and pinned his opponent to improve to 5–0 on the season.",
         notes: ["Saugus and Peabody wrestle as one co-op team; Saugus hosts"] },

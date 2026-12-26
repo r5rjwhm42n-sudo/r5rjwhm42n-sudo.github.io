@@ -106,7 +106,7 @@ const TEAMS = {
           ["2nd", "13:42", "them", "Marco Terranova", "Andre Rosales, Griffin Weir"],
           ["3rd", "5:07", "them", "Chase Austin", "Braydon Connors"]
         ] },
-      { id: 3, tickets: { label: "Buy tickets", note: "Saugus sells tickets online on GoFan.", url: "https://gofan.co/event/7142652?schoolId=MA14553" }, date: "2026-12-19T19:30", opponent: "Saugus", mascot: "Sachems", home: false, league: true, site: "Kasabuski Rink, Saugus", result: "L", us: 3, them: 5,
+      { id: 3, replay: "https://www.youtube.com/watch?v=6fCfau--x0c", replayBy: "Saugus TV (YouTube)", tickets: { label: "Buy tickets", note: "Saugus sells tickets online on GoFan.", url: "https://gofan.co/event/7142652?schoolId=MA14553" }, date: "2026-12-19T19:30", opponent: "Saugus", mascot: "Sachems", home: false, league: true, site: "Kasabuski Rink, Saugus", result: "L", us: 3, them: 5,
         line: { us: [2, 1, 0], them: [2, 1, 2] },
         summary: "Saugus beat the Falcons 5–3 in the Northeastern Conference opener at Kasabuski Rink. The game was tied 3–3 in the third period before Saugus scored twice, the last into an empty net. Artie O'Leary had two goals for the Sachems.",
         notes: [],
@@ -891,9 +891,9 @@ const TEAMS = {
     schedule: [
       { id: 21, date: "2026-12-06T17:30", opponent: "Masconomet", mascot: "Chieftains", home: true, league: false, scrimmage: true, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null,
         name: "Scrimmage vs. Masconomet", notes: ["A preseason scrimmage at Bourque Arena, five days before the opener", "Not counted in the record"] },
-      { id: 1, date: "2026-12-11T18:00", opponent: "Gloucester", mascot: "Fishermen", home: true, league: true, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: "W", us: 2, them: 1,
+      { id: 1, replay: "https://www.youtube.com/watch?v=iimH5yyMX0s", replayBy: "BevCam (YouTube)", date: "2026-12-11T18:00", opponent: "Gloucester", mascot: "Fishermen", home: true, league: true, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: "W", us: 2, them: 1,
         summary: "The Danvers–Beverly–Ipswich co-op opened its season with a 2–1 win over Gloucester at Bourque Arena." },
-      { id: 2, date: "2026-12-16T19:00", opponent: "St. Mary's", mascot: "Spartans", home: false, league: false, site: "Connery Memorial Rink, Lynn", result: "L", us: 2, them: 5,
+      { id: 2, replay: "https://www.youtube.com/watch?v=m_ag6BsKq0k", replayBy: "Lynn Educational Television (YouTube)", date: "2026-12-16T19:00", opponent: "St. Mary's", mascot: "Spartans", home: false, league: false, site: "Connery Memorial Rink, Lynn", result: "L", us: 2, them: 5,
         summary: "St. Mary's beat the Danvers–Beverly–Ipswich co-op 5–2 at Connery Memorial Rink in Lynn, the co-op's first loss after a season-opening win over Gloucester. Emma Doucette had a hat trick, and Effie Parsons and Claire Fitzgerald also scored for the Spartans.",
         notes: [],
         sources: [{ label: "Roundup (The Daily Item)", url: "https://itemlive.com/2026/12/16/roundup-lynn-english-is-on-the-board/" }] },
@@ -911,7 +911,7 @@ const TEAMS = {
         notes: [],
         sources: [{ label: "Boston Globe box score", url: "https://www.bostonglobe.com/sports/high-schools/story/?season=202627&sport=girls-hockey&id=20261219-1-beverly-peabody" }, { label: "Salem News game story", url: "https://www.salemnews.com/sports/newcomers-help-beverly-down-plnr/article_5cabd2cc-7eef-46c0-92b4-37e7386ac4e8.html" }]
       },
-      { id: 4, date: "2026-12-23T16:00", opponent: "Grafton", home: false, league: false, site: "Buffone Arena, Worcester", result: "W", us: 6, them: 0,
+      { id: 4, replay: "https://www.youtube.com/watch?v=NGkXRnq3w6U", replayBy: "GHN (YouTube)", date: "2026-12-23T16:00", opponent: "Grafton", home: false, league: false, site: "Buffone Arena, Worcester", result: "W", us: 6, them: 0,
         summary: "The co-op shut out Grafton 6–0 at Buffone Arena in Worcester for its second straight win. Eighth-grader Danielle Jacques scored three goals.",
         stats: { "Danielle Jacques": { g: 3 } },
         sources: [{ label: "Boston Globe hockey leaders", url: "https://www.bostonglobe.com/2026/12/24/sports/globe-schools-insider-highlights-takeaways/" }, { label: "ArbiterLive", url: "https://www.arbiterlive.com/Teams/Schedule/11393446?activeEntityId=5538" }, { label: "MyHockeyLive", url: "https://www.myhockeylive.com/miaa/schedules/4397-beverly-danvers-ipswich" }] },

@@ -490,6 +490,7 @@ const SCHEDULE = [
     sources: [
       { label: "Boston Globe box score", url: "https://www.bostonglobe.com/sports/high-schools/story/?season=202627&sport=football&id=20261126-1-danvers-gloucester" },
       { label: "Boston Globe Thanksgiving live blog", url: "https://www.bostonglobe.com/2026/11/26/sports/massachusetts-thanksgiving-football-live-scores/" },
+      { label: "Full-game replay on Cape Ann LIVE! (YouTube)", url: "https://www.youtube.com/watch?v=-5I3Yt7j_xY" },
       { label: "Full-game stream on NFHS Network", url: "https://www.nfhsnetwork.com/events/gloucester-high-school-gloucester-ma/gam6c9d84ba83" }
     ] }
 ];
@@ -884,6 +885,7 @@ const HL = HUDL_TEAM + "/boys-varsity-football/watch?ot=TEAM&oi=33811&hr=";
 /* DCAT (Danvers Community Access Television) full games on YouTube: free to watch */
 const DCAT = "https://www.youtube.com/watch?v=";
 const VIDEOS = [
+  { title: "Danvers at Gloucester", sub: "Thanksgiving Full-Game Replay · Nov. 26", season: 2026, len: "Replay", by: "Cape Ann LIVE! (YouTube)", url: "https://www.youtube.com/watch?v=-5I3Yt7j_xY" },
   { title: "Danvers vs. Tantasqua", sub: "Division 4 Quarterfinal Replay · Nov. 13", season: 2026, len: "Replay", by: "DCAT (YouTube)", url: "https://www.youtube.com/watch?v=nC8YkSKaY7Y" },
   { title: "Danvers vs. Bedford", sub: "Full-Game Replay · Nov. 6", season: 2026, len: "Replay", by: "DCAT (YouTube)", url: "https://www.youtube.com/watch?v=-Vyq5snBILM" },
   { title: "Danvers at Peabody", sub: "Full-Game Replay · Oct. 30", season: 2026, len: "Replay", by: "Peabody TV (YouTube)", url: "https://www.youtube.com/watch?v=JtIVvNMIin8" },

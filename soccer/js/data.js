@@ -307,6 +307,7 @@ const TEAMS = {
         ] },
 
       { id: 9, date: "2026-09-30T16:00", opponent: "Marblehead", mascot: "Magicians", home: false, league: true, site: "Piper Field, Marblehead",
+        replay: "https://www.youtube.com/watch?v=Nrstjq2EPbg", replayBy: "MHTV (YouTube)",
         result: "L", us: 0, them: 3,
         halves: null,
         summary: "Danvers carried the play early but fell behind and couldn't recover, getting shut out for the first time this fall.",
