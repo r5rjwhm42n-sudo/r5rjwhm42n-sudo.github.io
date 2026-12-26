@@ -2694,7 +2694,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:boys-hockey-5@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
-DTSTART;TZID=America/New_York:20261226T160000
+DTSTART;TZID=America/New_York:20261226T150000
 DURATION:PT1H45M
 SUMMARY:Danvers Boys Hockey vs Marblehead
 LOCATION:Dorothy Talbot Rink\, Gloucester
