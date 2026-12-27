@@ -122,6 +122,7 @@ const TEAMS = {
         date: "2026-12-26T15:00",
         opponent: "Marblehead",
         watch: "https://www.nfhsnetwork.com/events/gloucester-high-school-gloucester-ma/gam1540af331b",
+        highlights: BOYS_REEL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YjMwODJhMTc1NmQyMTBiZTJhZTljNjg%3D",
         watchNote: "The full game. You need an NFHS Network subscription to watch.",
         mascot: "Magicians",
         home: false,
@@ -154,7 +155,7 @@ const TEAMS = {
         tournament: true,
         neutral: true,
         tag: "Cape Ann Savings Bank Holiday Tournament",
-        notes: ["Danvers beat Marblehead 3–0 in the semifinals", "Gloucester (2–2) beat Medfield 2–1 in overtime", "Marblehead and Medfield play the consolation game at 3 p.m."]
+        notes: ["Danvers beat Marblehead 3–0 in the semifinals", "Gloucester (2–2) beat Medfield 2–1 in overtime on a goal by Jackson Harnish, who also had three goals against Woburn on Dec. 23", "Marblehead and Medfield play the consolation game at 3 p.m."]
       },
       { id: 7, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, date: "2026-12-30T12:00", opponent: "Swampscott", mascot: "Big Blue", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },
       { id: 8, watch: "https://www.nfhsnetwork.com/events/gloucester-high-school-gloucester-ma/gama949bc443e", date: "2027-01-06T18:00", opponent: "Gloucester", mascot: "Fishermen", home: false, league: true, site: "Dorothy Talbot Rink, Gloucester", result: null },
@@ -950,7 +951,7 @@ const TEAMS = {
       { id: 5, date: "2026-12-26T16:40", opponent: "Masconomet", mascot: "Chieftains", home: false, league: true, site: "Valley Forum, Haverhill", result: "W", us: 4, them: 0,
         summary: "The co-op shut out Masconomet 4–0 at Valley Forum in Haverhill for its third straight win and second shutout in a row.",
         sources: [{ label: "Boston Globe scoreboard", url: "https://www.bostonglobe.com/sports/high-schools/girls-hockey/scoreboard/?date=2026-12-26" }, { label: "MyHockeyLive", url: "https://www.myhockeylive.com/miaa/schedules/4397-beverly-danvers-ipswich" }] },
-      { id: 6, tickets: { label: "Buy tickets", note: "Beverly sells the co-op's home games online on GoFan.", url: "https://gofan.co/event/7149839?schoolId=MA14507" }, date: "2026-12-30T14:00", opponent: "Woburn", mascot: "Tanners", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },
+      { id: 6, tickets: { label: "Buy tickets", note: "Beverly sells the co-op's home games online on GoFan.", url: "https://gofan.co/event/7149839?schoolId=MA14507" }, date: "2026-12-30T14:00", opponent: "Woburn", mascot: "Tanners", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null, notes: ["Woburn won its first four games"] },
       { id: 7, tickets: { label: "Buy tickets", note: "Beverly sells the co-op's home games online on GoFan.", url: "https://gofan.co/event/7149837?schoolId=MA14507" }, date: "2027-01-02T14:00", opponent: "Wakefield", mascot: "Warriors", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },
       { id: 8, watch: "https://www.nfhsnetwork.com/events/gloucester-high-school-gloucester-ma/gam03e4a2b5f2", watchNote: "The NFHS Network needs a subscription.", date: "2027-01-06T16:00", opponent: "Gloucester", mascot: "Fishermen", home: false, league: true, site: "Dorothy Talbot Rink, Gloucester", result: null },
       { id: 9, date: "2027-01-09T16:00", opponent: "Brookline", mascot: "Warriors", home: false, league: false, site: "Walter Brown Arena, Boston", result: null },

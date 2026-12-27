@@ -181,7 +181,8 @@ const TEAMS = {
         site: "The Track at New Balance, Brighton",
         field: ["Beverly", "Gloucester", "Marblehead", "Masconomet", "Peabody", "Salem", "Saugus", "Swampscott", "Winthrop"],
         result: null,
-        notes: ["Doors open at 2:00 PM", "Every Northeastern Conference team in one meet"]
+        notes: ["Doors open at 2:00 PM. The hurdles and 55-meter dash go first, the mile starts at 3:00, and the long jump and shot put at 4:00", "Every Northeastern Conference team in one meet, with no team scoring"],
+        sources: [{ label: "Results, posted after the meet", url: "https://lancertiming.com/results/winter27/ne-conference-b.pdf" }, { label: "Order of events", url: "https://lancertiming.com/nec-hs/2026-2027%20NEC%20Winter%20Invitational.pdf" }]
       },
       {
         id: 4,
@@ -521,7 +522,8 @@ const TEAMS = {
         site: "The Track at New Balance, Brighton",
         field: ["Beverly", "Gloucester", "Marblehead", "Masconomet", "Peabody", "Salem", "Saugus", "Swampscott", "Winthrop"],
         result: null,
-        notes: ["Doors open at 2:00 PM", "Every Northeastern Conference team in one meet"]
+        notes: ["Doors open at 2:00 PM. The hurdles and 55-meter dash go first, the mile starts at 3:00, and the long jump and shot put at 4:00", "Every Northeastern Conference team in one meet, with no team scoring"],
+        sources: [{ label: "Results, posted after the meet", url: "https://lancertiming.com/results/winter27/ne-conference-g.pdf" }, { label: "Order of events", url: "https://lancertiming.com/nec-hs/2026-2027%20NEC%20Winter%20Invitational.pdf" }]
       },
       {
         id: 4,
