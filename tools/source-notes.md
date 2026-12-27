@@ -983,3 +983,9 @@ Still in the data files, but not shown on the pages:
 - "Late flurry not enough as GHS girls fall to Beverly" is the 7-5 game of Dec. 13, 2025, not the Dec. 11, 2026 opener.
 - Boys hockey at Essex Tech, Dec. 16: goals, times, assists, period scores and Prifti's 12 saves are from the Neutral Zone box score (neutralzone.com/masshs-boys/box-score/?game_id=9509). MyHockeyLive's team sheet says 5-1; the Boston Globe and Neutral Zone both have 8-0, so 8-0 stays. Danvers' own goalie saves aren't listed. Neutral Zone has no Danvers scorers for 2026-27 yet and asks automated readers to wait five minutes between pages.
 - masshshockey.com's robots.txt turns away automated readers, so it isn't used. YouTube asks for a bot check from here.
+- Local papers (checked Dec. 27, 2026):
+  - advocatenews.net (Saugus, Revere, Everett, Malden): its robots.txt turns Claude away, so don't open it. Use what a web search shows from it, and link the story.
+  - itemlive.com (The Daily Item): asks for ten minutes between pages. Search first, then open one page at most.
+  - winthroptranscript.com: fine, with ten seconds between pages. It comes out on Thursdays; the Dec. 31 paper should have the Dec. 23 hockey game at Bourque Arena.
+- js/standings.js (tools/standings.py): the Globe has Danvers in the Lynch and Salem in the Dunn for basketball. Danvers plays Beverly, Marblehead, Masconomet and Peabody twice, and the Winthrop paper of Dec. 10 lists the Falcons in the Dunn, so the tool swaps them.
+  - Only basketball and hockey have a table. The Globe is missing Danvers results in track, gymnastics, wrestling and swimming.

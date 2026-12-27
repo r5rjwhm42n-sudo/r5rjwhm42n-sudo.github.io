@@ -107,7 +107,8 @@ const TEAMS = {
       { id: 2, replay: "https://www.youtube.com/watch?v=YGy-6dLc_F8", replayBy: "Saugus TV (YouTube)", date: "2026-12-16T17:30", opponent: "Saugus/Peabody", home: false, league: true, site: "Saugus High School, Saugus", result: "L", us: 12, them: 69,
         headline: "Ian McMahon pins at 215 as Falcons fall to Saugus/Peabody",
         summary: "The Saugus/Peabody co-op beat the Falcons 69–12 at Saugus High School in Danvers' Northeastern Conference opener. Senior Ian McMahon bumped up to the 215-pound class and pinned his opponent to improve to 5–0 on the season.",
-        notes: ["Saugus and Peabody wrestle as one co-op team; Saugus hosts"] },
+        notes: ["Saugus/Peabody won 12 of the 14 weights: nine pins, two forfeits and a decision", "Saugus and Peabody wrestle as one co-op team; Saugus hosts"],
+        sources: [{ label: "The Advocate", url: "https://advocatenews.net/saugus/sports/shs-sachems-sports-roundup-saugus-hockeys-revival-energizes-community-as-nataluccis-team-starts-2-1" }] },
       {
         id: 3, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" },
         date: "2026-12-19T09:00",

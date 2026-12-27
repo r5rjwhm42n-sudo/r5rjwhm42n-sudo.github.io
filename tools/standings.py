@@ -26,6 +26,9 @@ TABLES = [
     ("hockey", "girls", "girls-hockey", "Northeast"),
 ]
 SPELLING = {"Swampcott": "Swampscott"}
+# The Globe has these two in each other's division. Danvers plays Beverly, Marblehead, Masconomet and Peabody
+# twice, and the Winthrop Sun Transcript (Dec. 10, 2026) lists Danvers in the Dunn and Salem in the Lynch.
+DIVISION = {"basketball": {"Danvers": "Dunn", "Salem": "Lynch"}}
 HEAD = """/* Conference standings on the basketball and hockey pages.
    Written by tools/standings.py. Don't edit by hand: run python3 tools/standings.py
    Each row: team, league record, overall record, scored, allowed (per game in basketball, total in hockey). */
@@ -38,7 +41,26 @@ def season():
     return f"{y}{(y + 1) % 100:02d}"
 
 
-def load(sport, league, folder_season):
+def pct(record):
+    w, l, t = (list(map(int, record.split("-"))) + [0])[:3]
+    return (w + t / 2) / (w + l + t) if w + l + t else -1      # no games yet: last
+
+
+def move(groups, where):
+    """Put teams in the right division, then sort each division by league record, then overall."""
+    byname = {g["name"]: g["rows"] for g in groups}
+    for team, name in where.items():
+        row = next((r for g in groups for r in g["rows"] if r[0] == team), None)
+        if row and name in byname and row not in byname[name]:
+            for g in groups:
+                g["rows"] = [r for r in g["rows"] if r is not row]
+            next(g for g in groups if g["name"] == name)["rows"].append(row)
+            byname = {g["name"]: g["rows"] for g in groups}
+    for g in groups:
+        g["rows"].sort(key=lambda r: (-pct(r[1]), -pct(r[2])))
+
+
+def load(sport, league, folder_season, where):
     req = urllib.request.Request(URL.format(folder_season, sport), headers={"User-Agent": UA})
     with urllib.request.urlopen(req, timeout=40) as r:
         page = r.read().decode("utf-8", "ignore")
@@ -56,6 +78,8 @@ def load(sport, league, folder_season):
             if not groups or groups[-1]["name"] != name:
                 groups.append({"name": name, "rows": []})
             groups[-1]["rows"].append([SPELLING.get(c[0], c[0]), c[1], c[2], c[5], c[6]])
+    if where:
+        move(groups, where)
     groups.sort(key=lambda g: not any("Danvers" in r[0] for r in g["rows"]))   # Danvers' division first
     if not when or not any("Danvers" in r[0] for g in groups for r in g["rows"]):
         raise ValueError("Danvers isn't in the table")
@@ -74,7 +98,7 @@ def latest():
     new, problems, s = {}, [], season()
     for folder, key, sport, league in TABLES:
         try:
-            new.setdefault(folder, {})[key] = load(sport, league, s)
+            new.setdefault(folder, {})[key] = load(sport, league, s, DIVISION.get(folder))
         except Exception as e:
             problems.append(f"{folder} {key}: could not read the standings ({e})")
     return new, problems
