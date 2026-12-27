@@ -616,6 +616,24 @@
     const note = $("#schedule-note");
     note.textContent = T.scheduleNote || "";
     note.hidden = !T.scheduleNote;
+    standings();
+  }
+
+  /* Conference standings (js/standings.js, written by tools/standings.py): Danvers' division first */
+  function standings() {
+    const box = $("#standings"), sport = location.pathname.replace(/index\.html$/, "").split("/").filter(Boolean).pop();
+    if (!box) return;
+    const table = ((window.STANDINGS || {})[sport] || {})[teamKey];
+    hide(box, !table);
+    if (!table) return;
+    const goals = sport === "hockey", dash = (r) => esc(r).replace(/-/g, "–");
+    const named = table.groups.some((g) => g.name);
+    box.innerHTML = `
+      <thead><tr><th>Team</th><th>${LEAGUE}</th><th>Overall</th><th>${goals ? "GF" : "PPG"}</th><th>${goals ? "GA" : "Opp."}</th></tr></thead>
+      <tbody>${table.groups.map((g) => `${named ? `<tr class="grp"><th colspan="5" scope="colgroup">${esc(g.name)} Division</th></tr>` : ""}${g.rows.map(([team, lg, all, f, a]) => `<tr class="${/Danvers/.test(team) ? "us" : ""}">
+        <td>${esc(team)}</td><td>${dash(lg)}</td><td>${dash(all)}</td><td>${esc(f)}</td><td>${esc(a)}</td></tr>`).join("")}`).join("")}</tbody>`;
+    $("#standings-asof").textContent = `As of ${table.asOf}`;
+    $("#standings-note").textContent = LEAGUE === "NEC" ? "Tournament games between conference teams count here." : "";
   }
 
   /* ---------- TEAM ---------- */

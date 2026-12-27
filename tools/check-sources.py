@@ -9,6 +9,8 @@ It only reads: nothing on the site changes. For each winter team it compares
     scrimmages, cancellations, final scores, roster and coaches) with <sport>/js/data.js
   - the school's athletics team page (coaching staff and "Achievements") with data.js
   - High School on SI (boys and girls basketball) as a second source for times and scores
+  - the conference standings on the basketball and hockey pages (js/standings.js) with the live ones;
+    if they're behind, python3 tools/standings.py brings them up to date
 Every request is a plain page load, the same as opening the page in a browser.
 Needs node (to read data.js).
 """
@@ -19,6 +21,8 @@ import re
 import subprocess
 import sys
 import urllib.request
+
+import standings
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36"
@@ -265,6 +269,9 @@ def main(args):
         if args and folder not in args:
             continue
         check(folder, key, tid, slug, si_path, y0)
+    if not args or set(args) & {"basketball", "hockey"}:
+        late = [x for x in standings.behind() if not args or x.split()[0] in args]
+        print("\n=== standings\n" + ("\n".join(f"  {x}" for x in late) or "  up to date"))
 
 
 if __name__ == "__main__":
