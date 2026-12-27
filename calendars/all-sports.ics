@@ -2711,19 +2711,20 @@ UID:girls-hockey-5@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261226T164000
 DURATION:PT1H45M
-SUMMARY:Danvers Girls Hockey at Masconomet
+SUMMARY:Danvers Girls Hockey at Masconomet (W 4–0)
 LOCATION:Valley Forum\, Haverhill
-DESCRIPTION:Northeast Hockey League\nSchedule and results: https://danversf
- alconsathletics.org/hockey/?team=girls#schedule
+DESCRIPTION:Northeast Hockey League\nFinal: Danvers 4\, Masconomet 0\nThe c
+ o-op shut out Masconomet 4–0 at Valley Forum in Haverhill for its third 
+ straight win and second shutout in a row.\nSchedule and results: https://d
+ anversfalconsathletics.org/hockey/?team=girls#schedule
 URL:https://danversfalconsathletics.org/hockey/?team=girls#schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:boys-hockey-6@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-SUMMARY:Danvers Boys Hockey vs Holiday Tournament final: Gloucester or Medf
- ield
+DTSTART;TZID=America/New_York:20261227T180000
+DURATION:PT1H45M
+SUMMARY:Danvers Boys Hockey vs Gloucester
 LOCATION:Dorothy Talbot Rink\, Gloucester
 DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
  cs.org/hockey/?team=boys#schedule

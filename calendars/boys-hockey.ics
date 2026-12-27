@@ -126,10 +126,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:boys-hockey-6@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-SUMMARY:Danvers Boys Hockey vs Holiday Tournament final: Gloucester or Medf
- ield
+DTSTART;TZID=America/New_York:20261227T180000
+DURATION:PT1H45M
+SUMMARY:Danvers Boys Hockey vs Gloucester
 LOCATION:Dorothy Talbot Rink\, Gloucester
 DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
  cs.org/hockey/?team=boys#schedule
