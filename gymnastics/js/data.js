@@ -51,7 +51,7 @@ const TEAMS = {
     stripTile: ["Home meets", 4, "Yellow Jackets Gymnastics"],
     scheduleNote: "The schedule can change. Home meets are at Yellow Jackets Gymnastics, 274 Newbury Street, Peabody.",
     links: { school: "https://danverspublicschools.org/dhs/athletics/gymnastics/", schedule: "https://www.arbiterlive.com/Teams?entityId=5538" },
-    staff: [["Head coach", "Jen Habeeb"], ["Assistant coach", "Aimee Sinewitz"]],
+    staff: [["Head coach", "Jen Habeeb", "2025–26 MIAA Gymnastics Coach of the Year"], ["Assistant coach", "Aimee Sinewitz"]],
     about: [
       "Danvers gymnastics is a varsity co-op: the Falcons practice and compete together with Lynnfield at the Yellow Jackets gym in Peabody. North Reading gymnasts were part of the team through 2022–23.",
       "The program has won Northeastern Conference championships in multiple seasons and often advances to sectional and state competition. The Falcons face Peabody, Salem, Masconomet and Winthrop, and the meet with Beverly is the most anticipated of the season.",
@@ -103,7 +103,7 @@ const TEAMS = {
         record: "0–6",
         coach: "Jen Habeeb",
         allLeague: "Delainy Murphy",
-        awards: "Delainy Murphy, Boston Globe All-Scholastic honorable mention",
+        awards: "Jen Habeeb, MIAA Gymnastics Coach of the Year · Delainy Murphy, Boston Globe All-Scholastic honorable mention",
         games: [
           ["2025-12-21", 0, "Essex Tech", "", "L", 109.35, 119.7, ""],
           ["2025-12-28", 0, "Masconomet", "", "L", 122, 139, ""],
@@ -196,7 +196,7 @@ const TEAMS = {
       [2015, null, null, null, "", "", "8th at the MIAA state meet (136.975); 2nd at the North sectional (141.355, behind Andover's 142.325)"]
     ],
     honors: [
-      { year: 2026, captains: "", allLeague: "Delainy Murphy", note: "Delainy Murphy, Boston Globe All-Scholastic honorable mention" },
+      { year: 2026, captains: "", allLeague: "Delainy Murphy", note: "Jen Habeeb: MIAA Gymnastics Coach of the Year. Delainy Murphy, Boston Globe All-Scholastic honorable mention" },
       {
         year: 2025,
         captains: "Maddie Wescott, Camryn Donovan",
@@ -237,6 +237,7 @@ const TEAMS = {
       { kind: "Instagram", title: "@danversfalconsathletics", text: "The Danvers High School athletic department's Instagram: game days, results and photos for every team.", url: "https://www.instagram.com/danversfalconsathletics/", go: "Instagram" }
     ],
     news: [
+      { date: "Dec. 27, 2026", title: "Jen Habeeb named MIAA Coach of the Year", blurb: "The MIAA names the Danvers coach its 2025–26 Gymnastics Coach of the Year, an award for character, leadership and community service.", url: "https://www.miaa.net/educational-athletics/pillars/coaches-education/coach-year", source: "MIAA" },
       { date: "Dec. 1, 2026", title: "Kaylee Wescott commits to Arizona", blurb: "The 2025 state all-around champion, a senior, commits to the University of Arizona gymnastics program.", url: "https://danversfalconsathletics.org/newsletter/#fall-signing-day", source: "Athletic Department newsletter" }
     ],
     photos: [

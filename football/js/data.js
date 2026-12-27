@@ -796,7 +796,7 @@ const HONORS = [
   { year: 2026, captains: "Jack Houston, Nate Wise, Colby Medeiros, Nick Xerras, Hunter DeDominicis, Dylan Kinney",
     allLeague: "Nick Xerras, Colby Medeiros, Matt Nikiforov, Jack Houston, Zach Fultz, Dylan Kinney, Grayson Haskell; All-Stars: Nate Wise, Hunter DeDominicis, Tim Nikiforov" },
   { year: 2025, captains: "Mason Ellsworth, Dylan Kinney, Nate Wise, Jack Houston, Caleb Hosler",
-    allLeague: "Jack Houston, Mason Ellsworth, Colby Medeiros, Zach Fultz, Nick Xerras" },
+    allLeague: "Jack Houston, Mason Ellsworth, Colby Medeiros, Zach Fultz, Nick Xerras", note: "Ryan Nolan: MIAA Football Coach of the Year" },
   { year: 2024, captains: "Aidan Perry, Owen Shanbar, Michael Albano, plus game-day captains",
     allLeague: "Owen Shanbar, Michael Albano, George Daaboul, Aidan Perry" },
   { year: 2023, captains: "Owen Gasinowski, Adam Guzofski, Kevin Burke, Travis Voisine, Logan Metivier", allLeague: "Owen Gasinowski (NEC MVP)" },

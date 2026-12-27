@@ -143,6 +143,8 @@ const TEAMS = {
         id: 6,
         date: "2026-12-27T18:00",
         opponent: "Gloucester",
+        watch: "https://www.nfhsnetwork.com/events/gloucester-high-school-gloucester-ma/gam8537e53136",
+        watchNote: "You need an NFHS Network subscription to watch.",
         mascot: "Fishermen",
         home: false,
         league: false,

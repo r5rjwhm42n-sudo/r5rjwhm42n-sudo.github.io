@@ -704,7 +704,7 @@ const HONORS = [
   { year: 2019, captains: "Jianna Durand, Megan Murphy, Maddie Montanari", allLeague: "Lily Eldridge (POY), Megan Murphy, Carly Goodhue, Maddie Montanari",
     allStars: "Jianna Durand, Shayla Saad, Cassidy Malley" },
   { year: 2018, captains: "Grace Leete, Kayla Robinson, Kaylee McHale, Chloe Sharffenberg", allLeague: "Grace Leete (NEC MVP), Carly Goodhue, Lily Eldridge, Maddie Montanari",
-    allStars: "Kaylee McHale", note: "George LeVasseur: NEC Coach of the Year" },
+    allStars: "Kaylee McHale", note: "George LeVasseur: NEC and MIAA Coach of the Year" },
   { year: 2017, captains: "Grace Leete, Lauren Tivnan, Lilly Montanari", allLeague: "Grace Leete (NEC MVP), Abby Skinner, Lilly Montanari",
     allStars: "Kaylee McHale, Lauren Tivnan, Kayla Robinson", note: "George LeVasseur: NEC Coach of the Year" },
   { year: 2016, captains: "Shannon Veilleux, Julia McNulty", allLeague: "Shannon Veilleux, Holly Tobin",

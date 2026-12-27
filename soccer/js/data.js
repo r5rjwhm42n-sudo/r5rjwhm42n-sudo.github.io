@@ -588,7 +588,7 @@ const TEAMS = {
       { year: 2018, captains: "Erica Blanch, Lauren Clement, Jessica Pelletier, Madison Pesce, Riley Baker",
         allStars: "Lauren Clement, Livvi Anderson, Arianna Bezanson, Riley Baker, Jess Pelletier, Madison Pesce" },
       { year: 2017, captains: "Hannah Lejeune, Sarah McCarriston, Lydia Runnals", allLeague: "Hannah Lejeune, Madison Pesce, Lydia Runnals",
-        allStars: "Mackenzie Gilmore, Sarah McCarriston, Riley Baker" },
+        allStars: "Mackenzie Gilmore, Sarah McCarriston, Riley Baker", note: "Jimmy Hinchion: MIAA Girls Soccer Coach of the Year" },
       { year: 2016, captains: "Morgan Mscisz, Nicole White", allStars: "Lydia Runnals, Morgan Mscisz, Nicole White, Hannah Lejeune, Sarah McCarriston" },
       { year: 2015, captains: "Katherine Kowalski, Olivia Davis, Allie Zunick",
         allStars: "Katherine Kowalski, Hannah Lejeune, Nicole White, Morgan Mscisz, Lydia Runnals" },
