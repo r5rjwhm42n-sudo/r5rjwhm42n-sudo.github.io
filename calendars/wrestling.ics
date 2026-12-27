@@ -158,8 +158,59 @@ DURATION:PT2H30M
 SUMMARY:Danvers Wrestling vs Scituate (L 18–63)
 LOCATION:Marshfield High School\, Marshfield
 DESCRIPTION:Non-league\nFinal: Danvers 18\, Scituate 63\nScituate beat the 
- Falcons 63–18 at a holiday-week meet at Marshfield High School.\nSchedul
- e and results: https://danversfalconsathletics.org/wrestling/#schedule
+ Falcons 63–18 at Marshfield. On the day\, junior Alejandro Ruiz stepped 
+ up to 190 pounds and won twice\, with a pin against Middleboro. Jack Malye
+ rck won two matches at 175\, and eighth-grader Parker Parente won three of
+  five at 113.\nSchedule and results: https://danversfalconsathletics.org/w
+ restling/#schedule
+URL:https://danversfalconsathletics.org/wrestling/#schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:wrestling-22@danversfalconsathletics.org
+DTSTAMP:20260801T000000Z
+DTSTART;TZID=America/New_York:20261223T123000
+DURATION:PT2H30M
+SUMMARY:Danvers Wrestling vs Somerset Berkley (L 24–59)
+LOCATION:Marshfield High School\, Marshfield
+DESCRIPTION:Non-league\nFinal: Danvers 24\, Somerset Berkley 59\nSomerset B
+ erkley beat the Falcons 59–24 at Marshfield. On the day\, junior Alejand
+ ro Ruiz stepped up to 190 pounds and won twice\, with a pin against Middle
+ boro. Jack Malyerck won two matches at 175\, and eighth-grader Parker Pare
+ nte won three of five at 113.\nSchedule and results: https://danversfalcon
+ sathletics.org/wrestling/#schedule
+URL:https://danversfalconsathletics.org/wrestling/#schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:wrestling-23@danversfalconsathletics.org
+DTSTAMP:20260801T000000Z
+DTSTART;TZID=America/New_York:20261223T123000
+DURATION:PT2H30M
+SUMMARY:Danvers Wrestling vs Middleboro (L 27–54)
+LOCATION:Marshfield High School\, Marshfield
+DESCRIPTION:Non-league\nFinal: Danvers 27\, Middleboro 54\nMiddleboro beat 
+ the Falcons 54–27 at Marshfield\, closer than the 56–24 loss on Dec. 1
+ 2. On the day\, junior Alejandro Ruiz stepped up to 190 pounds and won twi
+ ce\, with a pin against Middleboro. Jack Malyerck won two matches at 175\,
+  and eighth-grader Parker Parente won three of five at 113.\nSchedule and 
+ results: https://danversfalconsathletics.org/wrestling/#schedule
+URL:https://danversfalconsathletics.org/wrestling/#schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:wrestling-24@danversfalconsathletics.org
+DTSTAMP:20260801T000000Z
+DTSTART;TZID=America/New_York:20261223T123000
+DURATION:PT2H30M
+SUMMARY:Danvers Wrestling vs Bristol Aggie/Dighton-Rehoboth (W 61–18)
+LOCATION:Marshfield High School\, Marshfield
+DESCRIPTION:Non-league\nFinal: Danvers 61\, Bristol Aggie/Dighton-Rehoboth 
+ 18\nThe Falcons beat the Bristol Aggie/Dighton-Rehoboth co-op 61–18\, on
+ e win in five duals at a six-team meet at Marshfield. They lost to Marshfi
+ eld (59–24)\, Scituate (63–18)\, Somerset Berkley (59–24) and Middle
+ boro (54–27). On the day\, junior Alejandro Ruiz stepped up to 190 pound
+ s and won twice\, with a pin against Middleboro. Jack Malyerck won two mat
+ ches at 175\, and eighth-grader Parker Parente won three of five at 113.\n
+ Schedule and results: https://danversfalconsathletics.org/wrestling/#sched
+ ule
 URL:https://danversfalconsathletics.org/wrestling/#schedule
 END:VEVENT
 BEGIN:VEVENT
@@ -167,10 +218,14 @@ UID:wrestling-6@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261223T123000
 DURATION:PT2H30M
-SUMMARY:Danvers Wrestling at Meet at Marshfield
+SUMMARY:Danvers Wrestling at Marshfield (L 24–59)
 LOCATION:Marshfield High School\, Marshfield
-DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
- cs.org/wrestling/#schedule
+DESCRIPTION:Non-league\nFinal: Danvers 24\, Marshfield 59\nHost Marshfield 
+ beat the Falcons 59–24. On the day\, junior Alejandro Ruiz stepped up to
+  190 pounds and won twice\, with a pin against Middleboro. Jack Malyerck w
+ on two matches at 175\, and eighth-grader Parker Parente won three of five
+  at 113.\nSchedule and results: https://danversfalconsathletics.org/wrestl
+ ing/#schedule
 URL:https://danversfalconsathletics.org/wrestling/#schedule
 END:VEVENT
 BEGIN:VEVENT

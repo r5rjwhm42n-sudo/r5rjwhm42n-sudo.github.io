@@ -2257,8 +2257,11 @@ SUMMARY:Danvers Girls Hockey vs Gloucester (W 2–1)
 LOCATION:Raymond J. Bourque Arena\, Endicott College\, Beverly
 DESCRIPTION:Northeast Hockey League\nFinal: Danvers 2\, Gloucester 1\nThe D
  anvers–Beverly–Ipswich co-op opened its season with a 2–1 win over G
- loucester at Bourque Arena.\nSchedule and results: https://danversfalconsa
- thletics.org/hockey/?team=girls#schedule
+ loucester at Bourque Arena. Eighth-grader Danielle Jacques scored both goa
+ ls\, the winner coming in the third period. Asuka Keough assisted on both\
+ , captain Avery LeBlanc and Libby Sher had one assist each\, and freshman 
+ Avery Mason got the win in goal.\nSchedule and results: https://danversfal
+ consathletics.org/hockey/?team=girls#schedule
 URL:https://danversfalconsathletics.org/hockey/?team=girls#schedule
 END:VEVENT
 BEGIN:VEVENT
@@ -2360,11 +2363,13 @@ DURATION:PT1H45M
 SUMMARY:Danvers Girls Basketball at Melrose (L 46–48)
 LOCATION:Melrose Middle School\, Melrose
 DESCRIPTION:Non-league\nFinal: Danvers 46\, Melrose 48\nDanvers lost a 48
- –46 non-league game at Melrose\, its first loss of the season. Kendall M
- urphy led the Falcons with 11 points\, Sienna Lynch had 10\, Annabel Boyd 
- had 9 points and 4 steals\, and Kyla Moroney pulled down 9 rebounds.\nSche
- dule and results: https://danversfalconsathletics.org/basketball/?team=gir
- ls#schedule
+ –46 non-league game at Melrose\, its first loss of the season. The teams
+  were tied going into the fourth quarter\, Melrose hit seven 3-pointers in
+  the second half\, and the Falcons had a chance to tie it at the end. Kend
+ all Murphy led the Falcons with 11 points\, Sienna Lynch had 10\, Annabel 
+ Boyd had 9 points and 4 steals\, and Kyla Moroney pulled down 9 rebounds.\
+ nSchedule and results: https://danversfalconsathletics.org/basketball/?tea
+ m=girls#schedule
 URL:https://danversfalconsathletics.org/basketball/?team=girls#schedule
 END:VEVENT
 BEGIN:VEVENT
@@ -2676,8 +2681,59 @@ DURATION:PT2H30M
 SUMMARY:Danvers Wrestling vs Scituate (L 18–63)
 LOCATION:Marshfield High School\, Marshfield
 DESCRIPTION:Non-league\nFinal: Danvers 18\, Scituate 63\nScituate beat the 
- Falcons 63–18 at a holiday-week meet at Marshfield High School.\nSchedul
- e and results: https://danversfalconsathletics.org/wrestling/#schedule
+ Falcons 63–18 at Marshfield. On the day\, junior Alejandro Ruiz stepped 
+ up to 190 pounds and won twice\, with a pin against Middleboro. Jack Malye
+ rck won two matches at 175\, and eighth-grader Parker Parente won three of
+  five at 113.\nSchedule and results: https://danversfalconsathletics.org/w
+ restling/#schedule
+URL:https://danversfalconsathletics.org/wrestling/#schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:wrestling-22@danversfalconsathletics.org
+DTSTAMP:20260801T000000Z
+DTSTART;TZID=America/New_York:20261223T123000
+DURATION:PT2H30M
+SUMMARY:Danvers Wrestling vs Somerset Berkley (L 24–59)
+LOCATION:Marshfield High School\, Marshfield
+DESCRIPTION:Non-league\nFinal: Danvers 24\, Somerset Berkley 59\nSomerset B
+ erkley beat the Falcons 59–24 at Marshfield. On the day\, junior Alejand
+ ro Ruiz stepped up to 190 pounds and won twice\, with a pin against Middle
+ boro. Jack Malyerck won two matches at 175\, and eighth-grader Parker Pare
+ nte won three of five at 113.\nSchedule and results: https://danversfalcon
+ sathletics.org/wrestling/#schedule
+URL:https://danversfalconsathletics.org/wrestling/#schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:wrestling-23@danversfalconsathletics.org
+DTSTAMP:20260801T000000Z
+DTSTART;TZID=America/New_York:20261223T123000
+DURATION:PT2H30M
+SUMMARY:Danvers Wrestling vs Middleboro (L 27–54)
+LOCATION:Marshfield High School\, Marshfield
+DESCRIPTION:Non-league\nFinal: Danvers 27\, Middleboro 54\nMiddleboro beat 
+ the Falcons 54–27 at Marshfield\, closer than the 56–24 loss on Dec. 1
+ 2. On the day\, junior Alejandro Ruiz stepped up to 190 pounds and won twi
+ ce\, with a pin against Middleboro. Jack Malyerck won two matches at 175\,
+  and eighth-grader Parker Parente won three of five at 113.\nSchedule and 
+ results: https://danversfalconsathletics.org/wrestling/#schedule
+URL:https://danversfalconsathletics.org/wrestling/#schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:wrestling-24@danversfalconsathletics.org
+DTSTAMP:20260801T000000Z
+DTSTART;TZID=America/New_York:20261223T123000
+DURATION:PT2H30M
+SUMMARY:Danvers Wrestling vs Bristol Aggie/Dighton-Rehoboth (W 61–18)
+LOCATION:Marshfield High School\, Marshfield
+DESCRIPTION:Non-league\nFinal: Danvers 61\, Bristol Aggie/Dighton-Rehoboth 
+ 18\nThe Falcons beat the Bristol Aggie/Dighton-Rehoboth co-op 61–18\, on
+ e win in five duals at a six-team meet at Marshfield. They lost to Marshfi
+ eld (59–24)\, Scituate (63–18)\, Somerset Berkley (59–24) and Middle
+ boro (54–27). On the day\, junior Alejandro Ruiz stepped up to 190 pound
+ s and won twice\, with a pin against Middleboro. Jack Malyerck won two mat
+ ches at 175\, and eighth-grader Parker Parente won three of five at 113.\n
+ Schedule and results: https://danversfalconsathletics.org/wrestling/#sched
+ ule
 URL:https://danversfalconsathletics.org/wrestling/#schedule
 END:VEVENT
 BEGIN:VEVENT
@@ -2685,10 +2741,14 @@ UID:wrestling-6@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261223T123000
 DURATION:PT2H30M
-SUMMARY:Danvers Wrestling at Meet at Marshfield
+SUMMARY:Danvers Wrestling at Marshfield (L 24–59)
 LOCATION:Marshfield High School\, Marshfield
-DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
- cs.org/wrestling/#schedule
+DESCRIPTION:Non-league\nFinal: Danvers 24\, Marshfield 59\nHost Marshfield 
+ beat the Falcons 59–24. On the day\, junior Alejandro Ruiz stepped up to
+  190 pounds and won twice\, with a pin against Middleboro. Jack Malyerck w
+ on two matches at 175\, and eighth-grader Parker Parente won three of five
+  at 113.\nSchedule and results: https://danversfalconsathletics.org/wrestl
+ ing/#schedule
 URL:https://danversfalconsathletics.org/wrestling/#schedule
 END:VEVENT
 BEGIN:VEVENT
@@ -2700,10 +2760,11 @@ SUMMARY:Danvers Boys Hockey vs Winthrop (L 1–3)
 LOCATION:Raymond J. Bourque Arena\, Endicott College\, Beverly
 DESCRIPTION:Northeastern Conference\nFinal: Danvers 1\, Winthrop 3\nWinthro
  p beat the Falcons 3–1 at Bourque Arena in Danvers' first conference hom
- e game of the season. The teams were tied 1–1 after one period before th
- e Vikings scored twice in the second\, and neither side scored in the thir
- d. Joe Pumphret had a goal and two assists for Winthrop.\nSchedule and res
- ults: https://danversfalconsathletics.org/hockey/?team=boys#schedule
+ e game of the season. Captain Colby Medeiros tied it 1–1 on the power pl
+ ay with one second left in the first period\, set up by Reardon Zaccaria\,
+  but the Vikings scored twice in the second. Foster Bittner made 35 saves.
+  Joe Pumphret had a goal and two assists for Winthrop.\nSchedule and resul
+ ts: https://danversfalconsathletics.org/hockey/?team=boys#schedule
 URL:https://danversfalconsathletics.org/hockey/?team=boys#schedule
 END:VEVENT
 BEGIN:VEVENT
@@ -2714,9 +2775,11 @@ DURATION:PT1H45M
 SUMMARY:Danvers Girls Hockey at Grafton (W 6–0)
 LOCATION:Buffone Arena\, Worcester
 DESCRIPTION:Non-league\nFinal: Danvers 6\, Grafton 0\nThe co-op shut out Gr
- afton 6–0 at Buffone Arena in Worcester for its second straight win. Eig
- hth-grader Danielle Jacques scored three goals.\nSchedule and results: htt
- ps://danversfalconsathletics.org/hockey/?team=girls#schedule
+ afton 6–0 at Buffone Arena in Worcester for its second straight win\, ta
+ king 43 shots. Eighth-grader Danielle Jacques had her first hat trick\, El
+ la Medeiros scored her first varsity goal\, and freshman Avery Mason got h
+ er first shutout.\nSchedule and results: https://danversfalconsathletics.o
+ rg/hockey/?team=girls#schedule
 URL:https://danversfalconsathletics.org/hockey/?team=girls#schedule
 END:VEVENT
 BEGIN:VEVENT
