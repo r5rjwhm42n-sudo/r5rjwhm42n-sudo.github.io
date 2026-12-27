@@ -131,13 +131,13 @@ const TEAMS = {
         result: "W",
         us: 3,
         them: 0,
-        stats: { "Keegan Crowley": { g: 1 }, "Aiden Hockney": { g: 1 }, "Drew Carlson": { g: 1 }, "Foster Bittner": { sv: 18 } },
-        summary: "The Falcons got their first win of the season and reached the tournament final, shutting out Marblehead 3–0 at Talbot Rink. Keegan Crowley, Aiden Hockney and Drew Carlson scored, and Foster Bittner made 18 saves for the shutout.",
-        sources: [{ label: "Boston Globe scoreboard", url: "https://www.bostonglobe.com/sports/high-schools/boys-hockey/scoreboard/?date=2026-12-26" }],
+        stats: { "Keegan Crowley": { g: 1 }, "Aiden Hockney": { g: 1 }, "Drew Carlson": { g: 1 }, "Austin Patuto": { a: 1 }, "Foster Bittner": { sv: 18 } },
+        summary: "The Falcons got their first win of the season and reached the tournament final, shutting out Marblehead 3–0 at Talbot Rink. Keegan Crowley, Aiden Hockney and Drew Carlson scored, in that order. Foster Bittner made 18 saves for his first varsity shutout.",
+        sources: [{ label: "Boston Globe roundup", url: "https://www.bostonglobe.com/2026/12/26/sports/pope-francis-bc-high-frates-classic-boys-hockey/" }, { label: "Danvers hockey on Instagram", url: "https://www.instagram.com/dhs_falconshockey/" }],
         neutral: true,
         tag: "Cape Ann Savings Bank Holiday Tournament",
         spotlight: { kicker: "Holiday tournament", blurb: "The Falcons and Marblehead meet in the first round at Talbot Rink in Gloucester. The winner plays for the title on Sunday, Dec. 27." },
-        notes: ["Semifinal of the Cape Ann Savings Bank Holiday Tournament", "Danvers plays for the title on Sunday, Dec. 27"]
+        notes: ["Drew Carlson's goal was his first at the varsity level, assisted by Austin Patuto", "Semifinal of the Cape Ann Savings Bank Holiday Tournament", "Danvers plays Gloucester for the title on Sunday, Dec. 27"]
       },
       {
         id: 6,
@@ -152,7 +152,7 @@ const TEAMS = {
         tournament: true,
         neutral: true,
         tag: "Cape Ann Savings Bank Holiday Tournament",
-        notes: ["Danvers beat Marblehead 3–0 in the semifinals", "Gloucester beat Medfield 2–1", "Marblehead and Medfield play the consolation game at 3 p.m."]
+        notes: ["Danvers beat Marblehead 3–0 in the semifinals", "Gloucester (2–2) beat Medfield 2–1 in overtime", "Marblehead and Medfield play the consolation game at 3 p.m."]
       },
       { id: 7, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, date: "2026-12-30T12:00", opponent: "Swampscott", mascot: "Big Blue", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null },
       { id: 8, watch: "https://www.nfhsnetwork.com/events/gloucester-high-school-gloucester-ma/gama949bc443e", date: "2027-01-06T18:00", opponent: "Gloucester", mascot: "Fishermen", home: false, league: true, site: "Dorothy Talbot Rink, Gloucester", result: null },
