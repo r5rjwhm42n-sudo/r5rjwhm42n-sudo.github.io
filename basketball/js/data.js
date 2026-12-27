@@ -203,20 +203,10 @@ const TEAMS = {
         games: [
           ["2025-12-12", 0, "Marblehead", "NEC", "L", 51, 58, ""],
           ["2025-12-13", 1, "Bishop Fenwick", "Non-league", "L", 51, 63, "", "Rocco Cerrutti scored 17 for Bishop Fenwick, and three teammates had 11 each."],
-          ["2025-12-17", 0, "Wakefield", "Non-league", "W", 63, 49, ""],
+          ["2025-12-17", 0, "Wakefield", "Non-league", "W", 63, 49, "", "The first win of the season. Captains Kyle Sillars, Connor DiTomaso and Luca Tirella led the way, and sophomore Matt McCrea gave Danvers a lift off the bench."],
           ["2025-12-19", 1, "Winthrop", "NEC", "W", 60, 56, "", "Kyle Sillars scored 23 points, Connor DiTomaso 13 and Randall Martin 11."],
-          [
-            "2025-12-29",
-            0,
-            "Gloucester",
-            "NEC",
-            "W",
-            72,
-            70,
-            "",
-            "Luca Tirella had 19 points and 13 rebounds, and Kyle Sillars had 19 points and six assists."
-          ],
-          ["2025-12-30", 1, "Salem Academy", "Non-league", "W", 58, 30, "", "Danvers won the Gloucester Holiday Tournament. Kyle Sillars was the MVP, with 19 points, six steals and five assists in the final."],
+          ["2025-12-29", 0, "Gloucester", "NEC", "W", 72, 70, "", "Down 61–51 with six minutes left, Danvers went to a full-court press and scored 17 straight. Matt McCrea hit the go-ahead three with 2:39 to go. Luca Tirella had 19 points and 13 rebounds, Kyle Sillars 18 points and six assists, and Connor DiTomaso 15 points."],
+          ["2025-12-30", 1, "Salem Academy", "Non-league", "W", 58, 30, "", "Danvers won the Gloucester Holiday Tournament. Kyle Sillars was the MVP, with 19 points, six steals and five assists in the final, and Luca Tirella made the all-tournament team."],
           [
             "2026-01-05",
             1,
@@ -229,17 +219,7 @@ const TEAMS = {
             "Jacob Klass scored 19 and Danny Pierce 14 for Beverly."
           ],
           ["2026-01-08", 0, "Masconomet", "NEC", "L", 43, 81, ""],
-          [
-            "2026-01-13",
-            0,
-            "Salem",
-            "NEC",
-            "L",
-            48,
-            76,
-            "",
-            "Elian Rodriguez had 22 points and eight assists for Salem, and Cleto Deng had 17 points and 10 rebounds."
-          ],
+          ["2026-01-13", 0, "Salem", "NEC", "L", 48, 76, "", "Kyle Sillars had 17 points, four assists and three steals for Danvers. Elian Rodriguez had 22 points and eight assists for Salem, and Cleto Deng had 17 points and 10 rebounds."],
           [
             "2026-01-16",
             1,
@@ -252,17 +232,7 @@ const TEAMS = {
             "Danvers' first win over Peabody in more than five years. Connor DiTomaso hit a late three to seal it, Kyle Sillars scored 23, and Luca Tirella had 20 points and 15 rebounds."
           ],
           ["2026-01-20", 1, "Marblehead", "NEC", "L", 56, 71, "", "Sophomore Miguel Mendez scored 13 off the bench, and seniors Luca Tirella and Bubba Martin had 10 apiece as Danvers fell to 5–6."],
-          [
-            "2026-01-23",
-            1,
-            "Gloucester",
-            "NEC",
-            "W",
-            70,
-            47,
-            "",
-            "Luca Tirella had 16 points and 10 rebounds, Kyle Sillars scored 15, and Connor DiTomaso had 10 points and five assists."
-          ],
+          ["2026-01-23", 1, "Gloucester", "NEC", "W", 70, 47, "", "Danvers pulled away by holding Gloucester to six points in the third quarter. Luca Tirella had 16 points and 10 rebounds, Kyle Sillars scored 15, and Connor DiTomaso had 10 points and five assists."],
           ["2026-01-26", 1, "Bishop Fenwick", "Non-league", null, null, null, "Cancelled"],
           [
             "2026-01-30",
@@ -308,7 +278,7 @@ const TEAMS = {
           {
             name: "Kyle Sillars",
             grade: "Sr.",
-            note: "Captain, NEC All-Star and MVP of the Gloucester Holiday Tournament."
+            note: "Captain, NEC All-Star and MVP of the Gloucester Holiday Tournament. Led the team with 15 points a game, plus 5 rebounds and 3.5 assists."
           },
           { name: "Luca Tirella", note: "Captain and NEC All-Star, with double-doubles in three straight wins." },
           { name: "Connor DiTomaso", grade: "Sr.", note: "Captain. His late 3-pointer sealed the 66–62 win over Peabody." },
@@ -323,7 +293,7 @@ const TEAMS = {
         finish: "5th in Lynch",
         captains: "Kevin Ahearn, Zach Calabro, Connor DiTomaso",
         games: [
-          ["2024-12-13", 1, "Marblehead", "NEC", "L", 47, 54, ""],
+          ["2024-12-13", 1, "Marblehead", "NEC", "L", 47, 54, "", "Danvers led by 12 before Sam Thompson scored 17 of his 21 in the second half for Marblehead. Kyle Sillars had 21 points and six rebounds, and Kevin Ahearn had 13 and six."],
           ["2024-12-14", 0, "Salem Academy", "Non-league", "W", 82, 24, ""],
           [
             "2024-12-18",
@@ -350,31 +320,11 @@ const TEAMS = {
           ],
           ["2024-12-27", 1, "Salem Academy", "Non-league", "W", 52, 40, ""],
           ["2024-12-28", 0, "Gloucester", "Tournament", "L", 53, 67, ""],
-          [
-            "2025-01-03",
-            0,
-            "Beverly",
-            "NEC",
-            "L",
-            65,
-            79,
-            "",
-            "Jacob Klass scored 26 for Beverly, and Isaac Saas had 14 points and 16 rebounds."
-          ],
-          [
-            "2025-01-06",
-            1,
-            "Masconomet",
-            "NEC",
-            "L",
-            63,
-            85,
-            "",
-            "Jimmy Farrell scored 31 for Masconomet, and Jamason Vella had 22 points and 10 rebounds."
-          ],
-          ["2025-01-09", 1, "Salem", "NEC", "L", 54, 65, ""],
+          ["2025-01-03", 0, "Beverly", "NEC", "L", 65, 79, "", "Kevin Ahearn had 14 points and five rebounds, and Kyle Sillars had 14 and seven. Jacob Klass scored 26 for Beverly, and Isaac Saas had 14 points and 16 rebounds."],
+          ["2025-01-06", 1, "Masconomet", "NEC", "L", 63, 85, "", "Danvers cut it to six in the second quarter before Masconomet went on a 17–1 run. Kyle Sillars scored 15, and Kevin Ahearn and Zach Calabro had 13 each. Jimmy Farrell scored 31 for Masconomet."],
+          ["2025-01-09", 1, "Salem", "NEC", "L", 54, 65, "", "Danvers led by eight in the third quarter, but Salem won the fourth 20–10. Kyle Sillars had 13 points and 10 rebounds, Kevin Ahearn 11 and seven, and Zach Calabro scored 10. Canei Mcleod had 24 for Salem."],
           ["2025-01-14", 0, "Peabody", "NEC", "L", 47, 59, "", "Jariel Tolentino scored 26 for Peabody, which won its seventh in a row."],
-          ["2025-01-17", 0, "Marblehead", "NEC", "L", 57, 68, ""],
+          ["2025-01-17", 0, "Marblehead", "NEC", "L", 57, 68, "", "Danvers led by one at halftime. Connor DiTomaso scored 14, and Kevin Ahearn had nine points, seven rebounds and six assists. Sam Thompson scored 19 for Marblehead."],
           ["2025-01-21", 0, "Gloucester", "NEC", "L", 47, 53, ""],
           [
             "2025-01-28",
@@ -416,9 +366,9 @@ const TEAMS = {
         ],
         note: "Open a game to read its story.",
         keyPlayers: [
-          { name: "Kevin Ahearn", note: "Captain. 18 points and 6 rebounds in the opener at Bishop Fenwick." },
+          { name: "Kevin Ahearn", note: "Captain. Led the team with 11.6 points and 3.8 assists a game." },
           { name: "Zach Calabro", note: "Captain. 15 points in each of the wins at Bishop Fenwick and at Winthrop." },
-          { name: "Kyle Sillars", grade: "Jr.", note: "18 points, 8 rebounds and 6 assists at Bishop Fenwick." }
+          { name: "Kyle Sillars", grade: "Jr.", note: "11.5 points, 6 rebounds and 3.5 assists a game, with 27 threes." }
         ]
       },
       {
@@ -435,15 +385,15 @@ const TEAMS = {
           ["2023-12-12", 0, "Gloucester", "NEC", "W", 57, 46, ""],
           ["2023-12-20", 1, "Prospect Hill", "Non-league", "W", 74, 42, ""],
           ["2023-12-28", 0, "Gloucester", "NEC", "L", 42, 45, ""],
-          ["2024-01-02", 0, "Beverly", "NEC", "L", 47, 76, ""],
-          ["2024-01-05", 1, "Swampscott", "NEC", "L", 47, 67, ""],
+          ["2024-01-02", 0, "Beverly", "NEC", "L", 47, 76, "", "Kevin Ahearn led Danvers with 11 points. Beverly led from start to finish."],
+          ["2024-01-05", 1, "Swampscott", "NEC", "L", 47, 67, "", "Liam Wales scored 20 and Connor Chiarello 18 for Swampscott."],
           ["2024-01-08", 0, "Winthrop", "NEC", "L", 67, 68, ""],
           ["2024-01-11", 1, "Salem", "NEC", "L", 55, 67, ""],
           ["2024-01-16", 1, "Saugus", "NEC", "W", 57, 50, ""],
           ["2024-01-19", 1, "Gloucester", "NEC", "W", 55, 42, ""],
           ["2024-01-22", 0, "Peabody", "NEC", "L", 44, 71, ""],
           ["2024-01-24", 1, "Bishop Fenwick", "Non-league", "L", 52, 69, ""],
-          ["2024-01-30", 0, "Swampscott", "NEC", "L", 56, 70, ""],
+          ["2024-01-30", 0, "Swampscott", "NEC", "L", 56, 70, "", "Connor Chiarello scored 22 and Liam Wales 18 for Swampscott."],
           ["2024-02-02", 1, "Marblehead", "NEC", "L", 52, 72, ""],
           ["2024-02-06", 1, "Winthrop", "NEC", "W", 49, 42, ""],
           ["2024-02-08", 0, "Saugus", "NEC", "W", 75, 62, ""],
@@ -505,7 +455,7 @@ const TEAMS = {
       [1966, 14, 6, 0, "John McGrath", "", ""]
     ],
     honors: [
-      { year: 2026, captains: "Connor DiTomaso, Luca Tirella, Kyle Sillars", allLeague: "", note: "Salem News all-star: Kyle Sillars" },
+      { year: 2026, captains: "Connor DiTomaso, Luca Tirella, Kyle Sillars", allLeague: "", note: "NEC All-Stars: Kyle Sillars, Luca Tirella; Salem News all-star: Kyle Sillars; honorable mention: Luca Tirella, Connor DiTomaso" },
       { year: 2025, captains: "Kevin Ahearn, Zach Calabro, Connor DiTomaso", allLeague: "", note: "NEC Dunn Division All-Star: Kyle Sillars" },
       { year: 2024, captains: "Logan Meteivier, Luke Meteivier, and Michal Kazprzak", allLeague: "", note: "" },
       { year: 2019, captains: "", allLeague: "Justin DiTomaso", note: "Chris Timson: Salem News Coach of the Year" },
@@ -901,7 +851,7 @@ const TEAMS = {
             "",
             "Angie Djoko had 21 points, 20 rebounds, eight steals and four assists. Annabel Boyd had 13 points and five assists."
           ],
-          ["2026-01-13", 1, "Salem", "NEC", "W", 59, 10, "", "Stella Shairs, a freshman, had 16 points, seven rebounds and five steals."],
+          ["2026-01-13", 1, "Salem", "NEC", "W", 59, 10, "", "Stella Shairs, a freshman, had 16 points, seven rebounds and five steals. Avery Baril had 10 points and five assists, and every Falcon scored."],
           [
             "2026-01-16",
             0,
@@ -913,17 +863,7 @@ const TEAMS = {
             "",
             "Angie Djoko had 22 points and 20 rebounds. Annabel Boyd had 11 points, nine rebounds and five assists, and Kayda Brown scored seven."
           ],
-          [
-            "2026-01-20",
-            0,
-            "Marblehead",
-            "NEC",
-            "W",
-            47,
-            29,
-            "",
-            "Angie Djoko had 20 points and 14 rebounds, and Annabel Boyd scored 12, with two late threes."
-          ],
+          ["2026-01-20", 0, "Marblehead", "NEC", "W", 47, 29, "", "Danvers won the second half 29–13. Angie Djoko had 20 points and 14 rebounds, and Annabel Boyd scored 12, with two late threes."],
           [
             "2026-01-21",
             1,
@@ -1015,17 +955,7 @@ const TEAMS = {
             "",
             "The best regular season in program history ended at 19–1. Angie Djoko had 18 points and 12 rebounds, and Sienna Lynch scored 10."
           ],
-          [
-            "2026-02-27",
-            0,
-            "Mansfield",
-            "MIAA tournament",
-            "L",
-            48,
-            51,
-            "",
-            "Katelyn Troilo scored 25 for Mansfield, 14 in the fourth quarter, and sealed it with a late steal and free throw."
-          ]
+          ["2026-02-27", 0, "Mansfield", "MIAA tournament", "L", 48, 51, "", "The end of the best season in program history. Angie Djoko closed her career with 25 points and 12 rebounds, and Annabel Boyd had 10 points, five rebounds and four assists. Katelyn Troilo scored 25 for Mansfield, 14 in the fourth quarter."]
         ],
         note: "Open a game to read its story.",
         keyPlayers: [
@@ -1050,7 +980,7 @@ const TEAMS = {
         captains: "Kayda Brown, Angie Djoko, Gianna Ferrero, Maddie Shairs",
         allLeague: "Angie Djoko",
         games: [
-          ["2024-12-13", 0, "Marblehead", "NEC", "L", 23, 28, ""],
+          ["2024-12-13", 0, "Marblehead", "NEC", "L", 23, 28, "", "Danvers led by five at halftime, but Marblehead pulled away on a late three. Greta Sachs scored 13 for Marblehead."],
           [
             "2024-12-18",
             0,
@@ -1077,28 +1007,29 @@ const TEAMS = {
           ["2024-12-27", 1, "Hamilton-Wenham", "Non-league", "W", 47, 26, ""],
           ["2024-12-30", 1, "Manchester Essex", "Non-league", "W", 51, 40, ""],
           ["2025-01-03", 1, "Beverly", "NEC", null, null, null, "Cancelled"],
-          ["2025-01-06", 0, "Masconomet", "NEC", "L", 24, 47, ""],
+          ["2025-01-06", 0, "Masconomet", "NEC", "L", 24, 47, "", "Jane Koulopoulos scored eight for Danvers, and Sienna Lynch had four off the bench."],
           ["2025-01-08", 0, "Hamilton-Wenham", "Non-league", "W", 39, 30, ""],
-          ["2025-01-09", 0, "Salem", "NEC", "W", 60, 9, "", "Gianna Ferraro had six points, six rebounds and four assists in a first varsity start."],
-          ["2025-01-14", 1, "Peabody", "NEC", "L", 34, 39, ""],
-          ["2025-01-17", 1, "Marblehead", "NEC", "L", 30, 31, ""],
-          ["2025-01-21", 1, "Gloucester", "NEC", "W", 46, 40, ""],
+          ["2025-01-09", 0, "Salem", "NEC", "W", 60, 9, "", "Ten of 11 Falcons scored. Annabel Boyd had 12 points, five assists and four steals, Jane Koulopoulos scored 12, and Gianna Ferraro had six points, six rebounds and four assists in her first varsity start."],
+          ["2025-01-14", 1, "Peabody", "NEC", "L", 34, 39, "", "Danvers led 16–13 at halftime before Peabody came back. Angie Djoko had 20 points, seven rebounds and seven steals, and Annabel Boyd scored nine."],
+          ["2025-01-17", 1, "Marblehead", "NEC", "L", 30, 31, "", "Danvers came back from 10 down and had a late chance to win it. Angie Djoko scored 12, and Annabel Boyd and Kayda Brown had six each. Tessa Andriano scored 14 for Marblehead."],
+          ["2025-01-21", 1, "Gloucester", "NEC", "W", 46, 40, "", "Annabel Boyd scored 18, with two big threes in the fourth quarter, and Kyla Moroney had 12. The Falcons' press came up with 15 steals in the first half."],
           ["2025-01-23", 1, "Ipswich", "Non-league", "W", 52, 11, ""],
-          ["2025-01-28", 0, "Beverly", "NEC", "W", 59, 31, ""],
-          ["2025-01-30", 0, "Saugus", "NEC", "L", 59, 72, "", "Peyton DiBiasio scored 35 for Saugus, and Ella Castle had 18."],
+          ["2025-01-28", 0, "Beverly", "NEC", "W", 59, 31, "", "The win put Danvers in the state tournament. Angie Djoko had 26 points, 10 rebounds and six steals, and nine Falcons scored."],
+          ["2025-01-30", 0, "Saugus", "NEC", "L", 59, 72, "", "Angie Djoko had a career-high 29 points, 19 rebounds, three steals and three blocks. Peyton DiBiasio scored 35 for Saugus, and Ella Castle had 18."],
           ["2025-02-04", 1, "Masconomet", "NEC", "L", 39, 42, ""],
-          ["2025-02-07", 0, "Peabody", "NEC", "W", 48, 47, ""],
-          ["2025-02-11", 1, "Swampscott", "NEC", "W", 58, 34, ""],
+          ["2025-02-07", 0, "Peabody", "NEC", "W", 48, 47, "", "Sienna Lynch won it with a late three. Angie Djoko had 12 points and 11 rebounds, and Maddie Shairs hit four threes for 13 points, all in the second half."],
+          ["2025-02-11", 1, "Swampscott", "NEC", "W", 58, 34, "", "Angie Djoko scored 26."],
           ["2025-02-14", 0, "Manchester Essex", "Non-league", "W", 33, 30, ""],
           ["2025-02-16", 1, "Beverly", "NEC", "W", 45, 20, ""],
-          ["2025-02-25", 0, "Holliston", "MIAA tournament", "L", 38, 53, ""]
+          ["2025-02-25", 0, "Holliston", "MIAA tournament", "L", 38, 53, "", "No. 33 Danvers went to No. 32 Holliston in the first round of the Division 2 tournament. Angie Djoko scored 15."]
         ],
         note: "Open a game to read its story.",
         keyPlayers: [
-          { name: "Angie Djoko", grade: "Jr.", note: "NEC All-Conference and a captain as a junior." },
+          { name: "Angie Djoko", grade: "Jr.", note: "NEC All-Conference and a captain as a junior. 15.4 points and 11.2 rebounds a game, second-most rebounds on the North Shore." },
           { name: "Kyla Moroney", grade: "So.", note: "16 points and 8 rebounds in the 41–40 win at Winthrop." },
           { name: "Kayda Brown", note: "Captain. Led the team with 13 points in the win at Ipswich." },
-          { name: "Annabel Boyd and Kendall Murphy", grade: "So.", note: "7 points and 4 assists each in the one-point win at Winthrop." }
+          { name: "Annabel Boyd", grade: "So.", note: "NEC All-Star. 6.7 points and 4.2 assists a game, fourth in assists on the North Shore." },
+          { name: "Kendall Murphy", grade: "So.", note: "7 points and 4 assists in the one-point win over Winthrop." }
         ]
       },
       {
@@ -1112,17 +1043,17 @@ const TEAMS = {
           ["2023-12-12", 1, "Gloucester", "NEC", "W", 40, 36, ""],
           ["2023-12-19", 1, "Marblehead", "NEC", "L", 32, 46, ""],
           ["2023-12-27", 1, "Melrose", "Tournament", "L", 27, 42, ""],
-          ["2023-12-29", 0, "North Reading", "Non-league", "L", 24, 61, ""],
-          ["2024-01-03", 1, "Manchester Essex", "Non-league", "L", 30, 36, ""],
-          ["2024-01-05", 0, "Swampscott", "NEC", "W", 38, 27, ""],
+          ["2023-12-29", 0, "North Reading", "Non-league", "L", 24, 61, "", "Kayda Brown scored five in her return, and Angie Djoko and Reese Holland had four each."],
+          ["2024-01-03", 1, "Manchester Essex", "Non-league", "L", 30, 36, "", "Down 10 at halftime, Danvers got back within two. Angie Djoko scored 10, and Reese Holland had six points and five rebounds."],
+          ["2024-01-05", 0, "Swampscott", "NEC", "W", 38, 27, "", "Kayda Brown, back from an injury, hit four threes for 12 points. Angie Djoko had 15 points and 10 rebounds."],
           ["2024-01-08", 1, "Winthrop", "NEC", "W", 49, 45, ""],
           ["2024-01-10", 1, "Ipswich", "Non-league", "W", 47, 32, ""],
-          ["2024-01-11", 0, "Salem", "NEC", "W", 58, 23, ""],
-          ["2024-01-16", 0, "Saugus", "NEC", "L", 22, 51, ""],
+          ["2024-01-11", 0, "Salem", "NEC", "W", 58, 23, "", "A 22–0 run to open the third quarter settled it, and Danvers won its fourth straight. Angie Djoko had 18 points and 11 rebounds, Kendall Murphy scored nine, and Gianna Ferraro had seven."],
+          ["2024-01-16", 0, "Saugus", "NEC", "L", 22, 51, "", "Peyton DiBiasio scored 17 for Saugus."],
           ["2024-01-19", 0, "Gloucester", "NEC", "W", 47, 46, ""],
           ["2024-01-22", 1, "Peabody", "NEC", "L", 37, 50, ""],
           ["2024-01-24", 0, "Ipswich", "Non-league", "W", 55, 44, ""],
-          ["2024-01-30", 1, "Swampscott", "NEC", "L", 20, 37, ""],
+          ["2024-01-30", 1, "Swampscott", "NEC", "L", 20, 37, "", "Lexi Farnum scored 11 for Swampscott."],
           ["2024-02-02", 0, "Marblehead", "NEC", "L", 27, 39, ""],
           ["2024-02-06", 0, "Winthrop", "NEC", "L", 37, 59, ""],
           ["2024-02-08", 1, "Saugus", "NEC", "L", 40, 50, ""],
@@ -1174,7 +1105,7 @@ const TEAMS = {
     ],
     honors: [
       { year: 2026, captains: "Angie Djoko, Lila Flynn, Kayda Brown", allLeague: "", note: "Angie Djoko: NEC Player of the Year and Boston Globe All-Scholastic; Dave Chisholm: NEC Coach of the Year" },
-      { year: 2025, captains: "Kayda Brown, Angie Djoko, Gianna Ferrero, Maddie Shairs", allLeague: "Angie Djoko", note: "NEC Dunn Division All-Stars: Annabell Boyd, Kayda Brown" },
+      { year: 2025, captains: "Kayda Brown, Angie Djoko, Gianna Ferrero, Maddie Shairs", allLeague: "Angie Djoko", note: "NEC Dunn Division All-Stars: Annabel Boyd, Kayda Brown; Salem News all-stars: Angie Djoko, Annabel Boyd; honorable mention: Kayda Brown" },
       { year: 2024, captains: "Reese Holland, Aundrea Guadino, Molly Godfried", allLeague: "Angie Djoko", note: "" },
       { year: 2023, captains: "Eliana Anderson, Kaylee Marsello, Emma McCullough", allLeague: "", note: "" },
       { year: 2022, captains: "Kristina Yebba, Gabby Chisolm", allLeague: "", note: "" },

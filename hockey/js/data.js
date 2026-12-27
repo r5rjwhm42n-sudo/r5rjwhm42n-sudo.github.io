@@ -249,17 +249,7 @@ const TEAMS = {
         allStars: "Owen Swanton, Evan Morey",
         awards: "Thomas Fish, MIAA Bruins Sportsmanship Award",
         games: [
-          [
-            "2025-12-13",
-            0,
-            "Gloucester",
-            "NEC",
-            "W",
-            5,
-            2,
-            "Dorothy Talbot Rink",
-            "Cooper Dunham scored twice in the third period, and Evan Morey made 22 saves in his first game in net."
-          ],
+          ["2025-12-13", 0, "Gloucester", "NEC", "W", 5, 2, "Dorothy Talbot Rink", "Danvers' first win over Gloucester since 2018, in front of nearly 1,600. Tied after two periods, the Falcons scored four times in the third: two from Cooper Dunham and one each from Gaven Cooper and Thomas Fish. Drew Godfried had the first goal, and Evan Morey made 22 saves in his first start."],
           [
             "2025-12-16",
             1,
@@ -271,7 +261,7 @@ const TEAMS = {
             "Bourque Arena",
             "Grady Stickney had three goals and an assist for Amesbury."
           ],
-          ["2025-12-18", 0, "Essex Tech", "Non-league", "L", 0, 5, "Essex Sports Center", "Ryan Wilson scored twice for Essex Tech."],
+          ["2025-12-18", 0, "Essex Tech", "Non-league", "L", 0, 5, "Essex Sports Center", "Ryan Wilson scored twice for Essex Tech, which put in three late goals. Evan Morey made 21 saves."],
           ["2025-12-23", 1, "Shawsheen Tech", "Non-league", "L", 1, 5, "Chelmsford Forum", "Josh Baker and Justin Thibert each scored twice for Shawsheen."],
           [
             "2025-12-27",
@@ -295,32 +285,12 @@ const TEAMS = {
             "Stoneham Arena",
             "John Taylor had a goal and two assists for Wakefield."
           ],
-          ["2026-01-03", 1, "Beverly", "NEC", "T", 4, 4, "Bourque Arena", "Cooper Dunham's hat trick put Danvers up 4–3 after two periods, but Beverly tied it 29 seconds into the third, and overtime was scoreless. Aiden Hockney also scored, and Evan Morey made 22 saves."],
-          [
-            "2026-01-07",
-            1,
-            "Winthrop",
-            "NEC",
-            "W",
-            5,
-            1,
-            "Bourque Arena",
-            "Cooper Dunham scored twice, and Owen Swanton, Aiden Hockney and Connor Dembowski had one each. It was Dembowski's first varsity goal."
-          ],
+          ["2026-01-03", 1, "Beverly", "NEC", "T", 4, 4, "Bourque Arena", "The annual J.J. Rosato Memorial Game. Cooper Dunham's hat trick put Danvers up 4–3 after two periods, but Beverly tied it 29 seconds into the third, and overtime was scoreless. Aiden Hockney also scored, and Evan Morey made 22 saves."],
+          ["2026-01-07", 1, "Winthrop", "NEC", "W", 5, 1, "Bourque Arena", "Danvers beat the defending conference champions with three goals in the first period. Cooper Dunham had two goals and an assist, Connor Dembowski had a goal and an assist, his first varsity goal, and Owen Swanton and Aiden Hockney also scored. Evan Morey made 21 saves."],
           ["2026-01-10", 0, "Peabody", "NEC", "W", 5, 2, "McVann-O'Keefe Rink", "Connor Dembowski scored twice."],
-          ["2026-01-17", 0, "Marblehead", "NEC", "L", 5, 6, "O'Keefe Center, Salem State"],
+          ["2026-01-17", 0, "Marblehead", "NEC", "L", 5, 6, "O'Keefe Center, Salem State", "Marblehead rallied for its first win of the season."],
           ["2026-01-19", 0, "Stoneham", "Non-league", "L", 1, 4, "Stoneham Arena", "Cosmo Ciccarello scored twice for Stoneham."],
-          [
-            "2026-01-21",
-            0,
-            "Masconomet",
-            "NEC",
-            "W",
-            3,
-            1,
-            "Valley Forum, Haverhill",
-            "Owen Swanton, Colby Medeiros and Gaven Cooper scored."
-          ],
+          ["2026-01-21", 0, "Masconomet", "NEC", "W", 3, 1, "Valley Forum, Haverhill", "All the scoring came in the first period. Owen Swanton had a goal and an assist, Colby Medeiros scored the winner, and Gaven Cooper had the other. Evan Morey made 23 saves."],
           [
             "2026-01-24",
             1,
@@ -332,103 +302,23 @@ const TEAMS = {
             "Overtime · Bourque Arena",
             "Owen Swanton won it with 1:49 left in overtime. Cooper Dunham had the first goal, set up by Hunter DeDominicis."
           ],
-          [
-            "2026-01-28",
-            0,
-            "Beverly",
-            "NEC",
-            "L",
-            0,
-            4,
-            "Bourque Arena",
-            "Ty Chin-Aleong made 23 saves for Beverly, and four different Panthers scored."
-          ],
-          [
-            "2026-01-31",
-            0,
-            "Winthrop",
-            "NEC",
-            "T",
-            1,
-            1,
-            "Larsen Rink",
-            "Jake Langlais scored for Danvers off a Cooper Dunham pass."
-          ],
-          [
-            "2026-02-05",
-            1,
-            "Peabody",
-            "NEC",
-            "W",
-            6,
-            1,
-            "Bourque Arena",
-            "Owen Swanton had a goal and two assists. Anthony Sheehan and Reardon Zaccaria scored their first career goals, and Lucas Silva had a first career point."
-          ],
+          ["2026-01-28", 0, "Beverly", "NEC", "L", 0, 4, "Bourque Arena", "Beverly ended an 11-game winless streak against Danvers. Ty Chin-Aleong made 23 saves for the shutout, and Evan Morey made 25 for the Falcons."],
+          ["2026-01-31", 0, "Winthrop", "NEC", "T", 1, 1, "Larsen Rink", "Evan Morey made 32 saves, one on a breakaway with 30 seconds left. Jake Langlais scored in the first period, set up by Cooper Dunham and Owen Swanton."],
+          ["2026-02-05", 1, "Peabody", "NEC", "W", 6, 1, "Bourque Arena", "Three goals in about four minutes of the first period put Danvers in charge. Owen Swanton and Cooper Dunham each had a goal and two assists. Anthony Sheehan and Reardon Zaccaria scored their first career goals, and Lucas Silva had a first career point."],
           ["2026-02-10", 1, "Marblehead", "NEC", "L", 3, 4, "Bourque Arena"],
-          [
-            "2026-02-13",
-            1,
-            "Masconomet",
-            "NEC",
-            "W",
-            3,
-            1,
-            "Bourque Arena",
-            "Cooper Dunham scored twice in less than a minute, and Anthony Sheehan had the other."
-          ],
-          [
-            "2026-02-16",
-            0,
-            "Triton/Pentucket",
-            "Tournament",
-            "W",
-            7,
-            0,
-            "Newburyport Bank Classic · Graf Rink",
-            "Gaven Cooper scored twice to help send Danvers to the Newburyport Bank Classic final."
-          ],
-          [
-            "2026-02-18",
-            0,
-            "Norwell",
-            "Tournament",
-            "L",
-            2,
-            3,
-            "Newburyport Bank Classic championship · Graf Rink",
-            "The Newburyport Bank Classic final. Norwell tied it in the last three minutes and won it on Jaxson Hoey's goal with six seconds left."
-          ],
-          [
-            "2026-02-25",
-            0,
-            "Westfield",
-            "MIAA tournament",
-            "W",
-            4,
-            1,
-            "Round of 32 · Amelia Park Rink",
-            "No. 21 Danvers upset No. 12 Westfield in the first round. Cooper Dunham had a hat trick and an assist, Owen Swanton scored, and Colby Medeiros had two assists."
-          ],
-          [
-            "2026-02-28",
-            0,
-            "Shawsheen Tech",
-            "MIAA tournament",
-            "L",
-            0,
-            4,
-            "Round of 16 · Hallenborg Memorial Pavilion",
-            "Four different players scored for fifth-seeded Shawsheen in the second round."
-          ]
+          ["2026-02-13", 1, "Masconomet", "NEC", "W", 3, 1, "Bourque Arena", "Senior Night. Cooper Dunham scored twice in the first seven minutes, and Anthony Sheehan had the other. Evan Morey came within a minute of a shutout and made 14 saves. Danvers finished 7–3–2 in the NEC."],
+          ["2026-02-16", 0, "Triton/Pentucket", "Tournament", "W", 7, 0, "Newburyport Bank Classic · Graf Rink", "Danvers rolled into the Newburyport Bank Classic final. Gaven Cooper scored twice, Anthony Sheehan and Drew Godfried each had a goal and an assist, Jake Langlais scored, and Hunter DeDominicis and Brady Swanton had their first career goals. Evan Morey and Foster Bittner shared the shutout."],
+          ["2026-02-18", 0, "Norwell", "Tournament", "L", 2, 3, "Newburyport Bank Classic championship · Graf Rink", "The Newburyport Bank Classic final. Cooper Dunham had a goal and an assist, and Aiden Hockney also scored, but Norwell won it on Jaxson Hoey's goal with six seconds left. Evan Morey made 22 saves."],
+          ["2026-02-25", 0, "Westfield", "MIAA tournament", "W", 4, 1, "Round of 32 · Amelia Park Rink", "No. 21 Danvers upset No. 12 Westfield in the first round. Cooper Dunham had a hat trick and an assist to pass 100 career points, Owen Swanton scored, Colby Medeiros had two assists, and Evan Morey made 34 saves."],
+          ["2026-02-28", 0, "Shawsheen Tech", "MIAA tournament", "L", 0, 4, "Round of 16 · Hallenborg Memorial Pavilion", "Four different players scored for fifth-seeded Shawsheen in the second round. Evan Morey made 34 saves."]
         ],
         note: "Open a game to read its story.",
         keyPlayers: [
-          { name: "Cooper Dunham", grade: "Sr.", note: "NEC All-Conference. A hat trick and an assist in the 4–1 tournament win at Westfield." },
+          { name: "Cooper Dunham", grade: "Sr.", note: "NEC All-Conference. 21 goals and 16 assists in the regular season, then a hat trick and an assist in the tournament win at Westfield to reach 101 career points." },
           { name: "Owen Swanton", grade: "Jr.", note: "NEC All-Star. Scored the overtime winner against Gloucester." },
           { name: "Evan Morey", note: "NEC All-Star in goal, with a 16-save shutout of Triton." },
-          { name: "Thomas Fish", note: "Captain and winner of the MIAA Bruins Sportsmanship Award." },
-          { name: "Drew Godfried", note: "Captain and NEC All-Conference." },
+          { name: "Thomas Fish", note: "Captain and winner of the MIAA Bruins Sportsmanship Award. 4 goals and 9 assists." },
+          { name: "Drew Godfried", note: "Captain and NEC All-Conference. 3 goals and 17 assists from the blue line." },
           { name: "Connor Dembowski", grade: "So.", note: "Scored his first varsity goal against Winthrop, then two at Peabody." }
         ]
       },
@@ -462,17 +352,7 @@ const TEAMS = {
             "Salem Ice Center",
             "Grady Stickney had the only goal. Cody Standring made 32 saves for Danvers, and Amesbury's Vincenzo Foster stopped all 34 shots."
           ],
-          [
-            "2024-12-23",
-            1,
-            "Marblehead",
-            "NEC",
-            "L",
-            2,
-            3,
-            "Overtime · Bourque Arena",
-            "London McDonald won it for Marblehead on a breakaway 43 seconds into overtime."
-          ],
+          ["2024-12-23", 1, "Marblehead", "NEC", "L", 2, 3, "Overtime · Bourque Arena", "Danvers came back from two down on goals by Evan Petroccione and Cooper Dunham, and Seamus Cary was stopped on a penalty shot with under three minutes left. London McDonald won it 43 seconds into overtime. Cody Standring made 24 saves."],
           [
             "2024-12-26",
             0,
@@ -485,17 +365,7 @@ const TEAMS = {
             "Michael Spitz had four goals and an assist for Chelmsford in the first round of the Lions Cup."
           ],
           ["2024-12-28", 1, "Lowell Catholic", "Tournament", "T", 4, 4, "Lions Cup · Chelmsford Forum"],
-          [
-            "2024-12-30",
-            0,
-            "Beverly",
-            "NEC",
-            "W",
-            3,
-            2,
-            "Overtime · Bourque Arena",
-            "Cooper Dunham had a goal and an assist, and Gaven Cooper and Josh Henry also scored."
-          ],
+          ["2024-12-30", 0, "Beverly", "NEC", "W", 3, 2, "Overtime · Bourque Arena", "The first win of the season. Captain Josh Henry won it 1:42 into overtime, after Cooper Dunham and Gaven Cooper scored 43 seconds apart in the second period. Freshman Foster Bittner got the win in his first start."],
           ["2025-01-01", 0, "Stoneham", "Non-league", "L", 1, 4, "Stoneham Arena", "Four different Stoneham players scored."],
           [
             "2025-01-11",
@@ -509,7 +379,7 @@ const TEAMS = {
             "Seamus Cary had his first hat trick, and Colby Medeiros scored twice."
           ],
           ["2025-01-15", 0, "Essex Tech", "Non-league", "L", 1, 3, "Essex Sports Center", "Brady Leonard had a hat trick for Essex Tech, with Jaydan Vargas assisting on all three."],
-          ["2025-01-18", 0, "Peabody", "NEC", "T", 5, 5, "McVann-O'Keefe Rink"],
+          ["2025-01-18", 0, "Peabody", "NEC", "T", 5, 5, "McVann-O'Keefe Rink", "Captain Josh Henry scored three in a row to put Danvers up 5–3 before Peabody came back late. Gaven Cooper and Colby Medeiros also scored, Owen Swanton and Cooper Dunham had three assists each, and Cody Standring made 29 saves."],
           [
             "2025-01-23",
             1,
@@ -522,19 +392,9 @@ const TEAMS = {
             "Winthrop went ahead early in the third on a Nate Previte goal and added an empty-netter."
           ],
           ["2025-01-25", 1, "Masconomet", "NEC", "W", 6, 3, "Bourque Arena"],
-          ["2025-01-29", 0, "Gloucester", "NEC", "L", 1, 3, "Dorothy Talbot Rink", "Jackson Harnish, Giacomo Martell and Cade Cooper scored for Gloucester."],
+          ["2025-01-29", 0, "Gloucester", "NEC", "L", 1, 3, "Dorothy Talbot Rink", "Cooper Dunham tipped in a Gaven Cooper shot on the power play for Danvers' goal. Trey Marrone made 30 saves for Gloucester, 14 of them in the third period, and Cody Standring made 19."],
           ["2025-02-01", 1, "Littleton/Bromfield", "Non-league", "W", 5, 3, "Bourque Arena"],
-          [
-            "2025-02-05",
-            0,
-            "Bedford",
-            "Non-league",
-            "L",
-            1,
-            5,
-            "Edge Sports Center",
-            "Matthew Savage, Charlie Siciliano and James Nichol scored for Bedford."
-          ],
+          ["2025-02-05", 0, "Bedford", "Non-league", "L", 1, 5, "Edge Sports Center", "Seamus Cary scored in the first period, and it was a one-goal game until Bedford's three goals in the third. Cody Standring made 27 saves."],
           [
             "2025-02-08",
             0,
@@ -559,7 +419,7 @@ const TEAMS = {
             "Newburyport Bank Classic · Graf Rink",
             "First round of the Newburyport Bank Classic. Cody Standring made 21 saves for the shutout, Josh Henry scored twice, and Jake Langlais and Gaven Cooper had one each."
           ],
-          ["2025-02-19", 0, "Norwell", "Tournament", "W", 3, 0, "Newburyport Bank Classic championship · Graf Rink"],
+          ["2025-02-19", 0, "Norwell", "Tournament", "W", 3, 0, "Newburyport Bank Classic championship · Graf Rink", "A second straight shutout won Danvers the Newburyport Bank Classic's Fournier Division."],
           [
             "2025-02-27",
             1,
@@ -600,28 +460,34 @@ const TEAMS = {
         post: "Division 3 Round of 32 as the No. 13 seed: lost 3–0 to No. 20 West Springfield",
         captains: "Ty Langlais and Nick Anderson",
         allLeague: "Ty Langlais",
+        keyPlayers: [
+          { name: "Mike DeLisio", grade: "Sr.", note: "Team MVP. Led the Falcons with 14 goals and 20 assists." },
+          { name: "Cooper Dunham", grade: "So.", note: "27 points as a sophomore." },
+          { name: "Ty Langlais", grade: "Sr.", note: "Captain, a defenseman and NEC All-Conference. A hat trick against Everett/Revere." },
+          { name: "Braedyn Oteri", grade: "Sr.", note: "In goal: 31 saves in the 3–3 tie at Marblehead and a shutout of Swampscott." }
+        ],
         games: [
           ["2023-12-09", 0, "Littleton/Bromfield", "Non-league", "W", 5, 1, "O'Brien Arena"],
-          ["2023-12-13", 1, "Masconomet", "NEC", "W", 4, 2, "Bourque Arena"],
+          ["2023-12-13", 1, "Masconomet", "NEC", "W", 4, 2, "Bourque Arena", "Three goals in the third period won it for Danvers."],
           ["2023-12-16", 0, "Winthrop", "NEC", "L", 1, 7, "Larsen Rink"],
           ["2023-12-20", 1, "Lowell Catholic", "Non-league", "T", 4, 4, "Bourque Arena"],
-          ["2023-12-27", 1, "Triton/Pentucket", "Non-league", "L", 1, 3, "Chelmsford Forum"],
-          ["2023-12-29", 0, "Lowell Catholic", "Tournament", "T", 2, 2, "Lions Cup · Overtime · Chelmsford Forum"],
+          ["2023-12-27", 1, "Triton/Pentucket", "Non-league", "L", 1, 3, "Chelmsford Forum", "The first round of the Lions Cup in Chelmsford."],
+          ["2023-12-29", 0, "Lowell Catholic", "Tournament", "T", 2, 2, "Lions Cup · Overtime · Chelmsford Forum", "The Lions Cup consolation game. Down two, Danvers scored twice in the third period, the second by captain Mike DeLisio with 13 seconds left. Ty Langlais had the other, and Braedyn Oteri made 22 saves."],
           ["2024-01-03", 1, "Peabody", "NEC", "W", 6, 0, "Bourque Arena"],
           ["2024-01-06", 0, "Everett/Revere", "Non-league", "W", 8, 1, "Allied Veterans Rink"],
           ["2024-01-10", 1, "Marblehead", "NEC", "W", 3, 0, "Bourque Arena"],
-          ["2024-01-17", 0, "Essex Tech", "Non-league", "L", 1, 4, "Essex Sports Center"],
+          ["2024-01-17", 0, "Essex Tech", "Non-league", "L", 1, 4, "Essex Sports Center", "Cooper Dunham gave Danvers an early lead on the power play, but Brady Leonard scored twice for Essex Tech. Braedyn Oteri made 23 saves."],
           ["2024-01-20", 0, "Gloucester", "NEC", "L", 1, 2, "Dorothy Talbot Rink"],
           ["2024-01-24", 0, "Masconomet", "NEC", "W", 6, 5, "Valley Forum, Haverhill"],
-          ["2024-01-27", 1, "Swampscott", "NEC", "W", 6, 0, "Bourque Arena"],
+          ["2024-01-27", 1, "Swampscott", "NEC", "W", 6, 0, "Bourque Arena", "The annual J.J. Rosato Memorial Game. Nick Robinson scored twice, Mike DeLisio and Cooper Dunham each had a goal and an assist, and Thomas Fish and Liam Brooks also scored. Braedyn Oteri made 10 saves for the shutout."],
           ["2024-01-31", 1, "Winthrop", "NEC", "L", 1, 5, "Bourque Arena"],
-          ["2024-02-03", 1, "Everett/Revere", "Non-league", "W", 11, 3, "Bourque Arena"],
+          ["2024-02-03", 1, "Everett/Revere", "Non-league", "W", 11, 3, "Bourque Arena", "Defenseman Ty Langlais had a hat trick, and Liam Brooks had two goals and an assist. Josh Henry and Mike DeLisio each had a goal and two assists, and Jason Luti scored his first career goal."],
           ["2024-02-07", 0, "Beverly", "NEC", "W", 4, 1, "Bourque Arena"],
-          ["2024-02-10", 0, "Marblehead", "NEC", "T", 3, 3, "Rockett Arena"],
+          ["2024-02-10", 0, "Marblehead", "NEC", "T", 3, 3, "Rockett Arena", "Owen Swanton, Nick Robinson and Mike DeLisio scored, but Marblehead tied it with 9.9 seconds left. Braedyn Oteri made 31 saves."],
           ["2024-02-14", 0, "Gloucester", "NEC", "L", 3, 5, "Dorothy Talbot Rink"],
           ["2024-02-19", 1, "Wakefield", "Non-league", "W", 5, 4, "Bourque Arena"],
           ["2024-02-21", 1, "Beverly", "NEC", "W", 5, 2, "Bourque Arena"],
-          ["2024-02-29", 1, "West Springfield", "MIAA tournament", "L", 0, 3, "Round of 32 · Driscoll Arena"]
+          ["2024-02-29", 1, "West Springfield", "MIAA tournament", "L", 0, 3, "Round of 32 · Bourque Arena", "No. 13 Danvers outshot West Springfield 29–17 but couldn't beat goalie Troy Cashman. Braedyn Oteri made 16 saves."]
         ],
         awards: "Salem News all-stars: Mike DeLisio, Ty Langlais"
       }
@@ -999,20 +865,10 @@ const TEAMS = {
           ["2025-12-23", 1, "Medfield", "", "W", 4, 2, "Bourque Arena", "Zoie Abell broke a 2–2 tie in an upset of No. 13 Medfield."],
           ["2025-12-27", 1, "Wakefield", "", "W", 5, 2, "Bourque Arena", "Emily Tibbetts opened the scoring with an early goal."],
           ["2025-12-30", 0, "Wakefield", "", "L", 1, 2, "Stoneham Arena", "Olivia Raposa had a goal and an assist for Wakefield."],
-          ["2026-01-03", 1, "Gloucester", "", "W", 5, 2, "Bourque Arena", "Asuka Keough and Emily Tibbetts each had a goal and an assist, and Zoie Abell had two assists."],
-          [
-            "2026-01-07",
-            1,
-            "Medford/Malden",
-            "",
-            "W",
-            4,
-            2,
-            "Bourque Arena",
-            "Meredith Johnston had a goal and an assist, and Zoie Abell, Avery LeBlanc and Meghan Ryan also scored. Asuka Keough had two assists."
-          ],
+          ["2026-01-03", 1, "Gloucester", "", "W", 5, 2, "Bourque Arena", "Five Panthers scored. Asuka Keough and Emily Tibbetts each had a goal and an assist, Zoie Abell had two assists, and Morgan Linskey, Meredith Johnston and Victoria Deleon had the other goals."],
+          ["2026-01-07", 1, "Medford/Malden", "", "W", 4, 2, "Bourque Arena", "Avery LeBlanc's shorthanded goal in the second period was the winner. Meredith Johnston had a goal and an assist, Zoie Abell and Meghan Ryan also scored, and Asuka Keough had two assists."],
           ["2026-01-10", 1, "Newburyport", "", "W", 10, 1, "Bourque Arena"],
-          ["2026-01-14", 0, "Winthrop", "", "L", 1, 2, "Larsen Rink", "Reese Ferrara and Amelia Serino scored for Winthrop."],
+          ["2026-01-14", 0, "Winthrop", "", "L", 1, 2, "Larsen Rink", "Avery LeBlanc tied it with 6:10 left, but Winthrop scored two minutes later. Avery Mason made 21 saves."],
           ["2026-01-17", 0, "Masconomet", "", "W", 4, 2, "Kasabuski Arena", "Zoie Abell scored twice and Avery LeBlanc had two assists."],
           [
             "2026-01-19",
@@ -1025,17 +881,7 @@ const TEAMS = {
             "O'Brien Arena",
             "Riley Pimentel had the shutout for Winchester."
           ],
-          [
-            "2026-01-22",
-            1,
-            "Andover",
-            "",
-            "W",
-            5,
-            2,
-            "Bourque Arena",
-            "The co-op's first win in the Colleen Ritzer Memorial Game in five years. Asuka Keough had two goals and two assists, Avery LeBlanc four assists, and Meredith Johnston two goals and an assist."
-          ],
+          ["2026-01-22", 1, "Andover", "", "W", 5, 2, "Bourque Arena", "The co-op's first win in the Colleen Ritzer Memorial Game in five years. Asuka Keough had two goals and two assists, Avery LeBlanc four assists, and Meredith Johnston two goals and an assist. Ashley Freitas also scored."],
           [
             "2026-01-24",
             0,
@@ -1047,23 +893,13 @@ const TEAMS = {
             "McVann-O'Keefe Rink",
             "Asuka Keough scored both goals, each set up by Avery LeBlanc."
           ],
-          [
-            "2026-01-28",
-            0,
-            "Medford/Malden",
-            "",
-            "W",
-            6,
-            0,
-            "LoConte Rink",
-            "Meredith Johnston had a hat trick in the first period. Asuka Keough had a goal and two assists, and Avery LeBlanc had three assists."
-          ],
-          ["2026-01-31", 1, "Marblehead", "", "W", 6, 2, "Bourque Arena"],
-          ["2026-02-03", 1, "Stoneham/Wilmington", "", "W", 6, 1, "Bourque Arena"],
+          ["2026-01-28", 0, "Medford/Malden", "", "W", 6, 0, "LoConte Rink", "Meredith Johnston had a hat trick in the first period. Asuka Keough had a goal and two assists, Avery LeBlanc had three assists, and Ashley Freitas and Aubrey Kelleher also scored. Avery Mason had her second straight shutout."],
+          ["2026-01-31", 1, "Marblehead", "", "W", 6, 2, "Bourque Arena", "Meredith Johnston scored four times. Avery LeBlanc had a goal and an assist, Phoebe Allen also scored, and Asuka Keough had two assists."],
+          ["2026-02-03", 1, "Stoneham/Wilmington", "", "W", 6, 1, "Bourque Arena", "Senior Night. Meredith Johnston had a hat trick for the third straight game, and Zoie Abell and Mia Dugdale also scored."],
           ["2026-02-07", 0, "Newburyport", "", "W", 4, 2, "Graf Rink"],
-          ["2026-02-11", 1, "Winthrop", "", "W", 7, 1, "Bourque Arena", "Asuka Keough had a hat trick as the co-op clinched the league title."],
+          ["2026-02-11", 1, "Winthrop", "", "W", 7, 1, "Bourque Arena", "The co-op scored the last seven goals to clinch its first league title in nine years. Asuka Keough had a hat trick and two assists, and Avery LeBlanc, Meredith Johnston, Haylee Freeman and Morgan Linskey also scored."],
           ["2026-02-14", 0, "Melrose", "", "L", 3, 4, "Flynn Memorial Rink", "Grace Doyle had a hat trick for Melrose."],
-          ["2026-02-16", 0, "Woburn", "", "L", 1, 3, "O'Brien Arena", "Aislin Grammer, Nora Kennedy and Avery Tapp scored for Woburn."],
+          ["2026-02-16", 0, "Woburn", "", "L", 1, 3, "O'Brien Arena", "Asuka Keough scored in the last minute, and Avery Mason made 24 saves."],
           [
             "2026-02-26",
             0,
@@ -1082,7 +918,7 @@ const TEAMS = {
           { name: "Avery LeBlanc", grade: "So.", note: "NEHL All-Star and the playmaker, with four assists against Andover." },
           { name: "Meredith Johnston", grade: "Sr.", note: "NEHL All-Conference. A first-period hat trick at Medford." },
           { name: "Zoie Abell", note: "Broke a 2–2 tie in the upset of No. 13 Medfield." },
-          { name: "Ashley Freitas", note: "NEHL All-Star and the MIAA Bruins Sportsmanship Award." }
+          { name: "Ashley Freitas", note: "NEHL All-Star and the MIAA Bruins Sportsmanship Award. 3 goals and 10 assists." }
         ]
       },
       {
@@ -1135,17 +971,7 @@ const TEAMS = {
             "Breakaway Ice Center",
             "The Colleen Ritzer Memorial Game. Meredith Johnston scored twice, and Victoria Willington made 26 saves."
           ],
-          [
-            "2024-12-30",
-            0,
-            "Peabody/Lynnfield/North Reading",
-            "",
-            "L",
-            1,
-            5,
-            "McVann-O'Keefe Rink",
-            "Ava Buckley scored twice for Peabody/Lynnfield/North Reading."
-          ],
+          ["2024-12-30", 0, "Peabody/Lynnfield/North Reading", "", "L", 1, 5, "McVann-O'Keefe Rink", "Avery LeBlanc scored in the third period, set up by Bradie Arnold and Caroline Horn, and Victoria Willington made 29 saves."],
           [
             "2025-01-01",
             0,
@@ -1157,17 +983,7 @@ const TEAMS = {
             "Armstrong Arena",
             "Jordan Berry scored twice for Plymouth."
           ],
-          [
-            "2025-01-04",
-            0,
-            "Gloucester",
-            "",
-            "W",
-            3,
-            1,
-            "Dorothy Talbot Rink",
-            "Meredith Johnston scored twice, Emily Tibbetts had a first varsity goal, and Victoria Willington made 20 saves."
-          ],
+          ["2025-01-04", 0, "Gloucester", "", "W", 3, 1, "Dorothy Talbot Rink", "The first win of the season. Meredith Johnston broke a 1–1 tie with 6:55 left for her second goal, and Emily Tibbetts added her first varsity goal. Meg Ryan had two assists, and Victoria Willington made 20 saves."],
           [
             "2025-01-08",
             1,
@@ -1206,7 +1022,7 @@ const TEAMS = {
           ["2025-01-25", 1, "Peabody/Lynnfield/North Reading", "", "L", 0, 3, "Bourque Arena"],
           ["2025-01-29", 0, "Medford/Malden", "", "L", 1, 2, "LoConte Rink", "Alessandra Madarese had a goal and an assist for Medford/Malden."],
           ["2025-02-01", 0, "Marblehead", "", "W", 9, 3, "O'Keefe Center, Salem State", "Meredith Johnston and Bradie Arnold each had a hat trick."],
-          ["2025-02-05", 1, "Melrose", "", "W", 4, 3, "Overtime · Bourque Arena", "Morgan Linskey won it in overtime, and Asuka Keough scored twice."],
+          ["2025-02-05", 1, "Melrose", "", "W", 4, 3, "Overtime · Bourque Arena", "Morgan Linskey won it in overtime on an end-to-end rush. Asuka Keough scored twice, the second to tie it with under four minutes left, and Meredith Johnston had her 20th of the season."],
           [
             "2025-02-08",
             1,
@@ -1245,10 +1061,10 @@ const TEAMS = {
         ],
         note: "Open a game to read its story.",
         keyPlayers: [
-          { name: "Meredith Johnston", grade: "Jr.", note: "Hat tricks against Medford and at Marblehead." },
+          { name: "Meredith Johnston", grade: "Jr.", note: "At least 20 goals, with hat tricks against Medford and at Marblehead." },
           { name: "Bradie Arnold", note: "A hat trick in the 9–3 win at Marblehead." },
           { name: "Victoria Willington", grade: "Jr.", note: "In goal: shutouts of Medford and Marblehead." },
-          { name: "Asuka Keough", grade: "So.", note: "Two goals and an assist in the shutout of Marblehead." },
+          { name: "Asuka Keough", grade: "So.", note: "27 points in the regular season, the most on the North Shore." },
           { name: "Morgan Linskey", note: "The overtime winner against Melrose." }
         ]
       },
@@ -1262,18 +1078,18 @@ const TEAMS = {
           ["2023-12-13", 0, "Newburyport", "", "W", 8, 0, "Graf Rink"],
           ["2023-12-16", 1, "Marblehead", "", "W", 6, 1, "Bourque Arena"],
           ["2023-12-20", 0, "Medford/Malden", "", "W", 5, 2, "LoConte Rink"],
-          ["2023-12-23", 0, "Tewksbury/Methuen", "", "L", 0, 2, "Methuen High School Rink"],
+          ["2023-12-23", 0, "Tewksbury/Methuen", "", "L", 0, 2, "Methuen High School Rink", "Both goals came on the power play. Megan McGinnity made 21 saves."],
           ["2023-12-27", 0, "Shawsheen/Bedford/Lowell", "", "W", 5, 3, "Hallenborg Memorial Pavilion"],
           ["2023-12-30", 0, "Pope Francis", "", "L", 1, 5, "Amelia Park Rink"],
-          ["2024-01-06", 0, "Gloucester", "", "W", 5, 4, "Dorothy Talbot Rink"],
-          ["2024-01-07", 1, "Masconomet", "", "W", 4, 1, "Bourque Arena"],
+          ["2024-01-06", 0, "Gloucester", "", "W", 5, 4, "Dorothy Talbot Rink", "Captain Halle Greenleaf broke a 4–4 tie on a rebound with 1:04 left."],
+          ["2024-01-07", 1, "Masconomet", "", "W", 4, 1, "Bourque Arena", "Freshman Clara Cary had her first hat trick, all on the power play. Halle Greenleaf had a goal and two assists, and Morgan Linskey had three assists."],
           ["2024-01-20", 1, "Winthrop", "", "T", 2, 2, "Overtime · Bourque Arena"],
           ["2024-01-24", 1, "Shawsheen/Bedford/Lowell", "", "L", 2, 4, "Bourque Arena"],
           ["2024-01-27", 0, "Peabody/Lynnfield/North Reading", "", "L", 2, 5, "McVann-O'Keefe Rink"],
           ["2024-01-31", 1, "Newburyport", "", "W", 5, 1, "Bourque Arena"],
-          ["2024-02-03", 0, "Marblehead", "", "W", 5, 0, "Rockett Arena"],
+          ["2024-02-03", 0, "Marblehead", "", "W", 5, 0, "Rockett Arena", "Victoria Willington had a shutout in her first varsity start. Halle Greenleaf had two goals and an assist, Morgan Linskey scored twice, and Clara Cary had the other."],
           ["2024-02-07", 1, "Medford/Malden", "", "W", 7, 0, "Bourque Arena"],
-          ["2024-02-10", 0, "Masconomet", "", "W", 3, 1, "Valley Forum, Haverhill"],
+          ["2024-02-10", 0, "Masconomet", "", "W", 3, 1, "Valley Forum, Haverhill", "Meredith Johnston had a hat trick, with two in the third period to break a 1–1 tie."],
           ["2024-02-11", 1, "Andover", "", "L", 0, 3, "Bourque Arena"],
           ["2024-02-14", 1, "Gloucester", "", "W", 4, 2, "Bourque Arena"],
           ["2024-02-17", 0, "St. Mary's", "", "L", 2, 6, "Connery Memorial Arena"],

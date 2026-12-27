@@ -336,14 +336,14 @@ const TEAMS = {
         games: [
           ["2025-12-12", 0, "Marblehead and eight more teams", "NEC", null, null, null, "Multi-team meet"],
           ["2025-12-17", 1, "Masconomet", "NEC", "L", 37, 49, "", "Masconomet won the relay and the mile, 300, 600, 1000 and 2-mile."],
-          ["2025-12-29", 0, "Swampscott and eight more teams", "NEC", null, null, null, "Multi-team meet"],
+          ["2025-12-29", 0, "NEC Freshman/Sophomore meet", "NEC", "2nd", "56 pts", null, "Gloucester High · 2nd; Peabody won with 62", "Bennett Tenney won the hurdles (9.7). Zach Fultz was second (7.10) and Julian Capece third in the dash, Capece was second in the high jump, and the 4x200 relay was second."],
           ["2026-01-07", 0, "Gloucester and one more team", "NEC", null, null, null, "Multi-team meet"],
           ["2026-01-14", 0, "Peabody", "NEC", null, null, null, "No score on file"],
           ["2026-01-22", 1, "Salem", "NEC", null, null, null, "No score on file"],
           ["2026-01-28", 0, "Marblehead", "NEC", "L", 37, 45, ""],
           ["2026-01-31", 0, "NEC Championship", "NEC", "7th", "34 pts", null, "Reggie Lewis Center, Roxbury · 7th of 10; Marblehead won with 93"],
           ["2026-02-05", 1, "Beverly", "NEC", "L", 39, 47, ""],
-          ["2026-02-13", 0, "MIAA Division 4 Championship", "State", "13th", "13 pts", null, "The Track at New Balance, Boston"]
+          ["2026-02-13", 0, "MIAA Division 4 Championship", "State", "13th", "13 pts", null, "The Track at New Balance, Boston", "Zach Dunn was second in the 55 dash (6.59), Julian Capece fifth in the high jump (6-0) and Jack Curcuru eighth in the dash (6.81)."]
         ],
         photo: { src: "../images/teams/boys-indoor-track.jpg", caption: "The 2025–26 Danvers boys indoor track team. Photo: Danvers High School Athletics" },
         tiles: [["Record", "3–6", "Coach Tom Walsh"], ["Division 4 meet", "13th", "13 points · The Track at New Balance"], ["MSTCA ranking", "Unranked", "Not in the Division 4 top 10 (Jan. 28)"]],
@@ -679,14 +679,14 @@ const TEAMS = {
         games: [
           ["2025-12-12", 0, "Marblehead and eight more teams", "NEC", null, null, null, "Multi-team meet"],
           ["2025-12-17", 1, "Masconomet", "NEC", "L", 34, 52, ""],
-          ["2025-12-29", 0, "Salem and eight more teams", "NEC", null, null, null, "Multi-team meet"],
+          ["2025-12-29", 0, "NEC Freshman/Sophomore meet", "NEC", "4th", "34 pts", null, "Gloucester High · 4th; Peabody won with 113", "Ella Stefanek won the hurdles (10.3), Madyson Danish was second in the 1000 (3:28), and Flavia Locilento was third in the high jump and fourth in the 300 (47.28)."],
           ["2026-01-07", 0, "Gloucester and one more team", "NEC", null, null, null, "Multi-team meet"],
           ["2026-01-14", 0, "Peabody", "NEC", "L", 18, 68, "", "Ayanna Cirame won the 55-meter hurdles and the high jump for Peabody."],
           ["2026-01-22", 1, "Salem", "NEC", null, null, null, "No score on file"],
           ["2026-01-28", 0, "Marblehead", "NEC", "L", 32, 39, ""],
           ["2026-01-31", 0, "NEC Championship", "NEC", "6th", "43 pts", null, "Reggie Lewis Center, Roxbury · 6th of 10; Peabody won with 121"],
-          ["2026-02-05", 0, "Gloucester and two more teams", "NEC", null, null, null, "Multi-team meet"],
-          ["2026-02-14", 0, "MIAA Division 4 Championship", "State", "19th", "13 pts", null, "The Track at New Balance, Boston"]
+          ["2026-02-05", 0, "Beverly", "NEC", "L", 22, 64, "A meet with Gloucester and two more teams"],
+          ["2026-02-14", 0, "MIAA Division 4 Championship", "State", "19th", "13 pts", null, "The Track at New Balance, Boston", "Tess Ryan was third in the 55 dash (7.30), the 4x200 relay fifth (1:50.63) and Grace Conklin sixth in the 2-mile (11:58.46)."]
         ],
         photo: { src: "../images/teams/girls-indoor-track.jpg", caption: "The 2025–26 Danvers girls indoor track team. Photo: Danvers High School Athletics" },
         tiles: [["Record", "3–5–1", "Coach Erin St. Pierre"], ["Division 4 meet", "19th", "13 points · The Track at New Balance"], ["MSTCA ranking", "Unranked", "Not in the Division 4 top 10 (Jan. 22)"]],
@@ -694,7 +694,7 @@ const TEAMS = {
       },
       {
         season: "2024–25",
-        games: [["2024-12-30", 0, "NEC Freshman/Sophomore meet", "NEC", "4th", "49 pts", null, "Gloucester High · 4th of 10; Peabody won with 99"], ["2025-01-15", 1, "Peabody", "NEC", "L", 33, 48, ""], ["2025-01-22", 0, "Salem", "NEC", "W", 70, 0, ""], ["2025-01-30", 1, "Beverly", "NEC", null, null, null, "No score on file"], ["2025-02-09", 0, "NEC Championship", "NEC", "5th", "48 pts", null, "Reggie Lewis Center, Roxbury · 5th of 8; Peabody won with 80"], ["2025-02-15", 0, "MIAA Division 4 Championship", "State", "19th", "8 pts", null, "Reggie Lewis Center, Boston"]],
+        games: [["2024-12-30", 0, "NEC Freshman/Sophomore meet", "NEC", "4th", "49 pts", null, "Gloucester High · 4th of 10; Peabody won with 99"], ["2025-01-15", 1, "Peabody", "NEC", "L", 33, 48, ""], ["2025-01-15", 0, "Marblehead", "NEC", "L", 22, 55, "A tri-meet at Swampscott", "Sabina Sturgeon won the 300 and Grace Conklin the 2-mile."], ["2025-01-15", 0, "Swampscott", "NEC", "L", 29, 48, "A tri-meet at Swampscott", "Sabina Sturgeon won the 300, Grace Conklin the 2-mile and Ava Patch the 600."], ["2025-01-22", 0, "Salem", "NEC", "W", 70, 0, "", "Danvers won every event: Tess Ryan (dash), Ella Stefanek (hurdles), Sabina Sturgeon (300), Madyson Danish (600), Paige Sherman (1000), Emily Sullivan (2-mile), Flavia Locilento (high jump), Sabrina Stoney (shot put) and the 4x400 relay among them."], ["2025-01-30", 1, "Beverly", "NEC", null, null, null, "No score on file"], ["2025-02-09", 0, "NEC Championship", "NEC", "5th", "48 pts", null, "Reggie Lewis Center, Roxbury · 5th of 8; Peabody won with 80"], ["2025-02-15", 0, "MIAA Division 4 Championship", "State", "19th", "8 pts", null, "Reggie Lewis Center, Boston"]],
         tiles: [["Dual meets with scores", "1–1", "Of the meets on file"], ["NEC meet", "5th", "48 points · Reggie Lewis Center"], ["Division 4 meet", "19th", "8 points · Reggie Lewis Center"]],
         note: "Multi-team meets are scored by place, and some duals have no score on file.",
         awards: "Salem News all-star: Tess Ryan"

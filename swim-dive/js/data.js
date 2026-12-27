@@ -130,10 +130,10 @@ const TEAMS = {
         games: [
           ["2025-12-19", 0, "Masconomet", "NEC", "L", 74, 88, ""],
           ["2025-12-20", 0, "NEC Dive", "NEC", null, null, null, "7 teams"],
-          ["2026-01-06", 1, "Marblehead", "NEC", "L", 81, 92, "", "At the St. John's Prep pool, Marblehead won 92–81, with several Magicians swimming state-qualifying times."],
+          ["2026-01-06", 1, "Marblehead", "NEC", "L", 81, 92, "", "Senior Zach Cotter won the 100 freestyle (52.15) and 100 backstroke (59.27). Freshman Max Scott was second in the 500 freestyle (5:45.53) and 100 breaststroke (1:08.53)."],
           ["2026-01-11", 0, "NEC Dive", "NEC", null, null, null, "8 teams"],
-          ["2026-01-14", 1, "Swampscott", "NEC", "W", 88, 79, ""],
-          ["2026-01-19", 0, "Salem", "NEC", null, null, null, "No score on file"],
+          ["2026-01-14", 1, "Swampscott", "NEC", "W", 88, 79, "", "The first win of the season. Zach Cotter (50 freestyle, 100 backstroke) and Max Scott (100 freestyle, 100 breaststroke) won twice, Taylor Landry won the diving, and Danvers took the medley and 200 freestyle relays."],
+          ["2026-01-19", 0, "Salem", "NEC", "W", 92, 84, "", "Taylor Landry (diving, 50 freestyle) and Max Scott (200 individual medley, 100 breaststroke) won twice. Zach Cotter won the 100 freestyle, and Danvers took the 200 freestyle relay."],
           ["2026-01-23", 1, "Peabody", "NEC", "L", 88, 92, ""],
           ["2026-01-28", 0, "Gloucester", "NEC", null, null, null, "No score on file"],
           ["2026-01-30", 0, "NEC Dive Championships", "NEC", null, null, null, "7 teams"],
@@ -153,13 +153,13 @@ const TEAMS = {
         games: [
           ["2024-12-19", 1, "Beverly", "NEC", null, null, null, "No score on file"],
           ["2024-12-19", 1, "Peabody", "NEC", "L", 80, 102, ""],
-          ["2025-01-09", 1, "Masconomet", "NEC", "L", 81, 103, ""],
+          ["2025-01-09", 1, "Masconomet", "NEC", "L", 81, 103, "", "Zach Cotter won the 100 freestyle and 100 backstroke, Agnes Osminkin the 200 freestyle, eighth-grader Max Scott the 200 individual medley and Darius Chung the 50 freestyle."],
           ["2025-01-15", 0, "Swampscott", "NEC", "W", 94, 89, ""],
-          ["2025-01-16", 1, "Salem", "NEC", "W", 93, 57, ""],
+          ["2025-01-16", 1, "Salem", "NEC", "W", 93, 57, "", "Max Scott (100 and 200 freestyle) and Zach Cotter (200 individual medley, 100 backstroke) won twice. Darius Chung won the 50 freestyle, and Taylor Landry and Olivia Page went 1–2 in diving."],
           ["2025-01-21", 0, "Peabody", "NEC", "L", 84, 102, ""],
           ["2025-01-23", 0, "Marblehead", "NEC", "L", 75, 103, ""],
-          ["2025-01-24", 0, "NEC Championship meet", "NEC", "3rd", "601 pts", null, "Beverly · boys' and girls' points combined; 3rd of 7, behind Marblehead (1,138) and Masconomet (775)"],
-          ["2025-01-28", 1, "Gloucester", "NEC", "W", 95, 88, ""]
+          ["2025-01-24", 0, "NEC Championship meet", "NEC", "3rd", "601 pts", null, "Beverly · boys' and girls' points combined; 3rd of 7, behind Marblehead (1,138) and Masconomet (775)", "The Danvers boys were third with 319 points and the girls fifth with 282. Zach Cotter finished sixth overall."],
+          ["2025-01-28", 1, "Gloucester", "NEC", "W", 95, 88, "", "Danvers won the diving to pull out a close one."]
         ],
         allLeague: "Zachary Cotter, Max Scott",
         allStars: "Caleb Clark",
@@ -175,17 +175,17 @@ const TEAMS = {
       {
         season: "2023–24",
         games: [
-          ["2023-12-07", 1, "Beverly", "NEC", "W", 93, 65, ""],
+          ["2023-12-07", 1, "Beverly", "NEC", "W", 93, 65, "", "Danvers' first win over Beverly in more than five years. Zach Cotter won the 200 individual medley, Darius Chung the 50 freestyle, Agnes Osminkin the 100 freestyle, Allison O'Keefe the 100 backstroke and Brendan Lahr the diving. The Falcons also took the 200 medley and 200 freestyle relays."],
           ["2023-12-20", 1, "Marblehead", "NEC", "L", 74, 96, ""],
-          ["2024-01-03", 1, "Swampscott", "NEC", "W", 96, 82, ""],
+          ["2024-01-03", 1, "Swampscott", "NEC", "W", 96, 82, "", "Freshmen Agnes Osminkin (100 and 200 freestyle) and Maddie Martin (100 butterfly) led the way, and Zach Cotter won the 50 freestyle and 200 individual medley. Danvers also won the medley and 200 freestyle relays."],
           ["2024-01-10", 0, "Salem", "NEC", "W", 100, 66, ""],
           ["2024-01-17", 1, "Peabody", "NEC", "L", 83, 94, ""],
           ["2024-01-19", 0, "Masconomet", "NEC", "L", 85, 93, ""],
-          ["2024-01-23", 0, "Gloucester", "NEC", null, null, null, "No score on file"],
-          ["2024-01-30", 0, "NEC Championship meet", "NEC", "5th", "257 pts", null, "Girls' team standings · 5th of 8; Marblehead won with 515"]
+          ["2024-01-23", 0, "Gloucester", "NEC", "W", 96, 74, "", "Zach Cotter won the 200 individual medley and 100 freestyle, Agnes Osminkin the 200 freestyle and Maddie Martin the 100 breaststroke. Danvers won both relays."],
+          ["2024-01-30", 0, "NEC Championship meet", "NEC", "5th", "257 pts", null, "Girls' team standings · 5th of 8; Marblehead won with 515", "With the boys' and girls' points combined, Danvers was fourth with 454."]
         ],
         note: "The record counts the meets with a score.",
-        record: "3–3"
+        record: "4–3"
       }
     ],
     historyIntro: "A co-ed program with the 1991 Northeastern Conference championship, two NEC Male Swimmers of the Year in Graham Beck (2011) and Jared Casey (2019), and a coach, Meghan Beaulieu, twice named NEC Coach of the Year.",
@@ -195,7 +195,7 @@ const TEAMS = {
     seasons: [
       [2026, 2, 4, 0, "Meghan Beaulieu", "", "36th at the Division 2 state meet (6 points)"],
       [2025, 3, 4, 0, "", "", "40th at the Division 2 state meet (1 point)"],
-      [2024, 3, 3, 0, "", "", ""],
+      [2024, 4, 3, 0, "", "", ""],
       [2023, 1, 2, 0, "", "", ""],
       [2022, 4, 3, 0, "", "", "3rd at the NEC Championships"],
       [2020, null, null, null, "", "", "Raphael Hicaro and the 200 free relay at the Division 2 state meet"]
