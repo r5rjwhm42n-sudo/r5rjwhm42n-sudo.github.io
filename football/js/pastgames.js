@@ -25,7 +25,7 @@ window.PAST_GAMES = {
 "W",
 21,
 14,
-""
+"Kaio Borghardt ran for two touchdowns and Nate Wise had the other."
 ],
 [
 "2025-09-19",
@@ -35,7 +35,7 @@ window.PAST_GAMES = {
 "W",
 34,
 32,
-""
+"Zach Fultz ran for touchdowns of 60, 6 and 63 yards and blocked a punt that was returned for another. Reading's late onside kick came up short."
 ],
 [
 "2025-09-26",
@@ -45,7 +45,7 @@ window.PAST_GAMES = {
 "W",
 27,
 13,
-""
+"Zach Fultz scored four touchdowns."
 ],
 [
 "2025-10-03",
@@ -65,7 +65,7 @@ window.PAST_GAMES = {
 "L",
 7,
 43,
-""
+"Jack Fabiano ran for three touchdowns and Drew Gustafson threw three for Masconomet."
 ],
 [
 "2025-10-24",
@@ -75,7 +75,7 @@ window.PAST_GAMES = {
 "W",
 32,
 15,
-""
+"Zach Fultz ran for 157 yards and three touchdowns, and Jack Houston scored from 45 and 23 yards out."
 ],
 [
 "2025-10-31",
@@ -85,7 +85,7 @@ window.PAST_GAMES = {
 "W",
 21,
 7,
-""
+"Zach Fultz ran for 165 yards and two touchdowns, and Nate Wise added one."
 ],
 [
 "2025-11-07",
@@ -95,7 +95,7 @@ window.PAST_GAMES = {
 "L",
 20,
 36,
-""
+"Kevin Ozulumba scored three straight touchdowns for Ashland, one on a 95-yard interception return just before halftime. Zach Fultz and Matt Nikiforov scored in the third quarter to cut it to one score."
 ],
 [
 "2025-11-14",
@@ -115,7 +115,7 @@ window.PAST_GAMES = {
 "L",
 7,
 27,
-""
+"Jaylen Severino broke touchdown runs of 60 and 77 yards for Gloucester."
 ]
 ]
 },
@@ -151,7 +151,7 @@ window.PAST_GAMES = {
 "L",
 6,
 28,
-""
+"D'Von Burcy ran for three touchdowns for Reading, the last from 92 yards."
 ],
 [
 "2024-09-27",
@@ -171,7 +171,7 @@ window.PAST_GAMES = {
 "W",
 14,
 13,
-""
+"Owen Shanbar ran for 146 yards and both touchdowns, recovered a fumble and blocked the extra point that would have tied it."
 ],
 [
 "2024-10-11",
@@ -181,7 +181,7 @@ window.PAST_GAMES = {
 "L",
 7,
 35,
-""
+"Jack Fabiano ran for two touchdowns for Masconomet, which also scored on a blocked punt."
 ],
 [
 "2024-10-25",
@@ -191,7 +191,7 @@ window.PAST_GAMES = {
 "W",
 27,
 22,
-""
+"Owen Shanbar scored four touchdowns, the last a 99-yard kickoff return with 1:20 left to win it."
 ],
 [
 "2024-11-01",

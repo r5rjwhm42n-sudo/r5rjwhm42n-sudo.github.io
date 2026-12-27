@@ -201,9 +201,9 @@ const TEAMS = {
         allStars: "Kyle Sillars, Luca Tirella",
         games: [
           ["2025-12-12", 0, "Marblehead", "NEC", "L", 51, 58, ""],
-          ["2025-12-13", 1, "Bishop Fenwick", "Non-league", "L", 51, 63, "", "Rocco Cerrutti led the Shamrocks (1-1) to a non-league road win with 17 points. Damon Mataragas, Dean Cocchiola, and Jake Bellancini all added 11 points."],
+          ["2025-12-13", 1, "Bishop Fenwick", "Non-league", "L", 51, 63, "", "Rocco Cerrutti scored 17 for Bishop Fenwick, and three teammates had 11 each."],
           ["2025-12-17", 0, "Wakefield", "Non-league", "W", 63, 49, ""],
-          ["2025-12-19", 1, "Winthrop", "NEC", "W", 60, 56, "", "Senior Kyle Sillars scored 23 points to power the Falcons (2-2) to the Northeastern Conference triumph. Connor DiTomaso added 13 points and Randall Martin played solid defense and scored 11."],
+          ["2025-12-19", 1, "Winthrop", "NEC", "W", 60, 56, "", "Kyle Sillars scored 23 points, Connor DiTomaso 13 and Randall Martin 11."],
           [
             "2025-12-29",
             0,
@@ -213,9 +213,9 @@ const TEAMS = {
             72,
             70,
             "",
-            "Luca Tirella (19 points, 13 rebounds, 3 assists) notched a double-double and Kyle Sillars (19 points, 6 assists, 4 rebounds) played a solid all-around game for the visiting Falcons (3-2) in a Northeastern Lynch win."
+            "Luca Tirella had 19 points and 13 rebounds, and Kyle Sillars had 19 points and six assists."
           ],
-          ["2025-12-30", 1, "Salem Academy", "Non-league", "W", 58, 30, "", "The Falcons (4-2) captured the Gloucester Holiday Tournament thanks to the efforts of MVP Kyle Sillars, who finished with 19 points, 6 steals, and 5 assists."],
+          ["2025-12-30", 1, "Salem Academy", "Non-league", "W", 58, 30, "", "Danvers won the Gloucester Holiday Tournament. Kyle Sillars was the MVP, with 19 points, six steals and five assists in the final."],
           [
             "2026-01-05",
             1,
@@ -225,7 +225,7 @@ const TEAMS = {
             36,
             80,
             "",
-            "Jacob Klass scored a team-high 19 points, finishing 12 shy of 1,000 for his career. Danny Pierce added 14 points for the fifth-ranked Panthers (5-1) in a dominant Northeastern road win. Klass's next attempt at the scoring milestone is at home on Friday night against Salem."
+            "Jacob Klass scored 19 and Danny Pierce 14 for Beverly."
           ],
           ["2026-01-08", 0, "Masconomet", "NEC", "L", 43, 81, ""],
           [
@@ -237,7 +237,7 @@ const TEAMS = {
             48,
             76,
             "",
-            "The Witches (6-1) picked up a Northeastern win thanks to Elian Rodriguez (22 points, 8 assists, 6 rebounds), Cleto Deng (17 points, 10 rebounds), and Nathaniel Lane (15 points, 9 assists, 7 rebounds)."
+            "Elian Rodriguez had 22 points and eight assists for Salem, and Cleto Deng had 17 points and 10 rebounds."
           ],
           [
             "2026-01-16",
@@ -248,7 +248,7 @@ const TEAMS = {
             66,
             62,
             "",
-            "Senior Connor DiTomaso drilled a late 3-pointer to seal a Northeastern Lynch victory for the Falcons (5-5), their first win over Peabody (2-8) in over five years. Luca Tirella (20 points, 15 rebounds) and Kyle Sillars (23 points, 8 rebounds) were dominant."
+            "Danvers' first win over Peabody in more than five years. Connor DiTomaso hit a late three to seal it, Kyle Sillars scored 23, and Luca Tirella had 20 points and 15 rebounds."
           ],
           ["2026-01-20", 1, "Marblehead", "NEC", "L", 56, 71, "", "Sophomore Miguel Mendez scored 13 off the bench, and seniors Luca Tirella and Bubba Martin had 10 apiece as Danvers fell to 5–6."],
           [
@@ -260,7 +260,7 @@ const TEAMS = {
             70,
             47,
             "",
-            "Luca Tirella (16 points, 10 rebounds, 2 blocks) and Kyle Sillars (15 points 4 rebounds, 4 assists) led the way for the Falcons (6-6) as they soared to a Northeastern Lynch home win. Connor DiTomaso added 10 points with 5 assists and 3 rebounds."
+            "Luca Tirella had 16 points and 10 rebounds, Kyle Sillars scored 15, and Connor DiTomaso had 10 points and five assists."
           ],
           ["2026-01-26", 1, "Bishop Fenwick", "Non-league", null, null, null, "Cancelled"],
           [
@@ -272,7 +272,7 @@ const TEAMS = {
             52,
             89,
             "",
-            "Jacob Klass led all scorers with 25 points, Eli Landman scored 19, and Jack Ulirch (13 points) and Ben Doughty (12 points) reached double figures for the No. 13 Panthers (11-3, 8-2) in Northeastern Conference crossover action."
+            "Jacob Klass scored 25 and Eli Landman 19 for Beverly."
           ],
           [
             "2026-02-02",
@@ -283,11 +283,11 @@ const TEAMS = {
             57,
             60,
             "",
-            "Kam Conroy (9 points) drilled a go-ahead 3-point with eight seconds left to lift the host Sachems (6-7) to the Northeastern Conference win. Huey Jasama tossed in 17 points, Ryan Dupuy added 15, and Ryan Shea had 11."
+            "Saugus won it on Kam Conroy's three-pointer with eight seconds left. Huey Jasama led the Sachems with 17."
           ],
           ["2026-02-04", 1, "Essex Tech", "Non-league", "W", 65, 52, ""],
           ["2026-02-06", 1, "Masconomet", "NEC", "L", 43, 87, ""],
-          ["2026-02-09", 0, "Peabody", "NEC", "L", 44, 62, "", "Mark Mendonca was a factor on both ends of the court, finishing with 22 points, 5 assists, 4 rebounds, and 5 steals for the host Tanners (6-13) in the Northeastern triumph."],
+          ["2026-02-09", 0, "Peabody", "NEC", "L", 44, 62, "", "Mark Mendonca had 22 points and five steals for Peabody."],
           [
             "2026-02-12",
             1,
@@ -297,7 +297,7 @@ const TEAMS = {
             60,
             76,
             "",
-            "Connor Chiarello led the way for the Big Blue (14-4, 10-3) with 25 points, 5 boards, and 6 assists in a Northeastern Conference victory. Teddy O'Neill's 22 points and five assists and Cole Manning's 9 points off the bench were also crucial."
+            "Connor Chiarello scored 25 and Teddy O'Neill 22 for Swampscott."
           ],
           ["2026-02-15", 1, "Salem Academy", "Non-league", "W", 57, 48, ""],
           ["2026-02-17", 1, "Bishop Fenwick", "Non-league", "W", 64, 63, ""]
@@ -333,9 +333,9 @@ const TEAMS = {
             78,
             61,
             "",
-            "Kyle Sillars put up 18 points, 8 rebounds, and 6 assists, Kevin Ahearn contributed 18 points and 6 rebounds, and Zach Calabro added 15 points and 4 assists, powering the Falcons (1-1) to a non-league triumph."
+            "Kyle Sillars had 18 points, eight rebounds and six assists. Kevin Ahearn also scored 18, and Zach Calabro had 15."
           ],
-          ["2024-12-20", 0, "Winthrop", "NEC", "W", 58, 51, "", "Zachary Calabro scored 15 points and Kevin Ahearn tacked on another 10 to help seal a close Northeastern League win for the Falcons (2-1)."],
+          ["2024-12-20", 0, "Winthrop", "NEC", "W", 58, 51, "", "Zach Calabro scored 15 points and Kevin Ahearn had 10."],
           [
             "2024-12-23",
             0,
@@ -345,7 +345,7 @@ const TEAMS = {
             60,
             48,
             "",
-            "Kyle Sillars, Zach Calabro, and Luca Tirella each scored 11 points and Kevin Ahearn added 10, lifting the Falcons (3-1) to a non-league win. Edward Nyasembi had a game-high 17 points for Prospect Hill."
+            "Kyle Sillars, Zach Calabro and Luca Tirella each scored 11, and Kevin Ahearn had 10."
           ],
           ["2024-12-27", 1, "Salem Academy", "Non-league", "W", 52, 40, ""],
           ["2024-12-28", 0, "Gloucester", "Tournament", "L", 53, 67, ""],
@@ -358,7 +358,7 @@ const TEAMS = {
             65,
             79,
             "",
-            "Jacob Klass dropped 26 points, Isaac Saas posted 14 points and 16 rebounds, and freshman Connie Panda netted a career-high 12 points with five rebounds to lift the Panthers (6-2) in a Northeastern Conference victory."
+            "Jacob Klass scored 26 for Beverly, and Isaac Saas had 14 points and 16 rebounds."
           ],
           [
             "2025-01-06",
@@ -369,10 +369,10 @@ const TEAMS = {
             63,
             85,
             "",
-            "Junior point guard Jimmy Farrell fired in a career-high 31 points and junior forward Jamason Vella turned in a 22-point, 10-rebound double-double for the Chieftains (6-1, 3-0) in a Northeastern Conference win over the Falcons (5-3, 1-3)."
+            "Jimmy Farrell scored 31 for Masconomet, and Jamason Vella had 22 points and 10 rebounds."
           ],
           ["2025-01-09", 1, "Salem", "NEC", "L", 54, 65, ""],
-          ["2025-01-14", 0, "Peabody", "NEC", "L", 47, 59, "", "Jariel Tolentino had a team-high 26 points, 4 rebounds, and 3 assists for the Tanners (7-3) who notched their seventh straight victory in the Northeastern home win following an 0-3 start."],
+          ["2025-01-14", 0, "Peabody", "NEC", "L", 47, 59, "", "Jariel Tolentino scored 26 for Peabody, which won its seventh in a row."],
           ["2025-01-17", 0, "Marblehead", "NEC", "L", 57, 68, ""],
           ["2025-01-21", 0, "Gloucester", "NEC", "L", 47, 53, ""],
           [
@@ -384,7 +384,7 @@ const TEAMS = {
             63,
             90,
             "",
-            "Andrew Braganca posted a triple double with 19 points, 11 rebounds, 11 steals, and five assists, and Jacob Klass scored 13 of his 20 points in the first half the pace the Panthers (10-5) in NEC action."
+            "Andrew Braganca had a triple-double for Beverly: 19 points, 11 rebounds and 11 steals. Jacob Klass scored 20."
           ],
           ["2025-01-30", 1, "Saugus", "NEC", "W", 86, 59, ""],
           [
@@ -396,9 +396,9 @@ const TEAMS = {
             46,
             92,
             "",
-            "Devin O'Brien had a season-high 22 points (including four 3-pointers), scoring 19 in the first half, to go along with 8 rebounds. Thomas Denton and Jimmy Farrell each had 16 points for the Chieftains (15-1) in a blowout Northeastern home win."
+            "Devin O'Brien scored 22 for Masconomet, 19 of them in the first half."
           ],
-          ["2025-02-07", 1, "Peabody", "NEC", "L", 59, 71, "", "Jariel Tolentino scored 27 points and came up with four steals to help the Tanners (9-10) notch the Northeastern Conference win on the road. Jimmy Festa had a 15-point, 11-rebound double-double."],
+          ["2025-02-07", 1, "Peabody", "NEC", "L", 59, 71, "", "Jariel Tolentino scored 27 for Peabody, and Jimmy Festa had 15 points and 11 rebounds."],
           [
             "2025-02-11",
             0,
@@ -408,9 +408,9 @@ const TEAMS = {
             55,
             68,
             "",
-            "Junior guard Connor Chiarello broke the 1,000-point career barrier while leading the Big Blue (10-7, 8-3) to a Northeastern Conference win. Teddy O'Neill contributed with 21 points, and Noah Baskin netted 6 points off the bench."
+            "Swampscott's Connor Chiarello passed 1,000 career points, and Teddy O'Neill scored 21."
           ],
-          ["2025-02-14", 1, "Bishop Fenwick", "Non-league", "L", 55, 58, "", "Damon Mataragas led the Crusaders (7-10) with 18 points as they picked up a non-league road win. Nate Alder and Vincent Finocchio netted 11 each."],
+          ["2025-02-14", 1, "Bishop Fenwick", "Non-league", "L", 55, 58, "", "Damon Mataragas scored 18 for Bishop Fenwick."],
           ["2025-02-16", 1, "Salem Academy", "Non-league", "W", 64, 45, ""]
         ],
         note: "Open a game to read its story.",
@@ -852,7 +852,7 @@ const TEAMS = {
         allStars: "Kayda Brown, Annabel Boyd, Sienna Lynch",
         awards: "Angie Djoko, NEC Player of the Year and Boston Globe All-Scholastic · Dave Chisholm, NEC Coach of the Year · 19–2 is the school record",
         games: [
-          ["2025-12-12", 1, "Marblehead", "NEC", "W", 54, 25, "", "Captain Kayda Brown nailed three 3-pointers in an 11-point performance as the Falcons (1-0) soared to a Northeastern home win. Angie Djoko added 8 points, 6 rebounds and 3 steals."],
+          ["2025-12-12", 1, "Marblehead", "NEC", "W", 54, 25, "", "Kayda Brown hit three three-pointers and scored 11. Angie Djoko had eight points and six rebounds."],
           [
             "2025-12-18",
             0,
@@ -862,7 +862,7 @@ const TEAMS = {
             61,
             44,
             "",
-            "Anchoring the paint with 17 rebounds and 15 points, Angie Djoko powered the visiting Falcons (2-0) to a non-league victory. Sienna Lynch had a strong game in the backcourt, scoring 14 points and getting her teammates involved with 4 assists."
+            "Angie Djoko had 15 points and 17 rebounds, and Sienna Lynch had 14 points and four assists."
           ],
           [
             "2025-12-19",
@@ -873,7 +873,7 @@ const TEAMS = {
             65,
             23,
             "",
-            "A balanced attack led by captains Angie Djoko (13 points, 10 rebounds, 6 steals) and Kayda Brown (6 points, 6 rebounds, 3 assists) earned the visiting Falcons (3-0) a Northeastern win. Annabel Boyd (9 points, 4 assists), Avery Baril (9 points), Kendall Murphy (9 points), and Stella Shairs (8 points) were among 11 Winthrop scorers."
+            "Eleven Falcons scored. Angie Djoko had 13 points, 10 rebounds and six steals, and Annabel Boyd, Avery Baril and Kendall Murphy each had nine points."
           ],
           ["2025-12-29", 1, "Hamilton-Wenham", "Non-league", "L", 21, 26, "", "In the first round of the first Danvers Holiday Tournament, Hamilton-Wenham's box-and-one held the Falcons to four second-half points. Annabel Boyd and Angie Djoko had six points each."],
           ["2025-12-30", 1, "Essex Tech", "Non-league", "W", 38, 33, "", "The Falcons won the consolation game of the first Danvers Holiday Tournament."],
@@ -886,7 +886,7 @@ const TEAMS = {
             59,
             46,
             "",
-            "Angie Djoko amassed 10 of her 14 points in the second half, adding 10 rebounds and three steals for the visiting Falcons (4-1, 2-0) in a Northeastern Conference triumph over the Panthers (0-6, 0-2)."
+            "Angie Djoko had 14 points, 10 of them in the second half, and 10 rebounds."
           ],
           [
             "2026-01-08",
@@ -897,9 +897,9 @@ const TEAMS = {
             58,
             29,
             "",
-            "Senior Angie Djoko flirted with a triple-double, amassing a game-high 21 points, 20 rebounds, 8 steals, and 4 assists as the host Falcons (6-1) flew to a Northeastern victory. Annabel Boyd contributed with 13 points and five assists and Lila Flynn applied constant pressure on defense."
+            "Angie Djoko had 21 points, 20 rebounds, eight steals and four assists. Annabel Boyd had 13 points and five assists."
           ],
-          ["2026-01-13", 1, "Salem", "NEC", "W", 59, 10, "", "Freshman Stella Shairs (16 points, 7 rebounds, 5 steals) showed her two-way ability with a dominant showing for the Falcons (7-1) in a Northeastern home win."],
+          ["2026-01-13", 1, "Salem", "NEC", "W", 59, 10, "", "Stella Shairs, a freshman, had 16 points, seven rebounds and five steals."],
           [
             "2026-01-16",
             0,
@@ -909,7 +909,7 @@ const TEAMS = {
             57,
             52,
             "",
-            "Angie Djoko notched a double-double (22 points, 20 rebounds, 5 steals) while Annabel Boyd (11 points, 5 assists, 9 rebounds) anchored the defense for the Falcons (8-1, 6-0). Kayda Brown (7 points, 5 rebounds) and Sienna Lynch (6 points, 4 rebounds, 4 assists) chipped in for the Northeastern Conference road win."
+            "Angie Djoko had 22 points and 20 rebounds. Annabel Boyd had 11 points, nine rebounds and five assists, and Kayda Brown scored seven."
           ],
           [
             "2026-01-20",
@@ -920,7 +920,7 @@ const TEAMS = {
             47,
             29,
             "",
-            "Angie Djoko logged a double-double with 20 points and 14 rebounds and Annabel Boyd (12 points, 4 assists, 4 steals) knocked down a pair of 3-pointers down the stretch to give the visiting Falcons (9-1) the Northeastern win."
+            "Angie Djoko had 20 points and 14 rebounds, and Annabel Boyd scored 12, with two late threes."
           ],
           [
             "2026-01-21",
@@ -931,7 +931,7 @@ const TEAMS = {
             54,
             45,
             "",
-            "The Falcons (11-1) pulled away with tough second-half defense to earn their seventh-straight win in a non-league matchup. Angie Djoko (15 points, 14 rebounds), Kayda Brown (13 points, 6 boards), Annabel Boyd (9 points, 5 assists, 3 steals), Sienna Lynch (9 points, 6 rebounds), and Lila Flynn (6 points, 9 boards, 5 steals) all contributed."
+            "A seventh straight win. Angie Djoko had 15 points and 14 rebounds, Kayda Brown scored 13, and Annabel Boyd and Sienna Lynch had nine each."
           ],
           ["2026-01-23", 0, "Gloucester", "NEC", "W", 52, 38, "", "Another big second half kept Danvers unbeaten in the NEC at 11–1. Angie Djoko had 23 points and 9 rebounds, Annabel Boyd 12 points, and Sienna Lynch 8 points and 8 assists."],
           [
@@ -943,7 +943,7 @@ const TEAMS = {
             46,
             25,
             "",
-            "Kayda Brown (16 points, 6 rebounds) knocked down three 3-pointers for the Falcons (12-1) as they cruised to a non-league home win. Angie Djoko (9 points, 5 rebounds, 6 steals), Stella Shairs (7 points), and Kayla Moroney (5 points, 5 rebounds) contributed to the victory."
+            "Kayda Brown scored 16 with three three-pointers, and Angie Djoko had nine points and six steals."
           ],
           ["2026-01-30", 1, "Revere", "Non-league", null, null, null, "Cancelled"],
           [
@@ -955,7 +955,7 @@ const TEAMS = {
             47,
             19,
             "",
-            "Angie Djoko posted yet another big game with 24 points, 14 rebounds, and 6 steals for the No. 17 Falcons (13-1) in the Northeastern Lynch home victory. The high-pressure Danvers defense held Saugus (4-10) to 6 second-half points, led by Sienna Lynch (three blocks), Lila Flynn (four steals), and Kendall Murphy (three steals)."
+            "Angie Djoko had 24 points, 14 rebounds and six steals, and Danvers held Saugus to six points in the second half."
           ],
           [
             "2026-02-04",
@@ -966,7 +966,7 @@ const TEAMS = {
             38,
             35,
             "",
-            "Angie Djoko (16 points, 15 rebounds, 7 steals) posted a double-double for the Falcons (14-1) to hold on for the non-league road win. Sienna Lynch (11 points, six rebounds) and Annabel Boyd (6 points, four assists) helped out."
+            "Angie Djoko had 16 points, 15 rebounds and seven steals, and Sienna Lynch scored 11."
           ],
           [
             "2026-02-06",
@@ -977,7 +977,7 @@ const TEAMS = {
             59,
             19,
             "",
-            "Angie Djoko (21 points, 14 rebounds) and Annabel Boyd (12 points, 3 assists) powered the Falcons (15-1) to a 26-5 second-half run in a Northeastern Conference victory. Kendall Murphy posted 6 points, 7 rebounds, 6 assists, and 2 steals."
+            "Danvers won the second half 26–5. Angie Djoko had 21 points and 14 rebounds, and Annabel Boyd scored 12."
           ],
           [
             "2026-02-09",
@@ -988,7 +988,7 @@ const TEAMS = {
             52,
             28,
             "",
-            "Angie Djoko (27 points, 22 rebounds, 5 steals) dominated as the No. 15 Falcons (16-1) soared to a Northeastern Conference home victory to capture their first NEC title since 2019. Sienna Lynch (9 points, 3 assists, 3 steals) made a difference on the defensive end."
+            "The win clinched Danvers' first NEC title since 2019. Angie Djoko had 27 points and 22 rebounds."
           ],
           [
             "2026-02-12",
@@ -999,9 +999,9 @@ const TEAMS = {
             37,
             31,
             "",
-            "Angie Djoko (10 points, 12 rebounds) notched a double-double and Annabel Boyd added 10 points, 5 rebounds, and 5 assists for the visiting No. 15 Falcons (17-1, 12-0) in a Northeastern Lynch heavyweight fight."
+            "Angie Djoko had 10 points and 12 rebounds, and Annabel Boyd had 10 points, five rebounds and five assists."
           ],
-          ["2026-02-15", 1, "Beverly", "NEC", "W", 39, 36, "", "Angie Djoko posted 18 points and 12 rebounds for the No. 15 Falcons (18-1, 13-0) in a Northeastern Conference win. Kayda Brown added 12 points."],
+          ["2026-02-15", 1, "Beverly", "NEC", "W", 39, 36, "", "Angie Djoko had 18 points and 12 rebounds, and Kayda Brown scored 12."],
           [
             "2026-02-17",
             0,
@@ -1011,7 +1011,7 @@ const TEAMS = {
             50,
             36,
             "",
-            "The No. 17 Falcons (19-1, 13-0) closed out the best regular season in program history powered by a double-double from Angie Djoko (18 points, 12 rebounds). Sienna Lynch (10 points, 4 rebounds, 3 assists) and Annabel Boyd (6 points, 6 assists, 3 steals) chipped in."
+            "The best regular season in program history ended at 19–1. Angie Djoko had 18 points and 12 rebounds, and Sienna Lynch scored 10."
           ],
           [
             "2026-02-27",
@@ -1022,7 +1022,7 @@ const TEAMS = {
             48,
             51,
             "",
-            "Katelyn Troilo (25 points) had a 14-point fourth quarter, snagging a steal and free throw in the final seconds to lift the No. 12 Hornets (14-8) past No. 21 Danvers (19-2) and to a first-round home win."
+            "Katelyn Troilo scored 25 for Mansfield, 14 in the fourth quarter, and sealed it with a late steal and free throw."
           ]
         ],
         note: "Open a game to read its story.",
@@ -1058,7 +1058,7 @@ const TEAMS = {
             36,
             11,
             "",
-            "Kayda Brown led the team in scoring with 13 points and Jane Koulopoulos had six points as the Falcons (1-1) picked up a non-league win. Sienna Goldberg had five steals and four points in her first varsity game."
+            "Kayda Brown scored 13, and Sienna Goldberg had five steals in a varsity debut."
           ],
           [
             "2024-12-20",
@@ -1069,7 +1069,7 @@ const TEAMS = {
             41,
             40,
             "",
-            "Sophomores Kyla Moroney (16 points, 8 rebounds, 2 steals), Annabel Boyd (7 points, 4 assists, 3 steals), and Kendall Murphy (7 points, 4 assists, 2 steals) helped the Falcons (2-1) outlast Winthrop (1-2) on the road."
+            "Kyla Moroney had 16 points and eight rebounds, and Annabel Boyd and Kendall Murphy each had seven points and four assists."
           ],
           ["2024-12-23", 0, "Triton", "Non-league", "W", 45, 30, ""],
           ["2024-12-27", 1, "Hamilton-Wenham", "Non-league", "W", 47, 26, ""],
@@ -1077,13 +1077,13 @@ const TEAMS = {
           ["2025-01-03", 1, "Beverly", "NEC", null, null, null, "Cancelled"],
           ["2025-01-06", 0, "Masconomet", "NEC", "L", 24, 47, ""],
           ["2025-01-08", 0, "Hamilton-Wenham", "Non-league", "W", 39, 30, ""],
-          ["2025-01-09", 0, "Salem", "NEC", "W", 60, 9, "", "Making her first varsity start, Gianna Ferraro led the Falcons (7-2) to a Northeastern win with 6 points, 6 rebounds, 4 assists, and 3 steals."],
+          ["2025-01-09", 0, "Salem", "NEC", "W", 60, 9, "", "Gianna Ferraro had six points, six rebounds and four assists in a first varsity start."],
           ["2025-01-14", 1, "Peabody", "NEC", "L", 34, 39, ""],
           ["2025-01-17", 1, "Marblehead", "NEC", "L", 30, 31, ""],
           ["2025-01-21", 1, "Gloucester", "NEC", "W", 46, 40, ""],
           ["2025-01-23", 1, "Ipswich", "Non-league", "W", 52, 11, ""],
           ["2025-01-28", 0, "Beverly", "NEC", "W", 59, 31, ""],
-          ["2025-01-30", 0, "Saugus", "NEC", "L", 59, 72, "", "Junior Peyton DiBiasio scored 35 points and Ella Castle added a season-high 18 as the Sachems (10-5, 7-3) secured a Northeastern Lynch Division win."],
+          ["2025-01-30", 0, "Saugus", "NEC", "L", 59, 72, "", "Peyton DiBiasio scored 35 for Saugus, and Ella Castle had 18."],
           ["2025-02-04", 1, "Masconomet", "NEC", "L", 39, 42, ""],
           ["2025-02-07", 0, "Peabody", "NEC", "W", 48, 47, ""],
           ["2025-02-11", 1, "Swampscott", "NEC", "W", 58, 34, ""],

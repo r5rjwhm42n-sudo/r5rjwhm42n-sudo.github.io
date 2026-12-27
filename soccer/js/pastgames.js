@@ -16,7 +16,7 @@ window.PAST_GAMES = {
 "W",
 5,
 1,
-""
+"Lila Doucette scored four goals in the opener."
 ],
 [
 "2025-09-05",
@@ -26,7 +26,7 @@ window.PAST_GAMES = {
 "W",
 4,
 3,
-""
+"DeAnna Figueiredo finished a comeback with the winner off a Lila Doucette pass. Rylee Sullivan, Kaia Glover and Doucette had the others."
 ],
 [
 "2025-09-08",
@@ -36,7 +36,7 @@ window.PAST_GAMES = {
 "W",
 8,
 0,
-""
+"Lila Doucette scored three, Rylee Sullivan and Maddie Hanas two each, and Kaitlyn Rosa one."
 ],
 [
 "2025-09-10",
@@ -46,7 +46,7 @@ window.PAST_GAMES = {
 "W",
 2,
 1,
-""
+"Rylee Sullivan and Sabina Sturgeon scored six minutes apart in the first half."
 ],
 [
 "2025-09-15",
@@ -56,7 +56,7 @@ window.PAST_GAMES = {
 "L",
 0,
 2,
-""
+"Sophie Nelson and Brooke Hagerty scored for Masconomet."
 ],
 [
 "2025-09-17",
@@ -66,7 +66,7 @@ window.PAST_GAMES = {
 "W",
 8,
 0,
-""
+"Claudia Drakos had a hat trick."
 ],
 [
 "2025-09-19",
@@ -76,7 +76,7 @@ window.PAST_GAMES = {
 "L",
 1,
 3,
-""
+"Lucy Church had a goal and an assist for Marblehead."
 ],
 [
 "2025-09-24",
@@ -86,7 +86,7 @@ window.PAST_GAMES = {
 "W",
 3,
 0,
-""
+"Scoreless until the last 11 minutes, when Ali Doucette, Lila Doucette and Rylee Sullivan all scored. Emma Sutherland and DeAnna Figueiredo had two assists each."
 ],
 [
 "2025-09-29",
@@ -96,7 +96,7 @@ window.PAST_GAMES = {
 "T",
 1,
 1,
-""
+"Claudia Drakos tied it eight minutes into the second half."
 ],
 [
 "2025-10-06",
@@ -106,7 +106,7 @@ window.PAST_GAMES = {
 "W",
 4,
 2,
-""
+"Emma Sutherland scored twice, Maddie Hanas had a goal and an assist, and Rylee Sullivan also scored."
 ],
 [
 "2025-10-08",
@@ -116,7 +116,7 @@ window.PAST_GAMES = {
 "L",
 2,
 4,
-""
+"Violet Malinowski and Ava Wexler each scored twice for Masconomet."
 ],
 [
 "2025-10-11",
@@ -136,7 +136,7 @@ window.PAST_GAMES = {
 "W",
 4,
 2,
-""
+"In wind and rain, Rylee Sullivan had a goal and two assists. DeAnna Figueiredo and Addi McCarty also scored, and Kaia Glover had the winner."
 ],
 [
 "2025-10-15",
@@ -146,7 +146,7 @@ window.PAST_GAMES = {
 "L",
 1,
 4,
-""
+"Callie Gilmore scored twice for Marblehead."
 ],
 [
 "2025-10-18",
@@ -156,7 +156,7 @@ window.PAST_GAMES = {
 "T",
 3,
 3,
-""
+"Rylee Sullivan had her first hat trick, and Danvers qualified for the state tournament for the 34th straight year."
 ],
 [
 "2025-10-20",
@@ -166,7 +166,7 @@ window.PAST_GAMES = {
 "W",
 6,
 0,
-""
+"Six players scored: Rylee Sullivan, Lila Doucette, Emma Sutherland, Claudia Drakos, Flavia Locilento and Addi McCarty."
 ],
 [
 "2025-10-25",
@@ -176,7 +176,7 @@ window.PAST_GAMES = {
 "L",
 1,
 6,
-""
+"Elle Santos and Alicia Schneider each scored twice for top-ranked Bishop Feehan."
 ],
 [
 "2025-10-28",
@@ -186,7 +186,7 @@ window.PAST_GAMES = {
 "W",
 1,
 0,
-""
+"Rylee Sullivan scored the only goal, and Taylor Landry made seven saves."
 ],
 [
 "2025-11-03",
@@ -196,7 +196,7 @@ window.PAST_GAMES = {
 "W",
 6,
 0,
-""
+"Rylee Sullivan had two goals and two assists."
 ],
 [
 "2025-11-05",
@@ -206,7 +206,7 @@ window.PAST_GAMES = {
 "L",
 0,
 1,
-""
+"Aoife Tykulsky scored late to end Danvers' season."
 ]
 ]
 },
@@ -222,7 +222,7 @@ window.PAST_GAMES = {
 "W",
 2,
 0,
-""
+"Georgia Prouty scored both goals."
 ],
 [
 "2024-09-06",
@@ -232,7 +232,7 @@ window.PAST_GAMES = {
 "W",
 3,
 1,
-""
+"Georgia Prouty had a hat trick in the first half, and Lila Doucette stood out on defense."
 ],
 [
 "2024-09-09",
@@ -242,7 +242,7 @@ window.PAST_GAMES = {
 "W",
 8,
 1,
-""
+"Georgia Prouty had three goals and an assist, and Brooke Wynott scored twice."
 ],
 [
 "2024-09-12",
@@ -252,7 +252,7 @@ window.PAST_GAMES = {
 "W",
 9,
 0,
-""
+"Lila Doucette scored three times in the first half."
 ],
 [
 "2024-09-17",
@@ -262,7 +262,7 @@ window.PAST_GAMES = {
 "L",
 1,
 3,
-""
+"Claudia Drakos tied it with 13 minutes left off a Georgia Prouty pass, but Cate Shaffer put Masconomet back ahead six minutes later."
 ],
 [
 "2024-09-20",
@@ -272,7 +272,7 @@ window.PAST_GAMES = {
 "W",
 3,
 1,
-""
+"Georgia Prouty scored twice."
 ],
 [
 "2024-09-23",
@@ -282,7 +282,7 @@ window.PAST_GAMES = {
 "W",
 3,
 0,
-""
+"Georgia Prouty, Maddie Hanas and Lila Doucette scored."
 ],
 [
 "2024-09-25",
@@ -292,7 +292,7 @@ window.PAST_GAMES = {
 "T",
 1,
 1,
-""
+"Emma Sutherland scored off a Georgia Prouty pass. Peabody's keeper stopped a penalty kick to keep it tied."
 ],
 [
 "2024-09-30",
@@ -302,7 +302,7 @@ window.PAST_GAMES = {
 "W",
 3,
 1,
-""
+"Coach Jimmy Hinchion's 400th win. Georgia Prouty, Brooke Wynott and Emma Sutherland scored."
 ],
 [
 "2024-10-02",
@@ -322,7 +322,7 @@ window.PAST_GAMES = {
 "W",
 2,
 1,
-""
+"Lila Doucette and DeAnna Figueiredo scored, and the win clinched a state tournament spot."
 ],
 [
 "2024-10-07",
@@ -332,7 +332,7 @@ window.PAST_GAMES = {
 "T",
 2,
 2,
-""
+"Lila Doucette tied it with five minutes left. DeAnna Figueiredo had the first goal, and Georgia Prouty had two assists."
 ],
 [
 "2024-10-09",
@@ -342,7 +342,7 @@ window.PAST_GAMES = {
 "L",
 0,
 6,
-""
+"Violet Malinowski scored three times off the bench for Masconomet."
 ],
 [
 "2024-10-12",
@@ -352,7 +352,7 @@ window.PAST_GAMES = {
 "T",
 4,
 4,
-""
+"Danvers trailed 4–0 in the first half on senior night and came all the way back. Georgia Prouty had a hat trick and Kaia Glover scored the other."
 ],
 [
 "2024-10-14",
@@ -362,7 +362,7 @@ window.PAST_GAMES = {
 "W",
 4,
 1,
-""
+"Georgia Prouty scored twice, and Lila Doucette had a goal and an assist."
 ],
 [
 "2024-10-16",
@@ -382,7 +382,7 @@ window.PAST_GAMES = {
 "W",
 5,
 1,
-""
+"Georgia Prouty had four goals and set up the fifth, by Maddie Hanas."
 ],
 [
 "2024-10-26",
@@ -392,7 +392,7 @@ window.PAST_GAMES = {
 "L",
 0,
 5,
-""
+"Makena Hammond and Sydney Freese each scored twice for Brookline."
 ],
 [
 "2024-11-05",
@@ -402,7 +402,7 @@ window.PAST_GAMES = {
 "W",
 2,
 1,
-""
+"Georgia Prouty scored both goals, the second in the 87th minute to win it in overtime. Addi McCarty set it up."
 ],
 [
 "2024-11-08",
@@ -412,7 +412,7 @@ window.PAST_GAMES = {
 "W",
 3,
 1,
-""
+"Georgia Prouty scored 45 seconds in and finished with her fifth hat trick of the season."
 ],
 [
 "2024-11-13",
@@ -422,7 +422,7 @@ window.PAST_GAMES = {
 "L",
 3,
 5,
-""
+"Georgia Prouty had two points to reach 146, the most in school history. Lila Doucette also scored."
 ]
 ]
 },
@@ -902,7 +902,7 @@ null,
 "L",
 1,
 5,
-""
+"Connor Sullivan had a goal and three assists for Beverly."
 ],
 [
 "2025-09-08",
@@ -912,7 +912,7 @@ null,
 "W",
 5,
 1,
-""
+"Luca Tirella scored twice, the first in the opening minute."
 ],
 [
 "2025-09-10",
@@ -922,7 +922,7 @@ null,
 "W",
 2,
 1,
-""
+"Luca Tirella and Gianluca Locilento scored in the first half."
 ],
 [
 "2025-09-15",
@@ -942,7 +942,7 @@ null,
 "W",
 8,
 5,
-""
+"Luca Tirella had four goals, Gianluca Locilento two, and Connor DiTomaso three assists."
 ],
 [
 "2025-09-19",
@@ -962,7 +962,7 @@ null,
 "W",
 4,
 0,
-""
+"Connor DiTomaso had a goal and an assist."
 ],
 [
 "2025-09-26",
@@ -982,7 +982,7 @@ null,
 "L",
 0,
 5,
-""
+"Daniel Silva scored three for unbeaten Beverly."
 ],
 [
 "2025-10-03",
@@ -1032,7 +1032,7 @@ null,
 "W",
 6,
 1,
-""
+"Luca Tirella scored four goals and Gianluca Locilento had three assists."
 ],
 [
 "2025-10-20",
@@ -1042,7 +1042,7 @@ null,
 "L",
 0,
 1,
-""
+"Nick Stein scored the only goal."
 ],
 [
 "2025-10-25",
@@ -1088,7 +1088,7 @@ null,
 "L",
 1,
 2,
-""
+"Peabody came from behind on goals by Malachi Roberts and Osama Mishal."
 ],
 [
 "2024-09-06",
@@ -1098,7 +1098,7 @@ null,
 "L",
 2,
 5,
-""
+"Daniel Silva had three goals and an assist for Beverly."
 ],
 [
 "2024-09-09",
@@ -1158,7 +1158,7 @@ null,
 "L",
 1,
 2,
-""
+"Osama Mishal scored both Peabody goals."
 ],
 [
 "2024-09-27",
@@ -1178,7 +1178,7 @@ null,
 "L",
 1,
 3,
-""
+"Daniel Silva scored twice for Beverly, and Connor Sullivan had a goal and two assists."
 ],
 [
 "2024-10-04",
@@ -1228,7 +1228,7 @@ null,
 "L",
 2,
 4,
-""
+"Four Marblehead players scored, led by Ilan Druker with a goal and two assists."
 ],
 [
 "2024-10-18",
@@ -1248,7 +1248,7 @@ null,
 "W",
 1,
 0,
-""
+"Drew Godfried scored in the final minute, and Zach Cotter had the shutout."
 ],
 [
 "2024-10-26",

@@ -15,7 +15,7 @@ window.PAST_GAMES = {
 "L",
 0,
 5,
-""
+"Alyssa Norden scored twice for St. Mary's."
 ],
 [
 "2025-09-04",
@@ -25,7 +25,7 @@ window.PAST_GAMES = {
 "L",
 0,
 7,
-""
+"Abbie Poole and Natalie Ramcharan each scored three for Malden Catholic."
 ],
 [
 "2025-09-05",
@@ -65,7 +65,7 @@ window.PAST_GAMES = {
 "W",
 4,
 0,
-""
+"First win of the season. Kyla Moroney had a hat trick, and Addie Moore scored off a Liv Henry pass."
 ],
 [
 "2025-09-18",
@@ -75,7 +75,7 @@ window.PAST_GAMES = {
 "W",
 6,
 1,
-""
+"Kyla Moroney had her second hat trick in three days."
 ],
 [
 "2025-09-29",
@@ -85,7 +85,7 @@ window.PAST_GAMES = {
 "W",
 1,
 0,
-""
+"Addie Moore scored the only goal."
 ],
 [
 "2025-09-30",
@@ -115,7 +115,7 @@ window.PAST_GAMES = {
 "L",
 0,
 6,
-""
+"Ava Gauvain had a hat trick for Masconomet."
 ],
 [
 "2025-10-10",
@@ -155,7 +155,7 @@ window.PAST_GAMES = {
 "W",
 2,
 1,
-""
+"Kyla Moroney and Mia Calabro scored, and Molly Verhoosky made six saves."
 ],
 [
 "2025-10-20",
@@ -175,7 +175,7 @@ window.PAST_GAMES = {
 "L",
 0,
 3,
-""
+"Ava Gauvain scored twice for Masconomet."
 ],
 [
 "2025-10-23",
@@ -185,7 +185,7 @@ window.PAST_GAMES = {
 "L",
 1,
 2,
-""
+"Ava Poire and Ella McCarthy scored for Ipswich."
 ]
 ]
 },
@@ -201,7 +201,7 @@ window.PAST_GAMES = {
 "L",
 0,
 6,
-""
+"Grace McLaughlin made 11 saves."
 ],
 [
 "2024-09-05",
@@ -221,7 +221,7 @@ window.PAST_GAMES = {
 "L",
 0,
 4,
-""
+"Abby Kent had two goals and an assist for Manchester Essex."
 ],
 [
 "2024-09-10",
@@ -241,7 +241,7 @@ window.PAST_GAMES = {
 "L",
 0,
 1,
-""
+"Swampscott scored the only goal off a corner with four minutes left."
 ],
 [
 "2024-09-17",
@@ -251,7 +251,7 @@ window.PAST_GAMES = {
 "L",
 1,
 7,
-""
+"Ava Cannon had a hat trick for Beverly."
 ],
 [
 "2024-09-18",
@@ -261,7 +261,7 @@ window.PAST_GAMES = {
 "L",
 0,
 3,
-""
+"Ava Korisianos scored twice for St. Mary's."
 ],
 [
 "2024-09-20",
@@ -271,7 +271,7 @@ window.PAST_GAMES = {
 "W",
 1,
 0,
-""
+"Mia Lewis scored off an Emma Cross pass, and Grace McLaughlin made four saves for the shutout."
 ],
 [
 "2024-09-24",
@@ -291,7 +291,7 @@ window.PAST_GAMES = {
 "L",
 1,
 3,
-""
+"Mia Juliano scored twice for Masconomet."
 ],
 [
 "2024-10-01",
@@ -301,7 +301,7 @@ window.PAST_GAMES = {
 "W",
 4,
 1,
-""
+"Liv Henry and Emma Cross each had a goal and an assist, and Grace McLaughlin made seven saves."
 ],
 [
 "2024-10-04",
@@ -311,7 +311,7 @@ window.PAST_GAMES = {
 "W",
 2,
 1,
-""
+"Lily Patterson scored the winner off a rebound with 6:30 left. Emma Cross had the first goal, set up by Mia Lewis."
 ],
 [
 "2024-10-08",
@@ -321,7 +321,7 @@ window.PAST_GAMES = {
 "T",
 2,
 2,
-""
+"Addie Moore and Kyla Moroney scored in the fourth quarter to erase a 2–0 deficit."
 ],
 [
 "2024-10-11",
@@ -331,7 +331,7 @@ window.PAST_GAMES = {
 "T",
 0,
 0,
-""
+"Grace McLaughlin made six saves, and Alli McGinnity and Caroline Horn stopped shots on defense."
 ],
 [
 "2024-10-15",
@@ -351,7 +351,7 @@ window.PAST_GAMES = {
 "W",
 3,
 0,
-""
+"Mia Lewis had a goal and an assist, and Grace McLaughlin made six saves."
 ],
 [
 "2024-10-22",
@@ -371,7 +371,7 @@ window.PAST_GAMES = {
 "L",
 0,
 2,
-""
+"Olivia Tsoukalas and Savannah Stevens scored for Masconomet."
 ]
 ]
 },

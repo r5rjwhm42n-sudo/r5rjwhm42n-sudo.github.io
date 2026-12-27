@@ -109,7 +109,7 @@ TEAMS.boys.past.push(...[
     "L",
     2,
     6,
-    "O'Keefe Athletic Center Salem State"
+    "O'Keefe Center, Salem State"
    ],
    [
     "2023-01-18",
@@ -209,7 +209,7 @@ TEAMS.boys.past.push(...[
     "L",
     3,
     4,
-    "O'Keefe Athletic Center Salem State · Swampscott wins in OT"
+    "O'Keefe Center, Salem State · Overtime"
    ],
    [
     "2023-03-01",
@@ -251,7 +251,7 @@ TEAMS.boys.past.push(...[
     "W",
     6,
     0,
-    "Tsongas Center · LOWELL HOLIDAY CLASSIC"
+    "Tsongas Center · Lowell Holiday Classic"
    ],
    [
     "2021-12-15",
@@ -676,7 +676,7 @@ TEAMS.boys.past.push(...[
     "L",
     1,
     5,
-    "Chelmsford Forum · Lions Cup Chelmsford Tournament"
+    "Chelmsford Forum · Lions Cup"
    ],
    [
     "2020-01-04",
@@ -949,7 +949,7 @@ TEAMS.boys.past.push(...[
     "L",
     0,
     3,
-    "O'Keefe Athletic Center Salem State"
+    "O'Keefe Center, Salem State"
    ],
    [
     "2019-01-26",
@@ -2033,7 +2033,7 @@ TEAMS.girls.past.push(...[
     "W",
     3,
     1,
-    "O'Keefe Athletic Center Salem State"
+    "O'Keefe Center, Salem State"
    ],
    [
     "2022-12-21",
@@ -2755,7 +2755,7 @@ TEAMS.girls.past.push(...[
     "W",
     3,
     0,
-    "O'Keefe Athletic Center Salem State"
+    "O'Keefe Center, Salem State"
    ],
    [
     "2020-02-08",
@@ -2886,7 +2886,7 @@ TEAMS.girls.past.push(...[
     "L",
     0,
     6,
-    "O'Keefe Athletic Center Salem State"
+    "O'Keefe Center, Salem State"
    ],
    [
     "2019-01-16",
@@ -3249,7 +3249,7 @@ TEAMS.girls.past.push(...[
     "W",
     5,
     3,
-    "TBD"
+    ""
    ],
    [
     "2016-12-23",
@@ -3259,7 +3259,7 @@ TEAMS.girls.past.push(...[
     "W",
     4,
     0,
-    "TBD · Colleen Ritzer Memorial"
+    "Colleen Ritzer Memorial Game"
    ],
    [
     "2016-12-27",
@@ -3289,7 +3289,7 @@ TEAMS.girls.past.push(...[
     "W",
     6,
     1,
-    "TBD"
+    ""
    ],
    [
     "2017-01-13",
@@ -3450,7 +3450,7 @@ TEAMS.girls.past.push(...[
     "W",
     4,
     2,
-    "TBA"
+    ""
    ],
    [
     "2014-12-20",
@@ -3480,7 +3480,7 @@ TEAMS.girls.past.push(...[
     "W",
     8,
     1,
-    "TBA"
+    ""
    ],
    [
     "2015-01-04",

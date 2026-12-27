@@ -636,7 +636,7 @@ const TEAMS = {
           ["2025-12-17", 1, "Masconomet", "NEC", "L", 34, 52, ""],
           ["2025-12-29", 0, "Salem and eight more teams", "NEC", null, null, null, "Multi-team meet"],
           ["2026-01-07", 0, "Gloucester and one more team", "NEC", null, null, null, "Multi-team meet"],
-          ["2026-01-14", 0, "Peabody", "NEC", "L", 18, 68, "", "Ayanna Cirame won both the 55-meter hurdles and the high jump for the Tanners (3-0) in the Northeastern win."],
+          ["2026-01-14", 0, "Peabody", "NEC", "L", 18, 68, "", "Ayanna Cirame won the 55-meter hurdles and the high jump for Peabody."],
           ["2026-01-22", 1, "Salem", "NEC", null, null, null, "No score on file"],
           ["2026-01-28", 0, "Marblehead", "NEC", "L", 32, 39, ""],
           ["2026-01-31", 0, "NEC Championship", "NEC", "6th", "43 pts", null, "Reggie Lewis Center, Roxbury · 6th of 10; Peabody won with 121"],

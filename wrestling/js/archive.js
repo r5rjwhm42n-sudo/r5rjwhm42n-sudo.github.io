@@ -17,7 +17,7 @@ TEAMS["varsity"].past.push(...[
     "W",
     52,
     24,
-    "Marblehead High School Gym/Field House"
+    "Marblehead High School"
    ],
    [
     "2022-12-20",
@@ -47,7 +47,7 @@ TEAMS["varsity"].past.push(...[
     null,
     null,
     null,
-    "Concord Carlisle High School CC Upper Grass · Multi-team meet"
+    "Concord-Carlisle High School · Multi-team meet"
    ],
    [
     "2023-01-17",
@@ -77,7 +77,7 @@ TEAMS["varsity"].past.push(...[
     "L",
     36,
     45,
-    "Essex Tech JV Field Gym"
+    "Essex Tech"
    ]
   ],
   "note": "Tournaments are scored for individuals; several duals have no score on file."
@@ -98,7 +98,7 @@ TEAMS["varsity"].past.push(...[
     null,
     null,
     null,
-    "Tyngsboro High School Gym · Multi-team meet"
+    "Tyngsborough High School · Multi-team meet"
    ],
    [
     "2021-12-30",
@@ -108,7 +108,7 @@ TEAMS["varsity"].past.push(...[
     "L",
     33,
     45,
-    "Melrose HS Marcoux Gym"
+    "Marcoux Gym, Melrose High School"
    ],
    [
     "2022-01-12",
@@ -128,7 +128,7 @@ TEAMS["varsity"].past.push(...[
     null,
     null,
     null,
-    "Concord Carlisle High School CC Upper Grass · Multi-team meet"
+    "Concord-Carlisle High School · Multi-team meet"
    ],
    [
     "2022-01-20",
@@ -148,7 +148,7 @@ TEAMS["varsity"].past.push(...[
     "W",
     54,
     30,
-    "Triton Regional High School Triton Court 2"
+    "Triton Regional High School"
    ]
   ],
   "note": "Tournaments are scored for individuals; several duals have no score on file."

@@ -5,16 +5,16 @@ window.PAST_GAMES = {
 "seasons": {
 "2025": {
 "record": "8–9–1",
-"note": "",
+"note": "These results add up to 7–10–1. The school lists the season as 8–9–1.",
 "rows": [
 [
 "2025-08-25",
 0,
 "Peabody",
 "",
-"L",
-11.5,
+"W",
 60.5,
+11.5,
 ""
 ],
 [
@@ -23,9 +23,9 @@ window.PAST_GAMES = {
 "Bishop Fenwick",
 "",
 "W",
-171,
 180,
-"Stroke play: team totals, low score wins"
+171,
+"Points match: the higher total wins."
 ],
 [
 "2025-08-27",
@@ -35,16 +35,16 @@ window.PAST_GAMES = {
 "L",
 31,
 41,
-""
+"Drew Murphy's 37 was the low round for Beverly at Beverly Golf & Tennis Club."
 ],
 [
 "2025-08-28",
 0,
 "Gloucester",
 "",
-"W",
-42,
+"L",
 28,
+42,
 ""
 ],
 [
@@ -52,9 +52,9 @@ window.PAST_GAMES = {
 1,
 "Essex Tech",
 "",
-"L",
-32,
+"W",
 40,
+32,
 ""
 ],
 [
@@ -62,9 +62,9 @@ window.PAST_GAMES = {
 1,
 "St. John's Prep",
 "",
-"W",
-66.5,
+"L",
 23.5,
+66.5,
 ""
 ],
 [
@@ -72,9 +72,9 @@ window.PAST_GAMES = {
 1,
 "Winthrop",
 "",
-"W",
-38,
+"L",
 34,
+38,
 ""
 ],
 [
@@ -102,9 +102,9 @@ window.PAST_GAMES = {
 0,
 "Peabody",
 "",
-"L",
-20,
+"W",
 52,
+20,
 ""
 ],
 [
@@ -125,7 +125,7 @@ window.PAST_GAMES = {
 "L",
 35,
 37,
-""
+"Anthony Barror shot 37 for Beverly at Ferncroft Country Club."
 ],
 [
 "2025-09-24",
@@ -135,16 +135,16 @@ window.PAST_GAMES = {
 "L",
 271,
 224,
-"Stroke play: team totals, low score wins"
+"Jack Carew shot a 1-under 35 for St. John's Prep at Ipswich Country Club. Stroke play: the lower total wins."
 ],
 [
 "2025-09-30",
 1,
 "Masconomet",
 "",
-"W",
-47,
+"L",
 25,
+47,
 ""
 ],
 [
@@ -152,9 +152,9 @@ window.PAST_GAMES = {
 0,
 "Masconomet",
 "",
-"W",
-45.5,
+"L",
 26.5,
+45.5,
 ""
 ],
 [
@@ -162,9 +162,9 @@ window.PAST_GAMES = {
 1,
 "Saugus",
 "",
-"L",
-22,
+"W",
 50,
+22,
 ""
 ],
 [
@@ -208,9 +208,9 @@ window.PAST_GAMES = {
 0,
 "Peabody",
 "",
-"L",
-28.5,
+"W",
 43.5,
+28.5,
 ""
 ],
 [
@@ -228,9 +228,9 @@ window.PAST_GAMES = {
 1,
 "Beverly",
 "",
-"W",
-41,
+"L",
 31,
+41,
 ""
 ],
 [
@@ -238,9 +238,9 @@ window.PAST_GAMES = {
 0,
 "Gloucester",
 "",
-"W",
-44,
+"L",
 28,
+44,
 ""
 ],
 [
@@ -248,10 +248,10 @@ window.PAST_GAMES = {
 0,
 "Bishop Fenwick",
 "",
-"L",
+"W",
 171,
 130,
-"Stroke play: team totals, low score wins"
+"Points match: the higher total wins."
 ],
 [
 "2024-09-11",
@@ -268,9 +268,9 @@ window.PAST_GAMES = {
 0,
 "Masconomet",
 "",
-"W",
-42,
+"L",
 30,
+42,
 ""
 ],
 [
@@ -281,16 +281,16 @@ window.PAST_GAMES = {
 "L",
 32.5,
 38.5,
-""
+"Marty Ryan and Jacob Hershfield each shot 36 for Marblehead at Tedesco Country Club."
 ],
 [
 "2024-09-18",
 0,
 "Peabody",
 "",
-"L",
-34,
+"W",
 38,
+34,
 ""
 ],
 [
@@ -298,9 +298,9 @@ window.PAST_GAMES = {
 1,
 "Swampscott",
 "",
-"L",
-30,
+"W",
 42,
+30,
 ""
 ],
 [
@@ -308,9 +308,9 @@ window.PAST_GAMES = {
 1,
 "Melrose",
 "",
-"W",
-39,
+"L",
 33,
+39,
 ""
 ],
 [
@@ -318,9 +318,9 @@ window.PAST_GAMES = {
 0,
 "Beverly",
 "",
-"W",
-50,
+"L",
 22,
+50,
 ""
 ],
 [
@@ -328,19 +328,19 @@ window.PAST_GAMES = {
 0,
 "St. Mary's (Lynn)",
 "",
-"W",
+"L",
 147,
 171,
-"Stroke play: team totals, low score wins"
+"Stephen Nason had an eagle and 32 points for St. Mary's at Gannon Golf Course. Points match: the higher total wins."
 ],
 [
 "2024-09-30",
 0,
 "Saugus",
 "",
-"L",
-11,
+"W",
 61,
+11,
 ""
 ],
 [
@@ -348,9 +348,9 @@ window.PAST_GAMES = {
 1,
 "Masconomet",
 "",
-"W",
-40,
+"L",
 32,
+40,
 ""
 ],
 [
@@ -361,16 +361,16 @@ window.PAST_GAMES = {
 "L",
 14.5,
 57.5,
-""
+"Tripp Hollister, Zach Enners and Seamus O'Holleran led St. John's Prep at Kernwood."
 ],
 [
 "2024-10-08",
 1,
 "Essex Tech",
 "",
-"L",
-26.5,
+"W",
 45.5,
+26.5,
 ""
 ],
 [
@@ -381,23 +381,23 @@ window.PAST_GAMES = {
 "L",
 33,
 39,
-""
+"Marty Ryan shot 34 for Marblehead at Tedesco Country Club."
 ],
 [
 "2024-10-10",
 1,
 "Salem",
 "",
-"L",
-15.5,
+"W",
 56.5,
+15.5,
 ""
 ]
 ]
 },
 "2023": {
 "record": "5–9–1",
-"note": "",
+"note": "Some winners from this season aren't confirmed.",
 "rows": [
 [
 "2023-08-28",
@@ -417,7 +417,7 @@ window.PAST_GAMES = {
 "W",
 43,
 29,
-""
+"Bobby Fish, Brendan Glowik, Bryce Clark and Nick Figueiredo won their matches at Tedesco Country Club."
 ],
 [
 "2023-09-05",
@@ -553,7 +553,7 @@ window.PAST_GAMES = {
 },
 "2022": {
 "record": "13–3",
-"note": "",
+"note": "Some winners from this season aren't confirmed.",
 "rows": [
 [
 "2022-08-30",
@@ -719,7 +719,7 @@ window.PAST_GAMES = {
 },
 "2021": {
 "record": "9–8",
-"note": "",
+"note": "Some winners from this season aren't confirmed.",
 "rows": [
 [
 "2021-08-31",
@@ -746,10 +746,10 @@ window.PAST_GAMES = {
 0,
 "Masconomet",
 "",
-"L",
-32,
+"W",
 40,
-""
+32,
+"A tight win a day after losing to St. John's Prep."
 ],
 [
 "2021-09-16",
@@ -767,18 +767,18 @@ window.PAST_GAMES = {
 "Swampscott",
 "",
 "L",
-24.5,
+27.5,
 44.5,
-""
+"Jack Murphy, Braden Coyne and Jakob Hamel won their matches."
 ],
 [
 "2021-09-23",
 0,
 "Salem",
 "",
-"W",
-39,
+"L",
 33,
+39,
 ""
 ],
 [
@@ -796,10 +796,10 @@ window.PAST_GAMES = {
 1,
 "Masconomet",
 "",
-"W",
-39,
+"L",
 33,
-""
+39,
+"Brendan Glowik, Jakob Hamel and Anthony Giordano won their matches."
 ],
 [
 "2021-09-29",
@@ -894,6 +894,6 @@ window.PAST_GAMES = {
 ]
 }
 },
-"legend": "Scores are match-play points unless a match says stroke play.",
-  "source": "From the school's ArbiterLive schedules (its official schedule and results), 2021 to 2025. Scores are match-play points unless a match says stroke play. The Boston Globe doesn't post golf results, so these aren't checked against a second source."
+"legend": "Scores are match-play points, where the higher total wins, unless a match says otherwise.",
+"source": "From the school's ArbiterLive schedules, 2021 to 2025. ArbiterLive scores golf as low-wins, so its win/loss letters are reversed for many match-play results: 2024 and 2025 are corrected against the Boston Globe, and 2021 where the Salem News reported the match. 2021 to 2023 are otherwise as ArbiterLive lists them."
 };

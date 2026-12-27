@@ -15,7 +15,7 @@ TEAMS["varsity"].past.push(...[
     "L",
     79,
     91,
-    "Sterling YMCA Swimming Pool"
+    "Sterling YMCA, Beverly"
    ],
    [
     "2022-12-22",
@@ -25,7 +25,7 @@ TEAMS["varsity"].past.push(...[
     "L",
     67,
     108,
-    "Lynch/van Otterloo YMCA Swimming Pool"
+    "Lynch/van Otterloo YMCA, Marblehead"
    ],
    [
     "2023-01-04",
@@ -35,7 +35,7 @@ TEAMS["varsity"].past.push(...[
     "W",
     96,
     81,
-    "Jewish Community Center (Marblehead) Baseball Diamond"
+    "Jewish Community Center, Marblehead"
    ]
   ],
   "note": ""
@@ -53,7 +53,7 @@ TEAMS["varsity"].past.push(...[
     "L",
     47,
     54,
-    "Danvers Community YMCA Danvers Community YMCA"
+    "Danvers Community YMCA"
    ],
    [
     "2022-01-20",
@@ -63,7 +63,7 @@ TEAMS["varsity"].past.push(...[
     "W",
     57,
     41,
-    "Danvers Community YMCA Danvers Community YMCA"
+    "Danvers Community YMCA"
    ],
    [
     "2022-02-11",
@@ -73,7 +73,7 @@ TEAMS["varsity"].past.push(...[
     "W",
     90,
     80,
-    "Gordon College Gordon College"
+    "Gordon College"
    ]
   ],
   "note": "The meets listed add up to 2–1."

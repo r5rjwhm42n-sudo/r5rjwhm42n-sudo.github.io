@@ -14,7 +14,7 @@ TEAMS["boys"].past.push(...[
     "W",
     70,
     56,
-    "Read Gymnasium, Salem Academy Charter School Salem Academy"
+    "Read Gymnasium, Salem Academy"
    ],
    [
     "2022-12-10",
@@ -24,7 +24,7 @@ TEAMS["boys"].past.push(...[
     "L",
     46,
     47,
-    "Read Gymnasium, Salem Academy Charter School Salem Academy"
+    "Read Gymnasium, Salem Academy"
    ],
    [
     "2022-12-13",
@@ -34,7 +34,7 @@ TEAMS["boys"].past.push(...[
     "L",
     44,
     63,
-    "Danvers HS Field house"
+    "Danvers High School Field House"
    ],
    [
     "2022-12-28",
@@ -44,7 +44,7 @@ TEAMS["boys"].past.push(...[
     "L",
     54,
     64,
-    "Danvers HS Field house"
+    "Danvers High School Field House"
    ],
    [
     "2022-12-30",
@@ -54,7 +54,7 @@ TEAMS["boys"].past.push(...[
     "L",
     56,
     78,
-    "Danvers HS Danvers High School"
+    "Danvers High School"
    ],
    [
     "2023-01-04",
@@ -64,7 +64,7 @@ TEAMS["boys"].past.push(...[
     "W",
     54,
     43,
-    "Danvers HS Danvers High School"
+    "Danvers High School"
    ],
    [
     "2023-01-06",
@@ -74,7 +74,7 @@ TEAMS["boys"].past.push(...[
     "L",
     46,
     60,
-    "Swampscott High School Baseball Diamond"
+    "Swampscott High School"
    ],
    [
     "2023-01-10",
@@ -84,7 +84,7 @@ TEAMS["boys"].past.push(...[
     "W",
     67,
     50,
-    "Danvers HS Field house"
+    "Danvers High School Field House"
    ],
    [
     "2023-01-13",
@@ -124,7 +124,7 @@ TEAMS["boys"].past.push(...[
     "L",
     43,
     77,
-    "Danvers HS Field house"
+    "Danvers High School Field House"
    ],
    [
     "2023-01-27",
@@ -134,7 +134,7 @@ TEAMS["boys"].past.push(...[
     "L",
     55,
     68,
-    "Danvers HS Danvers High School"
+    "Danvers High School"
    ],
    [
     "2023-01-31",
@@ -144,7 +144,7 @@ TEAMS["boys"].past.push(...[
     "L",
     41,
     65,
-    "Danvers HS Field house"
+    "Danvers High School Field House"
    ],
    [
     "2023-02-03",
@@ -154,7 +154,7 @@ TEAMS["boys"].past.push(...[
     "L",
     47,
     81,
-    "Marblehead High School Gym/Field House"
+    "Marblehead High School"
    ],
    [
     "2023-02-05",
@@ -174,7 +174,7 @@ TEAMS["boys"].past.push(...[
     "L",
     52,
     60,
-    "Winthrop High School-Veterans Field Winthrop High School"
+    "Winthrop High School"
    ],
    [
     "2023-02-09",
@@ -184,7 +184,7 @@ TEAMS["boys"].past.push(...[
     "W",
     83,
     82,
-    "Danvers HS Field house"
+    "Danvers High School Field House"
    ],
    [
     "2023-02-14",
@@ -194,7 +194,7 @@ TEAMS["boys"].past.push(...[
     "L",
     42,
     60,
-    "Danvers HS Field house"
+    "Danvers High School Field House"
    ],
    [
     "2023-02-23",
@@ -204,7 +204,7 @@ TEAMS["boys"].past.push(...[
     "L",
     37,
     82,
-    "Danvers HS Field house"
+    "Danvers High School Field House"
    ]
   ],
   "note": ""
@@ -223,7 +223,7 @@ TEAMS["boys"].past.push(...[
     "L",
     17,
     77,
-    "Danvers HS Danvers High School"
+    "Danvers High School"
    ],
    [
     "2021-12-17",
@@ -283,7 +283,7 @@ TEAMS["boys"].past.push(...[
     "L",
     48,
     66,
-    "Danvers HS Danvers High School"
+    "Danvers High School"
    ],
    [
     "2022-01-11",
@@ -293,7 +293,7 @@ TEAMS["boys"].past.push(...[
     "L",
     43,
     63,
-    "Masconomet Regional High School Gymnasium (Door #5)"
+    "Masconomet Regional High School"
    ],
    [
     "2022-01-14",
@@ -313,7 +313,7 @@ TEAMS["boys"].past.push(...[
     "L",
     51,
     54,
-    "Read Gymnasium, Salem Academy Charter School Salem Academy"
+    "Read Gymnasium, Salem Academy"
    ],
    [
     "2022-01-21",
@@ -323,7 +323,7 @@ TEAMS["boys"].past.push(...[
     "L",
     56,
     73,
-    "Danvers HS Danvers High School"
+    "Danvers High School"
    ],
    [
     "2022-01-23",
@@ -343,7 +343,7 @@ TEAMS["boys"].past.push(...[
     "L",
     39,
     47,
-    "Danvers HS Danvers High School"
+    "Danvers High School"
    ],
    [
     "2022-02-01",
@@ -363,7 +363,7 @@ TEAMS["boys"].past.push(...[
     "L",
     50,
     74,
-    "Peabody Vet Memorial H.S. Gym"
+    "Peabody High School"
    ],
    [
     "2022-02-08",
@@ -373,7 +373,7 @@ TEAMS["boys"].past.push(...[
     "W",
     42,
     35,
-    "Danvers HS Danvers High School"
+    "Danvers High School"
    ],
    [
     "2022-02-10",
@@ -383,7 +383,7 @@ TEAMS["boys"].past.push(...[
     "L",
     46,
     65,
-    "Danvers HS Danvers High School"
+    "Danvers High School"
    ],
    [
     "2022-02-16",
@@ -425,7 +425,7 @@ TEAMS["girls"].past.push(...[
     "W",
     52,
     40,
-    "Danvers HS Danvers High School"
+    "Danvers High School"
    ],
    [
     "2022-12-27",
@@ -435,7 +435,7 @@ TEAMS["girls"].past.push(...[
     "L",
     30,
     49,
-    "North Reading-High School Softball Field"
+    "North Reading High School"
    ],
    [
     "2022-12-29",
@@ -445,7 +445,7 @@ TEAMS["girls"].past.push(...[
     "L",
     36,
     41,
-    "North Reading-High School Softball Field"
+    "North Reading High School"
    ],
    [
     "2023-01-03",
@@ -465,7 +465,7 @@ TEAMS["girls"].past.push(...[
     "W",
     43,
     32,
-    "Danvers HS Field house"
+    "Danvers High School Field House"
    ],
    [
     "2023-01-10",
@@ -475,7 +475,7 @@ TEAMS["girls"].past.push(...[
     "L",
     32,
     46,
-    "Winthrop High School-Veterans Field Winthrop High School"
+    "Winthrop High School"
    ],
    [
     "2023-01-13",
@@ -485,7 +485,7 @@ TEAMS["girls"].past.push(...[
     "W",
     51,
     32,
-    "Danvers HS Field house"
+    "Danvers High School Field House"
    ],
    [
     "2023-01-17",
@@ -495,7 +495,7 @@ TEAMS["girls"].past.push(...[
     "L",
     34,
     53,
-    "Danvers HS Field house"
+    "Danvers High School Field House"
    ],
    [
     "2023-01-20",
@@ -505,7 +505,7 @@ TEAMS["girls"].past.push(...[
     "W",
     46,
     45,
-    "Danvers HS Field house"
+    "Danvers High School Field House"
    ],
    [
     "2023-01-24",
@@ -515,7 +515,7 @@ TEAMS["girls"].past.push(...[
     "L",
     32,
     60,
-    "Peabody Vet Memorial H.S. Gym"
+    "Peabody High School"
    ],
    [
     "2023-01-26",
@@ -525,7 +525,7 @@ TEAMS["girls"].past.push(...[
     "L",
     22,
     58,
-    "Billerica Memorial High School BMHS Gymnasium Main Court"
+    "Billerica Memorial High School"
    ],
    [
     "2023-01-31",
@@ -535,7 +535,7 @@ TEAMS["girls"].past.push(...[
     "L",
     24,
     41,
-    "Swampscott High School Baseball Diamond"
+    "Swampscott High School"
    ],
    [
     "2023-02-02",
@@ -545,7 +545,7 @@ TEAMS["girls"].past.push(...[
     "L",
     28,
     34,
-    "Danvers HS Danvers High School"
+    "Danvers High School"
    ],
    [
     "2023-02-03",
@@ -555,7 +555,7 @@ TEAMS["girls"].past.push(...[
     "L",
     23,
     44,
-    "Danvers HS Field house"
+    "Danvers High School Field House"
    ],
    [
     "2023-02-05",
@@ -565,7 +565,7 @@ TEAMS["girls"].past.push(...[
     "L",
     38,
     72,
-    "North Reading-High School Softball Field"
+    "North Reading High School"
    ],
    [
     "2023-02-07",
@@ -575,7 +575,7 @@ TEAMS["girls"].past.push(...[
     "L",
     22,
     40,
-    "Danvers HS Field house"
+    "Danvers High School Field House"
    ],
    [
     "2023-02-09",
@@ -595,7 +595,7 @@ TEAMS["girls"].past.push(...[
     "L",
     48,
     68,
-    "Masconomet Regional High School Gymnasium (Door #5)"
+    "Masconomet Regional High School"
    ],
    [
     "2023-02-23",
@@ -605,7 +605,7 @@ TEAMS["girls"].past.push(...[
     "L",
     38,
     46,
-    "Danvers HS Danvers High School"
+    "Danvers High School"
    ]
   ],
   "note": ""
@@ -634,7 +634,7 @@ TEAMS["girls"].past.push(...[
     "W",
     44,
     34,
-    "Danvers HS Danvers High School"
+    "Danvers High School"
    ],
    [
     "2021-12-21",
@@ -654,7 +654,7 @@ TEAMS["girls"].past.push(...[
     "L",
     32,
     48,
-    "North Reading-High School Softball Field"
+    "North Reading High School"
    ],
    [
     "2021-12-28",
@@ -674,7 +674,7 @@ TEAMS["girls"].past.push(...[
     "L",
     53,
     57,
-    "Peabody Vet Memorial H.S. Gym"
+    "Peabody High School"
    ],
    [
     "2022-01-11",
@@ -684,7 +684,7 @@ TEAMS["girls"].past.push(...[
     "L",
     12,
     56,
-    "Danvers HS Danvers High School"
+    "Danvers High School"
    ],
    [
     "2022-01-14",
@@ -694,7 +694,7 @@ TEAMS["girls"].past.push(...[
     "W",
     49,
     33,
-    "Danvers HS Danvers High School"
+    "Danvers High School"
    ],
    [
     "2022-01-21",
@@ -704,7 +704,7 @@ TEAMS["girls"].past.push(...[
     "L",
     29,
     43,
-    "Swampscott High School Baseball Diamond"
+    "Swampscott High School"
    ],
    [
     "2022-01-25",
@@ -724,7 +724,7 @@ TEAMS["girls"].past.push(...[
     "L",
     34,
     38,
-    "Masconomet Regional High School Gymnasium (Door #5)"
+    "Masconomet Regional High School"
    ],
    [
     "2022-02-14",
@@ -734,7 +734,7 @@ TEAMS["girls"].past.push(...[
     "L",
     41,
     48,
-    "Danvers HS Danvers High School"
+    "Danvers High School"
    ],
    [
     "2022-02-16",
@@ -744,7 +744,7 @@ TEAMS["girls"].past.push(...[
     "W",
     38,
     21,
-    "Danvers HS Danvers High School"
+    "Danvers High School"
    ],
    [
     "2022-02-18",
@@ -754,7 +754,7 @@ TEAMS["girls"].past.push(...[
     "L",
     38,
     55,
-    "Danvers HS Danvers High School"
+    "Danvers High School"
    ],
    [
     "2022-02-22",

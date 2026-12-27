@@ -15,7 +15,7 @@ window.PAST_GAMES = {
 "L",
 0,
 3,
-""
+"Nicky Murphy had 25 assists for Barnstable."
 ],
 [
 "2025-09-03",
@@ -25,7 +25,7 @@ window.PAST_GAMES = {
 "L",
 1,
 3,
-""
+"Lizzy Bettencourt had 25 kills for Peabody."
 ],
 [
 "2025-09-05",
@@ -75,7 +75,7 @@ window.PAST_GAMES = {
 "L",
 1,
 3,
-""
+"Maria Campos had 11 kills for Dennis-Yarmouth."
 ],
 [
 "2025-09-22",
@@ -105,7 +105,7 @@ window.PAST_GAMES = {
 "L",
 0,
 3,
-""
+"Lila Moniz had 19 kills for Marblehead."
 ],
 [
 "2025-09-30",
@@ -145,7 +145,7 @@ window.PAST_GAMES = {
 "L",
 0,
 3,
-""
+"Jessie Wang had seven kills and eight aces for Andover."
 ],
 [
 "2025-10-10",
@@ -185,7 +185,7 @@ window.PAST_GAMES = {
 "L",
 1,
 3,
-""
+"Shauna Baker had 10 kills for Dennis-Yarmouth."
 ],
 [
 "2025-10-21",
@@ -195,7 +195,7 @@ window.PAST_GAMES = {
 "L",
 0,
 3,
-""
+"Greta Sachs had nine kills for Marblehead."
 ],
 [
 "2025-10-24",
@@ -221,7 +221,7 @@ window.PAST_GAMES = {
 "L",
 0,
 3,
-""
+"Molly Gleason had 10 kills and six aces for Barnstable."
 ],
 [
 "2024-09-04",
@@ -291,7 +291,7 @@ window.PAST_GAMES = {
 "L",
 1,
 3,
-""
+"Greta Sachs had 12 kills and five blocks for Marblehead."
 ],
 [
 "2024-09-27",
@@ -371,7 +371,7 @@ window.PAST_GAMES = {
 "L",
 0,
 3,
-""
+"Claire Buletza had 16 kills for unbeaten Ipswich."
 ],
 [
 "2024-10-19",
@@ -381,7 +381,7 @@ window.PAST_GAMES = {
 "L",
 1,
 3,
-""
+"Cam Leithead had 11 kills for Andover."
 ],
 [
 "2024-10-21",
@@ -401,7 +401,7 @@ window.PAST_GAMES = {
 "L",
 2,
 3,
-""
+"Danvers won the first two sets before Marblehead came back. Lila Moniz had 13 kills for the Magicians."
 ],
 [
 "2024-10-25",
@@ -411,7 +411,7 @@ window.PAST_GAMES = {
 "L",
 0,
 3,
-""
+"Billerica finished a perfect 20–0 regular season."
 ],
 [
 "2024-11-01",
@@ -995,5 +995,5 @@ null,
 }
 },
 "legend": "Scores are sets won.",
-  "source": "From the school's ArbiterLive schedules (its official schedule and results), 2021 to 2025. Scrimmages are left out. Scores are sets won. 2024 and 2025 are checked game by game against the Boston Globe's Danvers results."
+"source": "From the school's ArbiterLive schedules (its official schedule and results), 2021 to 2025. Scrimmages are left out. Scores are sets won. 2024 and 2025 are checked game by game against the Boston Globe's Danvers results."
 };

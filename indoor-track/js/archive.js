@@ -35,7 +35,7 @@ TEAMS["boys"].past.push(...[
     "L",
     27,
     59,
-    "Marblehead High School Gym/Field House · A tri-meet with Salem"
+    "Marblehead High School · A tri-meet with Salem"
    ],
    [
     "2022-12-29",
@@ -142,7 +142,7 @@ TEAMS["boys"].past.push(...[
     "W",
     79,
     41,
-    "Reggie Lewis Center Ski Slope"
+    "Reggie Lewis Center, Boston"
    ],
    [
     "2022-01-27",
@@ -203,7 +203,7 @@ TEAMS["girls"].past.push(...[
     null,
     null,
     null,
-    "Swampscott-Phillips · Multi-team meet"
+    "Swampscott · Multi-team meet"
    ],
    [
     "2023-01-04",
@@ -310,7 +310,7 @@ TEAMS["girls"].past.push(...[
     "L",
     30,
     54,
-    "Reggie Lewis Center Ski Slope"
+    "Reggie Lewis Center, Boston"
    ],
    [
     "2022-01-27",

@@ -106,7 +106,7 @@ const TEAMS = {
         awards: "Jen Habeeb, MIAA Gymnastics Coach of the Year · Delainy Murphy, Boston Globe All-Scholastic honorable mention",
         games: [
           ["2025-12-21", 0, "Essex Tech", "", "L", 109.35, 119.7, ""],
-          ["2025-12-28", 0, "Masconomet", "", "L", 122, 139, ""],
+          ["2025-12-28", 0, "Masconomet", "", "L", 122.45, 139.3, ""],
           ["2026-01-08", 0, "Hamilton-Wenham/Manchester Essex", "", "L", 121.95, 133.05, ""],
           ["2026-01-08", 0, "Marblehead/Swampscott", "", "L", 121.95, 123.5, ""],
           ["2026-01-12", 0, "Beverly", "", "L", 121.75, 132.4, "", "Delainy Murphy won the vault (9.15) and was second in the all-around (35.6) and on bars, beam and floor. Sophia Catinazzo tied for second on vault (9.0)."],

@@ -28,7 +28,7 @@ TEAMS["varsity"].past.push(...[
     "W",
     146.65,
     124.5,
-    "Yellow Jackets Gymnastics Academy-M Yellow Jackets Gymnastics Academy - D"
+    "Yellow Jackets Gymnastics Academy"
    ],
    [
     "2023-01-21",
@@ -58,7 +58,7 @@ TEAMS["varsity"].past.push(...[
     "W",
     147.25,
     119.5,
-    "Yellow Jackets Gymnastics Academy-M Yellow Jackets Gymnastics Academy - D"
+    "Yellow Jackets Gymnastics Academy"
    ]
   ],
   "note": "A Danvers–Lynnfield–North Reading co-op that winter."
@@ -108,7 +108,7 @@ TEAMS["varsity"].past.push(...[
     "L",
     131.45,
     135.2,
-    "Sterling YMCA Beverly YMCA - B"
+    "Sterling YMCA, Beverly"
    ],
    [
     "2022-02-10",
@@ -118,7 +118,7 @@ TEAMS["varsity"].past.push(...[
     "W",
     127.4,
     81.9,
-    "Sterling YMCA Beverly YMCA - S"
+    "Sterling YMCA, Beverly"
    ],
    [
     "2022-02-12",

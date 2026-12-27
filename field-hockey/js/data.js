@@ -135,7 +135,7 @@ const SCHEDULE = [
     assists: [["Kyla Moroney", 1], ["Zoie Abell", 1]],
     saves: [["Eva Selaya-Mendez", 4], ["Ellie Barnes", 3]],
     standouts: ["Olivia Henry", "Addie Moore"],
-    notes: ["Both goalkeepers saw time in the cage", "Marblehead led 4–0 going into the fourth quarter"],
+    notes: ["Both goalkeepers saw time in the cage", "Marblehead led 4–0 going into the fourth quarter", "Zoe Dwyer scored the first two goals for Marblehead"],
     sources: [
       { label: "Salem News roundup, Sept. 8", url: null },
       { label: "Danvers Falcons live updates on X", url: "https://x.com/WeAreDanvers/status/2096981858093318490" },
@@ -200,7 +200,7 @@ const SCHEDULE = [
     scorers: [["Kyla Moroney", 1]],
     assists: [["Kyla Moroney", 1]],
     saves: [["Eva Selaya-Mendez", 6], ["Ellie Barnes", 5]],
-    notes: [],
+    notes: ["Ella McCarthy scored twice for Ipswich"],
     sources: [
       { label: "Salem News roundup, Sept. 21", url: null },
       { label: "Ipswich Athletics on X", url: "https://x.com/ihstigers/status/2102148644296151325" },

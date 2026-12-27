@@ -60,8 +60,8 @@ const TEAM = {
 const SCHEDULE = [
   { id: 1, date: "2026-08-31T16:00", opponent: "Peabody", mascot: "Tanners", home: false, league: true, site: "The Meadow at Peabody",
     format: "match", result: "W", us: 65, them: 7,
-    summary: "The Falcons opened the season with a runaway win at The Meadow, taking 65 of the 72 points on offer.",
-    cards: [],
+    summary: "The Falcons opened the season with a runaway win at The Meadow, taking 65 of the 72 points on offer. Ben Campbell and Anthony Sheehan both won 9–0.",
+    cards: [["Ben Campbell", 9, 0], ["Anthony Sheehan", 9, 0]],
     notes: [],
     sources: [{ label: "Salem News roundup, Aug. 31", url: SN + "mondays-area-roundup-beverly-danvers-prep-golfers-all-win-season-openers/article_29aa7a69-1fbc-4203-bf2e-a71cfb272375.html" }] },
 
@@ -94,6 +94,7 @@ const SCHEDULE = [
     format: "stableford", result: "L", us: 149, them: 155,
     summary: "A six-point loss at Rockport closed out a stretch of five road matches in five days.",
     points: [],
+    opp: ["Nolan Bace 36 points, the best round of the day"],
     notes: ["Stableford scoring — the higher team total wins"],
     sources: [{ label: "Rockport Athletics final-score post on X", url: "https://x.com/RKPT_Athletics/status/2096075581871857697" }] },
 
