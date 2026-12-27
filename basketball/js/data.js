@@ -82,7 +82,8 @@ const TEAMS = {
     staff: [["Head coach", "Jabari Clarke", "Fourth season"], ["Assistant coach", "Jared McCarron"], ["JV coach", "Jani Mired"], ["Freshman coach", "Peter Spiros"]],
     about: [
       "Danvers boys basketball has won seven Northeastern Conference titles and three state championships. All three state titles came in a four-year run under coach John Walsh: Division 3 in 2012 and 2013, then Division 2 in 2015, when the Falcons went 27–0.",
-      "The Falcons play their home games in the Danvers High School Field House and face Northeastern Conference rivals Beverly, Peabody, Marblehead, Masconomet, Gloucester, Salem, Saugus, Swampscott and Winthrop."
+      "The Falcons play their home games in the Danvers High School Field House and face Northeastern Conference rivals Beverly, Peabody, Marblehead, Masconomet, Gloucester, Salem, Saugus, Swampscott and Winthrop.",
+      "Junior guard Matthew McCrea is this winter's captain."
     ],
     statsNote: "One point in the Dec. 16 win at Essex Tech isn't credited to a player.",
     rosterNote: "The 2026–27 roster will be posted after tryouts, which began Monday, Nov. 30.",
@@ -130,7 +131,7 @@ const TEAMS = {
         notes: ["Nico Ruggieri had 19 points, 8 rebounds and 4 steals for Winthrop"],
         sources: [{ label: "Winthrop Sun Transcript", url: "https://winthroptranscript.com/2026/12/24/annual-david-green-hoop-tournament-is-set-for-dec-28-29/" }, { label: "Box score (MaxPreps)", url: "https://www.maxpreps.com/ma/basketball/game/danvers-vs-winthrop/12-18-2026/?c=52cdb6e6-d31e-4ab7-a1fb-73af2e3d94d1&tab=Stats" }] },
       { id: 5, date: "2026-12-28T16:30", opponent: "Excel Academy", home: false, league: false, site: "Gloucester High School Field House, Gloucester", result: null, neutral: true, tag: "BankGloucester Holiday Tournament",
-        notes: ["First round at Gloucester High; host Gloucester plays Salem Academy at 6 p.m.", "Excel Academy has won two in a row, 57–49 and 62–37 over the two Pioneer Charter schools"] },
+        notes: ["First round at Gloucester High; host Gloucester plays Salem Academy at 6 p.m.", "Excel Academy is 3–1 and has won two in a row, 57–49 and 62–37 over the two Pioneer Charter schools"] },
       {
         id: 6,
         date: "2026-12-29T16:30",
@@ -178,7 +179,7 @@ const TEAMS = {
     } },
     players: [
       { name: "Andrew Dos Santos", num: 1, pos: ["SG", "SF"], grade: "Sr.", captain: false, last: { rows: [["13 games", "1.2 points, 0.8 rebounds a game"], ["Totals", "15 points, 10 rebounds, 2 assists, 2 steals, 1 block"], ["Shooting", "6–20 FG · 1–7 3PT · 2–6 FT"]] } },
-      { name: "Matthew McCrea", num: 2, pos: ["PG"], grade: "Jr.", captain: false, last: { rows: [["19 games", "2.1 points, 1.9 rebounds a game"], ["Totals", "39 points, 36 rebounds, 28 assists, 8 steals"], ["Shooting", "14–47 FG · 7–28 3PT · 4–7 FT"]] } },
+      { name: "Matthew McCrea", num: 2, pos: ["PG"], grade: "Jr.", captain: true, last: { rows: [["19 games", "2.1 points, 1.9 rebounds a game"], ["Totals", "39 points, 36 rebounds, 28 assists, 8 steals"], ["Shooting", "14–47 FG · 7–28 3PT · 4–7 FT"]] } },
       { name: "Jordan Fernandez", num: 3, pos: ["G"], grade: "Sr.", captain: false },
       { name: "Cole Andrews", num: 4, pos: ["SG"], grade: "Sr.", captain: false, last: { rows: [["16 games", "0.9 points, 1.4 rebounds a game"], ["Totals", "15 points, 22 rebounds, 4 assists, 1 steal, 1 block"], ["Shooting", "6–24 FG · 1–11 3PT · 2–4 FT"]] } },
       { name: "Max Burke", num: 10, pos: ["G"], grade: "So.", captain: false },
@@ -755,7 +756,8 @@ const TEAMS = {
     staff: [["Head coach", "David Chisholm", "Fifth season · 2026 NEC Coach of the Year"], ["Assistant coaches", "Cheyenne Nessinger, Scott Shairs & Taylor Cross"], ["JV coach", "Patrick Ziemba"]],
     about: [
       "Danvers girls basketball is coming off the best season in program history: 19–2, a Northeastern Conference championship and the conference's Player of the Year in Angie Djoko, who finished her career with 1,001 points.",
-      "The program has won five conference titles and has four 1,000-point scorers. One of the most anticipated games each winter is the rivalry game with Beverly, when family and friends pack the field house."
+      "The program has won five conference titles and has four 1,000-point scorers. One of the most anticipated games each winter is the rivalry game with Beverly, when family and friends pack the field house.",
+      "This winter's captains are seniors Kyla Moroney, Annabel Boyd and Kendall Murphy."
     ],
     statsNote: "",
     rosterNote: "The 2026–27 roster will be posted after tryouts, which began Monday, Nov. 30.",
@@ -768,7 +770,7 @@ const TEAMS = {
         sources: [{ label: "Box score (MaxPreps)", url: "https://www.maxpreps.com/ma/basketball/girls/game/danvers-vs-peabody-veterans-memorial/12-11-2026/?c=0e2a1ed5-8647-4462-9bad-c10e08da1602&tab=Stats" },
           { label: "Peabody Weekly News roundup", url: "https://peabodyweeklynews.com/2026/12/15/roundup-nunes-in-no-time/" }] },
       { id: 3, highlights: GIRLS_REEL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YjIxYTM3MGRjMzA3MDgyOWFiZTcwMzE%3D", date: "2026-12-14T18:00", opponent: "Melrose", mascot: "Red Hawks", home: false, league: false, site: "Melrose Middle School, Melrose", result: "L", us: 46, them: 48,
-        summary: "Danvers lost a 48–46 non-league game at Melrose, its first loss of the season. Kendall Murphy led the Falcons with 11 points, Sienna Lynch had 10, Annabel Boyd had 9 points and 4 steals, and Kyla Moroney pulled down 9 rebounds.",
+        summary: "Danvers lost a 48–46 non-league game at Melrose, its first loss of the season. The teams were tied going into the fourth quarter, Melrose hit seven 3-pointers in the second half, and the Falcons had a chance to tie it at the end. Kendall Murphy led the Falcons with 11 points, Sienna Lynch had 10, Annabel Boyd had 9 points and 4 steals, and Kyla Moroney pulled down 9 rebounds.",
         stats: { "Kendall Murphy": { pts: 11, reb: 5, ast: 1, stl: 1 }, "Sienna Lynch": { pts: 10, reb: 4, ast: 1, stl: 1, tpm: 2 }, "Annabel Boyd": { pts: 9, reb: 3, ast: 2, stl: 4 }, "Avery Baril": { pts: 6, reb: 2, ast: 2, stl: 1 }, "Kyla Moroney": { pts: 6, reb: 9, ast: 2, stl: 2, blk: 1 }, "Stella Shairs": { pts: 4, reb: 2, ast: 1, blk: 1 }, "Sienna Goldberg": { reb: 2, stl: 1 } },
         box: { "Sienna Lynch": [3, 12, 2, 6, 2, 2, 1, 3, 1, 3, 4], "Avery Baril": [3, 10, 0, 1, 0, 0, 2, 0, 1, 0, 1], "Sienna Goldberg": [0, 1, 0, 0, 0, 0, 0, 2, 3, 1, 2], "Kyla Moroney": [3, 5, 0, 0, 0, 2, 3, 6, 3, 1, 2], "Stella Shairs": [1, 4, 0, 1, 2, 2, 0, 2, 3, 0, 1], "Kendall Murphy": [4, 8, 0, 1, 3, 4, 3, 2, 3, null, 2], "Annabel Boyd": [4, 10, 0, 3, 1, 3, 1, 2, 2, 0, 3] },
         sources: [{ label: "Box score (MaxPreps)", url: "https://www.maxpreps.com/ma/basketball/girls/game/danvers-vs-melrose-red-hawks/12-14-2026/?c=22869f35-40cc-4132-a2b1-f4ce187b5013&tab=Stats" },
@@ -781,7 +783,7 @@ const TEAMS = {
         sources: [{ label: "MaxPreps recap", url: "https://www.maxpreps.com/news/B_6UPWwUi0OGRnfojBmT6g/basketball-recap-danvers-skates-past-winthrop-with-ease--how-to-watch.htm" }] },
       { id: 5, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gam80b8b571d4", date: "2026-12-28T17:00", opponent: "Hamilton-Wenham", mascot: "Generals", home: true, league: false, site: "Danvers High School Field House, Danvers", result: null, tag: "Holiday tournament",
         spotlight: { kicker: "Holiday tournament", blurb: "Danvers hosts a four-team tournament and opens with Hamilton-Wenham, which beat the Falcons 26–21 in the first round last December." },
-        notes: ["Hamilton-Wenham lost its last two games, to Newburyport and Georgetown", "Revere and Essex Tech play the other first-round game at 6:30 p.m.", "The second round is Tuesday, Dec. 29"],
+        notes: ["Hamilton-Wenham is 1–2 after losing its last two games, to Newburyport and Georgetown. Addie Olson had 15 points and Grace Harres 8 points and 8 rebounds in the last one", "Revere and Essex Tech play the other first-round game at 6:30 p.m.", "The second round is Tuesday, Dec. 29"],
         sources: [{ label: "The Advocate", url: "https://advocatenews.net/revere/sports/rhs-patriots-sports-roundup-boys-basketball-battles-somerville-to-the-wire-roach-continues-to-make-impact-on-ice" }] },
       {
         id: 6, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/game9cd295420",
@@ -832,12 +834,12 @@ const TEAMS = {
       { name: "Avery Baril", num: 2, pos: ["PG"], grade: "So.", last: { rows: [["15 games", "1.9 points, 0.5 rebounds a game"], ["Totals", "29 points, 7 rebounds, 5 assists, 6 steals, 1 block"], ["Shooting", "10–33 FG · 4–16 3PT · 5–10 FT"]] } },
       { name: "Courtney Godfried", num: 4, pos: ["PG"], grade: "So." },
       { name: "Sienna Goldberg", num: 5, pos: ["SG", "PF"], grade: "Sr.", last: { rows: [["18 games", "1.4 points, 0.8 rebounds a game"], ["Totals", "25 points, 15 rebounds, 14 assists, 17 steals"], ["Shooting", "10–34 FG · 2–7 3PT · 3–8 FT"]] } },
-      { name: "Kyla Moroney", num: 10, pos: ["PF", "C"], grade: "Sr.", last: { rows: [["21 games", "2.8 points, 2.8 rebounds a game"], ["Totals", "58 points, 58 rebounds, 10 assists, 17 steals, 5 blocks"], ["Shooting", "22–66 FG · 1–5 3PT · 13–19 FT"]] } },
+      { name: "Kyla Moroney", num: 10, pos: ["PF", "C"], grade: "Sr.", captain: true, last: { rows: [["21 games", "2.8 points, 2.8 rebounds a game"], ["Totals", "58 points, 58 rebounds, 10 assists, 17 steals, 5 blocks"], ["Shooting", "22–66 FG · 1–5 3PT · 13–19 FT"]] } },
       { name: "Stella Shairs", num: 11, pos: ["SG", "PF"], grade: "So.", last: { rows: [["20 games", "2.5 points, 1.2 rebounds a game"], ["Totals", "50 points, 24 rebounds, 7 assists, 11 steals"], ["Shooting", "19–50 FG · 7–26 3PT · 5–9 FT"]] } },
-      { name: "Kendall Murphy", num: 12, pos: ["SG", "PF"], grade: "Sr.", last: { rows: [["21 games", "4.5 points, 2.6 rebounds a game"], ["Totals", "95 points, 55 rebounds, 40 assists, 24 steals, 2 blocks"], ["Shooting", "38–120 FG · 7–37 3PT · 12–23 FT"]] } },
+      { name: "Kendall Murphy", num: 12, pos: ["SG", "PF"], grade: "Sr.", captain: true, last: { rows: [["21 games", "4.5 points, 2.6 rebounds a game"], ["Totals", "95 points, 55 rebounds, 40 assists, 24 steals, 2 blocks"], ["Shooting", "38–120 FG · 7–37 3PT · 12–23 FT"]] } },
       { name: "Emma DeCristoforo", num: 13, pos: ["PG"], grade: "Fr." },
       { name: "Raegan Cassidy", num: 15, pos: ["PF", "PG"], grade: "So." },
-      { name: "Annabel Boyd", num: 20, pos: ["PG"], grade: "Sr.", last: { rows: [["20 games", "7.0 points, 2.0 rebounds a game"], ["Totals", "140 points, 40 rebounds, 43 assists, 51 steals, 2 blocks"], ["Shooting", "53–210 FG · 15–97 3PT · 19–34 FT"]] } },
+      { name: "Annabel Boyd", num: 20, pos: ["PG"], grade: "Sr.", captain: true, last: { rows: [["20 games", "7.0 points, 2.0 rebounds a game"], ["Totals", "140 points, 40 rebounds, 43 assists, 51 steals, 2 blocks"], ["Shooting", "53–210 FG · 15–97 3PT · 19–34 FT"]] } },
       { name: "Rylee Sheppard", pos: ["Manager"], grade: "Sr." }
     ],
     past: [
