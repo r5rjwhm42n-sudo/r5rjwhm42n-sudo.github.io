@@ -316,8 +316,8 @@ const TEAMS = {
         note: "Open a game to read its story.",
         keyPlayers: [
           { name: "Cooper Dunham", grade: "Sr.", note: "NEC All-Conference. 21 goals and 16 assists in the regular season, then a hat trick and an assist in the tournament win at Westfield to reach 101 career points." },
-          { name: "Owen Swanton", grade: "Jr.", note: "NEC All-Star. Scored the overtime winner against Gloucester." },
-          { name: "Evan Morey", note: "NEC All-Star in goal, with a 16-save shutout of Triton." },
+          { name: "Owen Swanton", grade: "Jr.", note: "NEC All-Star. 9 goals and 12 assists, with the overtime winner against Gloucester." },
+          { name: "Evan Morey", note: "NEC All-Star in goal. 8 wins, a 2.45 goals-against average, a .90 save percentage and two shutouts, including a 16-save shutout of Triton." },
           { name: "Thomas Fish", note: "Captain and winner of the MIAA Bruins Sportsmanship Award. 4 goals and 9 assists." },
           { name: "Drew Godfried", note: "Captain and NEC All-Conference. 3 goals and 17 assists from the blue line." },
           { name: "Connor Dembowski", grade: "So.", note: "Scored his first varsity goal against Winthrop, then two at Peabody." }
