@@ -129,10 +129,13 @@ UID:boys-hockey-6@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261227T180000
 DURATION:PT1H45M
-SUMMARY:Danvers Boys Hockey vs Gloucester
+SUMMARY:Danvers Boys Hockey vs Gloucester (L)
 LOCATION:Dorothy Talbot Rink\, Gloucester
-DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
- cs.org/hockey/?team=boys#schedule
+DESCRIPTION:Non-league\nFinal: Danvers lost (score not posted yet)\nGlouces
+ ter beat the Falcons in the tournament championship at Talbot Rink. Jackso
+ n Harnish had two goals and an assist for the Fishermen. The Falcons reach
+ ed the final with a 3–0 win over Marblehead.\nSchedule and results: http
+ s://danversfalconsathletics.org/hockey/?team=boys#schedule
 URL:https://danversfalconsathletics.org/hockey/?team=boys#schedule
 END:VEVENT
 BEGIN:VEVENT
