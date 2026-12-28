@@ -257,7 +257,7 @@ window.PAST_GAMES = {
 "L",
 7,
 15,
-""
+"Salem's first win over Danvers in 15 years."
 ],
 [
 "2023-09-22",
@@ -267,7 +267,7 @@ window.PAST_GAMES = {
 "W",
 22,
 20,
-""
+"The first win of the season. Owen Gasinowski scored from 3 yards in overtime, then ran in the winning two-point conversion."
 ],
 [
 "2023-09-29",
@@ -287,7 +287,7 @@ window.PAST_GAMES = {
 "W",
 28,
 0,
-""
+"Owen Gasinowski broke a 97-yard touchdown run."
 ],
 [
 "2023-10-13",
@@ -317,7 +317,7 @@ window.PAST_GAMES = {
 "L",
 7,
 17,
-""
+"Travis Voisine scored on a 6-yard keeper early in the fourth quarter."
 ],
 [
 "2023-11-03",
@@ -337,7 +337,7 @@ window.PAST_GAMES = {
 "W",
 10,
 0,
-""
+"Danvers held Dedham to 99 yards. Owen Gasinowski scored on a 1-yard run, and Connor Akerman kicked a 25-yard field goal."
 ],
 [
 "2023-11-18",
@@ -357,13 +357,13 @@ window.PAST_GAMES = {
 "W",
 35,
 0,
-""
+"Owen Gasinowski scored five touchdowns."
 ]
 ]
 },
 "2022": {
-"record": "2–4",
-"note": "The season record was 5–6; scores for 5 of those games aren't available.",
+"record": "5–6",
+"note": "Owen Gasinowski finished with 17 touchdowns and 102 points.",
 "rows": [
 [
 "2022-09-09",
@@ -373,7 +373,7 @@ window.PAST_GAMES = {
 "L",
 21,
 35,
-""
+"Tied at 21 early in the fourth quarter. Owen Gasinowski scored all three Danvers touchdowns, and Alex Arbogast ran for 223 yards and four touchdowns on seven carries for Tewksbury."
 ],
 [
 "2022-09-15",
@@ -383,7 +383,7 @@ window.PAST_GAMES = {
 "W",
 21,
 16,
-""
+"Owen Gasinowski scored the winner from 5 yards with 8:58 left, after two Joe Baker touchdowns. Danvers had seven sacks, three by captain Aris Xerras."
 ],
 [
 "2022-09-23",
@@ -396,6 +396,16 @@ window.PAST_GAMES = {
 ""
 ],
 [
+"2022-09-30",
+0,
+"Winthrop",
+"",
+"L",
+13,
+22,
+""
+],
+[
 "2022-10-07",
 1,
 "Beverly",
@@ -403,7 +413,27 @@ window.PAST_GAMES = {
 "W",
 47,
 0,
-""
+"Owen Gasinowski scored four touchdowns, two rushing and two on passes from Travis Voisine, with 110 yards on the ground and 93 receiving. Danvers led 21–0 after a quarter."
+],
+[
+"2022-10-14",
+1,
+"Swampscott",
+"",
+"W",
+35,
+7,
+"Owen Gasinowski had 126 yards rushing, 103 receiving and three touchdowns. Aris Xerras had two sacks, an interception and a 39-yard fumble return for a score."
+],
+[
+"2022-10-21",
+0,
+"Masconomet",
+"",
+"L",
+21,
+27,
+"Danvers led 21–7 at halftime. A last-second touchdown that looked like the winner was called back, and Will Shannon's 2-yard run won it for Masconomet in overtime."
 ],
 [
 "2022-10-28",
@@ -413,7 +443,7 @@ window.PAST_GAMES = {
 "L",
 7,
 27,
-""
+"Travis Voisine scored on a 2-yard run."
 ],
 [
 "2022-11-03",
@@ -423,6 +453,26 @@ window.PAST_GAMES = {
 "L",
 6,
 29,
+""
+],
+[
+"2022-11-10",
+1,
+"Salem",
+"",
+"W",
+34,
+18,
+""
+],
+[
+"2022-11-24",
+0,
+"Gloucester",
+"Thanksgiving",
+"W",
+28,
+0,
 ""
 ]
 ]
@@ -459,7 +509,7 @@ window.PAST_GAMES = {
 "L",
 10,
 14,
-""
+"All of the scoring came in the first half."
 ],
 [
 "2021-10-01",
@@ -489,7 +539,7 @@ window.PAST_GAMES = {
 "L",
 7,
 34,
-""
+"Steve Reardon ran for the Danvers touchdown."
 ],
 [
 "2021-10-22",
@@ -519,7 +569,7 @@ window.PAST_GAMES = {
 "W",
 17,
 12,
-""
+"Brady Plaza's 27-yard run in the third quarter was the winner. Travis Voisine threw for 177 yards and a touchdown, and Aidan Smith kicked a 27-yard field goal."
 ],
 [
 "2021-11-12",
@@ -539,6 +589,82 @@ window.PAST_GAMES = {
 "W",
 35,
 0,
+"Dominic Baez opened the scoring on a 2-yard run, and Colin Kelter scored on a 47-yard pass from Travis Voisine and a 36-yard run. It was the first time Danvers had beaten Gloucester four times in a row."
+]
+]
+},
+"2020": {
+"record": "3–4",
+"note": "Played in spring 2021.",
+"rows": [
+[
+"2021-03-12",
+0,
+"Masconomet",
+"",
+"L",
+0,
+6,
+"Scoreless until a 57-yard touchdown pass from Matt Richardson to Nick Cantalupo in the fourth quarter. James Carmilia had 57 rushing yards and six catches for 61 more."
+],
+[
+"2021-03-20",
+0,
+"Beverly",
+"",
+"L",
+10,
+24,
+""
+],
+[
+"2021-03-26",
+1,
+"Beverly",
+"",
+"W",
+17,
+14,
+"Danvers scored two fourth-quarter touchdowns, the second on Travis Voisine's 15-yard pass to James Carmilia with 42 seconds left. Aidan Smith kicked a 35-yard field goal in overtime, and the Falcons stopped Beverly at the 1-yard line to win it."
+],
+[
+"2021-04-01",
+0,
+"Peabody",
+"",
+"L",
+7,
+24,
+""
+],
+[
+"2021-04-09",
+1,
+"Marblehead",
+"",
+"L",
+0,
+40,
+""
+],
+[
+"2021-04-16",
+0,
+"Winthrop",
+"",
+"W",
+7,
+6,
+"Colin Kelter caught a pass from Travis Voisine, got past four defenders and scored from 13 yards out with 36 seconds left. Aidan Smith's extra point won it in the wind and rain. It was Winthrop's first loss of the season."
+],
+[
+"2021-04-23",
+1,
+"Gloucester",
+"",
+"W",
+42,
+8,
 ""
 ]
 ]

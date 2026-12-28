@@ -387,7 +387,7 @@ window.PAST_GAMES = {
 "W",
 4,
 1,
-""
+"Bobbi Serino, Clara Cary, Emma Cross and Maddie Chase scored, and Megan McGinnity made seven saves."
 ],
 [
 "2023-09-12",
@@ -457,7 +457,7 @@ window.PAST_GAMES = {
 "W",
 1,
 0,
-""
+"Bobbi Serino redirected an Abby Sher shot for the only goal, and Megan McGinnity made five saves for the shutout."
 ],
 [
 "2023-09-30",
@@ -582,8 +582,8 @@ window.PAST_GAMES = {
 ]
 },
 "2022": {
-"record": "11–1–1",
-"note": "The season record was 16–3–3; scores for 9 of those games aren't available.",
+"record": "12–2–2",
+"note": "The season record was 16–3–3; scores for 6 of those games aren't available.",
 "rows": [
 [
 "2022-09-06",
@@ -593,7 +593,7 @@ window.PAST_GAMES = {
 "W",
 3,
 0,
-""
+"Sadie Papamechail scored first off a corner and set up another."
 ],
 [
 "2022-09-08",
@@ -613,7 +613,7 @@ window.PAST_GAMES = {
 "W",
 4,
 0,
-""
+"Bobbi Serino had a hat trick, with one on a penalty stroke, and Malana Moy scored the other."
 ],
 [
 "2022-09-20",
@@ -624,6 +624,26 @@ window.PAST_GAMES = {
 7,
 0,
 ""
+],
+[
+"2022-09-23",
+0,
+"Masconomet",
+"",
+"T",
+2,
+2,
+"Shea DiGilio scored in the first quarter, and Bobbi Serino tied it in the fourth."
+],
+[
+"2022-09-27",
+1,
+"Gloucester",
+"",
+"L",
+0,
+1,
+"Anna Cinelli scored for Gloucester late in the third quarter. Megan McGinnity made 10 saves."
 ],
 [
 "2022-09-30",
@@ -643,7 +663,7 @@ window.PAST_GAMES = {
 "T",
 1,
 1,
-""
+"Abby Kent scored for Manchester Essex with 25 seconds left in the first half."
 ],
 [
 "2022-10-06",
@@ -713,7 +733,17 @@ null,
 "W",
 1,
 0,
-""
+"Shea DiGilio scored early, and Danvers reached the quarterfinals for the second straight year."
+],
+[
+"2022-11-12",
+0,
+"Reading",
+"Postseason",
+"W",
+2,
+1,
+"The state quarterfinals. Bobbi Serino tied it late in the first half, and Danvers reached the state semifinals for the first time since 1991."
 ],
 [
 "2022-11-16",
@@ -728,8 +758,8 @@ null,
 ]
 },
 "2021": {
-"record": "11–1–2",
-"note": "The season record was 15–2–4; scores for 7 of those games aren't available.",
+"record": "11–3–2",
+"note": "The season record was 15–3–4; scores for 6 of those games aren't available.",
 "rows": [
 [
 "2021-09-05",
@@ -832,6 +862,16 @@ null,
 ""
 ],
 [
+"2021-10-20",
+null,
+"Masconomet",
+"",
+"L",
+1,
+2,
+"Danvers led until the fourth quarter, when Maggie Sturgis tied it for Masconomet and the winner came 25 seconds later."
+],
+[
 "2021-10-28",
 0,
 "Lynnfield",
@@ -859,7 +899,7 @@ null,
 "W",
 4,
 0,
-""
+"Shea DiGilio scored twice, and Megan McGinnity made six saves for the shutout."
 ],
 [
 "2021-11-08",
@@ -869,7 +909,17 @@ null,
 "W",
 4,
 2,
-""
+"Bobbi Serino, a sophomore, had a hat trick, all off corners, and Megan McGinnity made 10 saves."
+],
+[
+"2021-11-11",
+0,
+"Westwood",
+"Postseason",
+"L",
+1,
+2,
+"The state quarterfinals. Bobbi Serino tied it off a Grace Brinkley pass with 61 seconds left, and Westwood, the eventual state champion, won it in the second overtime. Megan McGinnity made 24 saves."
 ]
 ]
 }

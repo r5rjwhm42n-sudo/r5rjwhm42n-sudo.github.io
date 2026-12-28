@@ -29,7 +29,7 @@ TEAMS.boys.past.push(...[
     "W",
     3,
     1,
-    "Tsongas Center · Lowell Cobblestone Tournament"
+    "Tsongas Center · Cobblestone Cup"
    ],
    [
     "2022-12-12",
@@ -39,7 +39,8 @@ TEAMS.boys.past.push(...[
     "T",
     1,
     1,
-    "Tsongas Center · Lowell Cobblestone Tournament"
+    "Tsongas Center · Cobblestone Cup",
+    "Danvers won the Cobblestone Cup for the second straight year, in a shootout after the tie. Cooper Dunham scored in regulation, Nick Robinson, Trevor McNeill and Ty Langlais in the shootout, and Braedyn Oteri was in goal."
    ],
    [
     "2022-12-17",
@@ -49,7 +50,7 @@ TEAMS.boys.past.push(...[
     "L",
     2,
     3,
-    "Raymond J. Bourque Arena"
+    "Overtime · Raymond J. Bourque Arena"
    ],
    [
     "2022-12-21",
@@ -89,7 +90,8 @@ TEAMS.boys.past.push(...[
     "W",
     8,
     1,
-    "McVann-O'Keefe Skating Rink"
+    "McVann-O'Keefe Skating Rink",
+    "Nick Robinson scored four goals, two of them short-handed, and had an assist. Dan Vatousios made 11 saves in a first varsity start."
    ],
    [
     "2023-01-07",
@@ -99,7 +101,8 @@ TEAMS.boys.past.push(...[
     "W",
     3,
     1,
-    "Raymond J. Bourque Arena"
+    "Raymond J. Bourque Arena",
+    "Liam Brooks tipped in captain Bobby Joyce's shot 41 seconds in. Beverly tied it at 2:24, and freshman Cooper Dunham put Danvers back ahead about three minutes later. Nick Robinson scored in the third period, and Braedyn Oteri made 19 saves."
    ],
    [
     "2023-01-11",
@@ -129,7 +132,8 @@ TEAMS.boys.past.push(...[
     "L",
     0,
     5,
-    "Raymond J. Bourque Arena"
+    "Raymond J. Bourque Arena",
+    "Both teams opened with four skaters for the first eight seconds in tribute to J.J. Rosato. Nick White scored twice for Gloucester."
    ],
    [
     "2023-02-01",
@@ -139,7 +143,8 @@ TEAMS.boys.past.push(...[
     "L",
     1,
     6,
-    "Larsen Rink"
+    "Larsen Rink",
+    "Tied at 1 after two periods. Peter Silverman scored four of Winthrop's five goals in the third and finished with five."
    ],
    [
     "2023-02-04",
@@ -209,7 +214,7 @@ TEAMS.boys.past.push(...[
     "L",
     3,
     4,
-    "O'Keefe Center, Salem State · Overtime"
+    "Overtime · O'Keefe Center, Salem State"
    ],
    [
     "2023-03-01",
@@ -232,6 +237,13 @@ TEAMS.boys.past.push(...[
   "coach": "Kevin Fessette",
   "post": "Division 3 quarterfinals as the No. 8 seed: beat No. 25 Southeastern 6–1 and No. 24 North Quincy 5–1, lost 4–3 in overtime to No. 1 Marlborough, the eventual state champion",
   "captains": "Connor Horn, Aidan Lanphere",
+  "keyPlayers": [
+   { "name": "Jimmy Thibodeau", "note": "22 goals and 16 assists for 38 points." },
+   { "name": "Trevor McNeill", "note": "15 goals." },
+   { "name": "Connor Horn", "note": "Seven goals and nine assists on defense." },
+   { "name": "Brady Plaza", "note": "Seven goals and five assists on defense." },
+   { "name": "Brayden Holt", "note": "11 wins, four shutouts and a 2.32 goals-against average in goal." }
+  ],
   "games": [
    [
     "2021-12-11",
@@ -241,7 +253,8 @@ TEAMS.boys.past.push(...[
     "W",
     5,
     0,
-    "Tsongas Center · Lowell Christmas Tournament"
+    "Tsongas Center · Cobblestone Cup",
+    "Kevin Fessette's first win as head coach. All three forward lines scored, and Brayden Holt made 15 saves for the shutout."
    ],
    [
     "2021-12-12",
@@ -251,7 +264,7 @@ TEAMS.boys.past.push(...[
     "W",
     6,
     0,
-    "Tsongas Center · Lowell Holiday Classic"
+    "Tsongas Center · Cobblestone Cup"
    ],
    [
     "2021-12-15",
@@ -281,7 +294,8 @@ TEAMS.boys.past.push(...[
     "W",
     3,
     2,
-    "Raymond J. Bourque Arena"
+    "Raymond J. Bourque Arena",
+    "Jake Ryan scored the winner in the third period off a Mike DeLisio pass."
    ],
    [
     "2021-12-28",
@@ -301,7 +315,8 @@ TEAMS.boys.past.push(...[
     "W",
     2,
     0,
-    "Tsongas Center · Chelmsford Lions Tournament"
+    "Tsongas Center · Chelmsford Lions Tournament",
+    "The Lions Cup consolation game. Tyler McGuinness's first varsity goal was the winner, Jake Ryan added one in the third period, and Brayden Holt had a third shutout with 13 saves."
    ],
    [
     "2022-01-10",
@@ -331,7 +346,8 @@ TEAMS.boys.past.push(...[
     "W",
     2,
     1,
-    "Essex Sports Center"
+    "Overtime · Essex Sports Center",
+    "Jimmy Thibodeau won it on the power play 1:37 into overtime off a Jake Ryan pass. Brayden Holt made 24 saves."
    ],
    [
     "2022-01-22",
@@ -341,7 +357,8 @@ TEAMS.boys.past.push(...[
     "L",
     2,
     4,
-    "Dorothy Talbot Rink"
+    "Dorothy Talbot Rink",
+    "Gloucester led by four before Aidan Lanphere and Ty Langlais scored in the third period. Brayden Holt made 18 saves."
    ],
    [
     "2022-01-26",
@@ -431,7 +448,8 @@ TEAMS.boys.past.push(...[
     "T",
     1,
     1,
-    "Essex Sports Center"
+    "Essex Sports Center",
+    "Trevor McNeill scored on a 5-on-3 in the second period, but Wakefield tied it with 15.3 seconds left. Brayden Holt made 25 saves."
    ],
    [
     "2022-03-04",
@@ -441,7 +459,8 @@ TEAMS.boys.past.push(...[
     "W",
     6,
     1,
-    "Essex Sports Center"
+    "Essex Sports Center",
+    "The first postseason win in three seasons. Jimmy Thibodeau scored 63 seconds in, Nick Robinson's first career goal was the winner, Caleb White scored twice in the third period, and Trevor McNeill had three assists."
    ],
    [
     "2022-03-08",
@@ -451,20 +470,22 @@ TEAMS.boys.past.push(...[
     "W",
     5,
     1,
-    "Essex Sports Center"
+    "Essex Sports Center",
+    "Trevor McNeill scored on the power play and into an empty net, and Connor Horn had the winner 24 seconds into the second period. Caleb White and Mike DeLisio also scored, and Danvers had the edge in shots, 39–18."
    ],
    [
     "2022-03-11",
     0,
-    "Marlboro",
+    "Marlborough",
     "MIAA tournament",
     "L",
     3,
     4,
-    "Navin Arena"
+    "Overtime · Navin Arena",
+    "Danvers led the top seed 3–1 after two periods, with Brady Plaza scoring on the power play and Jake Ryan short-handed. Marlborough tied it in the third, and Mark Evangelous won it in overtime."
    ]
   ],
-  "note": "The games listed add up to 12–7–4.",
+  "note": "The record is for the regular season. The games listed, with the state tournament, add up to 12–7–4.",
   "roster": "Braedyn Oteri (So.), Connor Horn (Sr.), Tyler McGuinness (Sr.), Trevor McNeill (Jr.), Jake Ryan (Sr.), Nicholas Robinson (So.), Jimmy Thibodeau (Sr.), Aidan Lanphere (Sr.), Bobby Joyce (Jr.), Michael DeLisio (So.), William Brooks (So.), Ryan Irving (Fr.), Jack Flynn (Jr.), Joshua Henry (Fr.), Ty Langlais (So.), Seamus Cary (Fr.), Jackson Durkee (So.), Brian Mahoney (Sr.), Brady Plaza (So.), Caleb White (So.), Brayden Holt (Fr.)",
   "rosterTitle": "Roster"
  },
@@ -576,6 +597,17 @@ TEAMS.boys.past.push(...[
     "Larsen Rink"
    ],
    [
+    "2021-02-19",
+    0,
+    "Marblehead",
+    "NEC",
+    "W",
+    4,
+    1,
+    "Lynn",
+    "Tyler Robinson scored, and Adam Bridgeo made 28 saves."
+   ],
+   [
     "2021-02-20",
     0,
     "Saugus",
@@ -596,7 +628,7 @@ TEAMS.boys.past.push(...[
     "Dorothy Talbot Rink"
    ]
   ],
-  "note": "The games listed add up to 5–7–0.",
+  "note": "",
   "roster": "Connor Horn (Jr.), Michael Papamechail (Sr.), Jimmy Thibodeau (Jr.), Trevor McNeill (So.), Dillon Driscoll (Sr.), Aidan Lanphere (Jr.), Bobby Joyce (So.), James Carmilia (Jr.), Griffin Geraghty (Sr.), Brian Taylor (Sr.), Brett Baldassare (Jr.), Jake Ryan (Jr.), Tyler Robinson (Sr.), Adam Bridgeo (Sr.)",
   "rosterTitle": "Roster"
  },
@@ -716,7 +748,8 @@ TEAMS.boys.past.push(...[
     "W",
     4,
     2,
-    "Raymond J. Bourque Arena"
+    "Raymond J. Bourque Arena",
+    "A fourth straight win. Brett Baldassare, Calvin Mansfield, Tyler Puska and Jake Ryan scored, and Adam Bridgeo made 27 saves."
    ],
    [
     "2020-01-15",
@@ -726,7 +759,8 @@ TEAMS.boys.past.push(...[
     "L",
     2,
     3,
-    "Dorothy Talbot Rink · Rivalry Game"
+    "Dorothy Talbot Rink · Rivalry Game",
+    "Calvin Mansfield and Jimmy Thibodeau had Danvers up 2–0 after two periods. Gloucester scored three in the third, the last on E.J. Field's short-handed goal with just over a minute left."
    ],
    [
     "2020-01-18",
@@ -746,7 +780,8 @@ TEAMS.boys.past.push(...[
     "W",
     4,
     2,
-    "Raymond J. Bourque Arena"
+    "Raymond J. Bourque Arena",
+    "Brett Baldassare had a hat trick, and Calvin Mansfield scored the other."
    ],
    [
     "2020-01-25",
@@ -756,7 +791,8 @@ TEAMS.boys.past.push(...[
     "T",
     3,
     3,
-    "Raymond J. Bourque Arena"
+    "Raymond J. Bourque Arena",
+    "Calvin Mansfield scored twice and Tyler Puska once, and Danvers outshot Marblehead 30–18. Zach Piersol tied it with 1:50 left."
    ],
    [
     "2020-02-03",
@@ -830,6 +866,10 @@ TEAMS.boys.past.push(...[
   "post": "Division 2 North semifinals as the No. 14 seed: beat No. 3 Gloucester 6–5 (2OT) and Marblehead 3–0, lost 4–1 to Tewksbury",
   "captains": "Jared Mscisz, Jack Thibodeau",
   "allLeague": "Jared Mscisz",
+  "keyPlayers": [
+   { "name": "Jared Mscisz", "note": "15 goals and 15 assists for a team-high 30 points." },
+   { "name": "Jack Thibodeau", "note": "21 points." }
+  ],
   "games": [
    [
     "2018-12-15",
@@ -949,7 +989,8 @@ TEAMS.boys.past.push(...[
     "L",
     0,
     3,
-    "O'Keefe Center, Salem State"
+    "O'Keefe Center, Salem State",
+    "Peter Santeusanio had a 23-save shutout for Marblehead. Adam Bridgeo made 21 saves for Danvers, which went 0-for-5 on the power play."
    ],
    [
     "2019-01-26",
@@ -1029,7 +1070,8 @@ TEAMS.boys.past.push(...[
     "W",
     2,
     0,
-    "Raymond J. Bourque Arena"
+    "Raymond J. Bourque Arena",
+    "Rob Prentiss made 40 saves to end Masconomet's 17-game winning streak. James Carmilia scored 3:41 in, and Tyler Puska hit an empty net with 64 seconds left."
    ],
    [
     "2019-02-22",
@@ -1049,7 +1091,8 @@ TEAMS.boys.past.push(...[
     "W",
     6,
     5,
-    "Division 2 North first round · double overtime · Stoneham Arena"
+    "Division 2 North first round · Double overtime · Stoneham Arena",
+    "Rob Prentiss came on late in the second period and shut Gloucester out the rest of the way, through two overtimes."
    ],
    [
     "2019-03-01",
@@ -1059,7 +1102,8 @@ TEAMS.boys.past.push(...[
     "W",
     3,
     0,
-    "Division 2 North quarterfinal · Stoneham Arena"
+    "Division 2 North quarterfinal · Stoneham Arena",
+    "Rob Prentiss made 32 saves for the shutout, Calvin Mansfield scored early and captain Jared Mscisz scored twice late. It was the first time all season Marblehead had been shut out."
    ],
    [
     "2019-03-05",
@@ -1446,7 +1490,8 @@ TEAMS.boys.past.push(...[
     "W",
     5,
     1,
-    "Rockett Arena"
+    "Rockett Arena",
+    "Danvers ended a three-game skid. Tommy Mento scored twice, the Falcons had two short-handed goals, and Yegor Bublik stopped 18 of 19 shots."
    ],
    [
     "2017-02-01",
@@ -1466,7 +1511,8 @@ TEAMS.boys.past.push(...[
     "W",
     7,
     2,
-    "Raymond J. Bourque Arena"
+    "Raymond J. Bourque Arena",
+    "Down 1–0 after a period, Danvers scored seven. Tommy Mento had a hat trick and an assist to reach 21 goals for the season, Conor Purtell had three assists, Robert Tibbetts and Declan Gill also scored, and Yegor Bublik made 23 saves."
    ],
    [
     "2017-02-08",
@@ -1496,7 +1542,8 @@ TEAMS.boys.past.push(...[
     "W",
     3,
     2,
-    "Larsen Rink"
+    "Larsen Rink",
+    "Tommy Mento scored the winner, and Danvers earned a share of the NEC North title, its first conference title in five seasons."
    ],
    [
     "2017-02-18",
@@ -1627,7 +1674,8 @@ TEAMS.boys.past.push(...[
     "L",
     1,
     3,
-    "Raymond J. Bourque Arena"
+    "Raymond J. Bourque Arena",
+    "The Mike Clifford Memorial Game. Conor Purtell scored for Danvers, and Ethan LeBlanc put Peabody ahead for good with 1:44 left."
    ],
    [
     "2016-01-06",
@@ -1979,7 +2027,7 @@ TEAMS.boys.past.push(...[
     "L",
     4,
     5,
-    "Division 2 North first round · overtime · Stoneham Arena"
+    "Division 2 North first round · Overtime · Stoneham Arena"
    ]
   ],
   "note": "The games listed add up to 11–7–3.",
@@ -1992,6 +2040,7 @@ TEAMS.girls.past.push(...[
   "season": "2022–23",
   "record": "10–10–2",
   "coach": "Matt Lampert",
+  "captains": "Sadie Papamechail, Shea Nemeskal",
   "finish": "10–4–1",
   "post": "Division 1 Round of 32 as the No. 23 seed: lost 2–1 at No. 10 Arlington",
   "games": [
@@ -2069,16 +2118,6 @@ TEAMS.girls.past.push(...[
     "2023-01-11",
     0,
     "Medford/Malden",
-    "NEC",
-    "W",
-    5,
-    0,
-    "LoConte Rink"
-   ],
-   [
-    "2023-01-11",
-    0,
-    "Medfield",
     "NEC",
     "W",
     5,
@@ -2216,7 +2255,7 @@ TEAMS.girls.past.push(...[
     "Ed Burns Arena"
    ]
   ],
-  "note": "",
+  "note": "The games listed add up to 9–10–2.",
   "roster": "Megan McGinnity (Jr.), Ashley Freitas (Fr.), Meghan Ryan (Fr.), Emily Mahoney (So.), Victoria Willington (Fr.), Kelly Woodbury (Jr.), Halle Greenleaf (Jr.), Lizzie Farrell (So.), Katherine Purcell (Sr.), Kaylee Rich (Sr.), Caroline Horn (So.), Julia Chirco (So.), Bradie Arnold (So.), Sadie Papamechail (Sr.), Shea Nemeskal (Sr.)",
   "rosterTitle": "Roster"
  },

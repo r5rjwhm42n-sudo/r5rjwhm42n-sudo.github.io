@@ -499,7 +499,7 @@ const SEASONS = [
   [2024, 4, 10, 4, "Kristen McCarthy", "6th", "Did not qualify"],
   [2023, 14, 3, 3, "Kristen McCarthy", "13–0–1 in the NEC", "Second round"],
   [2022, 16, 3, 3, "Kristen McCarthy", "11–3–1 in the NEC", "State semifinals (Final Four) — beat Reading 2–1 in the quarterfinals"],
-  [2021, 15, 2, 4, "Kristen McCarthy", "11–2–1 in the NEC", "State quarterfinals — lost 2–1 to Westwood in two overtimes"],
+  [2021, 15, 3, 4, "Kristen McCarthy", "11–2–1 in the NEC", "State quarterfinals — lost 2–1 to Westwood in two overtimes"],
   [2020, 7, 3, 0, "Jill McGinnity", "", "No tournament (COVID)"],
   [2019, 15, 1, 2, "Jill McGinnity", "11–0–1 in the NEC", "Quarterfinals"],
   [2018, 11, 6, 1, "Jill McGinnity", "", "First round"],
@@ -643,7 +643,7 @@ const MILESTONES = [
   { year: "1994", text: "Barb Damon earns her 100th win and is named Coach of the Year. She finishes with 251." },
   { year: "2000", text: "An unbeaten 14–0–2 season with 55 goals, the most the program had scored to that point." },
   { year: "2019", text: "Emma Thibodeau is the conference Player of the Year as Danvers goes 15–1–2 and 11–0–1 in the league." },
-  { year: "2022", text: "A 16–3–3 team reaches the MIAA Division 2 Final Four." },
+  { year: "2022", text: "A 16–3–3 team reaches the MIAA Division 2 Final Four, with a 2–1 quarterfinal win over Reading. It is the program's first state semifinal since 1991." },
   { year: "2023", text: "The most recent conference title: 14–3–3 overall and 13–0–1 in the NEC." },
   { year: "2026", text: "Senior captain Kyla Moroney is the Salem News Player of the Year, and fellow captains Olivia Henry and Addie Moore join her on the paper's all-star team." }
 ];

@@ -276,7 +276,7 @@ const TEAMS = {
           ["2026-01-03", 1, "Lynnfield/North Reading", "Non-league", "L", 23, 53, "", "The Falcons' annual home quad. Freshman Jack Moreschi (106) got his first varsity win, and sophomore Jaden Weiner also won."], ["2026-01-03", 1, "Arlington", "Non-league", "L", 21, 57, "", "Part of the Falcons' home quad."], ["2026-01-03", 1, "Foxborough", "Non-league", "L", 18, 63, "", "Part of the Falcons' home quad."],
           ["2026-01-07", 0, "Gloucester", "NEC", "L", 34, 48, "", "Jack Moreschi, Joey Moreschi, Cam Stewart, Logan Jacques and Dylan Kinney won for Danvers, which led 22–6 before Gloucester came back."],
           ["2026-01-10", 0, "Canton and 13 more teams", "Tournament", null, null, null, "Tournament"],
-          ["2026-01-14", 1, "Marblehead/Swampscott", "NEC", "L", 33, 42, "", "Jack Moreschi (106), Logan Jacques (126), Tommy Duval (165) and Drew McMahon (215) won for Danvers. Marblehead/Swampscott won seven matches by pin."],
+          ["2026-01-14", 1, "Marblehead/Swampscott", "NEC", "L", 33, 42, "", "Seven Falcons won: Jack Moreschi (106), Logan Jacques (126), Cam Stewart (132), Jaden Weiner (144), Tommy Duval (165), Drew McMahon (215) and Dylan Kinney (285). Marblehead/Swampscott won seven matches by pin."],
           ["2026-01-15", 1, "Essex Tech", "NEC", "L", 28, 42, ""],
           ["2026-01-17", 1, "Hope (R.I.)", "Non-league", "L", 12, 67, ""],
           ["2026-01-17", 0, "King Philip", "Non-league", "L", 24, 50, ""],
@@ -292,7 +292,7 @@ const TEAMS = {
           ["2026-02-14", 0, "MIAA Division 3 North Sectional", "State", "12th", "61 pts", null, "14 teams scored"]
         ],
         photo: { src: "../images/teams/wrestling.jpg", caption: "The 2025–26 Danvers wrestling team. Photo: Danvers High School Athletics" },
-        note: "Tournaments are scored for individuals, and a few duals have no score on file. Open a meet to read its story. At the Division 3 state meet Logan Jacques (126 pounds) placed 6th and Dylan Kinney wrestled at 285; Danvers scored 11.5 points, 40th in the state. At the Division 3 North sectional Danvers scored 61 points with a 3rd-place finisher, a 4th and three 6ths; Tyngsborough/Dracut won.",
+        note: "Tournaments are scored for individuals, and a few duals have no score on file. At the Division 3 state meet Logan Jacques (126 pounds) placed 6th and Dylan Kinney wrestled at 285; Danvers scored 11.5 points, 40th in the state. At the Division 3 North sectional Danvers scored 61 points with a 3rd-place finisher, a 4th and three 6ths; Tyngsborough/Dracut won.",
         keyPlayers: [
           { name: "Logan Jacques", note: "NEC All-Star. 6th at 126 pounds at the Division 3 state meet." },
           { name: "Tommy Duval and Drew McMahon", note: "Won their bouts in the win at Triton." },
@@ -334,7 +334,7 @@ const TEAMS = {
           ["2025-02-05", 0, "Pentucket", "Non-league", "L", 29, 45, "", "Dylan Lightbody, JJ Rand and Michael Burke won by pin, Logan Jacques by technical fall, and Drew McMahon and Dylan Kinney by decision."],
           ["2025-02-12", 0, "Beverly", "NEC", "L", 18, 53, ""]
         ],
-        note: "Tournaments are scored for individuals, and a few duals have no score on file. Open a meet to read its story. At the Division 3 North sectional Danvers scored 43 points, 13th, with two 5th-place finishers: JJ Rand at 113 pounds and Logan Jacques at 126.",
+        note: "Tournaments are scored for individuals, and a few duals have no score on file. At the Division 3 North sectional Danvers scored 43 points, 13th, with two 5th-place finishers: JJ Rand at 113 pounds and Logan Jacques at 126.",
         post: "13th at the Division 3 North sectional (43 points)",
         keyPlayers: [{ name: "Logan Jacques", note: "NEC All-Conference; 5th at 126 pounds at the Division 3 North sectional." }, { name: "JJ Rand", note: "NEC All-Conference; 5th at 113 pounds at the Division 3 North sectional." }]
       },

@@ -250,7 +250,7 @@ TEAMS["girls"].past.push(...[
  },
  {
   "season": "2021–22",
-  "record": "2–4–0",
+  "record": "3–4–0",
   "games": [
    [
     "2021-12-15",
@@ -267,10 +267,11 @@ TEAMS["girls"].past.push(...[
     1,
     "Winthrop",
     "NEC",
-    null,
-    null,
-    null,
-    "Danvers High School Field House · No score on file"
+    "W",
+    62,
+    18,
+    "Danvers High School Field House",
+    "In the day's two duals Courtney Hinchion won the mile both times, and Cali Abbatessa (shot put), Mikayla Shaffaval (300), Katie Walfield (1,000), Emma Eagan (two-mile) and the 4x400 relay also won."
    ],
    [
     "2021-12-21",

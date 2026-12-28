@@ -438,7 +438,7 @@ window.PAST_GAMES = {
 "W",
 4,
 0,
-""
+"Georgia Prouty had two goals and two assists, and freshman Emma Sutherland scored a first varsity goal."
 ],
 [
 "2023-09-08",
@@ -578,7 +578,7 @@ window.PAST_GAMES = {
 "W",
 3,
 2,
-""
+"Georgia Prouty scored all three, the last on a breakaway with under two minutes left off an Olivia St. Pierre pass."
 ],
 [
 "2023-10-23",
@@ -618,7 +618,7 @@ window.PAST_GAMES = {
 "W",
 6,
 1,
-""
+"Danvers scored six in the second half. Georgia Prouty reached 50 points for the season and 100 for a career with an assist on a Brooke Wynott goal."
 ],
 [
 "2023-11-08",
@@ -633,8 +633,8 @@ window.PAST_GAMES = {
 ]
 },
 "2022": {
-"record": "5–2–2",
-"note": "The season record was 11–4–2; scores for 8 of those games aren't available.",
+"record": "7–3–2",
+"note": "The season record was 11–4–2; scores for 5 of those games aren't available.",
 "rows": [
 [
 "2022-09-14",
@@ -667,6 +667,16 @@ window.PAST_GAMES = {
 ""
 ],
 [
+"2022-09-28",
+0,
+"Bishop Fenwick",
+"",
+"W",
+4,
+0,
+"Georgia Prouty had a hat trick, one on a long solo run, and Emily Goddard had the shutout."
+],
+[
 "2022-10-06",
 0,
 "Swampscott",
@@ -674,6 +684,16 @@ window.PAST_GAMES = {
 "T",
 1,
 1,
+""
+],
+[
+"2022-10-08",
+1,
+"Brookline",
+"",
+"L",
+1,
+3,
 ""
 ],
 [
@@ -721,10 +741,10 @@ window.PAST_GAMES = {
 1,
 "Wilmington",
 "Postseason",
-null,
-null,
-null,
-"No score on file"
+"W",
+2,
+0,
+"Eliana Anderson scored three minutes in off a Georgia Prouty cross. Emily Goddard made nine saves for an eighth shutout."
 ],
 [
 "2022-11-10",
@@ -770,7 +790,7 @@ null,
 "W",
 4,
 1,
-""
+"Arianna Bezanson had two goals and an assist, and captain Reese Pszenny scored on a penalty kick."
 ],
 [
 "2021-09-25",
@@ -820,7 +840,7 @@ null,
 "W",
 5,
 2,
-""
+"Eliana Anderson had a first varsity hat trick and five points, and freshman Georgia Prouty had three assists."
 ],
 [
 "2021-10-24",
@@ -860,7 +880,7 @@ null,
 "W",
 3,
 1,
-""
+"Arianna Bezanson had a goal and an assist, Molly Godfried's first career goal put it away with 13 minutes left, and Emily Goddard made eight saves."
 ],
 [
 "2021-11-13",
@@ -1479,8 +1499,8 @@ null,
 ]
 },
 "2022": {
-"record": "2–5–1",
-"note": "The season record was 3–14–1; scores for 10 of those games aren't available.",
+"record": "3–5–1",
+"note": "The season record was 3–14–1; scores for 9 of those games aren't available.",
 "rows": [
 [
 "2022-09-14",
@@ -1503,6 +1523,16 @@ null,
 ""
 ],
 [
+"2022-09-21",
+0,
+"Winthrop",
+"",
+"W",
+4,
+1,
+""
+],
+[
 "2022-09-26",
 1,
 "Tewksbury",
@@ -1520,7 +1550,7 @@ null,
 "W",
 1,
 0,
-""
+"Danvers scored the only goal in the final seconds."
 ],
 [
 "2022-10-12",

@@ -202,7 +202,7 @@ const TEAMS = {
         photo: { src: "../images/teams/boys-basketball.jpg", caption: "The 2025–26 Danvers boys basketball team. Photo: Danvers High School Athletics" },
         allStars: "Kyle Sillars, Luca Tirella",
         games: [
-          ["2025-12-12", 0, "Marblehead", "NEC", "L", 51, 58, ""],
+          ["2025-12-12", 0, "Marblehead", "NEC", "L", 51, 58, "", "The opener, in the Zach Markowitz Memorial Tournament at Salem Academy. Danvers came back from a big early deficit to take the lead before Marblehead won it late. Cameron Weaver scored 17 and Tommy McGovern 16 for the Magicians."],
           ["2025-12-13", 1, "Bishop Fenwick", "Non-league", "L", 51, 63, "", "Rocco Cerrutti scored 17 for Bishop Fenwick, and three teammates had 11 each."],
           ["2025-12-17", 0, "Wakefield", "Non-league", "W", 63, 49, "", "The first win of the season. Captains Kyle Sillars, Connor DiTomaso and Luca Tirella led the way, and sophomore Matt McCrea gave Danvers a lift off the bench."],
           ["2025-12-19", 1, "Winthrop", "NEC", "W", 60, 56, "", "Kyle Sillars scored 23 points, Connor DiTomaso 13 and Randall Martin 11."],
@@ -274,7 +274,7 @@ const TEAMS = {
           ["2026-02-15", 1, "Salem Academy", "Non-league", "W", 57, 48, ""],
           ["2026-02-17", 1, "Bishop Fenwick", "Non-league", "W", 64, 63, ""]
         ],
-        note: "Open a game to read its story.",
+        note: "",
         keyPlayers: [
           {
             name: "Kyle Sillars",
@@ -365,7 +365,7 @@ const TEAMS = {
           ["2025-02-14", 1, "Bishop Fenwick", "Non-league", "L", 55, 58, "", "Damon Mataragas scored 18 for Bishop Fenwick."],
           ["2025-02-16", 1, "Salem Academy", "Non-league", "W", 64, 45, ""]
         ],
-        note: "Open a game to read its story.",
+        note: "",
         keyPlayers: [
           { name: "Kevin Ahearn", note: "Captain. Led the team with 11.6 points and 3.8 assists a game." },
           { name: "Zach Calabro", note: "Captain. 15 points in each of the wins at Bishop Fenwick and at Winthrop." },
@@ -378,25 +378,24 @@ const TEAMS = {
         coach: "Jabari Clarke",
         finish: "3rd in Dunn",
         captains: "Logan Metivier, Luke Metivier and Michal Kazprzak",
-        note: "The season record was 8–12; one game's score isn't available.",
+        note: "",
         games: [
-          ["2023-12-08", 0, "Salem Academy", "Non-league", "L", 53, 54, ""],
-          ["2023-12-08", 0, "Salem", "NEC", "L", 53, 54, ""],
-          ["2023-12-09", 0, "Winthrop", "NEC", "W", 62, 39, ""],
+          ["2023-12-08", 0, "Salem Academy", "Non-league", "L", 53, 54, "", "Tied at 25 at halftime. Zach Calabro scored 20 and Kevin Ahearn 12, and Danvers had a last chance after two steals in the final seconds."],
+          ["2023-12-09", 0, "Winthrop", "NEC", "W", 62, 39, "", "Zach Calabro scored 15 and Kevin Ahearn 14. Connor DiTomaso and Luke Metivier had 11 each, Metivier with nine rebounds, and Ben Hanas had eight rebounds."],
           ["2023-12-12", 0, "Gloucester", "NEC", "W", 57, 46, ""],
           ["2023-12-20", 1, "Prospect Hill", "Non-league", "W", 74, 42, ""],
           ["2023-12-28", 0, "Gloucester", "NEC", "L", 42, 45, ""],
           ["2024-01-02", 0, "Beverly", "NEC", "L", 47, 76, "", "Kevin Ahearn led Danvers with 11 points. Beverly led from start to finish."],
           ["2024-01-05", 1, "Swampscott", "NEC", "L", 47, 67, "", "Liam Wales scored 20 and Connor Chiarello 18 for Swampscott."],
-          ["2024-01-08", 0, "Winthrop", "NEC", "L", 67, 68, ""],
+          ["2024-01-08", 0, "Winthrop", "NEC", "L", 67, 68, "Overtime"],
           ["2024-01-11", 1, "Salem", "NEC", "L", 55, 67, ""],
           ["2024-01-16", 1, "Saugus", "NEC", "W", 57, 50, ""],
-          ["2024-01-19", 1, "Gloucester", "NEC", "W", 55, 42, ""],
+          ["2024-01-19", 1, "Gloucester", "NEC", "W", 55, 42, "", "Kevin Ahearn scored 17, and Zach Calabro had 16 with four threes. Logan Metivier had eight rebounds."],
           ["2024-01-22", 0, "Peabody", "NEC", "L", 44, 71, ""],
           ["2024-01-24", 1, "Bishop Fenwick", "Non-league", "L", 52, 69, ""],
           ["2024-01-30", 0, "Swampscott", "NEC", "L", 56, 70, "", "Connor Chiarello scored 22 and Liam Wales 18 for Swampscott."],
           ["2024-02-02", 1, "Marblehead", "NEC", "L", 52, 72, ""],
-          ["2024-02-06", 1, "Winthrop", "NEC", "W", 49, 42, ""],
+          ["2024-02-06", 1, "Winthrop", "NEC", "W", 49, 42, "", "Logan Metivier had 14 rebounds and seven points, Kevin Ahearn scored 11, and Luke Metivier had nine points and three assists."],
           ["2024-02-08", 0, "Saugus", "NEC", "W", 75, 62, ""],
           ["2024-02-12", 0, "Bishop Fenwick", "Non-league", "L", 74, 79, ""],
           ["2024-02-14", 0, "Masconomet", "NEC", "L", 58, 71, ""],
@@ -990,7 +989,7 @@ const TEAMS = {
           ],
           ["2026-02-27", 0, "Mansfield", "MIAA tournament", "L", 48, 51, "", "The end of the best season in program history. Angie Djoko closed her career with 25 points and 12 rebounds, and Annabel Boyd had 10 points, five rebounds and four assists. Katelyn Troilo scored 25 for Mansfield, 14 in the fourth quarter."]
         ],
-        note: "Open a game to read its story.",
+        note: "",
         keyPlayers: [
           {
             name: "Angie Djoko",
@@ -1056,7 +1055,7 @@ const TEAMS = {
           ["2025-02-16", 1, "Beverly", "NEC", "W", 45, 20, ""],
           ["2025-02-25", 0, "Holliston", "MIAA tournament", "L", 38, 53, "", "No. 33 Danvers went to No. 32 Holliston in the first round of the Division 2 tournament. Angie Djoko scored 15."]
         ],
-        note: "Open a game to read its story.",
+        note: "",
         keyPlayers: [
           { name: "Angie Djoko", grade: "Jr.", note: "NEC All-Conference and a captain as a junior. 15.4 points and 11.2 rebounds a game, second-most rebounds on the North Shore." },
           { name: "Kyla Moroney", grade: "So.", note: "16 points and 8 rebounds in the 41–40 win at Winthrop." },
@@ -1070,8 +1069,9 @@ const TEAMS = {
         record: "7–13",
         coach: "Dave Chisholm",
         finish: "3rd",
-        captains: "Reese Holland, Aundrea Guadino, Molly Godfried",
+        captains: "Reese Holland, Aundrea Gaudino, Molly Godfried",
         allLeague: "Angie Djoko",
+        note: "",
         games: [
           ["2023-12-12", 1, "Gloucester", "NEC", "W", 40, 36, ""],
           ["2023-12-19", 1, "Marblehead", "NEC", "L", 32, 46, ""],
@@ -1079,11 +1079,11 @@ const TEAMS = {
           ["2023-12-29", 0, "North Reading", "Non-league", "L", 24, 61, "", "Kayda Brown scored five in her return, and Angie Djoko and Reese Holland had four each."],
           ["2024-01-03", 1, "Manchester Essex", "Non-league", "L", 30, 36, "", "Down 10 at halftime, Danvers got back within two. Angie Djoko scored 10, and Reese Holland had six points and five rebounds."],
           ["2024-01-05", 0, "Swampscott", "NEC", "W", 38, 27, "", "Kayda Brown, back from an injury, hit four threes for 12 points. Angie Djoko had 15 points and 10 rebounds."],
-          ["2024-01-08", 1, "Winthrop", "NEC", "W", 49, 45, ""],
+          ["2024-01-08", 1, "Winthrop", "NEC", "W", 49, 45, "", "Angie Djoko had 16 points, 15 rebounds and three blocks, Maddie Shairs scored 14 and Reese Holland nine, and Brea Robinson came off the bench for five in the fourth quarter."],
           ["2024-01-10", 1, "Ipswich", "Non-league", "W", 47, 32, ""],
           ["2024-01-11", 0, "Salem", "NEC", "W", 58, 23, "", "A 22–0 run to open the third quarter settled it, and Danvers won its fourth straight. Angie Djoko had 18 points and 11 rebounds, Kendall Murphy scored nine, and Gianna Ferraro had seven."],
           ["2024-01-16", 0, "Saugus", "NEC", "L", 22, 51, "", "Peyton DiBiasio scored 17 for Saugus."],
-          ["2024-01-19", 0, "Gloucester", "NEC", "W", 47, 46, ""],
+          ["2024-01-19", 0, "Gloucester", "NEC", "W", 47, 46, "Overtime", "Freshman Kendall Murphy made two free throws with two seconds left to win it and finished with 12. Angie Djoko had 16 points and 14 rebounds, Kayda Brown scored eight, and Danvers went 8-for-10 at the line in overtime."],
           ["2024-01-22", 1, "Peabody", "NEC", "L", 37, 50, ""],
           ["2024-01-24", 0, "Ipswich", "Non-league", "W", 55, 44, ""],
           ["2024-01-30", 1, "Swampscott", "NEC", "L", 20, 37, "", "Lexi Farnum scored 11 for Swampscott."],
@@ -1139,7 +1139,7 @@ const TEAMS = {
     honors: [
       { year: 2026, captains: "Angie Djoko, Lila Flynn, Kayda Brown", allLeague: "", note: "Angie Djoko: NEC Player of the Year and Boston Globe All-Scholastic; Dave Chisholm: NEC Coach of the Year" },
       { year: 2025, captains: "Kayda Brown, Angie Djoko, Gianna Ferrero, Maddie Shairs", allLeague: "Angie Djoko", note: "NEC Dunn Division All-Stars: Annabel Boyd, Kayda Brown; Salem News all-stars: Angie Djoko, Annabel Boyd; honorable mention: Kayda Brown" },
-      { year: 2024, captains: "Reese Holland, Aundrea Guadino, Molly Godfried", allLeague: "Angie Djoko", note: "" },
+      { year: 2024, captains: "Reese Holland, Aundrea Gaudino, Molly Godfried", allLeague: "Angie Djoko", note: "" },
       { year: 2023, captains: "Eliana Anderson, Kaylee Marsello, Emma McCullough", allLeague: "", note: "" },
       { year: 2022, captains: "Kristina Yebba, Gabby Chisholm", allLeague: "", note: "NEC all-star: Gabby Chisholm; Salem News all-stars: Gabby Chisholm, Kristina Yebba; honorable mention: Eliana Anderson, Emma Dunn" },
       { year: 2021, captains: "Julia Vaillancourt, Gabby Chisholm", allLeague: "", note: "Salem News all-stars: Gabby Chisholm, Julia Vaillancourt (14 points and 6 rebounds a game); honorable mention: Eliana Anderson, Reese Pszenny, Kristina Yebba" },

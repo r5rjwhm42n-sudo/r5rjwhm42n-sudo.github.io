@@ -1068,3 +1068,40 @@ Everything here was read as web search text; the Salem News pages themselves wer
 - Indoor track 2020: NEC all-stars Kelter, Walfield, Kasprzak, Sherrick and Coach of the Year Tom Walsh (NEC announcement in MSO, March 2020); Salem News girls all-stars Durand, Kasprzak, Sherrick.
 - Wrestling 2017: Tim Rich was the head coach; 2nd in the NEC, 2nd in the Division 3 North sectional, 4th in Division 3 (MSO, March 29, 2017). That story says 13–6; the record book's 12–7–1 stays.
 - The three claims a reviewer questioned are supported by earlier Salem News results: Leete's 2020 New England title, Canova's 2019 and 2020 state titles, and "first Danvers High athlete" to win the Gatorade award.
+
+## Dec. 28, 2026, third search round (game stories, missing scores)
+How it was read: MSO News Sports pages directly (msonewsports.com, robots.txt allows every crawler; its daily posts reprint team posts and box scores and usually run one day behind, so a post dated Sept. 22 has Sept. 21 games). Salem News stories as web search text only. A story is used only where its opponent and score match a game already on file, or two places agree.
+- Football 2022 is now complete: at Winthrop 13–22, Swampscott 35–7, at Masconomet 21–27 (OT), Salem 34–18 (Thursday, Nov. 10) and at Gloucester 28–0 come from MSO, and make 5–6.
+- Football 2021: the paper's box scores print "Max Gasinowski", its scoring list and all-star team Owen. No first name is given for those plays on the site; ask the team. The punt return for a touchdown at Masconomet in 2022 is Voisine's in MSO's scoring list and Gasinowski's in a photo caption, so it isn't mentioned.
+- Field hockey 2021: 15–3–4 (final story, Nov. 11, 2021). The school's record book has 15–2–4, but three losses are documented: Manchester Essex, Masconomet (Oct. 20) and Westwood. Dartmouth is 4–2 on the school's schedule and 3–1 in the paper; the schedule's score stays.
+- Field hockey 2022: added Masconomet 2–2, Gloucester 0–1 and the Reading quarterfinal, 2–1 (Nov. 12).
+- Girls soccer 2022: Wilmington 2–0 (MassLive bracket; the paper has 2–0 at halftime and a shutout), at Fenwick 4–0, Brookline 1–3 (Saturday, Oct. 8, at home: DCAT's replay title). The paper gave 12–4–3 after Wilmington; the record book's 11–4–2 stays.
+- Boys soccer 2022: at Winthrop 4–1. Volleyball 2022: Salem 3–0, Peabody 1–3 (site unknown).
+- A row's home flag can be null in js/pastgames.js when the site isn't known: the page then shows the opponent without "vs" or "at".
+- Golf: the Aug. 30, 2022 match at Fenwick was a points match, 164–148 (team post; the seven players' points add up to 164). The schedule had 152–164. The Aug. 28 and Sept. 11, 2023 wins had the lower number first (137–150, 143–176) and were labeled stroke play; totals that low can't be a team's stroke-play score, so they are shown as points matches, 150–137 and 176–143.
+- Boys basketball 2023–24: "Salem 53–54" on Dec. 8 was the Salem Academy game listed twice; removed, and the list now adds up to 8–12.
+- Girls hockey 2022–23: "Medfield 5–0" on Jan. 11 at LoConte Rink in Medford was the Medford/Malden game listed twice; removed. The school's 10–10–2 stays, and the note gives the 9–10–2 the list adds up to. The coach had the team at 10–5–1 on Feb. 14.
+- Boys hockey 2020–21: added the 4–1 win over Marblehead in Lynn on Feb. 19, 2021, which completes 6–7–0.
+- Swimming 2022–23: 4–3 (school post, Feb. 2, 2023). The site had 1–2, from the only meets with scores.
+- Girls basketball 2023–24 captain: Aundrea Gaudino (coach's roster, Dec. 11, 2023, and a team lacrosse post). The school page's "Guadino" is a typo.
+- Girls basketball at Manchester Essex, Dec. 18, 2025: the coach's own line has Djoko with 17 points and 15 rebounds; the site keeps 15 and 17. Ask the coach.
+- Volleyball: the four-set win over Masconomet in the "Serve's Up" story is from March 4, 2021, not September 2021.
+- Football 2019: the 31–28 win over Marblehead on Oct. 25 is in the Salem News, the Daily Item and Boston 25 (search text). The winning kick is 21 yards in one and 20 in another, so no distance is given.
+- Not used: scores from January 2020 basketball (sites unknown), the postgame part of the Jan. 17, 2022 hockey story, and players' health details.
+- Football 2020 season (played March 12 to April 23, 2021): all seven scores from MSO scoreboards, and they make the 3–4 in the record book. Stories: Salem News and Globe search text. The March 20 and 26 games were both against Beverly. The Peabody game was at Peabody (title of Peabody TV's replay).
+- Boys hockey, Jan. 2, 2016: Salem News story of the Clifford Memorial game (3–1, Bourque Arena).
+- Danvers–Gloucester football: Danvers won seven straight from Nov. 22, 2018 to 2024 (the April 23, 2021 game counts). The Gloucester Times called the fourth, in November 2021, a first for Danvers, so seven is the program's longest run. Thanksgiving scores found so far for the years before the game-by-game tables: 2019 W 61–12, 2017 L 28–40, 2016 W 41–27, 2015 L 7–14, 2014 W 20–7, 2013 L 22–49, 2004 W 26–13, 1994 W 35–0, 1974 L 14–21. The paper prints the full list every year ("Gloucester vs. Danvers All-Time Thanksgiving Series"); a screenshot of it would complete the series.
+- The Nov. 25, 2021 game was in Danvers (MSO schedule, Salem News box score). Cape Ann LIVE!'s replay title says "at Gloucester", so the card's title was changed.
+- Past-game sites were checked against the titles of 200 replays in the media lists.
+- Swimming 2022–23: the last meet was a 51–50 loss to Masconomet on Jan. 31, 2023 (school post, MSO, Feb. 2).
+- Bruce Rich: elected to the Massachusetts State Football Coaches Hall of Fame (Danvers Football post, MSO, Feb. 3, 2025, "led the Falcons offense … for multiple years"). His role and years aren't given.
+- Georgia Prouty's 50 points for 2023 and 100 for a career, on one assist: Salem News story of the 6–1 St. Mary's game. The 77-match volleyball streak ending Sept. 17, 2021: Salem News. Cross country's "schools first ever D2 State Championship": Danvers Falcons post, MSO, Nov. 18, 2023.
+- Golf 2021: the listed results make 8–9 and the school's record is 9–8. The 35–36 loss to Lynn Classical adds up to 71 points instead of 72, so it's the likeliest mix-up; ask the coach.
+- Ellie, Elle and Eliana Anderson are one player; the site uses Eliana.
+- The December tournament at the Tsongas Center in 2021 and 2022 has several names on schedules; the site says Cobblestone Cup.
+- Swimming 2021–22 and 2022–23: Beverly 40–54 (Dec. 9, 2021), Gloucester 100–83 (Jan. 25, 2022, "now 3-3") and the Swampscott, Marblehead and Masconomet stories are Salem News roundups, dated from their article ids. 2021–22 finished 4–3 after an 0–3 start; the Marblehead and Salem scores are still missing. Sites of the added meets aren't confirmed, so the rows show no "vs" or "at" (js/winter.js now accepts null there, like the fall table).
+- Wrestling 2021–22: the paper had Danvers at 9–1 after Triton (Feb. 3) and 11–1 after beating Salem 36–24 in the last dual (Feb. 9). The school's page says 10–1, which stays; ask the coach.
+- Girls indoor track, Dec. 15, 2021: 62–18 over Winthrop (Salem News), which makes the season's scored duals 3–4.
+- Boys hockey 2021–22: 9–7–4 is the regular season (the paper had 11–7–4 after the second tournament win).
+- Girls soccer 2021: the games on file show two ties and the paper had 15–2–3 after Holliston; the record book's 13–2–1 is the regular season as the school lists it. Ask the coach.
+- Boys hockey, Dec. 30, 2021: the schedule has the Lions Cup consolation game at the Tsongas Center, though the first round was at the Chelmsford Forum.

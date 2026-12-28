@@ -607,7 +607,7 @@ window.PAST_GAMES = {
 "L",
 2,
 3,
-""
+"Danvers won the first two sets before Peabody came back. Audrey Lapine had 27 assists, and Riley Devitt had 18 digs and seven kills."
 ],
 [
 "2023-10-24",
@@ -662,8 +662,8 @@ window.PAST_GAMES = {
 ]
 },
 "2022": {
-"record": "5–8",
-"note": "The season record was 8–14; scores for 9 of those games aren't available.",
+"record": "6–9",
+"note": "The season record was 8–14; scores for 7 of those games aren't available.",
 "rows": [
 [
 "2022-09-06",
@@ -696,6 +696,16 @@ window.PAST_GAMES = {
 ""
 ],
 [
+"2022-09-15",
+1,
+"Salem",
+"",
+"W",
+3,
+0,
+"The sets were 25–16, 25–10 and 25–6. Jamie Walsh had nine assists and five aces."
+],
+[
 "2022-09-16",
 1,
 "Lincoln-Sudbury",
@@ -713,6 +723,16 @@ window.PAST_GAMES = {
 "W",
 3,
 2,
+""
+],
+[
+"2022-09-21",
+null,
+"Peabody",
+"",
+"L",
+1,
+3,
 ""
 ],
 [
@@ -819,7 +839,7 @@ window.PAST_GAMES = {
 "L",
 1,
 3,
-""
+"The loss ended Danvers' streak of 77 straight conference wins."
 ],
 [
 "2021-09-21",
@@ -899,7 +919,7 @@ window.PAST_GAMES = {
 "L",
 0,
 3,
-""
+"The sets were 19–25, 10–25 and 23–25."
 ],
 [
 "2021-10-12",

@@ -176,7 +176,7 @@ const TEAMS = {
         season: "2023–24",
         games: [
           ["2023-12-07", 1, "Beverly", "NEC", "W", 93, 65, "", "Danvers' first win over Beverly in more than five years. Zach Cotter won the 200 individual medley, Darius Chung the 50 freestyle, Agnes Osminkin the 100 freestyle, Allison O'Keefe the 100 backstroke and Brendan Lahr the diving. The Falcons also took the 200 medley and 200 freestyle relays."],
-          ["2023-12-20", 1, "Marblehead", "NEC", "L", 74, 96, ""],
+          ["2023-12-20", 1, "Marblehead", "NEC", "L", 74, 96, "", "Freshman Agnes Osminkin was second in the 500 freestyle (6:09.72), and Zach Cotter had two third places."],
           ["2024-01-03", 1, "Swampscott", "NEC", "W", 96, 82, "", "Freshmen Agnes Osminkin (100 and 200 freestyle) and Maddie Martin (100 butterfly) led the way, and Zach Cotter won the 50 freestyle and 200 individual medley. Danvers also won the medley and 200 freestyle relays."],
           ["2024-01-10", 0, "Salem", "NEC", "W", 100, 66, ""],
           ["2024-01-17", 1, "Peabody", "NEC", "L", 83, 94, ""],
@@ -196,7 +196,7 @@ const TEAMS = {
       [2026, 2, 4, 0, "Meghan Beaulieu", "", "36th at the Division 2 state meet (6 points)"],
       [2025, 3, 4, 0, "", "", "40th at the Division 2 state meet (1 point)"],
       [2024, 4, 3, 0, "", "", ""],
-      [2023, 1, 2, 0, "", "", ""],
+      [2023, 4, 3, 0, "", "", ""],
       [2022, 4, 3, 0, "", "", "3rd at the NEC Championships"],
       [2020, null, null, null, "", "", "Raphael Hicaro and the 200 free relay at the Division 2 state meet"]
     ],

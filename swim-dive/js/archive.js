@@ -3,7 +3,7 @@
 TEAMS["varsity"].past.push(...[
  {
   "season": "2022–23",
-  "record": "1–2",
+  "record": "4–3",
   "allLeague": "Spencer Keyes",
   "awards": "NEC All-Stars: Kylee McGraw, Zachary Cotter",
   "games": [
@@ -35,16 +35,39 @@ TEAMS["varsity"].past.push(...[
     "W",
     96,
     81,
-    "Jewish Community Center, Marblehead"
+    "Jewish Community Center, Marblehead",
+    "The first win of the season. Spencer Keyes won the 100 butterfly and 100 backstroke, Allison O'Keefe the 200 freestyle, Alex Cotter the 50 freestyle, Arianna McNulty the 500 freestyle and Eric Zhang the 100 breaststroke, and Danvers won all three relays."
+   ],
+   [
+    "2023-01-31",
+    null,
+    "Masconomet",
+    "NEC",
+    "L",
+    50,
+    51,
+    "",
+    "The last meet of the season came down to a single point."
    ]
   ],
-  "note": ""
+  "note": "The meets listed add up to 1–3."
  },
  {
   "season": "2021–22",
   "record": "4–3",
   "post": "3rd at the NEC Championships",
   "games": [
+   [
+    "2021-12-09",
+    null,
+    "Beverly",
+    "NEC",
+    "L",
+    40,
+    54,
+    "",
+    "Spencer Keyes won the 100 backstroke and swam on the winning 200 medley relay with Eric Zhang, Major Adair and Harry Patterson."
+   ],
    [
     "2022-01-06",
     1,
@@ -66,6 +89,17 @@ TEAMS["varsity"].past.push(...[
     "Danvers Community YMCA"
    ],
    [
+    "2022-01-25",
+    null,
+    "Gloucester",
+    "NEC",
+    "W",
+    100,
+    83,
+    "",
+    "Spencer Keyes won the 200 individual medley and 100 backstroke. Keyes, Eric Zhang, Major Adair and Alex Cotter won the medley relay, and the 400 freestyle relay came from behind to win."
+   ],
+   [
     "2022-02-11",
     0,
     "Masconomet",
@@ -73,9 +107,10 @@ TEAMS["varsity"].past.push(...[
     "W",
     90,
     80,
-    "Gordon College"
+    "Gordon College",
+    "The season finale, and a fourth straight win after an 0–3 start."
    ]
   ],
-  "note": "The meets listed add up to 2–1."
+  "note": "The meets listed add up to 3–2."
  }
 ]);

@@ -315,7 +315,7 @@ const TEAMS = {
           ["2026-02-25", 0, "Westfield", "MIAA tournament", "W", 4, 1, "Round of 32 · Amelia Park Rink", "No. 21 Danvers upset No. 12 Westfield in the first round. Cooper Dunham had a hat trick and an assist to pass 100 career points, Owen Swanton scored, Colby Medeiros had two assists, and Evan Morey made 34 saves."],
           ["2026-02-28", 0, "Shawsheen Tech", "MIAA tournament", "L", 0, 4, "Round of 16 · Hallenborg Memorial Pavilion", "Four different players scored for fifth-seeded Shawsheen in the second round. Evan Morey made 34 saves."]
         ],
-        note: "Open a game to read its story.",
+        note: "",
         keyPlayers: [
           { name: "Cooper Dunham", grade: "Sr.", note: "NEC All-Conference. 21 goals and 16 assists in the regular season, then a hat trick and an assist in the tournament win at Westfield to reach 101 career points." },
           { name: "Owen Swanton", grade: "Jr.", note: "NEC All-Star. 9 goals and 12 assists, with the overtime winner against Gloucester." },
@@ -446,7 +446,7 @@ const TEAMS = {
             "Three players had hat tricks for top-seeded Nauset in the second round."
           ]
         ],
-        note: "Open a game to read its story.",
+        note: "",
         keyPlayers: [
           { name: "Seamus Cary", note: "Captain. A hat trick in the 5–2 win at Beverly." },
           { name: "Josh Henry", note: "Captain, NEC All-Conference and a Salem News all-star." },
@@ -462,6 +462,7 @@ const TEAMS = {
         finish: "2nd",
         post: "Division 3 Round of 32 as the No. 13 seed: lost 3–0 to No. 20 West Springfield",
         captains: "Ty Langlais and Nick Robinson",
+        note: "",
         allLeague: "Ty Langlais",
         keyPlayers: [
           { name: "Mike DeLisio", grade: "Sr.", note: "Team MVP. Led the Falcons with 14 goals and 20 assists." },
@@ -470,13 +471,13 @@ const TEAMS = {
           { name: "Braedyn Oteri", grade: "Sr.", note: "In goal: 31 saves in the 3–3 tie at Marblehead and a shutout of Swampscott." }
         ],
         games: [
-          ["2023-12-09", 0, "Littleton/Bromfield", "Non-league", "W", 5, 1, "O'Brien Arena"],
+          ["2023-12-09", 0, "Littleton/Bromfield", "Non-league", "W", 5, 1, "O'Brien Arena", "Seamus Cary, Cooper Dunham, Josh Henry, Mike DeLisio and Nick Robinson scored in the opener, and Ty Langlais had two assists."],
           ["2023-12-13", 1, "Masconomet", "NEC", "W", 4, 2, "Bourque Arena", "Three goals in the third period won it for Danvers."],
           ["2023-12-16", 0, "Winthrop", "NEC", "L", 1, 7, "Larsen Rink"],
           ["2023-12-20", 1, "Lowell Catholic", "Non-league", "T", 4, 4, "Bourque Arena"],
           ["2023-12-27", 1, "Triton/Pentucket", "Non-league", "L", 1, 3, "Chelmsford Forum", "The first round of the Lions Cup in Chelmsford."],
           ["2023-12-29", 0, "Lowell Catholic", "Tournament", "T", 2, 2, "Lions Cup · Overtime · Chelmsford Forum", "The Lions Cup consolation game. Down two, Danvers scored twice in the third period, the second by captain Mike DeLisio with 13 seconds left. Ty Langlais had the other, and Braedyn Oteri made 22 saves."],
-          ["2024-01-03", 1, "Peabody", "NEC", "W", 6, 0, "Bourque Arena"],
+          ["2024-01-03", 1, "Peabody", "NEC", "W", 6, 0, "Bourque Arena", "Mike DeLisio had a hat trick, one on a penalty shot, Seamus Cary and Owen Swanton had two points each, and Cody Standring had a first career shutout."],
           ["2024-01-06", 0, "Everett/Revere", "Non-league", "W", 8, 1, "Allied Veterans Rink"],
           ["2024-01-10", 1, "Marblehead", "NEC", "W", 3, 0, "Bourque Arena"],
           ["2024-01-17", 0, "Essex Tech", "Non-league", "L", 1, 4, "Essex Sports Center", "Cooper Dunham gave Danvers an early lead on the power play, but Brady Leonard scored twice for Essex Tech. Braedyn Oteri made 23 saves."],
@@ -677,7 +678,7 @@ const TEAMS = {
       { year: "2001", text: "A second state title. Seeded fifth in Division 2 North, Danvers beats Bishop Fenwick, Saugus, top-seeded Wilmington and Lynnfield, then Boston Latin 4–3 at the FleetCenter on March 18 to finish 18–4–3. Bryan Duggan scores the winner in the final minute." },
       { year: "2018", text: "A 16–5–1 season brings a second straight NEC North championship." },
       { year: "2021", text: "Kevin Fessette's first two games behind the bench are shutouts: 5–0 over North Reading and 6–0 over Lowell at the Tsongas Center for the Cobblestone Cup. Freshman goalie Brayden Holt has both." },
-      { year: "2022", text: "The Falcons reach the Division 3 quarterfinals and take top-seeded Marlborough, the eventual state champion, to overtime. In December they win a second straight Cobblestone Cup, 2–1 in a shootout, with 17 saves from Braedyn Oteri." },
+      { year: "2022", text: "The Falcons reach the Division 3 quarterfinals and take top-seeded Marlborough, the eventual state champion, to overtime. In December they win a second straight Cobblestone Cup, in a shootout after a 1–1 tie, with 17 saves from Braedyn Oteri." },
       { year: "2026", text: "The Falcons win a state tournament game at Westfield and reach the Division 3 Round of 16. Cooper Dunham joins the 100-point club." }
     ],
     videos: [
@@ -937,7 +938,7 @@ const TEAMS = {
             "A first-round game with three scoreless overtimes before Malden Catholic won the shootout 2–0. The Lancers had tied it with 2:07 left in the third."
           ]
         ],
-        note: "Open a game to read its story.",
+        note: "",
         keyPlayers: [
           { name: "Asuka Keough", grade: "Jr.", note: "NEHL All-Conference. Her hat trick against Winthrop clinched the league title." },
           { name: "Avery LeBlanc", grade: "So.", note: "NEHL All-Star and the playmaker, with four assists against Andover." },
@@ -1084,7 +1085,7 @@ const TEAMS = {
             "Four Burlington players scored twice each in the first round of the state tournament."
           ]
         ],
-        note: "Open a game to read its story.",
+        note: "",
         keyPlayers: [
           { name: "Meredith Johnston", grade: "Jr.", note: "At least 20 goals, with hat tricks against Medford and at Marblehead." },
           { name: "Bradie Arnold", note: "A hat trick in the 9–3 win at Marblehead." },
@@ -1171,7 +1172,7 @@ const TEAMS = {
       [2012, 10, 9, 2, "", "", "Division 1 first round: lost 4–1 to Lexington"],
       [2011, 13, 8, 0, "", "", "Division 1 preliminary round: lost to Shrewsbury in a shootout"]
     ],
-    honors: [{ year: 2026, captains: "", allLeague: "Asuka Keough, Meredith Johnston", note: "NEHL All-Stars: Morgan Linskey, Ashley Freitas, Avery LeBlanc; Chris LeBlanc, NEHL Coach of the Year; Asuka Keough, Boston Globe All-Scholastic honorable mention; Ashley Freitas, MIAA Bruins Sportsmanship Award." }, { year: 2024, captains: "", allLeague: "", note: "Salem News all-stars: Halle Greenleaf, Meredith Johnston" }],
+    honors: [{ year: 2026, captains: "", allLeague: "Asuka Keough, Meredith Johnston", note: "NEHL All-Stars: Morgan Linskey, Ashley Freitas, Avery LeBlanc; Chris LeBlanc, NEHL Coach of the Year; Asuka Keough, Boston Globe All-Scholastic honorable mention; Ashley Freitas, MIAA Bruins Sportsmanship Award." }, { year: 2024, captains: "", allLeague: "", note: "Salem News all-stars: Halle Greenleaf, Meredith Johnston" }, { year: 2023, captains: "Sadie Papamechail, Shea Nemeskal", allLeague: "", note: "" }],
     milestones: [
       { year: "2005", text: "The co-operative girls hockey program begins play, bringing together players from Danvers, Beverly and Ipswich, with Fiona Rice as its first coach." },
       { year: "2012", text: "Brian Seabury takes over. In six seasons his teams go 87–35–10 and win four league titles." },

@@ -131,8 +131,9 @@ table.records.results td.res-note { font-size: 14.5px; color: var(--muted); whit
 /* Game by Game: a game story opens in its own full-width row under the game (readable on a phone), from a
    44px-tall button; the zebra stripes count game rows only, and a story row takes its game's stripe */
 .pg-story-btn { display: flex; width: max-content; align-items: center; gap: 6px; min-height: 44px; margin: -8px 0 -12px; padding: 0; border: 0; background: none; cursor: pointer; font: inherit; font-weight: 700; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--royal); }
-.pg-story-btn::after { content: "+"; font-size: 15px; line-height: 1; }
-.pg-story-btn[aria-expanded="true"]::after { content: "–"; }
+.pg-story-btn::after { content: "+"; content: "+" / ""; font-size: 15px; line-height: 1; }
+.pg-story-btn[aria-expanded="true"]::after { content: "–"; content: "–" / ""; }
+.pg-story-btn:focus-visible { outline-color: var(--royal); }
 table.pg-table tr:nth-child(even) td { background: transparent; }
 table.pg-table tr:nth-child(even of :not(.pg-story)) td, table.pg-table tr:nth-child(even of :not(.pg-story)) + .pg-story td { background: #f8f9fc; }
 table.pg-table tr.pg-story td { border-top: 0; padding-top: 2px; padding-bottom: 14px; white-space: normal; font-size: 14.5px; line-height: 1.55; color: var(--muted); }

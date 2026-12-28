@@ -39,7 +39,7 @@ TEAMS["boys"].past.push(...[
    [
     "2022-12-28",
     1,
-    "Manchester Essex - Manchester Essex",
+    "Manchester Essex",
     "Non-league",
     "L",
     54,
@@ -388,7 +388,7 @@ TEAMS["boys"].past.push(...[
    [
     "2022-02-16",
     0,
-    "Manchester Essex - Manchester Essex",
+    "Manchester Essex",
     "NEC",
     "L",
     30,
@@ -415,7 +415,8 @@ TEAMS["girls"].past.push(...[
     "W",
     41,
     38,
-    "Gloucester High School Gym"
+    "Gloucester High School Gym",
+    "Kaylee Marsello scored 10, Eliana Anderson had nine points and seven steals, and freshman Angie Djoko had nine points and seven steals."
    ],
    [
     "2022-12-19",
@@ -425,7 +426,8 @@ TEAMS["girls"].past.push(...[
     "W",
     52,
     40,
-    "Danvers High School"
+    "Danvers High School",
+    "Cindy Shehu scored 20 for Salem Academy, but Danvers held the senior to one basket in the second half."
    ],
    [
     "2022-12-27",
@@ -445,7 +447,8 @@ TEAMS["girls"].past.push(...[
     "L",
     36,
     41,
-    "North Reading High School"
+    "North Reading High School",
+    "Down 26–17 at halftime, Danvers got within five in the third quarter. Abby Ruggieri scored 15 for Beverly."
    ],
    [
     "2023-01-03",
@@ -465,7 +468,8 @@ TEAMS["girls"].past.push(...[
     "W",
     43,
     32,
-    "Danvers High School Field House"
+    "Danvers High School Field House",
+    "Even for three quarters before Danvers pulled away in the fourth."
    ],
    [
     "2023-01-10",
@@ -684,7 +688,8 @@ TEAMS["girls"].past.push(...[
     "L",
     12,
     56,
-    "Danvers High School"
+    "Danvers High School",
+    "Masconomet led 21–2 after a quarter and 34–6 at halftime."
    ],
    [
     "2022-01-14",
@@ -744,7 +749,8 @@ TEAMS["girls"].past.push(...[
     "W",
     38,
     21,
-    "Danvers High School"
+    "Danvers High School",
+    "Senior Night. Danvers scored the first six points and led 32–9 at halftime, and Kristina Yebba scored 13."
    ],
    [
     "2022-02-18",

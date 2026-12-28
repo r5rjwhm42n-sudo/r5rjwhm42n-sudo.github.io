@@ -339,7 +339,7 @@ const TEAMS = {
         games: [
           ["2023-12-09", 0, "NEC Winter Invitational", "NEC", null, null, null, "The Track at New Balance · No team scoring; every Danvers result is below"],
           ["2023-12-13", 0, "Peabody and one more team", "NEC", null, null, null, "Multi-team meet"],
-          ["2023-12-21", 0, "Beverly", "NEC", "L", 26, 60, ""],
+          ["2023-12-21", 0, "Beverly", "NEC", "L", 26, 60, "", "Tim Bowler won the shot put and Sean Moore the two-mile."],
           ["2024-01-04", 1, "Marblehead", "NEC", "L", 42, 44, ""],
           ["2024-01-10", 0, "Gloucester", "NEC", null, null, null, "No score on file"],
           ["2024-02-10", 0, "NEC Championship", "NEC", "36 pts", null, null, "Reggie Lewis Center, Roxbury · Peabody won with 117.5"],
@@ -720,7 +720,7 @@ const TEAMS = {
       [2025, null, null, null, "", "", "19th at the Division 4 meet"],
       [2024, null, null, null, "", "", "34th at the Division 4 meet"],
       [2023, null, null, null, "", "", "13th at the Division 2 meet"],
-      [2022, 2, 4, 0, "", "", ""]
+      [2022, 3, 4, 0, "", "", ""]
     ],
     honors: [
       { year: 2026, captains: "", allLeague: "Tess Ryan", note: "NEC All-Star: Grace Conklin" },
@@ -761,7 +761,7 @@ const TEAMS = {
     ],
     milestones: [
       { year: "1978", text: "The Danvers girls win the MIAA state track championship, and repeat in 1979 (both in the spring season)." },
-      { year: "2022", text: "Dual-meet wins over Gloucester and Swampscott, and an NEC title for Arianna Bezanson in the 300." },
+      { year: "2022", text: "Dual-meet wins over Winthrop, Gloucester and Swampscott, and an NEC title for Arianna Bezanson in the 300." },
       { year: "2023", text: "Seniors Emma Eagan (two-mile) and Cali Abbatessa (shot put) each take 3rd at the Division 2 meet and qualify for All-States; the girls score 14 points for 13th." },
       { year: "2025", text: "Grace Conklin is 4th in the Division 4 two-mile as a sophomore and Tess Ryan 7th in the 55 meters." },
       { year: "2026", text: "Tess Ryan takes 3rd in the Division 4 55 meters in 7.30, and Grace Conklin is 6th in the two-mile." }

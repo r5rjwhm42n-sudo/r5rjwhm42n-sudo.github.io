@@ -723,6 +723,7 @@ const MILESTONES = [
   { year: "2018", text: "18–3, a fourth straight title and a second MVP award for Grace Leete." },
   { year: "2019", text: "25–1: North sectional champions and Division 2 state finalists, a five-set loss to Canton at Worcester State. Lily Eldridge hands out a record 724 assists and Carly Goodhue a record 287 kills." },
   { year: "2020", text: "A perfect 15–0 in the shortened COVID season, with no state tournament to play. Lily Eldridge is NEC Player of the Year again." },
+  { year: "2021", text: "A run of 77 straight wins in the Northeastern Conference ends with a 3–1 loss to Beverly on Sept. 17." },
   { year: "2023", text: "George LeVasseur's 11th and final season ends in the Round of 16." },
   { year: "2024", text: "11–11 and a tournament win under coach John Gehan." },
   { year: "2026", text: "Sarah Griffin takes over a team that went 4–16. Her Falcons win 10 matches in a row and are back in the state tournament by mid-October. Lauren Garofalo makes the Salem News all-star team." }

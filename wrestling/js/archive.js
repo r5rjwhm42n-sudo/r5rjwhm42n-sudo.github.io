@@ -148,7 +148,19 @@ TEAMS["varsity"].past.push(...[
     "W",
     54,
     30,
-    "Triton Regional High School"
+    "Triton Regional High School",
+    "JJ Rand (106), Logan Jacques (113), Mark Haskins (120), Connor McCarthy (132), Matt Dowling (138), Joe Baker (160), Michael Ambliotis (170), Brendan Whalen (195) and Dominic Baez (220) won."
+   ],
+   [
+    "2022-02-09",
+    null,
+    "Salem",
+    "NEC",
+    "W",
+    36,
+    24,
+    "",
+    "The last dual meet of the season. Connor McCarthy (132), Joe Baker (160), Michael Ambliotis (170) and Joey Parisi (285) won."
    ]
   ],
   "note": "Tournaments are scored for individuals; several duals have no score on file."

@@ -800,7 +800,7 @@ const HONORS = [
   { year: 2024, captains: "Aidan Perry, Owen Shanbar, Michael Albano, plus game-day captains",
     allLeague: "Owen Shanbar, Michael Albano, George Daaboul, Aidan Perry" },
   { year: 2023, captains: "Owen Gasinowski, Adam Guzofski, Kevin Burke, Travis Voisine, Logan Metivier", allLeague: "Owen Gasinowski (NEC MVP)", note: "Salem News all-stars: Adam Guzofski, Logan Metivier, Travis Voisine" },
-  { year: 2022, captains: "Aris Xerras, Steve Reardon", note: "Salem News all-star: Owen Gasinowski" },
+  { year: 2022, captains: "Aris Xerras, Steve Reardon", note: "Salem News all-star: Owen Gasinowski (17 touchdowns, 102 points)" },
   { year: 2021, captains: "Brad Wilichoski, Evan Glynos, Colin Kelter, Mike Leon, Joe Parisi", allLeague: "Mike Leon", note: "Salem News all-stars: Colin Kelter (479 rushing yards, 285 receiving yards), Mike Leon, Aris Xerras" },
   { year: 2020, captains: "Isaac Flores, Andrew Chronis, Darren McDermott", allLeague: "James Carmilia, Andrew Chronis, Colin Kelter, Brad Wilichoski", note: "NEC honorable mention: Joey Parisi" },
   { year: 2019, captains: "Tom Walfield, Ezra Lombardi, Rich Canova, Russ Canova, Jack Strangie, JP Kelter", note: "Russ Canova: All-State linebacker, and Defensive Player of the Year for both the NEC and the Salem News" },
@@ -862,8 +862,11 @@ const MILESTONES = [
   { year: "2004–05", text: "Back-to-back NEC championships. The 2004 title is the first in 63 years: that team beats Gloucester on Thanksgiving to clinch, then loses its first playoff game, 19–14 to Walpole." },
   { year: "2015", text: "Division 3 Northeast champions: a 13–6 win over Marblehead sends the Falcons to the state semifinals, where Melrose wins 24–7." },
   { year: "2018", text: "The Falcons win two playoff games to reach the Division 3 North final, a 28–21 loss to Tewksbury." },
+  { year: "2019", text: "Max Leete's field goal as time expires beats Marblehead 31–28 on Oct. 25 and keeps Danvers unbeaten at 7–0. Rich Canova scores four touchdowns." },
   { year: "2019", text: "A 9–2 season and a perfect 4–0 league record deliver another NEC title, finished with a 61–12 win at Gloucester on Thanksgiving, the most points and the widest margin either way in the holiday game. Rich Canova runs for 175 yards and five touchdowns." },
   { year: "2023", text: "An 8–4 run carries Danvers to the MIAA Division 5 Final Four." },
+  { year: "2024", text: "A 29–13 win at Gloucester on Thanksgiving makes it seven straight over the Fishermen since 2018, the longest winning streak Danvers has had in the rivalry." },
+  { year: "2025", text: "Bruce Rich, who ran the Danvers offense for several seasons, is elected to the Massachusetts State Football Coaches Hall of Fame." },
   { year: "2026", text: "A perfect 7–0 regular season and the NEC Dunn Division title, clinched 17–14 at Peabody on Colby Medeiros's 66-yard punt return. Wins over Bedford (30–27) and Tantasqua (40–35) put the Falcons in the Division 4 semifinals, where Tewksbury won 28–7. Gloucester won the Thanksgiving game 7–0, and the Falcons finished 9–2. The nine wins tie the school record, matching 1927, 1932, 1941, 2016 and 2019. Zach Fultz ran for more than 1,000 yards. He, Jack Houston, Colby Medeiros, Matt Nikiforov and Nick Xerras make the Salem News all-star team, and Ryan Nolan is named the Salem News football Coach of the Year." }
 ];
 
@@ -966,7 +969,7 @@ const VIDEOS = [
   { title: "Danvers vs. Haverhill", sub: "Full-Game Replay · Sept. 15, 2022", season: 2022, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "p4twkUDFp7A" },
   { title: "Danvers vs. Tewksbury", sub: "Full-Game Replay · Sept. 9, 2022", season: 2022, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "M2jk8UREX2U" },
   { title: "Danvers vs. Gloucester", sub: "Full-Game Replay · Nov. 25, 2021", season: 2021, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "gNODVzQzCBk" },
-  { title: "Danvers at Gloucester", sub: "Full-Game Replay · Nov. 25, 2021", season: 2021, len: "Replay", by: "Cape Ann LIVE! (YouTube)", url: "https://www.youtube.com/watch?v=EyMEe4-S-A0" },
+  { title: "Danvers vs. Gloucester", sub: "Full-Game Replay · Nov. 25, 2021", season: 2021, len: "Replay", by: "Cape Ann LIVE! (YouTube)", url: "https://www.youtube.com/watch?v=EyMEe4-S-A0" },
   { title: "Danvers vs. Wayland", sub: "Full-Game Replay · Nov. 5, 2021", season: 2021, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "-XDvw604a88" },
   { title: "Danvers at Marblehead", sub: "Full-Game Replay · Oct. 29, 2021", season: 2021, len: "Replay", by: "MHTV (YouTube)", url: "https://www.youtube.com/watch?v=Nwz9PCE3jf8" },
   { title: "Danvers vs. Masconomet", sub: "Full-Game Replay · Oct. 22, 2021", season: 2021, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "Q2PyP-jWmMI" },

@@ -405,9 +405,9 @@ window.PAST_GAMES = {
 "Bishop Fenwick",
 "",
 "W",
-137,
 150,
-"Stroke play: team totals, low score wins"
+137,
+"Points match: the higher total wins."
 ],
 [
 "2023-08-29",
@@ -417,7 +417,7 @@ window.PAST_GAMES = {
 "W",
 43,
 29,
-"Bobby Fish, Brendan Glowik, Bryce Clark and Nick Figueiredo won their matches at Tedesco Country Club."
+"Bobby Fish, Brendan Glowik, Bryce Clark, Nick Figueiredo and Thomas Fish won their matches at Tedesco Country Club."
 ],
 [
 "2023-09-05",
@@ -455,9 +455,9 @@ window.PAST_GAMES = {
 "St. Mary's (Lynn)",
 "",
 "W",
-143,
 176,
-"Stroke play: team totals, low score wins"
+143,
+"Points match: the higher total wins."
 ],
 [
 "2023-09-13",
@@ -561,9 +561,9 @@ window.PAST_GAMES = {
 "Bishop Fenwick",
 "",
 "W",
-152,
 164,
-"Stroke play: team totals, low score wins"
+148,
+"Nick Figueiredo and Bryce Clark had 27 points each, Braden Coyne 26 and Bobby Fish 25. Points match: the higher total wins."
 ],
 [
 "2022-09-01",
@@ -643,7 +643,7 @@ window.PAST_GAMES = {
 "W",
 54,
 18,
-""
+"Trevor McNeill, Brendan Glowik, Bryce Clark, Connor Harvey, Jakob Hamel and Thomas Fish won their matches at Rowley Country Club. Hamel and Fish each took all nine points."
 ],
 [
 "2022-09-19",
@@ -718,8 +718,8 @@ window.PAST_GAMES = {
 ]
 },
 "2021": {
-"record": "9–8",
-"note": "Some winners from this season aren't confirmed.",
+"record": "8–9",
+"note": "The season record was 9–8; one of these results isn't confirmed.",
 "rows": [
 [
 "2021-08-31",

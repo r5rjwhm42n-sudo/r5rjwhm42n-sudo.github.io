@@ -847,8 +847,13 @@
       return `<tr>
         <td>${when(date)}</td>
         <td>${res}</td>
-        <td>${COMPETE ? "" : `<span class="pg-va">${isHome ? "vs" : "at"}</span> `}${esc(opp)}${tag ? ` <span class="pg-tag">${esc(tag)}</span>` : ""}${note && note.toLowerCase() !== String(type || "").toLowerCase() ? `<span class="pg-note">${esc(note)}</span>` : ""}${recap ? `<button class="pg-story-btn" type="button" aria-expanded="false" aria-controls="${sid}">Game story</button>` : ""}</td>
+        <td>${COMPETE || isHome == null ? "" : `<span class="pg-va">${isHome ? "vs" : "at"}</span> `}${esc(opp)}${tag ? ` <span class="pg-tag">${esc(tag)}</span>` : ""}${note && note.toLowerCase() !== String(type || "").toLowerCase() ? `<span class="pg-note">${esc(note)}</span>` : ""}${recap ? `<button class="pg-story-btn" type="button" aria-expanded="false" aria-controls="${sid}">Game story</button>` : ""}</td>
       </tr>${recap ? `<tr class="pg-story" id="${sid}" hidden><td colspan="3"><p>${esc(recap)}</p></td></tr>` : ""}`;
+    };
+    /* "Division 3 quarterfinals as the No. 8 seed: beat …" → the round in big type, the seed and scores under it */
+    const postTile = (post) => {
+      const [, round, seed, rest] = post.match(/^(.*?)(?: as the (No\. \d+ seed))?: (.+)$/) || [];
+      return ["Postseason", `<span class="words">${esc(round || post)}</span>`, round ? esc(seed ? `${seed}: ${rest}` : rest[0].toUpperCase() + rest.slice(1)) : "MIAA state tournament"];
     };
     const draw = () => {
       const s = past[active];
@@ -858,7 +863,7 @@
       $("#season-tiles").innerHTML = (s.tiles ? s.tiles.map(([k, v, d]) => [esc(k), /^[A-Za-z][A-Za-z ]{5,}$/.test(v) ? `<span class="words">${esc(v)}</span>` : esc(v), esc(d || "")]) : [
         ["Record", esc(s.record), esc(s.coach ? `Coach ${s.coach}` : "")],
         ...(s.finish ? [["Conference", finishOf(s.finish)[0].length > 5 ? `<span class="words">${esc(finishOf(s.finish)[0])}</span>` : esc(finishOf(s.finish)[0]), esc(finishOf(s.finish)[1] || T.league || SCHOOL.conference)]] : []),
-        ...(s.post ? [["Postseason", `<span class="words">${esc(s.post)}</span>`, "MIAA state tournament"]] : []),
+        ...(s.post ? [postTile(s.post)] : []),
         ...(done.length ? [[S.scoreWord, `${us}–${them}`, `${(us / done.length).toFixed(1)} scored · ${(them / done.length).toFixed(1)} allowed per ${S.game}`]] : [])
       ]).map(tile).join("");
       $("#season-honors").innerHTML = [

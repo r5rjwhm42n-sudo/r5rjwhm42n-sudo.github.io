@@ -1,7 +1,7 @@
 /* Past seasons, game by game — shared by the fall team sites. Each site's js/pastgames.js sets window.PAST_GAMES
    ({ source, seasons: { "2025": { record, note, rows } } }, or one of those per team for soccer); this draws it as a
    section right after the Year by Year table on the history page. Load it after the site's own site.js.
-   A row: [date "2025-09-03", home 1/0, opponent, tag ("Postseason", "Thanksgiving", …), "W"/"L"/"T"/null, us, them, note] */
+   A row: [date "2025-09-03", home 1/0 (null when the site isn't known), opponent, tag ("Postseason", "Thanksgiving", …), "W"/"L"/"T"/null, us, them, note] */
 (function () {
   const P = window.PAST_GAMES;
   if (!P) return;
@@ -33,7 +33,7 @@
     sec.querySelector("#pg-rows").innerHTML = S.rows.map(([date, home, opp, tag, res, us, them, note]) => `<tr>
       <td>${when(date)}</td>
       <td>${res ? `<b class="pg-res pg-${res.toLowerCase()}">${esc(res)}</b> ${esc(us)}–${esc(them)}` : '<span class="pg-none">—</span>'}</td>
-      <td><span class="pg-va">${home ? "vs" : "at"}</span> ${esc(opp)}${tag ? ` <span class="pg-tag">${esc(tag)}</span>` : ""}${note ? `<span class="pg-note">${esc(note)}</span>` : ""}</td>
+      <td>${home == null ? "" : `<span class="pg-va">${home ? "vs" : "at"}</span> `}${esc(opp)}${tag ? ` <span class="pg-tag">${esc(tag)}</span>` : ""}${note ? `<span class="pg-note">${esc(note)}</span>` : ""}</td>
     </tr>`).join("");
     sec.querySelector("#pg-note").textContent = [S.note, D.legend].filter(Boolean).join(" ");
   };
