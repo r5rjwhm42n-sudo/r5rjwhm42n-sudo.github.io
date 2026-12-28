@@ -15,7 +15,7 @@ window.PAST_GAMES = {
 "W",
 13,
 12,
-""
+"Concord-Carlisle went ahead with a little over five minutes left, and Danvers answered with a touchdown with just over a minute to go."
 ],
 [
 "2025-09-12",
@@ -75,7 +75,7 @@ window.PAST_GAMES = {
 "W",
 32,
 15,
-"Zach Fultz ran for 157 yards and three touchdowns, and Jack Houston scored from 45 and 23 yards out."
+"Down three going into the fourth quarter, Danvers scored the last 20 points. Zach Fultz ran for 157 yards and three touchdowns, Jack Houston had 145 yards of offense and two touchdowns, and Julian Capece had an interception."
 ],
 [
 "2025-10-31",
@@ -85,7 +85,7 @@ window.PAST_GAMES = {
 "W",
 21,
 7,
-"Zach Fultz ran for 165 yards and two touchdowns, and Nate Wise added one."
+"Danvers' first win over Marblehead since 2019. Zach Fultz ran for 165 yards and two touchdowns, Jack Houston ran for 85, and Nate Wise added a score."
 ],
 [
 "2025-11-07",
@@ -151,7 +151,7 @@ window.PAST_GAMES = {
 "L",
 6,
 28,
-"D'Von Burcy ran for three touchdowns for Reading, the last from 92 yards."
+"Nate Wise ran for the Danvers touchdown and threw for 92 yards, and Owen Shanbar ran for 75. D'Von Burcy ran for three touchdowns for Reading, the last from 92 yards."
 ],
 [
 "2024-09-27",
@@ -161,7 +161,7 @@ window.PAST_GAMES = {
 "L",
 7,
 34,
-""
+"Winthrop led by 21 at halftime. Nate Wise finished a nine-minute drive to open the second half with a 2-yard touchdown."
 ],
 [
 "2024-10-04",
@@ -211,7 +211,7 @@ window.PAST_GAMES = {
 "L",
 0,
 27,
-""
+"The first round of the Division 5 playoffs, on the road against the defending state champions."
 ],
 [
 "2024-11-15",
@@ -221,7 +221,7 @@ window.PAST_GAMES = {
 "W",
 42,
 14,
-""
+"Owen Shanbar ran for 196 yards and Mike Albano for 186."
 ],
 [
 "2024-11-28",
@@ -307,7 +307,7 @@ window.PAST_GAMES = {
 "W",
 21,
 0,
-""
+"A fifth straight win. Travis Voisine went 9-for-11 for 122 yards and touchdowns to Logan Metivier and Mike Kasprzyk, Owen Gasinowski also scored, and Kevin Ahearn ran for 62 yards."
 ],
 [
 "2023-10-27",
@@ -347,7 +347,7 @@ window.PAST_GAMES = {
 "L",
 24,
 27,
-""
+"One touchdown short of the Super Bowl. Danvers took the lead with 9:32 to play but couldn't hold it. Owen Gasinowski carried 29 times."
 ],
 [
 "2023-11-23",

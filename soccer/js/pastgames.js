@@ -116,7 +116,7 @@ window.PAST_GAMES = {
 "L",
 2,
 4,
-"Violet Malinowski and Ava Wexler each scored twice for Masconomet."
+"Rylee Sullivan and DeAnna Figueiredo scored for Danvers. Violet Malinowski and Ava Wexler each scored twice for Masconomet."
 ],
 [
 "2025-10-11",
@@ -146,7 +146,7 @@ window.PAST_GAMES = {
 "L",
 1,
 4,
-"Callie Gilmore scored twice for Marblehead."
+"Rylee Sullivan tied it in the first half off an Emma Sutherland pass. Callie Gilmore scored both Marblehead goals in the second."
 ],
 [
 "2025-10-18",
@@ -176,7 +176,7 @@ window.PAST_GAMES = {
 "L",
 1,
 6,
-"Elle Santos and Alicia Schneider each scored twice for top-ranked Bishop Feehan."
+"Lila Doucette scored her 11th of the season on a penalty kick. Elle Santos and Alicia Schneider each scored twice for top-ranked Bishop Feehan."
 ],
 [
 "2025-10-28",
@@ -242,7 +242,7 @@ window.PAST_GAMES = {
 "W",
 8,
 1,
-"Georgia Prouty had three goals and an assist, and Brooke Wynott scored twice."
+"Georgia Prouty had three goals and an assist, and Brooke Wynott scored twice. Gianna Sutherland, Lila Doucette and Claudia Drakos had the others."
 ],
 [
 "2024-09-12",
@@ -272,7 +272,7 @@ window.PAST_GAMES = {
 "W",
 3,
 1,
-"Georgia Prouty scored twice."
+"Georgia Prouty scored twice and DeAnna Figueiredo had the other. Maddie Dembowski made nine saves."
 ],
 [
 "2024-09-23",
@@ -882,7 +882,7 @@ null,
 "seasons": {
 "2025": {
 "record": "8–8–3",
-"note": "",
+"note": "Luca Tirella led the team with 16 goals, and Gianluca Locilento had eight. Zach Cotter had three shutouts.",
 "rows": [
 [
 "2025-09-03",
@@ -962,7 +962,7 @@ null,
 "W",
 4,
 0,
-"Connor DiTomaso had a goal and an assist."
+"Connor DiTomaso had a goal and an assist, Luca Tirella, Drew Godfried and Gianluca Locilento also scored, and Zach Cotter had the shutout."
 ],
 [
 "2025-09-26",
@@ -1012,7 +1012,7 @@ null,
 "L",
 0,
 4,
-""
+"Tim Lull and Gabe Fatin each had a goal and an assist for Masconomet."
 ],
 [
 "2025-10-15",
@@ -1032,7 +1032,7 @@ null,
 "W",
 6,
 1,
-"Luca Tirella scored four goals and Gianluca Locilento had three assists."
+"Tied at halftime. Luca Tirella scored four, three of them in the second half, Luke Hertigan and Andrew Morse also scored, and Gianluca Locilento had three assists."
 ],
 [
 "2025-10-20",
@@ -1052,7 +1052,7 @@ null,
 "T",
 1,
 1,
-""
+"Flynn Blanchard scored for Rockport, and its keeper made seven or eight close-range saves."
 ],
 [
 "2025-10-29",
@@ -1148,7 +1148,7 @@ null,
 "T",
 2,
 2,
-""
+"Ilan Druker scored both Marblehead goals."
 ],
 [
 "2024-09-25",
@@ -1178,7 +1178,7 @@ null,
 "L",
 1,
 3,
-"Daniel Silva scored twice for Beverly, and Connor Sullivan had a goal and two assists."
+"Danvers scored on a loose ball after a free kick. Daniel Silva scored twice for Beverly, and Connor Sullivan had a goal and two assists."
 ],
 [
 "2024-10-04",

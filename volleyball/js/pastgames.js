@@ -45,7 +45,7 @@ window.PAST_GAMES = {
 "L",
 1,
 3,
-""
+"Reese Kwaitek had eight kills and seven aces for Beverly."
 ],
 [
 "2025-09-11",
@@ -175,7 +175,7 @@ window.PAST_GAMES = {
 "L",
 0,
 3,
-""
+"Cate Wettstone had 10 kills and eight aces for Masconomet."
 ],
 [
 "2025-10-17",
@@ -251,7 +251,7 @@ window.PAST_GAMES = {
 "W",
 3,
 0,
-""
+"Audrey Lapine's serving led the way. Mia Gongas had eight kills and Sophia DiPaolo 10 digs."
 ],
 [
 "2024-09-12",
@@ -281,7 +281,7 @@ window.PAST_GAMES = {
 "L",
 1,
 3,
-""
+"Sophia DiPaolo had 12 digs, Audrey Lapine 19 assists and seven digs, and Gabrielle Lindeman six kills."
 ],
 [
 "2024-09-26",
@@ -291,7 +291,7 @@ window.PAST_GAMES = {
 "L",
 1,
 3,
-"Greta Sachs had 12 kills and five blocks for Marblehead."
+"Mia Gongas had 13 kills and Audrey Lapine 20 assists. Greta Sachs had 12 kills and five blocks for Marblehead."
 ],
 [
 "2024-09-27",

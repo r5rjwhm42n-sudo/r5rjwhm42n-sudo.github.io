@@ -5,7 +5,7 @@ window.PAST_GAMES = {
 "seasons": {
 "2025": {
 "record": "4–11–3",
-"note": "",
+"note": "Kyla Moroney led the team with eight goals and six assists.",
 "rows": [
 [
 "2025-09-02",
@@ -45,7 +45,7 @@ window.PAST_GAMES = {
 "L",
 0,
 5,
-""
+"Mia Rodolosi had a hat trick for Gloucester."
 ],
 [
 "2025-09-12",
@@ -65,7 +65,7 @@ window.PAST_GAMES = {
 "W",
 4,
 0,
-"First win of the season. Kyla Moroney had a hat trick, and Addie Moore scored off a Liv Henry pass."
+"First win of the season. Kyla Moroney had her first varsity hat trick, Addie Moore had a goal and an assist, and Molly Verhoosky had her first varsity shutout."
 ],
 [
 "2025-09-18",
@@ -85,7 +85,7 @@ window.PAST_GAMES = {
 "W",
 1,
 0,
-"Addie Moore scored the only goal."
+"A third straight win. Addie Moore scored off a Kyla Moroney pass, and Molly Verhoosky made five saves."
 ],
 [
 "2025-09-30",
@@ -105,7 +105,7 @@ window.PAST_GAMES = {
 "L",
 0,
 2,
-""
+"Julia Palk scored both goals for Gloucester."
 ],
 [
 "2025-10-07",
@@ -145,7 +145,7 @@ window.PAST_GAMES = {
 "L",
 0,
 1,
-""
+"Saugus scored on its only shot on goal. Danvers had 11 corners."
 ],
 [
 "2025-10-16",
@@ -211,7 +211,7 @@ window.PAST_GAMES = {
 "L",
 2,
 3,
-""
+"Emma Cross scored and set up Addie Moore's first varsity goal for a 2–1 halftime lead. Marblehead won it with just over two minutes left."
 ],
 [
 "2024-09-09",
@@ -221,7 +221,7 @@ window.PAST_GAMES = {
 "L",
 0,
 4,
-"Abby Kent had two goals and an assist for Manchester Essex."
+"Grace McLaughlin made 16 saves, one on a penalty stroke. Abby Kent had two goals and an assist for Manchester Essex."
 ],
 [
 "2024-09-10",
@@ -231,7 +231,7 @@ window.PAST_GAMES = {
 "T",
 0,
 0,
-""
+"Grace McLaughlin made 11 saves for the shutout. Peabody's keeper stopped a penalty stroke."
 ],
 [
 "2024-09-12",
@@ -251,7 +251,7 @@ window.PAST_GAMES = {
 "L",
 1,
 7,
-"Ava Cannon had a hat trick for Beverly."
+"Meg Ryan scored her first varsity goal off an Emma Cross pass, and Grace McLaughlin made 17 saves. Ava Cannon had a hat trick for Beverly."
 ],
 [
 "2024-09-18",
@@ -281,7 +281,7 @@ window.PAST_GAMES = {
 "L",
 0,
 1,
-""
+"Grace McLaughlin made 11 saves to pass 100 for the season."
 ],
 [
 "2024-09-27",
@@ -377,7 +377,7 @@ window.PAST_GAMES = {
 },
 "2023": {
 "record": "14–3–3",
-"note": "",
+"note": "Bobbi Serino led the team with 16 goals and 22 points, Gabby Griffin-Fetsch had 10 assists, and goalie Megan McGinnity had 14 wins and 11 shutouts.",
 "rows": [
 [
 "2023-09-05",

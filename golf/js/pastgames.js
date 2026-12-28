@@ -5,7 +5,7 @@ window.PAST_GAMES = {
 "seasons": {
 "2025": {
 "record": "8–9–1",
-"note": "These results add up to 7–10–1. The school lists the season as 8–9–1.",
+"note": "",
 "rows": [
 [
 "2025-08-25",
@@ -95,7 +95,7 @@ window.PAST_GAMES = {
 "L",
 26,
 46,
-""
+"Ty Forbes, Greyson Leventhal and Colby Moore each shot 39 for Marblehead."
 ],
 [
 "2025-09-17",
@@ -182,9 +182,9 @@ window.PAST_GAMES = {
 0,
 "Salem",
 "",
-"L",
-21.5,
+"W",
 41.5,
+21.5,
 ""
 ]
 ]
@@ -251,7 +251,7 @@ window.PAST_GAMES = {
 "W",
 171,
 130,
-"Points match: the higher total wins."
+"Bryce Clark had 32 points, Dylan Drislane 26 and Tommy Surette 24. Points match: the higher total wins."
 ],
 [
 "2024-09-11",
@@ -321,7 +321,7 @@ window.PAST_GAMES = {
 "L",
 22,
 50,
-""
+"Beverly won all eight matches."
 ],
 [
 "2024-09-25",
@@ -341,7 +341,7 @@ window.PAST_GAMES = {
 "W",
 61,
 11,
-""
+"Bryce Clark, Connor Harvey, Thomas Fish, Tommy Surette, Seamus Cary, Josh Henry and Cole Andrews won their matches at Cedar Glen."
 ],
 [
 "2024-10-01",
