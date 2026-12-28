@@ -437,7 +437,7 @@
         <div class="k">${g.size}v${g.size} · ${esc(g.series)}</div>
         <h3>${esc(g.name)}</h3>
         <p>${esc(g.how)}</p>
-        <p class="fine"><a href="${g.rules}" target="_blank" rel="noopener">Full rulebook ↗</a> · ${esc(g.system)}</p>
+        <p class="fine"><a href="${g.rules}" target="_blank" rel="noopener">Full rulebook <span aria-hidden="true">↗</span></a> · ${esc(g.system)}</p>
       </div>`).join("");
 
     let active = "all";
@@ -507,7 +507,7 @@
         <div class="when">${fmt(n.date + "T12:00", { month: "long", day: "numeric", year: "numeric" })}</div>
         <h3>${esc(n.title)}</h3>
         <p>${esc(n.blurb)}</p>
-        <span class="go">Read at ${esc(n.source)} ↗</span>
+        <span class="go">${esc(n.source)} <span aria-hidden="true">↗</span></span>
       </a>`).join("") : "";
     $("#streams").innerHTML = STREAMS.map((s) => `<a class="btn btn-primary" href="${s.url}" target="_blank" rel="noopener">${esc(s.label)} ↗</a>`).join("");
     $("#photos").innerHTML = PHOTOS.map((p) => `<figure class="photo has-img"><img src="${esc(p.src)}" alt="${esc(p.caption)}" loading="lazy"><figcaption>${esc(p.caption)}</figcaption></figure>`).join("");

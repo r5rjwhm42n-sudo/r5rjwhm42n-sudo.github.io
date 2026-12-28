@@ -207,7 +207,7 @@ const TEAMS = {
       { year: 2023, captains: "Maddie Wescott", allLeague: "Maddie Wescott, Kaylee Wescott, Maddie Migliero, Camryn Donovan", note: "Salem News all-stars: Camryn Donovan, Maddie Migliero, Kaylee Wescott (team MVP as an eighth grader), Maddie Wescott. State meet: Wescott tied for 2nd in the all-around (38.6), Migliero 5th (36.75); North sectional: Wescott 3rd all-around and 1st on floor (9.8)" },
       { year: 2022, captains: "Allie Taylor", allLeague: "Maddie Wescott (all-around)", note: "A Danvers–North Reading co-op that season; Maddie Wescott competed at State Individuals as a freshman" },
       { year: 2020, captains: "", allLeague: "", note: "North sectional: Jessica Mandri 15th in the all-around and 7th on beam; Allie Taylor 16th" },
-      { year: 2019, captains: "", allLeague: "", note: "North sectional: Jessica Mandri and Allie Taylor tied for 14th and 15th in the all-around (35.35)" },
+      { year: 2019, captains: "", allLeague: "", note: "North sectional: Jessica Mandri and Allie Taylor tied for 14th and 15th in the all-around (35.35). Salem News all-stars: Caroline Boucher, Jessica Mandri, Allie Taylor" },
       { year: 2016, captains: "", allLeague: "", note: "North sectional: Rachel Hill 11th in the all-around (34.625), Alyson Kelleher 17th" },
       { year: 2015, captains: "", allLeague: "", note: "State meet all-around: Jacquelyn Veatch 13th (34.375), Julia Valenti 14th (34.35). North sectional: Rachel Hill 4th on beam (9.175), Jacquelyn Veatch 5th; Julia Valenti 9th all-around" },
       { year: 2013, captains: "", allLeague: "", note: "NEC/CAL all-stars: Roni Levine, Emily McPherson, Jackie Veatch" },
@@ -224,26 +224,26 @@ const TEAMS = {
       {
         name: "Roni Levine",
         role: "Class of 2013 · Globe All-Scholastic",
-        bio: "Fifth in the all-around and third on vault, with a 9.5, at the 2012 North sectional. Levine was a Boston Globe All-Scholastic, the team MVP three times and a Salem News all-star four years running.",
+        bio: "Fifth in the all-around and third on vault, with a 9.5, at the 2012 North sectional. Levine averaged 36.875 in the all-around as a freshman, and was a Boston Globe All-Scholastic, the team MVP three times and a Salem News all-star four years running.",
         tags: ["All-Scholastic 2012", "3× team MVP", "All-decade team"]
       },
       {
         name: "Jackie Veatch",
         role: "Class of 2015",
-        bio: "Fifth on beam at the 2015 North sectional and 13th in the all-around at the state meet, as Danvers finished second in the North. Veatch was an NEC/CAL all-star and made the area's all-decade team.",
+        bio: "Fifth on beam at the 2015 North sectional and 13th in the all-around at the state meet, as Danvers finished second in the North. Veatch was an NEC/CAL all-star four times, with a career-best 35.775 in the all-around, and made the area's all-decade team.",
         tags: ["13th in the state, 2015", "All-decade team"]
       },
       {
         name: "Julia Valenti",
         role: "Class of 2016",
-        bio: "Ninth in the all-around at the 2015 North sectional and 14th at the state meet with a 34.35, one place behind Veatch. Also a member of the all-decade team.",
+        bio: "Ninth in the all-around at the 2015 North sectional and 14th at the state meet with a 34.35, one place behind Veatch. Valenti scored 36.65 in the all-around as a sophomore, and is also a member of the all-decade team.",
         tags: ["14th in the state, 2015", "All-decade team"]
       },
       {
         name: "Jessica Mandri",
         role: "Class of 2020",
-        bio: "Placed in the top 15 in the all-around at the North sectional in both 2019 and 2020, with a seventh on beam as a senior, and made the all-decade team.",
-        tags: ["2× top 15 in the North", "All-decade team"]
+        bio: "Placed in the top 15 in the all-around at the North sectional in both 2019 and 2020, with a seventh on beam as a senior. Mandri's bests were 36.1 in the all-around and 9.5 on vault, and Mandri made the all-decade team.",
+        tags: ["2× top 15 in the North", "9.5 on vault", "All-decade team"]
       }
     ],
     milestones: [
@@ -269,8 +269,11 @@ const TEAMS = {
       { kind: "Instagram", title: "@danversfalconsathletics", text: "The Danvers High School athletic department's Instagram: game days, results and photos for every team.", url: "https://www.instagram.com/danversfalconsathletics/", go: "Instagram" }
     ],
     news: [
-      { date: "Dec. 27, 2026", title: "Jen Habeeb named MIAA Coach of the Year", blurb: "The MIAA names the Danvers coach its 2025–26 Gymnastics Coach of the Year, an award for character, leadership and community service.", url: "https://www.miaa.net/educational-athletics/pillars/coaches-education/coach-year", source: "MIAA" },
-      { date: "Dec. 1, 2026", title: "Kaylee Wescott commits to Arizona", blurb: "The 2025 state all-around champion, a senior, commits to the University of Arizona gymnastics program.", url: "https://danversfalconsathletics.org/newsletter/#fall-signing-day", source: "Athletic Department newsletter" }
+      { date: "2026", title: "Jen Habeeb named MIAA Coach of the Year", blurb: "The MIAA names the Danvers coach its 2025–26 Gymnastics Coach of the Year, an award for character, leadership and community service.", url: "https://www.miaa.net/educational-athletics/pillars/coaches-education/coach-year", source: "MIAA" },
+      { date: "2026", title: "Kaylee Wescott commits to Arizona", blurb: "The 2025 state all-around champion, a senior, commits to the University of Arizona gymnastics program.", url: "https://danversfalconsathletics.org/newsletter/#fall-signing-day", source: "Athletic Department newsletter" },
+      { date: "2025", title: "Danvers takes fourth at the state meet", blurb: "Masconomet wins the team title.", source: "Salem News", url: "https://www.salemnews.com/sports/masco-wins-state-gymnastics-title-danvers-takes-fourth/article_b1e982f6-f6e9-11ef-b536-339281a8aa4e.html" },
+      { date: "2025", title: "Wescott wins the state all-around title", blurb: "Kaylee Wescott is the individual champion as a sophomore.", source: "Salem News", url: "https://www.salemnews.com/sports/mondays-area-roundup-danvers-westcott-wins-state-individual-gymnastics-title/article_97361654-ed5c-11ef-8970-3fbea48797c5.html" },
+      { date: "2025", title: "Wescott named Most Valuable Gymnast at the NEC meet", blurb: "The league meet's top honor.", source: "Salem News", url: "https://www.salemnews.com/sports/danvers-westcott-named-most-valuable-gymnast-at-nec-meet/article_fdf30f24-e694-11ef-9b09-7bf264f0428c.html" }
     ],
     photos: [
       { src: "images/action/on-the-beam.jpg", caption: "On the beam", credit: "@danversfalconsathletics" }

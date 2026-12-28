@@ -566,19 +566,19 @@ const HONORS = [
   { year: 2023, captains: "Maddie Chase, Megan McGinnity, Bobbi Serino", allLeague: "Maddie Chase (POY), Megan McGinnity, Bobbi Serino, Malana Moy",
     best60: "Maddie Chase", allScholastic: "Maddie Chase (Globe)" },
   { year: 2022, captains: "Sadie Papamechail, Sophie Papamechail, Katherine Purcell, Emma Wilichoski", allLeague: "Sophie Papamechail, Katherine Purcell, Emma Wilichoski",
-    best60: "Sophie Papamechail, Katherine Purcell", allScholastic: "Katherine Purcell (Globe & Herald)" },
+    best60: "Sophie Papamechail, Katherine Purcell", allScholastic: "Katherine Purcell (Globe & Herald)", note: "NEC all-stars: Sadie Papamechail, Malana Moy; Kristen McCarthy: NEC Coach of the Year" },
   { year: 2021, captains: "Sabrina Auciello, Ashley Clark, Grace Brinkley", allLeague: "Grace Brinkley, Katherine Purcell",
-    best60: "Grace Brinkley", allScholastic: "Ashley Clark (Globe)" },
+    best60: "Grace Brinkley", allScholastic: "Ashley Clark (Globe)", note: "Salem News all-stars: Grace Brinkley, Ashley Clark, Megan McGinnity, Katherine Purcell; honorable mention: Sabrina Auciello, Sadie Papamechail, Sophie Papamechail, Emma Wilichoski" },
   { year: 2020, captains: "Ashley Curcuru, Janessa Marchegiani" },
   { year: 2019, captains: "Emma Thibodeau, Maddie Butler, Ella Brinkley", allLeague: "Emma Thibodeau (POY), Ella Brinkley, Janessa Marchegiani",
-    best60: "Emma Thibodeau", allScholastic: "Emma Thibodeau (Globe & Herald)" },
-  { year: 2018, allLeague: "Bella Silva, Emma Thibodeau, Shelby Johnson" },
+    best60: "Emma Thibodeau", allScholastic: "Emma Thibodeau (Globe & Herald)", note: "Salem News all-star: Emma Thibodeau (19 goals, 12 assists); honorable mention: Grace Brinkley, Ashley Clark, Ashley Curcuru" },
+  { year: 2018, allLeague: "Bella Silva, Emma Thibodeau, Shelby Johnson", note: "Salem News all-stars: Bella Silva (4 goals, 7 assists), Emma Thibodeau; honorable mention: Shelby Johnson" },
   { year: 2017, allLeague: "Molly Thibodeau" },
   { year: 2016, allLeague: "Rhianna Leslie, Taylor Gent" },
   { year: 2015, captains: "Bryn Churchill, Kristen McCarthy, Annie Tarricone", allLeague: "Kristen McCarthy (POY), Anna O'Neill, Annie Tarricone",
     best60: "Kristen McCarthy", allScholastic: "Kristen McCarthy (Globe & Herald)" },
   { year: 2014, captains: "Kellie Condon, Lauren Johnson", allLeague: "Kellie Condon (POY), Lauren Johnson, Kristen McCarthy", best60: "Kellie Condon" },
-  { year: 2013, captains: "Nicole Kamens, Nicole Papamechail and …", allLeague: "Nicole Kamens, Nicole Papamechail, Katherine Leonard" },
+  { year: 2013, captains: "Nicole Kamens, Nicole Papamechail", allLeague: "Nicole Kamens, Nicole Papamechail, Katherine Leonard" },
   { year: 2011, allLeague: "Seth Kamens, Ashlee Ataya, Lauren Romano, Nicole Pszenny" },
   { year: 2010, allLeague: "Katharine Jennings, Seth Kamens, Emily Swindell" },
   { year: 2009, captains: "Alicia Cummings, Stephanie Coast, Rebecca Leslie", allLeague: "All-Stars: Alicia Cummings, Rebecca Leslie" },
@@ -656,14 +656,14 @@ const LEGENDS = [
     bio: "Her 34 goals are the single-season record. A Globe and Herald All-Scholastic in 1997, she captained the unbeaten 1998 team that reached the semifinals.",
     tags: ["34 goals in a season", "All-Scholastic", "Hall of Fame 2010"] },
   { name: "Emma Thibodeau", role: "Captain 2019 · NEC Player of the Year 2019",
-    bio: "The career leader in goals (36) and points (66), and a Globe and Herald All-Scholastic on the 15–1–2 conference champions of 2019.",
-    tags: ["36 career goals", "66 career points"] },
+    bio: "The career leader in goals (36) and points (66), and a Globe and Herald All-Scholastic on the 15–1–2 conference champions of 2019, with 19 goals and 12 assists that fall.",
+    tags: ["36 career goals", "66 career points", "19 goals in 2019"] },
   { name: "Megan McGinnity", role: "Goalkeeper · Captain 2023",
     bio: "Made a program-record 313 career saves with 27 shutouts. Her 12 shutouts in 2021 share the single-season record, and she once stopped 30 shots in a game.",
     tags: ["313 career saves", "27 shutouts"] },
   { name: "Kristen McCarthy", role: "Captain 2015 · NEC Player of the Year 2015",
     bio: "The career assists leader with 32, including a record five in one game, and a Globe and Herald All-Scholastic. She came back as head coach and took the 2022 Falcons to the Final Four.",
-    tags: ["32 career assists", "Coached 2021–24"] },
+    tags: ["32 career assists", "All-decade team", "Coached 2021–24"] },
   { name: "Kathleen Sherman", role: "Goalkeeper · Captain 1982",
     bio: "The goalkeeper behind the title teams of 1979 to 1981, credited with about 34 career shutouts, including 12 in the 20-win season of 1980.",
     tags: ["≈34 career shutouts", "3× All-League"] }
@@ -765,6 +765,13 @@ const VIDEOS = [
   { title: "Danvers vs. Wilmington", sub: "Full-Game Replay · Sept. 24, 2018", season: 2018, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "f8wnBYT9TNw" },
   { title: "Danvers vs. Everett", sub: "Full-Game Replay · Sept. 21, 2018", season: 2018, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "CWstTaJShao" },
   { title: "Danvers at Peabody", sub: "Full-Game Replay · Oct. 10, 2017", season: 2017, len: "Replay", by: "Peabody TV (YouTube)", url: "https://www.youtube.com/watch?v=AeNeFaRXBBY" }
+];
+
+/* Newspaper stories, newest first. Each card opens the story on the paper's own site. */
+const NEWS = [
+  { date: "2022", title: "Final Four Falcons", blurb: "Danvers tops Reading to reach the state semifinals.", source: "Salem News", url: "https://www.salemnews.com/sports/final-four-falcons-danvers-field-hockey-tops-reading-advances-to-state-semifinals/article_76a83b3e-6397-11ed-a034-0760d0ae3e16.html" },
+  { date: "2021", title: "McCarthy named Falcons' new coach", blurb: "A former conference Player of the Year comes home to run the program.", source: "Salem News", url: "https://www.salemnews.com/sports/ex-danvers-great-mccarthy-named-falcons-new-field-hockey-coach/article_f4eedfd6-ad49-5191-81bb-3db18f296018.html" },
+  { date: "2015", title: "McCarthy named NEC Player of the Year", blurb: "Kristen McCarthy leads the conference all-stars.", source: "Salem News", url: "https://www.salemnews.com/sports/nec-field-hockey-all-stars-danvers-mccarthy-named-player-of-the-year/article_af2ec9ad-7be9-59bd-ae9d-84b104e858f2.html" }
 ];
 
 /* credit shows under the Photos grid; the first photo is also the home page backdrop and link preview */

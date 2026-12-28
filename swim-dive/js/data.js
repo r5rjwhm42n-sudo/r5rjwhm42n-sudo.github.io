@@ -203,10 +203,12 @@ const TEAMS = {
     honors: [
       { year: 2026, captains: "", allLeague: "", note: "NEC All-Stars: Caleb Clark, Max Scott. Division 2 state meet: Zachary Cotter 11th (100 back) and 17th (100 free), Max Scott 20th (100 breaststroke)" },
       { year: 2025, captains: "", allLeague: "Zachary Cotter, Max Scott", note: "NEC All-Star: Caleb Clark; Salem News all-star: Zachary Cotter" },
-      { year: 2023, captains: "", allLeague: "Spencer Keyes", note: "NEC All-Stars: Kylee McGraw, Zachary Cotter" },
+      { year: 2023, captains: "", allLeague: "Spencer Keyes", note: "NEC All-Stars: Kylee McGraw, Zachary Cotter; Salem News all-star: Spencer Keyes" },
+      { year: 2021, captains: "", allLeague: "", note: "Salem News all-stars: Ethan Keyes, Spencer Keyes" },
       { year: 2020, captains: "", allLeague: "", note: "Division 2 state meet: Raphael Hicaro (50 free) and the 200 free relay" },
-      { year: 2019, captains: "", allLeague: "", note: "Jared Casey, NEC Male Swimmer of the Year; Jack O'Neill, NEC Male Diver of the Year; Meghan Beaulieu, NEC Coach of the Year" },
+      { year: 2019, captains: "", allLeague: "", note: "Jared Casey, NEC Male Swimmer of the Year; Jack O'Neill, NEC Male Diver of the Year; Meghan Beaulieu, NEC Coach of the Year. NEC All-Stars: Raphael Hicaro, Ethan McGrath" },
       { year: 2017, captains: "", allLeague: "", note: "Meghan Beaulieu, NEC Coach of the Year" },
+      { year: 2016, captains: "", allLeague: "", note: "Salem News all-star: Jared Casey, as a freshman" },
       { year: 2011, captains: "", allLeague: "", note: "Graham Beck, NEC Male Swimmer of the Year" }
     ],
     legendsNote: "Conference swimmers of the year, a state scorer and two coaches.",
@@ -260,7 +262,12 @@ const TEAMS = {
       { kind: "Athletics", title: "Falcons Athletics", text: "The athletic department's site, with schedules for every level.", url: "https://www.danversfalconsathletics.com/", go: "danversfalconsathletics.com" },
       { kind: "Instagram", title: "@danversfalconsathletics", text: "The Danvers High School athletic department's Instagram: game days, results and photos for every team.", url: "https://www.instagram.com/danversfalconsathletics/", go: "Instagram" }
     ],
-    news: [],
+    news: [
+      { date: "2022", title: "Team effort caps a successful season", blurb: "Danvers swimmers finish the winter strong.", source: "Salem News", url: "https://www.salemnews.com/sports/complete-team-effort-helps-danvers-swimmers-put-exclamation-point-on-successful-season/article_b32b789e-9036-11ec-aacc-0ba331f8d27f.html" },
+      { date: "2019", title: "Casey named NEC Swimmer of the Year", blurb: "Jared Casey shares the league's top honor with Marblehead's Wager.", source: "Salem News", url: "https://www.salemnews.com/sports/marbleheads-wager-danvers-casey-named-nec-swimmers-of-the-year/article_6719480a-b360-5b49-8b64-ea7db354c3d7.html" },
+      { date: "2019", title: "Remembering coach Barbara Damon", blurb: "The longtime coach of Danvers swimming and field hockey.", source: "Patch", url: "https://patch.com/massachusetts/danvers/longtime-danvers-high-coach-barbara-damon-dies" },
+      { date: "2019", title: "How Jared Casey found swimming", blurb: "The story behind the program's record-setting swimmer.", source: "Salem News", url: "https://www.salemnews.com/sports/record-breaking-journey-how-danvers-swimmer-casey-found-his-passion/article_24502319-6c8e-5976-bec6-f69840524ac1.html" }
+    ],
     photos: [
       { src: "images/action/on-the-board.jpg", caption: "On the diving board", credit: "@danversfalconsathletics" },
       { src: "images/action/stroke-for-stroke.jpg", caption: "Racing stroke for stroke", credit: "@danversfalconsathletics" },

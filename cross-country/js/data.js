@@ -381,7 +381,7 @@ const RUNNERS = [
 const ALL_TIME_SOURCE = "https://www.athletic.net/CrossCountry/TeamRecords.aspx?SchoolID=19210";
 const ALL_TIME = {
   boys: [
-    ["William Conklin", "15:53.1", 2024, "Sr."], ["Mekonnen Eon", "16:02.2", 2021, "Sr."], ["Kevin Rogers", "16:07.8", 2021, "Sr."],
+    ["Will Conklin", "15:53.1", 2024, "Sr."], ["Mekonnen Eon", "16:02.2", 2021, "Sr."], ["Kevin Rogers", "16:07.8", 2021, "Sr."],
     ["Jonathan Rooney", "16:09.6", 2023, "Jr."], ["Sean Moore", "16:10.9", 2023, "Sr."], ["Luke Llewellyn", "16:29.0", 2021, "Sr."],
     ["Brian Hebert", "16:41.0", 2011, "Sr."], ["Joseph Lauretti-Pereira", "16:42.0", 2017, "Sr."], ["Charles (Chuck) Garlin", "16:42.4", 2023, "Jr."],
     ["Liam Breen", "16:45.0", 2018, "Sr."], ["James Bailey", "16:51.8", 2013, "Sr."], ["Zachary Powers", "16:59.0", 2015, "Sr."],
@@ -436,8 +436,8 @@ const MILESTONES = [
   { year: "2017–18", text: "The girls go back-to-back — and in 2018 the boys join them for a Danvers sweep of the NEC." },
   { year: "2021", text: "The boys win the NEC again." },
   { year: "2022", text: "The boys finish 2nd at the MIAA Division 2 state meet with 120 points, led by Sean Moore in 10th (16:31.37). At the Division 2 championship a week earlier, Shea Nemeskal is 4th (19:20.43) and Emma Eagan 11th (19:46.32), times that rank second and fifth on the girls' all-time list." },
-  { year: "2023", text: "The boys win the MIAA 2B divisional meet (71 points, with William Conklin, Jonathan Rooney and Sean Moore 5th, 6th and 7th), then the MIAA Division II state championship with 92 points: Moore 4th in 16:10.90, Rooney 10th and Conklin 12th. Jeff Bartlett is the MIAA Boys Cross Country Coach of the Year." },
-  { year: "2024", text: "Will Conklin is named NEC Boys Cross Country Runner of the Year and runs 15:53.1, the fastest 5K on the program's all-time list. He is 2nd at the Division 2B meet that November and 4th at the MIAA Meet of Champions (15:57.77), and the girls place 4th at Division 2B with 144 points." },
+  { year: "2023", text: "The boys win the MIAA 2B divisional meet (71 points, with Will Conklin, Jonathan Rooney and Sean Moore 5th, 6th and 7th), then the MIAA Division II state championship with 92 points: Moore 4th in 16:10.90, Rooney 10th and Conklin 12th. Jeff Bartlett is the MIAA Boys Cross Country Coach of the Year." },
+  { year: "2024", text: "Will Conklin is named NEC Boys Cross Country Runner of the Year and runs 15:53.1, the fastest 5K on the program's all-time list. Conklin is 2nd at the Division 2B meet that November and 4th at the MIAA Meet of Champions (15:57.77), and the girls place 4th at Division 2B with 144 points." },
   { year: "2025", text: "The girls go 5–2 and win the NEC Lynch Division. Grace Conklin is named NEC All-Conference. At the MIAA's Division 2 meet the girls are 6th with 209 points, led by Conklin in 8th (20:53.44) and Madyson Danish in 15th, and Conklin runs 19:55.28 for 24th at the Meet of Champions." },
   { year: "2026", text: "Marcus Morais wins two races, at Salem and at home against Saugus/Winthrop, and the boys take a 28–29 thriller at Salem, their first dual-meet win since 2024. Grace Conklin makes the All-NEC team for the second straight year, then runs 19:36.3 at the Division 2 meet, fourth on the girls' all-time 5K list, to qualify for the MIAA state meet as an individual. She finishes 34th at the MIAA Meet of Champions on Nov. 21 (20:44.17). Conklin, Madyson Danish and Marcus Morais are named Salem News all-stars." }
 ];
@@ -456,10 +456,16 @@ const STANDOUTS = [
     bio: "The Division 3 Eastern Massachusetts individual champion in 1981, three years after Bob Cosgrove won the same title for Danvers.",
     tags: ["Eastern Mass. champion"] },
   { name: "Will Conklin", role: "Boys", year: "2024",
-    bio: "Named Northeastern Conference Boys Cross Country Runner of the Year in 2024. His 15:53.1 that fall is the fastest 5K on the program's all-time list.",
+    bio: "Named Northeastern Conference Boys Cross Country Runner of the Year in 2024, after winning the conference meet by one second. The 15:53.1 Conklin ran that fall is the fastest 5K on the program's all-time list.",
     tags: ["NEC Runner of the Year", "15:53.1 5K"] },
+  { name: "Shea Nemeskal", role: "Girls · Captain 2022", year: "2022",
+    bio: "Ran 19:20.4 for 4th at the 2022 Division 2 championship, second on the girls' all-time 5K list. Nemeskal also broke the home course record that fall in 18:41, and was a Salem News all-star in 2021 and 2022.",
+    tags: ["19:20.4 5K", "Home course record", "2× Salem News all-star"] },
+  { name: "Luke Llewellyn", role: "Boys · Class of 2022", year: "2021",
+    bio: "A Salem News all-star as a senior in 2021, with a 16:29.0 that ranks among the program's fastest 5Ks.",
+    tags: ["16:29.0 5K", "Salem News all-star"] },
   { name: "Grace Conklin", role: "Girls · Class of 2027", year: "2025",
-    bio: "NEC All-Conference in 2025 and 2026, a 2026 Salem News all-star and a senior captain in 2026. Her 19:36.3 at the 2026 MIAA Division 2 meet ranks fourth on the girls' all-time 5K list.",
+    bio: "NEC All-Conference in 2025 and 2026, a Salem News all-star in 2024 and 2026 and a senior captain in 2026. A 19:36.3 at the 2026 MIAA Division 2 meet ranks fourth on the girls' all-time 5K list.",
     tags: ["2× NEC All-Conference", "Captain", "19:36.3 5K"] },
   { name: "Madyson Danish", role: "Girls · Class of 2028", year: "2025",
     bio: "An NEC All-Star in 2025 and again in 2026, a 2026 Salem News all-star and a race winner in 2026. Her 21:20.8 is 20th on the girls' all-time 5K list.",
@@ -486,7 +492,10 @@ const NEWS = [
   { title: "Boys pick up first win in two years", sub: "Meet roundup", date: "Sept. 16, 2026", url: src(2) },
   { title: "2026 cross country previews", sub: "Season preview", date: "Sept. 16, 2026", url: SN + "salem-news-2026-boys-and-girls-cross-country-previews/article_7aac22f9-ac33-4d60-8eda-5a3d4a3576c5.html" },
   { title: "Opening day vs. Beverly", sub: "Meet roundup", date: "Sept. 9, 2026", url: src(1) },
-  { title: "Conklin named NEC Runner of the Year", sub: "Feature", date: "2024", url: SN + "danvers-conklin-marbleheads-oconnell-named-nec-cross-country-runners-of-the-year/article_dcf67136-97a6-11ef-8633-1f3581288c4a.html" }
+  { title: "Conklin named NEC Runner of the Year", sub: "Feature", date: "2024", url: SN + "danvers-conklin-marbleheads-oconnell-named-nec-cross-country-runners-of-the-year/article_dcf67136-97a6-11ef-8633-1f3581288c4a.html" },
+  { title: "Conklin wins the NEC title by one second", sub: "Conference meet", date: "2024", url: "https://www.salemnews.com/sports/photo-finish-conklins-one-second-win-highlights-nec-cross-country-championships/article_d8fe2e4a-947f-11ef-aa73-2b3cf18eeda7.html" },
+  { title: "Danvers boys win the NEC meet", sub: "Conference meet", date: "2023", url: "https://www.salemnews.com/sports/marbleheads-gross-oconnell-win-individual-crowns-danvers-boys-peabody-girls-claim-team-titles-at-nec/article_9198b478-7679-11ee-92c0-3fdce61b5156.html" },
+  { title: "Eagan and Nemeskal, a powerful 1-2 punch", sub: "Feature", date: "2022", url: "https://www.salemnews.com/sports/eagan-nemeskal-form-powerful-1-2-punch-for-danvers-cross-country/article_a2544c66-54c2-11ed-bb87-bb73df45c07a.html" }
 ];
 
 /* Example: { src: "photos/marblehead-01.jpg", caption: "The start at Marblehead", meet: "at Marblehead" } */

@@ -461,7 +461,7 @@ const TEAMS = {
         coach: "Kevin Fessette",
         finish: "2nd",
         post: "Division 3 Round of 32 as the No. 13 seed: lost 3–0 to No. 20 West Springfield",
-        captains: "Ty Langlais and Nick Anderson",
+        captains: "Ty Langlais and Nick Robinson",
         allLeague: "Ty Langlais",
         keyPlayers: [
           { name: "Mike DeLisio", grade: "Sr.", note: "Team MVP. Led the Falcons with 14 goals and 20 assists." },
@@ -566,13 +566,13 @@ const TEAMS = {
     honors: [
       { year: 2026, captains: "Drew Godfried and Thomas Fish", allLeague: "Drew Godfried and Cooper Dunham", note: "NEC All-Stars: Evan Morey, Owen Swanton" },
       { year: 2025, captains: "Josh Henry and Seamus Cary", allLeague: "Josh Henry", note: "Salem News all-stars: Cooper Dunham, Josh Henry" },
-      { year: 2024, captains: "Ty Langlais and Nick Anderson", allLeague: "Ty Langlais", note: "Salem News all-stars: Mike DeLisio, Ty Langlais" },
-      { year: 2023, captains: "Trevor McNeil and Bobby Joyce", allLeague: "Trevor McNeil", note: "" },
-      { year: 2022, captains: "Connor Horn, Aidan Lanphere", allLeague: "", note: "" },
+      { year: 2024, captains: "Ty Langlais and Nick Robinson", allLeague: "Ty Langlais", note: "NEC all-stars: Mike DeLisio, Josh Henry; Salem News all-stars: Mike DeLisio, Ty Langlais" },
+      { year: 2023, captains: "Trevor McNeill and Bobby Joyce", allLeague: "Trevor McNeill", note: "NEC all-star: Ty Langlais; Salem News all-star: Trevor McNeill" },
+      { year: 2022, captains: "Connor Horn, Aidan Lanphere", allLeague: "", note: "NEC all-star: Connor Horn (7 goals, 9 assists from defense)" },
       { year: 2021, captains: "Brian Taylor, Michael Papamechail", allLeague: "", note: "Andrew O'Neill, Steve Baldassare: 10 games" },
       { year: 2020, captains: "Calvin Mansfield, Tyler Puska, Cam DiMeglio", allLeague: "Cal Mansfield", note: "" },
       { year: 2019, captains: "Jared Mscisz, Jack Thibodeau", allLeague: "Jared Mscisz", note: "" },
-      { year: 2018, captains: "Tommy Mento, Conor Purtell, Nic DiSciullo, Matt Taylor", allLeague: "Yegor Bublik, Mat Taylor, Conor Purtell", note: "" },
+      { year: 2018, captains: "Tommy Mento, Conor Purtell, Nic DiSciullo, Matt Taylor", allLeague: "Yegor Bublik, Matt Taylor, Conor Purtell", note: "Matt Taylor was later named to the Salem News all-decade team for the 2010s" },
       { year: 2017, captains: "", allLeague: "Matt Taylor", note: "" },
       { year: 2016, captains: "", allLeague: "Tom Mento, Matt Taylor, Rob Tibbetts", note: "" },
       { year: 2015, captains: "", allLeague: "Stephen Ganley", note: "" },
@@ -776,7 +776,14 @@ const TEAMS = {
       { kind: "Scores", title: "MyHockeyLive", text: "Statewide high school hockey scores, standings and schedules.", url: "https://www.myhockeylive.com/miaa/teams/3912-danvers", go: "MyHockeyLive" },
       { kind: "Instagram", title: "@danversfalconsathletics", text: "The Danvers High School athletic department's Instagram: game days, results and photos for every team.", url: "https://www.instagram.com/danversfalconsathletics/", go: "Instagram" }
     ],
-    news: [],
+    news: [
+      { date: "2026", title: "Dunham passes 100 career points in a first-round upset", blurb: "A four-point night for Cooper Dunham in the state tournament win at Westfield.", source: "Salem News", url: "https://www.salemnews.com/sports/dunhams-4-point-night-gives-him-100-for-career-as-danvers-hockey-scores-first-round/article_987cb45a-e114-43c8-9ee3-7571f32a502d.html" },
+      { date: "2024", title: "Hockey alumni game returns after eight years", blurb: "The Dec. 21 game brings former Falcons back to the ice.", source: "Salem News", url: "https://www.salemnews.com/sports/danvers-hockey-alumni-game-returns-dec-21-after-eight-year-absence/article_154dd6b0-b3fd-11ef-88f4-c373a70adc4e.html" },
+      { date: "2022", title: "Falcons fly past North Quincy", blurb: "A win that put Danvers in the Division 3 state quarterfinals.", source: "Salem News", url: "https://www.salemnews.com/sports/falcons-fly-past-north-quincy-and-into-division-3-hockey-state-quarterfinals/article_4eb5be28-9f19-11ec-a95d-ab92643d1ddd.html" },
+      { date: "2017", title: "Mento's goal, Bublik's saves earn a share of the NEC North title", blurb: "Danvers wins at Winthrop to claim a piece of the championship.", source: "Salem News", url: "https://www.salemnews.com/sports/mentos-goal-bubliks-saves-give-danvers-hockey-share-of-nec-north-title-with-win-at/article_89fcca3f-1d96-5be4-a35f-44ec2971b3fd.html" },
+      { date: "2017", title: "There will only ever be one Flynnie", blurb: "A column on Kevin Flynn, who coached both state championship teams.", source: "Salem News", url: "https://www.salemnews.com/sports/phil-stacey-column-there-was-and-will-only-ever-be-one-flynnie-in-danvers/article_e819d947-b6d8-5ab4-bbf4-31c5cddefff1.html" },
+      { date: "2012", title: "Falcons fly to first NEC hockey crown since 2002", blurb: "A win over Gloucester ends a ten-year wait.", source: "Salem News", url: "https://www.salemnews.com/sports/falcons-fly-to-first-nec-hockey-crown-since-with-win/article_2a144bdf-28be-53d1-a2e0-40721caa02e0.html" }
+    ],
     photos: [
       { src: "images/action/celebrating-against-beverly.jpg", caption: "Celebrating a goal against Beverly", credit: "@danversfalconsathletics" },
       { src: "images/action/goalie-set.jpg", caption: "The goalie set in the crease", credit: "@danversfalconsathletics" },

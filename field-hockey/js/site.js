@@ -260,7 +260,7 @@
         <div class="countdown" id="countdown"></div>
       </button>` : `<div class="card next-game"><div><div class="k">Regular season complete</div><h3>Final record ${record}</h3></div></div>`) +
       (seed ? `<a class="card tile rank-tile" href="/#bracket-field-hockey"><div class="k">State tournament</div><div class="v">#${seed}</div><div class="d">seed in ${esc(divShort)} · see the bracket →</div></a>`
-       : R ? `<a class="card tile rank-tile" href="${R.url}" target="_blank" rel="noopener"><div class="k">MIAA ${esc(divShort)}</div><div class="v">#${R.rank}</div><div class="d">of ${R.of} in the power rankings · ${esc(R.asOf)} ↗</div></a>`
+       : R ? `<a class="card tile rank-tile" href="${R.url}" target="_blank" rel="noopener"><div class="k">MIAA ${esc(divShort)}</div><div class="v">#${R.rank}</div><div class="d">of ${R.of} in the power rankings · ${esc(R.asOf)} <span aria-hidden="true">↗</span></div></a>`
          : tile(["Goals", `${gf}–${ga}`, `${(gf / n).toFixed(1)} scored · ${(ga / n).toFixed(1)} allowed per game`]));
 
     if (next && startOf(next)) {   // counts down once the start time is set
@@ -391,7 +391,7 @@
     $("#results").innerHTML = past.length ? [...past].reverse().map(gameRow).join("") : `<div class="empty">No games played yet.</div>`;
     $("#upcoming").innerHTML = upcoming.length ? upcoming.map(gameRow).join("") : `<div class="empty">Regular season complete.</div>`;
     if (seed) $("#rank-pill").innerHTML = `<a href="/#bracket-field-hockey">No. ${seed} seed in the MIAA ${esc(divShort)} tournament · see the bracket →</a>`;
-    else if (R) $("#rank-pill").innerHTML = `<a href="${R.url}" target="_blank" rel="noopener">${esc(rankText)} ↗</a>`;
+    else if (R) $("#rank-pill").innerHTML = `<a href="${R.url}" target="_blank" rel="noopener">${esc(rankText)} <span aria-hidden="true">↗</span></a>`;
     const pctOf = (w, l, t) => (w + l + t ? (w + t / 2) / (w + l + t) : 0);
     $("#standings").innerHTML = `
       <thead><tr><th>#</th><th>Team</th><th>NEC</th><th>Pct.</th><th>Overall</th></tr></thead>
@@ -488,11 +488,11 @@
 
     $("#honors").innerHTML = HONORS.map((h, i) => `<tr${i >= SHOWN ? ' class="older" hidden' : ""}>
         <td class="yr">${h.year}</td>
-        <td>${esc(h.captains || "")}</td>
-        <td>${esc(h.allLeague || "")}</td>
+        <td data-label="Captains">${esc(h.captains || "")}</td>
+        <td data-label="All-League">${esc(h.allLeague || "")}</td>
         <td>${[["Best of 60", h.best60], ["All-Scholastic", h.allScholastic]].filter(([, v]) => v)
           .map(([k, v]) => `<div><small>${k}</small>${esc(v)}</div>`).join("")}</td>
-        <td>${esc(h.note || "")}</td>
+        <td data-label="Notes">${esc(h.note || "")}</td>
       </tr>`).join("");
     const moreHonors = $("#honors-more");
     moreHonors.textContent = `Show all ${HONORS.length} seasons`;
@@ -513,7 +513,7 @@
       $("#videos").innerHTML = VIDEOS.filter((v) => active === "All" || v.season === +active).map((v) => `
         <a class="card lift video" href="${v.url || T.links.hudlVideo}" target="_blank" rel="noopener">
           <div class="thumb"><img src="${LOGO}" alt=""><span class="yr">${v.season}</span><span class="play"></span><span class="len">${v.len}</span></div>
-          <div class="cap-txt"><h3>${esc(v.title)}</h3><span>${esc(v.sub)} · Watch on ${esc(v.by || "Hudl")} ↗</span></div>
+          <div class="cap-txt"><h3>${esc(v.title)}</h3><span>${esc(v.sub)} · Watch on ${esc(v.by || "Hudl")} <span aria-hidden="true">↗</span></span></div>
         </a>`).join("");
     };
     $("#video-filters").addEventListener("click", (e) => {
@@ -524,6 +524,11 @@
       draw();
     });
     draw();
+    $("#news").innerHTML = NEWS.map((n) => `
+      <a class="card lift news" href="${n.url}" target="_blank" rel="noopener">
+        <span class="when">${esc(n.date)}</span><h3>${esc(n.title)}</h3><p>${esc(n.blurb)}</p><span class="go">${esc(n.source)} <span aria-hidden="true">↗</span></span>
+      </a>`).join("");
+    $("#news").closest("section").hidden = !NEWS.length;
     $("#photos").innerHTML = PHOTOS.map((p) => `<figure class="photo has-img"><img src="${esc(p.src)}" alt="${esc(p.caption)}" loading="lazy"><figcaption>${esc(p.caption)}</figcaption></figure>`).join("");
     $("#photos").closest("section").hidden = !PHOTOS.length;   // no photos yet: leave the section out
   }

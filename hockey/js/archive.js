@@ -8,8 +8,8 @@ TEAMS.boys.past.push(...[
   "record": "6–12–3",
   "coach": "Kevin Fessette",
   "post": "Division 3 Round of 32 as the No. 23 seed: lost 3–2 to No. 10 Triton",
-  "captains": "Trevor McNeil and Bobby Joyce",
-  "allLeague": "Trevor McNeil",
+  "captains": "Trevor McNeill and Bobby Joyce",
+  "allLeague": "Trevor McNeill",
   "games": [
    [
     "2022-12-09",
@@ -223,7 +223,7 @@ TEAMS.boys.past.push(...[
    ]
   ],
   "note": "",
-  "roster": "Braedyn Oteri (Jr.), Trevor McNeil (Sr.), Nicholas Robinson (Jr.), Bobby Joyce (Sr.), Michael DeLisio (Jr.), William Brooks (Jr.), Ryan Irving (So.), Jack Flynn (Sr.), Joshua Henry (So.), Ty Langlais (Jr.), Seamus Cary (So.), Jackson Durkee (Jr.), Brady Plaza (Jr.), Caleb White (Jr.), Brayden Holt (So.)",
+  "roster": "Braedyn Oteri (Jr.), Trevor McNeill (Sr.), Nicholas Robinson (Jr.), Bobby Joyce (Sr.), Michael DeLisio (Jr.), William Brooks (Jr.), Ryan Irving (So.), Jack Flynn (Sr.), Joshua Henry (So.), Ty Langlais (Jr.), Seamus Cary (So.), Jackson Durkee (Jr.), Brady Plaza (Jr.), Caleb White (Jr.), Brayden Holt (So.)",
   "rosterTitle": "Roster"
  },
  {
@@ -465,7 +465,7 @@ TEAMS.boys.past.push(...[
    ]
   ],
   "note": "The games listed add up to 12–7–4.",
-  "roster": "Braedyn Oteri (So.), Connor Horn (Sr.), Tyler McGuinness (Sr.), Trevor McNeil (Jr.), Jake Ryan (Sr.), Nicholas Robinson (So.), Jimmy Thibodeau (Sr.), Aidan Lanphere (Sr.), Bobby Joyce (Jr.), Michael DeLisio (So.), William Brooks (So.), Ryan Irving (Fr.), Jack Flynn (Jr.), Joshua Henry (Fr.), Ty Langlais (So.), Seamus Cary (Fr.), Jackson Durkee (So.), Brian Mahoney (Sr.), Brady Plaza (So.), Caleb White (So.), Brayden Holt (Fr.)",
+  "roster": "Braedyn Oteri (So.), Connor Horn (Sr.), Tyler McGuinness (Sr.), Trevor McNeill (Jr.), Jake Ryan (Sr.), Nicholas Robinson (So.), Jimmy Thibodeau (Sr.), Aidan Lanphere (Sr.), Bobby Joyce (Jr.), Michael DeLisio (So.), William Brooks (So.), Ryan Irving (Fr.), Jack Flynn (Jr.), Joshua Henry (Fr.), Ty Langlais (So.), Seamus Cary (Fr.), Jackson Durkee (So.), Brian Mahoney (Sr.), Brady Plaza (So.), Caleb White (So.), Brayden Holt (Fr.)",
   "rosterTitle": "Roster"
  },
  {
@@ -597,7 +597,7 @@ TEAMS.boys.past.push(...[
    ]
   ],
   "note": "The games listed add up to 5–7–0.",
-  "roster": "Connor Horn (Jr.), Michael Papamechail (Sr.), Jimmy Thibodeau (Jr.), Trevor McNeil (So.), Dillon Driscoll (Sr.), Aidan Lanphere (Jr.), Bobby Joyce (So.), James Carmilia (Jr.), Griffin Geraghty (Sr.), Brian Taylor (Sr.), Brett Baldassare (Jr.), Jake Ryan (Jr.), Tyler Robinson (Sr.), Adam Bridgeo (Sr.)",
+  "roster": "Connor Horn (Jr.), Michael Papamechail (Sr.), Jimmy Thibodeau (Jr.), Trevor McNeill (So.), Dillon Driscoll (Sr.), Aidan Lanphere (Jr.), Bobby Joyce (So.), James Carmilia (Jr.), Griffin Geraghty (Sr.), Brian Taylor (Sr.), Brett Baldassare (Jr.), Jake Ryan (Jr.), Tyler Robinson (Sr.), Adam Bridgeo (Sr.)",
   "rosterTitle": "Roster"
  },
  {
@@ -820,7 +820,7 @@ TEAMS.boys.past.push(...[
    ]
   ],
   "note": "The games listed add up to 9–9–3.",
-  "roster": "Isaac Tawyer (Sr.), Connor Horn (So.), Michael Papamechail (Jr.), Jimmy Thibodeau (So.), Trevor McNeil (Fr.), Cam DiMeglio (C) (Sr.), Dillon Driscoll (Jr.), Chris Tansey (Sr.), Aidan Lanphere (So.), Bobby Joyce (Fr.), Brett Palladino (Sr.), Calvin Mansfield (C) (Sr.), Tyler Puska (C) (Sr.), James Carmilia (So.), Griffin Geraghty (Jr.), Brian Taylor (Jr.), Brett Baldassare (So.), Jake Ryan (So.), Tyler Robinson (Jr.), Adam Bridgeo (Jr.), PJ Drakos (Sr.)",
+  "roster": "Isaac Tawyer (Sr.), Connor Horn (So.), Michael Papamechail (Jr.), Jimmy Thibodeau (So.), Trevor McNeill (Fr.), Cam DiMeglio (C) (Sr.), Dillon Driscoll (Jr.), Chris Tansey (Sr.), Aidan Lanphere (So.), Bobby Joyce (Fr.), Brett Palladino (Sr.), Calvin Mansfield (C) (Sr.), Tyler Puska (C) (Sr.), James Carmilia (So.), Griffin Geraghty (Jr.), Brian Taylor (Jr.), Brett Baldassare (So.), Jake Ryan (So.), Tyler Robinson (Jr.), Adam Bridgeo (Jr.), PJ Drakos (Sr.)",
   "rosterTitle": "Roster"
  },
  {
@@ -1083,7 +1083,7 @@ TEAMS.boys.past.push(...[
   "finish": "NEC North Champs",
   "post": "Division 2 North quarterfinals as the No. 1 seed: beat No. 16 North Reading 5–2, lost 5–2 to No. 8 North Andover",
   "captains": "Tommy Mento, Conor Purtell, Nic DiSciullo, Matt Taylor",
-  "allLeague": "Yegor Bublik, Mat Taylor, Conor Purtell",
+  "allLeague": "Yegor Bublik, Matt Taylor, Conor Purtell",
   "games": [
    [
     "2017-12-13",

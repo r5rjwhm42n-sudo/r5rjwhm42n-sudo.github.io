@@ -799,18 +799,18 @@ const HONORS = [
     allLeague: "Jack Houston, Mason Ellsworth, Colby Medeiros, Zach Fultz, Nick Xerras", note: "Ryan Nolan: MIAA Football Coach of the Year" },
   { year: 2024, captains: "Aidan Perry, Owen Shanbar, Michael Albano, plus game-day captains",
     allLeague: "Owen Shanbar, Michael Albano, George Daaboul, Aidan Perry" },
-  { year: 2023, captains: "Owen Gasinowski, Adam Guzofski, Kevin Burke, Travis Voisine, Logan Metivier", allLeague: "Owen Gasinowski (NEC MVP)" },
-  { year: 2022, captains: "Aris Xerras, Steve Reardon" },
-  { year: 2021, captains: "Brad Wilichoski, Evan Glynos, Colin Kelter, Mike Leon, Joe Parisi" },
-  { year: 2020, captains: "Isaac Flores, Andrew Chronis, Darren McDermott" },
-  { year: 2019, captains: "Tom Walfield, Ezra Lombardi, Rich Canova, Russ Canova, Jack Strangie, JP Kelter" },
+  { year: 2023, captains: "Owen Gasinowski, Adam Guzofski, Kevin Burke, Travis Voisine, Logan Metivier", allLeague: "Owen Gasinowski (NEC MVP)", note: "Salem News all-stars: Adam Guzofski, Logan Metivier, Travis Voisine" },
+  { year: 2022, captains: "Aris Xerras, Steve Reardon", note: "Salem News all-star: Owen Gasinowski" },
+  { year: 2021, captains: "Brad Wilichoski, Evan Glynos, Colin Kelter, Mike Leon, Joe Parisi", allLeague: "Mike Leon", note: "Salem News all-stars: Colin Kelter (479 rushing yards, 285 receiving yards), Mike Leon, Aris Xerras" },
+  { year: 2020, captains: "Isaac Flores, Andrew Chronis, Darren McDermott", allLeague: "James Carmilia, Andrew Chronis, Colin Kelter, Brad Wilichoski", note: "NEC honorable mention: Joey Parisi" },
+  { year: 2019, captains: "Tom Walfield, Ezra Lombardi, Rich Canova, Russ Canova, Jack Strangie, JP Kelter", note: "Russ Canova: All-State linebacker, and Defensive Player of the Year for both the NEC and the Salem News" },
   { year: 2018, captains: "Tom Walfield, Matt McCarthy, plus game-day captains" },
-  { year: 2017, captains: "Zach Dillon, Justin Mullaney" },
-  { year: 2016, captains: "Matt Andreas, Quinn Holland, Kieran Moriarty" },
+  { year: 2017, captains: "Zach Dillon, Justin Mullaney", note: "Salem News all-stars: Colby Holland (72 tackles), Justin Mullaney; honorable mention: Franco Abbatessa, Russ Canova, Zach Dillon, Isaac Downs, Matt McCarthy, Tom Walfield" },
+  { year: 2016, captains: "Matt Andreas, Quinn Holland, Kieran Moriarty", note: "Matt Andreas: Super 26 All-State team, defensive back" },
   { year: 2015, captains: "Mike Nestor, Danny Lynch, Sam Vitale, Marco LaGambina" },
   { year: 2014, captains: "Chris Behen, Richie Martino, Cris Valles, Nick Andreas" },
   { year: 2013, captains: "Anthony Cordoba, Michael Favreau, Alex Valles", allLeague: "Mike Favreau, Alex Valles" },
-  { year: 2012, captains: "Alex Grant, Connor Morrison, Jake Cawlina" },
+  { year: 2012, captains: "Alex Grant, Connor Morrison, Jake Cawlina", note: "Salem News all-star: Alex Valles; honorable mention: Jake Cawlina, Andy Curtin, Alex Grant, Joe Manson, Connor Morrison" },
   { year: 2011, captains: "Nick Valle, Mike Connors, Paul Nicolo, Scott Hovey" },
   { year: 2010, captains: "Greg Little, Zach Ryan" },
   { year: 2009, captains: "Greg Ladd, Eric Burgos", allLeague: "Erik Burgos, Steven Hennessey, John McInnis, Zach Ryan, Nick Serino, Dan Skinner, Corey Walker (NEC all-stars); John McInnis was also a Globe Division 3 all-star" },
@@ -885,7 +885,19 @@ const LEGENDS = [
     tags: ["URI", "10 TD senior year"] },
   { name: "Charlie Vye", pos: "Head coach", era: "1931–1944",
     bio: "Coached the Falcons for 14 seasons, including the unbeaten 9–0–1 team of 1932 and the 9–1 team of 1941, the school's first Northeastern Conference champion. Vye also helped found the conference.",
-    tags: ["14 seasons", "1932 unbeaten", "1941 NEC champions"] }
+    tags: ["14 seasons", "1932 unbeaten", "1941 NEC champions"] },
+  { name: "Owen Gasinowski", pos: "Running Back / Defensive Back", era: "2021–23",
+    bio: "The conference MVP and a captain on the 2023 team that reached the state Final Four, with a 97-yard touchdown run in a shutout of Beverly. As a junior, Gasinowski led Danvers in rushing, receiving and scoring, with 15 touchdowns before Thanksgiving.",
+    tags: ["2023 NEC MVP", "97-yard touchdown run", "Captain 2023"] },
+  { name: "Russ Canova", pos: "Linebacker", era: "2017–19",
+    bio: "An All-State linebacker in 2019, with more than 100 tackles that fall and more than 300 for a career. The NEC's Defensive Player of the Year on the 9–2 conference champions, Canova also won two state wrestling titles.",
+    tags: ["All-State 2019", "300+ tackles", "NEC Defensive Player of the Year"] },
+  { name: "Rich Canova", pos: "Running Back", era: "2019 season",
+    bio: "Ran for 1,325 yards and 20 touchdowns for the 2019 NEC champions, the most rushing yards on the North Shore that fall.",
+    tags: ["1,325 yards in 2019", "20 touchdowns", "Captain 2019"] },
+  { name: "Matt McCarthy", pos: "Running Back / Defensive Back", era: "2017–18",
+    bio: "Led the area with 1,840 yards from scrimmage in 2018: 1,330 rushing on 227 carries and 510 on a team-high 29 catches, with 20 touchdowns. The Falcons reached the Division 3 North final.",
+    tags: ["1,840 yards in 2018", "20 touchdowns", "Captain 2018"] }
 ];
 
 /* ---------------------------------------------------------------------
@@ -987,6 +999,16 @@ const VIDEOS = [
   { title: "Danvers at Peabody", sub: "Full-Game Replay · Sept. 15, 2017", season: 2017, len: "Replay", by: "Peabody TV (YouTube)", url: "https://www.youtube.com/watch?v=l51hMTCwC6k" },
   { title: "Danvers at Peabody", sub: "Full-Game Replay · Oct. 23, 2015", season: 2015, len: "Replay", by: "Peabody TV (YouTube)", url: "https://www.youtube.com/watch?v=_RgGMzK0VEY" },
   { title: "Danvers at Revere", sub: "Full-Game Replay · Nov. 14, 2014", season: 2014, len: "Replay", by: "RevereTV (YouTube)", url: "https://www.youtube.com/watch?v=t5L7WsR9tC8" }
+];
+
+/* Newspaper stories, newest first. Each card opens the story on the paper's own site. */
+const NEWS = [
+  { date: "2026", title: "Danvers is flying high with its double-wing offense", blurb: "A midseason look at the unbeaten Falcons' double-wing offense.", source: "Boston Globe", url: "https://www.bostonglobe.com/2026/10/26/sports/high-school-football-danvers/" },
+  { date: "2023", title: "Falcons blank Dedham to reach the Final Four", blurb: "The Division 5 quarterfinal win.", source: "Salem News", url: "https://www.salemnews.com/sports/danvers-football-blanks-dedham-advances-to-division-5-final-four/article_ebbc0ec6-80d5-11ee-b520-c3e7352f3243.html" },
+  { date: "2023", title: "Gasinowski's 97-yard run sets the tone", blurb: "A 28–0 shutout of Beverly.", source: "Salem News", url: "https://www.salemnews.com/sports/gasinowskis-97-yard-td-run-sets-the-tone-for-danvers-shutout-win-over-beverly/article_56f238aa-6588-11ee-bcb6-73d7463db17a.html" },
+  { date: "2019", title: "Danvers runs all over Gloucester in a Turkey Day rout", blurb: "Rich Canova scores five times in the 61–12 win.", source: "Salem News", url: "https://www.salemnews.com/sports/record-setting-danvers-runs-all-over-gloucester-in-turkey-day/article_94af8ae6-194d-50d1-a38b-6525fc8143ea.html" },
+  { date: "2019", title: "Canova named to the All-State team", blurb: "Linebacker Russ Canova is one of the state's best.", source: "Salem News", url: "https://www.salemnews.com/sports/canova-crowley-coffey-duchemin-named-to-all-state-football-team/article_ec5e9574-b7fb-54a9-aef6-bbdf8f72d34f.html" },
+  { date: "2014", title: "The five greatest players in Danvers football", blurb: "The paper's pick of the program's all-time top five.", source: "Salem News", url: "https://www.salemnews.com/sports/the-fantastic-five-the-top-5-football-players-in-danvers-football-history/article_85502f91-3194-5b6f-a0e8-a3b63e4bad36.html" }
 ];
 
 /* Example: { src: "photos/marblehead-01.jpg", caption: "Houston breaks one vs. Marblehead", game: "vs. Marblehead" }

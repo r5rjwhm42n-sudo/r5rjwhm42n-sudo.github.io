@@ -1044,3 +1044,27 @@ wrestling/js/data.js: Max Leete (National Wrestling Hall of Fame bio, American U
 indoor-track/js/data.js, cross-country/js/data.js: Drew Piazza (Virginia Tech and New Hampshire athletics), Anthony Spignese (Salem News, Assumption), Heather Wilson (Amherst roster, 2007 NCAA champions), Catalina Dominick, Steve Perkins and Bob Cosgrove (MIAA champions lists). Bezanson's 43.14 for 300 meters in 2022 is faster than the listed record of 43.53; ask the coach.
 swim-dive/js/data.js: Barbara Damon coached swimming 1990-2016 (obituary, Patch, Salem State Hall of Fame bio; the Eastern Mass YMCA league's Barbara Damon District Championships). Jared Casey's 57.06 (Salem News, January 2019). gymnastics/js/data.js: Salem News all-decade team, MIAA lists. Kaylee Wescott is committed to Arizona according to the school newsletter; a fan site says Arizona State.
 volleyball/js/data.js: 2019 final, five sets, to Canton (MIAA). Goodhue: MAVCA All-State 2019 and 2020-21, Assumption.
+
+## Dec. 28, 2026, second search round (yearly all-star and all-decade teams, story cards)
+Everything here was read as web search text; the Salem News pages themselves weren't opened. The paper is the official source for its own all-star teams. In its articles a player with a profile or photo is an all-star, and "Name, Yr., position" in a school list is honorable mention.
+- Rows and bios added from the paper's yearly teams (2012 to 2025) in basketball, hockey, wrestling, indoor track, swimming, gymnastics, football, volleyball, field hockey, soccer, golf and cross country. NEC all-star lists: 2014, 2015 and 2019 basketball, 2022 to 2024 boys hockey, spring 2021 football.
+- Spelling fixed: Trevor McNeill (son of Sean McNeill, captain in 1994), Matt Taylor, Gabby Chisholm, Logan and Luke Metivier (Salem News and MaxPreps; the school's basketball page has Meteivier).
+- Volleyball: Angela Saggese is NEC Player of the Year in 2016. The story names Brynn O'Neil, Julia McNulty and Grace Leete as all-stars and George LeVasseur as Coach of the Year, which match the school's 2016 list. The paper also spells the name Sagase.
+- Wrestling: Colby Holland's 160 wins stood as the record until Leete's 207. Leete was runner-up at the New Englands in 2019 and won in 2020. The paper calls 2021 a "third" and a "fourth" straight NEC Wrestler of the Year; the site uses three (2019-2021).
+- Hinchion's 400th win: Monday, Sept. 30, 2024, 3-1 over Beverly (story of Oct. 2). The Sept. 6 game was also 3-1 over Beverly.
+- Story cards ("In the News") link to the paper's own pages. Years come from the season or the date in the link; stories without a sure year say Feature, Honors, Milestone or similar.
+- Held back: Mike Papamechail as "reigning Salem News Player of the Year" in golf (the 2019 list names Alex Landry); Tess Vontzalides and Maxine Lapine as 2021 volleyball all-stars; Jack Anderson as a 2016 wrestling all-star; Kevin Jordan's 2018 soccer totals (two versions); Thibodeau's 102 field hockey points (the record book has 66); a girls indoor track name printed as Georgia Wilson; goalie lines from 2018-19 hockey (garbled table).
+- Ask the team: is the 2023-24 basketball captain "Michal Kazprzak" (school page) the football player "Mike Kasprzyk" (Salem News)? The paper prints three spellings.
+- Not on the site on purpose: coverage of the 2021 hockey misconduct case.
+
+### Dec. 28, 2026, panel corrections before publishing the second round
+- Quintin Holland "100 career wins" removed: the Salem News had Holland 115–30 before the senior season and 41–7 in it; Colby Holland broke that program record in 2018 with 160. The 2016 linebacker feature is about Quintin, not Colby.
+- Gabby Chisholm: NEC all-star in 2019 and 2022 (2020 and 2021 not found on a list; one story says "third year in a row"). Say only 2019 and 2022.
+- Cheyenne Nessinger: 304 points, 157 rebounds, 65 blocks (Salem News). The 14.7 average does not divide evenly into 304, so only totals are shown.
+- Emma Thibodeau 2018 season line (10 G, 19 A) left out: with 2019's 19 and 12 it would pass the record book's career 36 G, 66 points.
+- Volleyball spellings: Brynn O'Neill and Tess Vontzalids (Salem News lists and the record book), Alexia Simpson.
+- Spencer Keyes 2022: NEC Dunn Division All-Star, from the conference's own list (MSO News Sports, Nov. 8, 2022). Girls soccer 2022 All-Conference: Prouty, Shaffaval; Dunn All-Stars: Goddard, St. Pierre. Field hockey 2022 All-Stars: Sadie Papamechail, Moy; Coach of the Year: Kristen McCarthy (same list).
+- Boys hockey 2023–24 captains: Nick Robinson and Ty Langlais (team post in MSO News Sports, March 30, 2023; Salem News captain Q&A). The site had "Nick Anderson".
+- Indoor track 2020: NEC all-stars Kelter, Walfield, Kasprzak, Sherrick and Coach of the Year Tom Walsh (NEC announcement in MSO, March 2020); Salem News girls all-stars Durand, Kasprzak, Sherrick.
+- Wrestling 2017: Tim Rich was the head coach; 2nd in the NEC, 2nd in the Division 3 North sectional, 4th in Division 3 (MSO, March 29, 2017). That story says 13–6; the record book's 12–7–1 stays.
+- The three claims a reviewer questioned are supported by earlier Salem News results: Leete's 2020 New England title, Canova's 2019 and 2020 state titles, and "first Danvers High athlete" to win the Gatorade award.

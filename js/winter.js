@@ -1087,9 +1087,9 @@
     const HON = T.honors || [];
     $("#honors").innerHTML = HON.map((h, i) => `<tr${i >= SHOWN ? ' class="older" hidden' : ""}>
         <td class="yr">${esc(span(h.year))}</td>
-        <td>${esc(h.captains || "")}</td>
-        <td>${esc(h.allLeague || "")}</td>
-        <td>${esc(h.note || "")}</td>
+        <td data-label="Captains">${esc(h.captains || "")}</td>
+        <td data-label="All-League">${esc(h.allLeague || "")}</td>
+        <td data-label="Notes">${esc(h.note || "")}</td>
       </tr>`).join("");
     hide($("#honors"), !HON.length);
     const moreHonors = $("#honors-more");
@@ -1127,7 +1127,7 @@
             <span class="when">${onNow(g) ? `<i class="dot-live"></i>Live now` : esc([dayOf(g, dateShort), startOf(g)].filter(Boolean).join(" · "))}</span>
             <h3>${multi(g) ? esc(who(g)) : `${vs(g)} ${esc(g.opponent)}`}</h3>
             <p>${esc([COMPETE ? "" : g.home ? "Home" : "Away", kind(g), g.site].filter(Boolean).join(" · "))}</p>
-            <span class="go"><span aria-hidden="true">▶</span> Watch on ${esc(watchBy(g))} ↗</span>
+            <span class="go"><span aria-hidden="true">▶</span> Watch on ${esc(watchBy(g))} <span aria-hidden="true">↗</span></span>
           </a>`).join("")}</div>
       </div></section>
       <section class="block" id="game-film"><div class="wrap">
@@ -1152,7 +1152,7 @@
         $("#videos").innerHTML = film.filter((v) => active === "All" || v.season === active).map((v) => `
           <a class="card lift video" href="${esc(v.url)}" target="_blank" rel="noopener">
             <div class="thumb"><img src="${LOGO}" alt=""><span class="yr">${esc(v.season)}</span><span class="play"></span><span class="len">${esc(v.len || "Video")}</span></div>
-            <div class="cap-txt"><h3>${esc(v.title)}</h3><span>${esc(v.sub || "")} · Watch on ${esc(v.by || host(v.url))} ↗</span></div>
+            <div class="cap-txt"><h3>${esc(v.title)}</h3><span>${esc(v.sub || "")} · Watch on ${esc(v.by || host(v.url))} <span aria-hidden="true">↗</span></span></div>
           </a>`).join("");
       };
       $("#video-filters").addEventListener("click", (e) => {
@@ -1167,12 +1167,12 @@
 
     $("#follow").innerHTML = (T.follow || []).map((f) => `
       <a class="card lift news" href="${f.url}" target="_blank" rel="noopener">
-        <span class="when">${esc(f.kind)}</span><h3>${esc(f.title)}</h3><p>${esc(f.text)}</p><span class="go">${esc(f.go || "Open")} ↗</span>
+        <span class="when">${esc(f.kind)}</span><h3>${esc(f.title)}</h3><p>${esc(f.text)}</p><span class="go">${esc(f.go || "Open")} <span aria-hidden="true">↗</span></span>
       </a>`).join("");
     hide($("#follow"), !(T.follow || []).length);
     $("#news").innerHTML = (T.news || []).map((n) => `
       <a class="card lift news" href="${n.url}" target="_blank" rel="noopener">
-        <span class="when">${esc(n.date)}</span><h3>${esc(n.title)}</h3><p>${esc(n.blurb)}</p><span class="go">${esc(n.source)} ↗</span>
+        <span class="when">${esc(n.date)}</span><h3>${esc(n.title)}</h3><p>${esc(n.blurb)}</p><span class="go">${esc(n.source)} <span aria-hidden="true">↗</span></span>
       </a>`).join("");
     hide($("#news"), !(T.news || []).length);
     const photos = T.photos || [];

@@ -614,7 +614,7 @@ TEAMS["girls"].past.push(...[
   "season": "2021–22",
   "record": "6–14",
   "coach": "Pat Veilleux",
-  "captains": "Kristina Yebba, Gabby Chisolm",
+  "captains": "Kristina Yebba, Gabby Chisholm",
   "games": [
    [
     "2021-12-14",

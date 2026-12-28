@@ -299,6 +299,18 @@ table.records.honors td:nth-child(4) { min-width: 180px; }
 table.records.honors td:last-child { min-width: 200px; }
 table.records.honors small { display: block; font-size: 11px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); }
 table.records.honors td div + div { margin-top: 6px; }
+/* phones: each season becomes a card, so long notes don't need sideways scrolling */
+@media (max-width: 640px) {
+  table.records.honors, table.records.honors tbody { display: block; }
+  table.records.honors thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  table.records.honors tr { display: block; padding: 14px 16px 16px; border-top: 1px solid var(--line); }
+  table.records.honors tr:first-child { border-top: 0; }
+  table.records.honors tr[hidden], table.records.honors td:empty { display: none; }
+  table.records.honors tr:nth-child(even) { background: #f8f9fc; }
+  table.records.honors td { display: block; padding: 0; border: 0; background: none !important; min-width: 0 !important; font-size: 15px; }
+  table.records.honors td + td { margin-top: 8px; }
+  table.records.honors td[data-label]::before { content: attr(data-label); display: block; font-size: 11px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); }
+}
 .note-pill { font-size: 11px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; background: #fff3cd; color: #7a5a00; border-radius: 4px; padding: 2px 8px; white-space: nowrap; }
 
 .timeline { border-left: 3px solid var(--royal); margin-left: 8px; padding-left: 26px; }
@@ -343,6 +355,13 @@ figure { margin: 0; }
 .quicklinks p { margin: 8px 0 0; font-size: 15px; color: #dbe5fb; }
 .quicklinks .arrow { float: right; font-family: var(--display); font-weight: 800; font-size: 32px; line-height: 1; transition: transform .15s; }
 .quicklinks a:hover .arrow { transform: translateX(5px); }
+
+/* story cards */
+.news { display: flex; flex-direction: column; padding: 20px 22px 22px; text-decoration: none; color: inherit; border-top: 4px solid var(--royal); }
+.news .when { font-family: var(--display); font-weight: 700; font-size: 15px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.news h3 { font-size: 25px; line-height: 1.05; margin: 8px 0 10px; }
+.news p { margin: 0 0 14px; font-size: 15px; color: var(--muted); flex: 1; }
+.news .go { font-size: 14px; font-weight: 700; color: var(--royal); }
 
 /* ---------- Motion (kept subtle) ----------
    Everything is fully visible at rest; charts and numbers animate once when a

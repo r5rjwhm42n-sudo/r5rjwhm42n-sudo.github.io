@@ -321,11 +321,14 @@ const MILESTONES = [
 
 const LEGENDS = [
   { name: "Jared Mscisz", pos: "NEC Player of the Year", era: "2018 season",
-    bio: "The conference's top player on the last Danvers team to win the NEC. Mscisz shot a 71 to share first place at the Division 2 North tournament and led the Falcons to a runner-up finish at the state final, then won the North Shore Amateur in 2020 and played at Southern New Hampshire University.",
+    bio: "The conference's top player on the last Danvers team to win the NEC. Mscisz shot a 71 to share first place at the Division 2 North tournament and led the Falcons to a runner-up finish at the state final. The Salem News Golfer of the Year two years running, Mscisz won the North Shore Amateur in 2020 and played at Southern New Hampshire University.",
     tags: ["2018 NEC Player of the Year", "Sectional co-medalist", "North Shore Amateur champion"] },
   { name: "Bobby Fish", pos: "NEC Player of the Year", era: "Class of 2024",
     bio: "A three-time team MVP who went unbeaten in the 2023 regular season at 10–0–2. He tied for fourth with a 74 at the Division 2 North sectional at Stow Acres and placed 11th at the state final.",
     tags: ["2023 NEC Player of the Year", "3× team MVP", "11th in the state"] },
+  { name: "Mike Papamechail", pos: "NEC Open champion", era: "2019–20",
+    bio: "Won the individual title at the 2019 NEC Open at Tedesco as a junior captain and was named to the NEC All-Conference team that fall. Papamechail was a Salem News all-star in both 2019 and 2020.",
+    tags: ["2019 NEC Open champion", "NEC All-Conference", "Captain"] },
   { name: "Thomas Fish", pos: "NEC All-Conference", era: "2025 season",
     bio: "The Falcons' All-Conference selection in 2025, the program's most recent player to earn the league's top all-star honor.",
     tags: ["2025 NEC All-Conference"] }
@@ -351,7 +354,9 @@ const NEWS = [
   { date: "2026-09-03", title: "Danvers golfers slip by Salem", blurb: "A 47–25 road win in the Falcons' fourth match in four days.", source: "Salem News",
     url: SN + "thursdays-area-roundup-danvers-golfers-slip-by-salem/article_141f2e3b-a61a-4bd6-904c-dcffb5058867.html" },
   { date: "2026-08-31", title: "Beverly, Danvers, Prep golfers all win season openers", blurb: "Danvers starts 2026 with a 65–7 win at Peabody.", source: "Salem News",
-    url: SN + "mondays-area-roundup-beverly-danvers-prep-golfers-all-win-season-openers/article_29aa7a69-1fbc-4203-bf2e-a71cfb272375.html" }
+    url: SN + "mondays-area-roundup-beverly-danvers-prep-golfers-all-win-season-openers/article_29aa7a69-1fbc-4203-bf2e-a71cfb272375.html" },
+  { date: "2020", title: "Mscisz captures the North Shore Amateur title", blurb: "Jared Mscisz wins it with an under-par finish.", source: "Salem News", url: "https://www.salemnews.com/sports/narrow-victory-danvers-mscisz-captures-north-shore-am-title-with-under-par-performance/article_579d4719-286b-5438-a1c8-81dc6c0bd9d3.html" },
+  { date: "2018", title: "Danvers golfers claim the Division 2 North title", blurb: "The Falcons win the sectional with a team score of 305.", source: "Salem News", url: "https://www.salemnews.com/sports/danvers-golfers-claim-division-2-north-title/article_4171f9a6-8f31-5015-ba39-3c26c5c144eb.html" }
 ];
 
 /* Example: { src: "photos/wenham-01.jpg", caption: "Maylor on the 9th green at Wenham", game: "vs. Gloucester" } */

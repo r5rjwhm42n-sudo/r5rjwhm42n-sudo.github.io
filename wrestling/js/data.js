@@ -376,10 +376,10 @@ const TEAMS = {
       [2023, 3, 6, 0, "Jake Almon", "", "7th at the D3 North sectional (119 points); 18th at the Division 3 state meet (39.5)"],
       [2022, 10, 1, 0, "Mike Anderson", "NEC Champions", "Sectional champion: Michael Ambliotis (170); Mark Haskins 7th at the Division 3 state meet (120)"],
       [2021, 3, 4, 1, "Mike Anderson", "", ""],
-      [2020, 4, 3, 0, "", "", "6th at All-States (59.5 points) and 8th in Division 2 (68); champions Max Leete (126), Russell Canova (182)"],
-      [2019, 6, 2, 0, "", "", "State champions: Max Leete (120), Russell Canova (170)"],
+      [2020, 4, 3, 0, "", "", "6th at All-States (59.5 points) and 8th in Division 2 (68); champions Max Leete (126), Russ Canova (182)"],
+      [2019, 6, 2, 0, "", "", "State champions: Max Leete (120), Russ Canova (170)"],
       [2018, 8, 0, 0, "Tim Rich", "NEC Champions", "State champion: Max Leete (113)"],
-      [2017, 12, 7, 1, "", "", "State champions: Jack Anderson (160), Colby Holland (145), Quintin Holland (170)"],
+      [2017, 12, 7, 1, "Tim Rich", "2nd", "2nd in the Division 3 North sectional and 4th in Division 3; state champions: Jack Anderson (160), Colby Holland (145), Quintin Holland (170)"],
       [2016, 7, 0, 0, "Mark DeCiccio", "NEC Champions", "State champion: Colby Holland (132)"],
       [2015, 12, 6, 0, "Mark DeCiccio", "NEC Champions", "State champions: Chris Behen (138), Colby Holland (113), Quintin Holland (152)"],
       [2014, 9, 11, 0, "Mark DeCiccio", "", ""],
@@ -393,11 +393,13 @@ const TEAMS = {
       { year: 2024, captains: "Mark Haskins, Adam Guzofski, Zach Trohon", allLeague: "Adam Guzofski", note: "Adam Guzofski: Division 3 state champion at 285 pounds and All-State qualifier; Salem News all-star: Adam Guzofski" },
       { year: 2023, captains: "Matt Dowling, Mark Haskins, Reagan Little, Zachary Zoladz", allLeague: "",
         note: "Joseph Baker, Division 3 North champion at 160, 4th at the Division 3 state meet and 6th at All-States; Adam Guzofski 5th in Division 3 at 285" },
-      { year: 2022, captains: "", allLeague: "", note: "Michael Ambliotis, Division 3 North champion at 170; eight Falcons placed at the sectional and five wrestled at the Division 3 state meet, where Mark Haskins was 7th at 120" },
-      { year: 2021, captains: "", allLeague: "", note: "Salem News all-stars: Max Leete (126 pounds), Isaac Flores (heavyweight)" },
-      { year: 2020, captains: "", allLeague: "", note: "Division 2 North sectional place-winners (MIAA list): Max Leete 1st (126), Russell Canova 1st (182), Evan Glynos 3rd (285), Chad Abboud 4th (195), Brendan Whalen 4th (220), Connor McCarthy 5th (132)" },
-      { year: 2018, captains: "", allLeague: "", note: "Tim Rich: NEC Coach of the Year" },
-      { year: 2016, captains: "", allLeague: "", note: "Mark DeCiccio: NEC Coach of the Year" },
+      { year: 2022, captains: "", allLeague: "", note: "Salem News all-star: Michael Ambliotis; honorable mention: Mark Haskins. Michael Ambliotis, Division 3 North champion at 170; eight Falcons placed at the sectional and five wrestled at the Division 3 state meet, where Mark Haskins was 7th at 120" },
+      { year: 2021, captains: "", allLeague: "", note: "Max Leete: CAL/NEC Wrestler of the Year again, and 5th at 126 pounds at the national senior championships. Salem News all-stars: Max Leete (126 pounds), Isaac Flores (heavyweight)" },
+      { year: 2020, captains: "", allLeague: "", note: "Max Leete: Salem News Wrestler of the Year. Division 2 North sectional place-winners: Max Leete 1st (126), Russ Canova 1st (182), Evan Glynos 3rd (285), Chad Abboud 4th (195), Brendan Whalen 4th (220), Connor McCarthy 5th (132)" },
+      { year: 2019, captains: "", allLeague: "Max Leete (NEC Wrestler of the Year), Rich Canova (160), Russ Canova (170), Chad Abboud (220)", note: "Max Leete: Salem News Wrestler of the Year. Rich and Russ Canova: CAL/NEC tournament champions" },
+      { year: 2018, captains: "Colby Holland", allLeague: "", note: "Salem News all-stars: Colby Holland (36–5 at 160 pounds), Max Leete. Tim Rich: NEC Coach of the Year" },
+      { year: 2017, captains: "", allLeague: "", note: "Salem News all-stars: Jack Anderson, Colby Holland, Quintin Holland (41–7)" },
+      { year: 2016, captains: "", allLeague: "", note: "Salem News all-stars: Colby Holland (40–8), Quintin Holland (30–11). Mark DeCiccio: NEC Coach of the Year" },
       { year: 2015, captains: "", allLeague: "", note: "Mark DeCiccio: NEC Coach of the Year" },
       { year: 2014, captains: "Chris Behen, Sam Anderson, Chris Davis", allLeague: "", note: "Chris Behen: NEC Wrestler of the Year" },
       { year: 2013, captains: "Matt Chigas, Sam Anderson", allLeague: "", note: "" }
@@ -413,12 +415,12 @@ const TEAMS = {
       {
         name: "Colby Holland",
         role: "State champion 2015, 2016, 2017",
-        bio: "The program's first three-time state champion. Holland won at 113 pounds in 2015, at 132 in 2016 and at 145 in 2017, with the Falcons winning NEC titles along the way.",
-        tags: ["3 state titles", "113 · 132 · 145 lbs."]
+        bio: "The program's first three-time state champion. Holland won at 113 pounds in 2015, at 132 in 2016 and at 145 in 2017. A 36–5 senior season in 2018 brought the career total to 160 wins, the program record until Max Leete passed it.",
+        tags: ["3 state titles", "160 career wins", "113 · 132 · 145 lbs."]
       },
-      { name: "Quintin Holland", role: "State champion 2015, 2017", bio: "A two-time state champion, at 152 pounds in 2015 and at 170 in 2017. He and Colby Holland each won a title in both of those years.", tags: ["2 state titles", "152 · 170 lbs."] },
+      { name: "Quintin Holland", role: "State champion 2015, 2017", bio: "A two-time state champion, at 152 pounds in 2015 and at 170 in 2017. Colby Holland also won a title in both of those years. Quintin was 115–30 for a career before the senior season even began, went 41–7 in it, and left as the program's career wins leader, a record Colby broke a year later.", tags: ["2 state titles", "41–7 in 2017", "152 · 170 lbs."] },
       {
-        name: "Russell Canova",
+        name: "Russ Canova",
         role: "State champion 2019, 2020",
         bio: "Won back-to-back Division 2 titles in the upper weights, at 170 pounds in 2019 and 182 in 2020, when he also won the All-State title alongside Max Leete.",
         tags: ["2 state titles", "All-State champion 2020", "170 · 182 lbs."]
@@ -445,9 +447,9 @@ const TEAMS = {
     champions: [
       ["2024", "Adam Guzofski", "Division 3 state champion · 285 lbs."],
       ["2020", "Max Leete", "All-State and Division 2 champion · 126 lbs."],
-      ["2020", "Russell Canova", "All-State and Division 2 champion · 182 lbs."],
+      ["2020", "Russ Canova", "All-State and Division 2 champion · 182 lbs."],
       ["2019", "Max Leete", "All-State and Division 2 champion · 120 lbs."],
-      ["2019", "Russell Canova", "Division 2 state champion · 170 lbs."],
+      ["2019", "Russ Canova", "Division 2 state champion · 170 lbs."],
       ["2018", "Max Leete", "All-State and Division 2 champion · 113 lbs."],
       ["2017", "Jack Anderson", "Division 3 state champion · 160 lbs."],
       ["2017", "Colby Holland", "Division 3 state champion · 145 lbs."],
@@ -459,9 +461,9 @@ const TEAMS = {
     ],
     records: {
       "Program Records": {
-        "Career wins": [["Max Leete", "207", ""]],
+        "Career wins": [["Max Leete", "207", ""], ["Colby Holland", "160", "Class of 2018"]],
         "Wins in a season": [["Max Leete", "57", ""], ["Adam Guzofski", "36", ""]],
-        "State titles": [["Colby Holland", "3", "2015 · 2016 · 2017"], ["Max Leete", "3", "2018 · 2019 · 2020"], ["Quintin Holland", "2", "2015 · 2017"], ["Russell Canova", "2", "2019 · 2020"]],
+        "State titles": [["Colby Holland", "3", "2015 · 2016 · 2017"], ["Max Leete", "3", "2018 · 2019 · 2020"], ["Quintin Holland", "2", "2015 · 2017"], ["Russ Canova", "2", "2019 · 2020"]],
         "Best dual-meet seasons": [["2017–18", "8–0", "Coach Tim Rich · NEC champions"], ["2015–16", "7–0", "Coach Mark DeCiccio · NEC champions"], ["2021–22", "10–1", "Coach Mike Anderson · NEC champions"]]
       }
     },
@@ -469,10 +471,10 @@ const TEAMS = {
       { year: "2011", text: "Danvers High School wrestling begins under head coach Mark DeCiccio." },
       { year: "2015", text: "A 12–6 season brings the program's first NEC championship, and three Falcons win state titles: Chris Behen at 138 pounds, Colby Holland at 113 and Quintin Holland at 152." },
       { year: "2016", text: "The Falcons go 7–0 in dual meets and win the NEC again. Colby Holland takes his second state title, at 132 pounds." },
-      { year: "2017", text: "Three more state champions: Jack Anderson at 160 pounds, Colby Holland at 145 and Quintin Holland at 170." },
+      { year: "2017", text: "Three more state champions: Jack Anderson at 160 pounds, Colby Holland at 145 and Quintin Holland at 170. In Tim Rich's first season as head coach the Falcons are 2nd in the North sectional and 4th in Division 3." },
       { year: "2018", text: "An 8–0 dual-meet season and another NEC championship under Tim Rich, the conference's Coach of the Year. Max Leete wins his first state title, at 113 pounds." },
-      { year: "2020", text: "Max Leete wins his third straight All-State title, at 126 pounds, and Russell Canova takes the All-State crown at 182. Leete then wins the New England championship. With two champions the Falcons finish 6th at All-States and 8th in Division 2." },
-      { year: "2022", text: "The Falcons go 10–1 under Mike Anderson and are NEC champions. Michael Ambliotis wins the Division 3 North title at 170 pounds." },
+      { year: "2020", text: "Max Leete wins his third straight All-State title, at 126 pounds, and Russ Canova takes the All-State crown at 182. Leete then wins the New England championship. With two champions the Falcons finish 6th at All-States and 8th in Division 2." },
+      { year: "2022", text: "The Falcons go 10–1 under Mike Anderson and are NEC champions. In February they also win the CAL/NEC tournament at Marblehead with eight wrestlers in the finals, settled when senior captain Brendan Whalen wins by pin in the final. Michael Ambliotis wins the Division 3 North title at 170 pounds." },
       { year: "2023", text: "Joseph Baker wins the Division 3 North title at 160 pounds, places 4th at the Division 3 state meet and 6th at All-States." },
       { year: "2024", text: "Adam Guzofski wins the Division 3 state championship at 285 pounds and qualifies for All-States." }
     ],
@@ -498,7 +500,14 @@ const TEAMS = {
       },
       { kind: "Instagram", title: "@danversfalconsathletics", text: "The Danvers High School athletic department's Instagram: game days, results and photos for every team.", url: "https://www.instagram.com/danversfalconsathletics/", go: "Instagram" }
     ],
-    news: [],
+    news: [
+      { date: "2022", title: "Danvers wrestlers take home the CAL/NEC title", blurb: "The Falcons win the league tournament at Marblehead.", source: "Salem News", url: "https://www.salemnews.com/sports/falcons-flourish-danvers-wrestlers-take-home-cal-nec-title/article_019582ea-8795-11ec-ae4b-b343570958cd.html" },
+      { date: "2021", title: "Danvers tops Beverly in an outdoor match", blurb: "Wrestling under the sky in a spring season.", source: "Salem News", url: "https://www.salemnews.com/sports/danvers-wrestlers-top-beverly-in-first-outdoor-match/article_b3f3dd13-1109-5b3b-981a-8ccbb98bc9df.html" },
+      { date: "2020", title: "Leete wins a third straight All-State crown", blurb: "Teammate Russ Canova joins Max Leete as an All-State champion.", source: "Salem News", url: "https://www.salemnews.com/sports/danvers-leete-wins-third-straight-all-state-crown-teammate-canova-joins-him-as-champion/article_9160812a-3ef1-5144-a4dd-db982b66b055.html" },
+      { date: "2019", title: "Leete second at the New Englands", blurb: "Max Leete reaches the final of the New England Championships, a year before winning it.", source: "Salem News", url: "https://www.salemnews.com/sports/danvers-leete-finishes-second-at-new-england-wresting-championships/article_a1402cfd-5c1a-59b7-b126-5864b7d8e39c.html" },
+      { date: "2014", title: "Behen named NEC Wrestler of the Year", blurb: "The conference's top award goes to junior captain Chris Behen.", source: "Salem News", url: "https://www.salemnews.com/sports/danvers-behen-named-nec-wrestler-of-the-year/article_870d4ffb-0836-526d-b25b-86f6ba724051.html" },
+      { date: "2016", title: "Holland, a takedown specialist at linebacker", blurb: "How elite wrestling skills carried over to football for Quintin Holland.", source: "Salem News", url: "https://www.salemnews.com/sports/takedown-specialist-elite-wrestling-skills-help-danvers-holland-make-an-impact-at-linebacker/article_eb95eae3-7bea-53ec-9805-0c07303c75f3.html" }
+    ],
     photos: [
       { src: "images/action/driving-for-a-takedown.jpg", caption: "Driving for a takedown against Gloucester", credit: "@danversfalconsathletics" },
       { src: "images/action/working-for-a-pin.jpg", caption: "Working for a pin", credit: "@danversfalconsathletics" },

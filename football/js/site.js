@@ -445,9 +445,9 @@
 
     $("#honors").innerHTML = HONORS.map((h, i) => `<tr${i >= SHOWN ? ' class="older" hidden' : ""}>
         <td class="yr">${h.year}</td>
-        <td>${esc(h.captains || "")}</td>
-        <td>${esc(h.allLeague || "")}</td>
-        <td>${esc(h.note || "")}</td>
+        <td data-label="Captains">${esc(h.captains || "")}</td>
+        <td data-label="All-League">${esc(h.allLeague || "")}</td>
+        <td data-label="Notes">${esc(h.note || "")}</td>
       </tr>`).join("");
     const moreHonors = $("#honors-more");
     moreHonors.textContent = `Show all ${HONORS.length} seasons`;
@@ -485,7 +485,7 @@
       $("#videos").innerHTML = VIDEOS.filter((v) => active === "All" || v.season === +active).map((v) => `
         <a class="card lift video" href="${v.url || TEAM.links.hudlVideo}" target="_blank" rel="noopener">
           <div class="thumb"><img src="${LOGO}" alt=""><span class="yr">${v.season}</span><span class="play"></span><span class="len">${v.len}</span></div>
-          <div class="cap-txt"><h3>${esc(v.title)}</h3><span>${esc(v.sub)} · Watch on ${esc(v.by || host(v.url))} ↗</span></div>
+          <div class="cap-txt"><h3>${esc(v.title)}</h3><span>${esc(v.sub)} · Watch on ${esc(v.by || host(v.url))} <span aria-hidden="true">↗</span></span></div>
         </a>`).join("");
     };
     $("#video-filters").addEventListener("click", (e) => {
@@ -496,6 +496,11 @@
       draw();
     });
     draw();
+    $("#news").innerHTML = NEWS.map((n) => `
+      <a class="card lift news" href="${n.url}" target="_blank" rel="noopener">
+        <span class="when">${esc(n.date)}</span><h3>${esc(n.title)}</h3><p>${esc(n.blurb)}</p><span class="go">${esc(n.source)} <span aria-hidden="true">↗</span></span>
+      </a>`).join("");
+    $("#news").closest("section").hidden = !NEWS.length;
     $("#photos").innerHTML = PHOTOS.map((p) => `<figure class="photo has-img"><img src="${esc(p.src)}" alt="${esc(p.caption)}" loading="lazy"><figcaption>${esc(p.caption)}</figcaption></figure>`).join("");
     $("#photos").closest("section").hidden = !PHOTOS.length;   // no photos yet: leave the section out
   }

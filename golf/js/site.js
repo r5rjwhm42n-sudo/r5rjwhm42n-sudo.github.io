@@ -455,10 +455,10 @@
   function media() {
     $("#news").innerHTML = NEWS.map((n) => `
       <a class="card lift news" href="${n.url}" target="_blank" rel="noopener">
-        <div class="when">${fmt(n.date + "T12:00", { month: "long", day: "numeric", year: "numeric" })}</div>
+        <div class="when">${/^\d{4}-/.test(n.date) ? fmt(n.date + "T12:00", { month: "long", day: "numeric", year: "numeric" }) : esc(n.date)}</div>
         <h3>${esc(n.title)}</h3>
         <p>${esc(n.blurb)}</p>
-        <span class="go">Read at ${esc(n.source)} ↗</span>
+        <span class="go">${esc(n.source)} <span aria-hidden="true">↗</span></span>
       </a>`).join("");
     $("#photos").innerHTML = PHOTOS.map((p) => `<figure class="photo has-img"><img src="${esc(p.src)}" alt="${esc(p.caption)}" loading="lazy"><figcaption>${esc(p.caption)}</figcaption></figure>`).join("");
     $("#photos").closest("section").hidden = !PHOTOS.length;   // no photos yet: leave the section out

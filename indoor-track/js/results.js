@@ -99,13 +99,13 @@
      ],
      [
       "Two-mile",
-      "William Conklin",
+      "Will Conklin",
       "1st",
       "9:32.79"
      ],
      [
       "4x400 relay",
-      "William Conklin, Michael Rinella, Chuck Garlin, Nate Flint",
+      "Will Conklin, Michael Rinella, Chuck Garlin, Nate Flint",
       "13th",
       "3:44.90"
      ],
@@ -130,7 +130,7 @@
      ],
      [
       "Two-mile",
-      "William Conklin",
+      "Will Conklin",
       "15th",
       "9:44.39"
      ]
@@ -326,7 +326,7 @@
      ],
      [
       "Two-mile",
-      "William Conklin",
+      "Will Conklin",
       "2nd",
       "9:52.51"
      ],
@@ -486,7 +486,7 @@
      ],
      [
       "Two-mile",
-      "William Conklin",
+      "Will Conklin",
       "2nd",
       "10:28.93"
      ],
@@ -661,7 +661,7 @@
      ],
      [
       "Two-mile",
-      "William Conklin",
+      "Will Conklin",
       "2nd",
       "10:07.89"
      ],
@@ -764,7 +764,7 @@
      ],
      [
       "Two-mile",
-      "William Conklin",
+      "Will Conklin",
       "7th",
       "9:59.77"
      ],
@@ -1700,7 +1700,7 @@
    ],
    "Two-mile": [
     [
-     "William Conklin",
+     "Will Conklin",
      "9:32.79",
      "Division 4 meet, Feb. 2025"
     ],
@@ -1749,7 +1749,7 @@
      "Division 4 meet, Feb. 2024"
     ],
     [
-     "William Conklin, Michael Rinella, Chuck Garlin, Nate Flint",
+     "Will Conklin, Michael Rinella, Chuck Garlin, Nate Flint",
      "3:44.90",
      "Division 4 meet, Feb. 2025"
     ],

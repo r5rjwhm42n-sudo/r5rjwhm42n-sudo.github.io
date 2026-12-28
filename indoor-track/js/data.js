@@ -349,7 +349,7 @@ const TEAMS = {
         note: "Multi-team meets are scored by place, and some duals have no score on file.",
       }
     ],
-    historyIntro: "Division 4 two-mile champions two winters running, Sean Moore in 2024 and William Conklin in 2025, 7th-place teams at the Division 4 meet both years, and a sprinter who ran 6.59 in 2026.",
+    historyIntro: "Division 4 two-mile champions two winters running, Sean Moore in 2024 and Will Conklin in 2025, 7th-place teams at the Division 4 meet both years, and a sprinter who ran 6.59 in 2026.",
     banners: [],
     necTitles: [],
     seasons: [
@@ -362,11 +362,15 @@ const TEAMS = {
     ],
     honors: [
       { year: 2026, captains: "Ben Wilhelm, Mason Ellsworth, Zach Dunn", allLeague: "Zach Dunn", note: "NEC All-Star: Julian Capece; Salem News all-star: Zach Dunn" },
-      { year: 2025, captains: "", allLeague: "Owen Shanbar, Will Conklin", note: "William Conklin, Division 4 two-mile champion; Meet of Champions: JJ Rooney (mile), William Conklin (two-mile); Salem News all-star: Will Conklin" },
-      { year: 2024, captains: "", allLeague: "", note: "Sean Moore, Division 4 two-mile champion and 8th at the Meet of Champions; William Conklin 2nd in the Division 4 two-mile" },
+      { year: 2025, captains: "", allLeague: "Owen Shanbar, Will Conklin", note: "Will Conklin, Division 4 two-mile champion; Meet of Champions: JJ Rooney (mile), Will Conklin (two-mile); Salem News all-stars: Will Conklin, JJ Rooney, Owen Shanbar" },
+      { year: 2024, captains: "", allLeague: "", note: "Sean Moore, Division 4 two-mile champion and 8th at the Meet of Champions; Will Conklin 2nd in the Division 4 two-mile; Salem News all-stars: Sean Moore, JJ Rooney" },
       { year: 2023, captains: "", allLeague: "", note: "Will Conklin, 7th in the Division 2 two-mile as a sophomore; Chris McCrea, 8th in the 600" },
-      { year: 2022, captains: "", allLeague: "", note: "Colin Kelter, NEC champion in the 300 and an NEC Scholar Athlete" },
+      { year: 2022, captains: "", allLeague: "", note: "Colin Kelter, NEC champion in the 300, an NEC Scholar Athlete and a Salem News all-star" },
+      { year: 2021, captains: "", allLeague: "", note: "Salem News all-star: Luke Llewellyn; honorable mention: TJ Glowik (distance), Richard Poussard (high jump and 55 meters)" },
+      { year: 2020, captains: "", allLeague: "", note: "NEC all-stars: JP Kelter, Tom Walfield; Tom Walsh: NEC Coach of the Year" },
       { year: 2019, captains: "", allLeague: "", note: "Anthony Spignese, Division 3 champion in the 300 (35.38)" },
+      { year: 2018, captains: "", allLeague: "", note: "Salem News all-star: Anthony Spignese, for the second year in a row" },
+      { year: 2017, captains: "", allLeague: "", note: "Anthony Spignese, 2nd in the 300 at the NEC meet as a sophomore (37.82) and a Salem News all-star" },
       { year: 2013, captains: "", allLeague: "", note: "NEC all-stars: James Bailey, Ryan Levesque, Joe Manson, Drew Piazza, Connor Rollins, John Thomas. John Norris, a Boston Globe Coach of the Year" }
     ],
     legendsNote: "Champions, record holders and the coach behind them.",
@@ -384,7 +388,7 @@ const TEAMS = {
         tags: ["35.38 for 300", "State champion", "Assumption"]
       },
       {
-        name: "William Conklin",
+        name: "Will Conklin",
         role: "Division 4 champion 2025 · Two-mile",
         bio: "Second in the Division 4 two-mile as a junior and first as a senior, in 9:32.79. Conklin's 4:20.95 mile and 9:23.13 two-mile, both from 2025, lead the boys' lists.",
         tags: ["4:20.95 mile", "9:23.13 two-mile"]
@@ -406,8 +410,8 @@ const TEAMS = {
       { year: "2013", text: "In his 30th year of coaching, John Norris leads the boys through an unbeaten NEC South season (7–0) and to 2nd at the Division 3 Coaches Relays, and the Boston Globe names him one of its Coaches of the Year. Between track and cross country he had been NEC Coach of the Year 17 times." },
       { year: "2019", text: "Anthony Spignese wins the Division 3 state title in the 300 meters in 35.38, still the fastest on the boys' list." },
       { year: "2022", text: "A 4–2 dual-meet winter, with wins over Gloucester, Swampscott, Masconomet and Beverly. Colin Kelter wins the NEC title in the 300." },
-      { year: "2024", text: "Sean Moore wins the Division 4 two-mile in 9:45.39 with William Conklin right behind him in 2nd, the 4x400 relay is 6th, and the Falcons place 7th with 23 points. Moore is 8th in the two-mile at the Meet of Champions." },
-      { year: "2025", text: "William Conklin wins the Division 4 two-mile in 9:32.79, JJ Rooney is 2nd in the mile and the Falcons place 7th at the Division 4 meet." },
+      { year: "2024", text: "Sean Moore wins the Division 4 two-mile in 9:45.39 with Will Conklin right behind him in 2nd, the 4x400 relay is 6th, and the Falcons place 7th with 23 points. Moore is 8th in the two-mile at the Meet of Champions." },
+      { year: "2025", text: "Will Conklin wins the Division 4 two-mile in 9:32.79, JJ Rooney is 2nd in the mile and the Falcons place 7th at the Division 4 meet." },
       { year: "2026", text: "Zach Dunn runs 6.59 for 2nd in the Division 4 55 meters, and Julian Capece clears 6 feet for 5th in the high jump." }
     ],
     follow: [
@@ -417,7 +421,11 @@ const TEAMS = {
       { kind: "Instagram", title: "@danverstrack", text: "The Danvers track team's own Instagram.", url: "https://www.instagram.com/danverstrack/", go: "Instagram" },
       { kind: "Instagram", title: "@danversfalconsathletics", text: "The Danvers High School athletic department's Instagram: game days, results and photos for every team.", url: "https://www.instagram.com/danversfalconsathletics/", go: "Instagram" }
     ],
-    news: [],
+    news: [
+      { date: "2025", title: "Conklin claims gold at the Division 4 state meet", blurb: "Will Conklin's championship in the two-mile.", source: "Salem News", url: "https://www.salemnews.com/sports/weekend-area-roundup-danvers-conklin-claims-gold-medal-at-division-4-state-meet/article_7d0020ec-ebb1-11ef-a39e-d3c0a5da6cf8.html" },
+      { date: "2022", title: "School records fall at the Division 3 state meet", blurb: "A record-breaking day for the Danvers boys.", source: "Salem News", url: "https://www.salemnews.com/sports/wednesdays-area-roundup-school-records-fall-as-danvers-boys-shine-at-division-3-state-meet/article_a608a56e-8f47-11ec-b639-636b22197344.html" },
+      { date: "2019", title: "Spignese takes the Division 3 title at 300 meters", blurb: "Anthony Spignese wins the state championship in 35.38.", source: "Salem News", url: "https://www.salemnews.com/sports/weekend-area-roundup-danvers-sprinter-spignese-takes-d3-title-at-300-meters/article_6e6cf891-d642-54e4-8dd5-3c492b5925eb.html" }
+    ],
     photos: [
       { src: "images/action/boys-shot-put.jpg", caption: "Winding up in the shot put", credit: "@danversfalconsathletics" },
       { src: "images/action/boys-side-by-side.jpg", caption: "Two Falcons racing side by side", credit: "@danversfalconsathletics" }
@@ -429,7 +437,7 @@ const TEAMS = {
     seasonsLabel: "on file",
     recordsNote: "A season is listed by the year it ended. A dash means too few meets on file have a score to give a record, and blank cells are details not on file.",
     honorsNote: "Captains aren't on file for these seasons.",
-    champions: [["2025", "William Conklin", "MIAA Division 4 champion, two-mile (9:32.79)"], ["2024", "Sean Moore", "MIAA Division 4 champion, two-mile (9:45.39)"]]
+    champions: [["2025", "Will Conklin", "MIAA Division 4 champion, two-mile (9:32.79)"], ["2024", "Sean Moore", "MIAA Division 4 champion, two-mile (9:45.39)"]]
   },
 
   /* ================================ GIRLS ================================ */
@@ -718,8 +726,9 @@ const TEAMS = {
       { year: 2026, captains: "", allLeague: "Tess Ryan", note: "NEC All-Star: Grace Conklin" },
       { year: 2025, captains: "", allLeague: "Tess Ryan, Jenea Cash, Flavia Locilento, Sabina Sturgeon", note: "Salem News all-star: Tess Ryan" },
       { year: 2024, captains: "", allLeague: "", note: "Bobbi Serino, 8th in the Division 4 mile" },
-      { year: 2023, captains: "", allLeague: "", note: "3rd at the Division 2 meet: Emma Eagan (two-mile, 11:41.42) and Cali Abbatessa (shot put, 33-6); both went on to the All-State meet" },
-      { year: 2022, captains: "", allLeague: "", note: "Arianna Bezanson, NEC champion in the 300, an NEC Scholar Athlete and a Salem News all-star" },
+      { year: 2023, captains: "", allLeague: "", note: "3rd at the Division 2 meet: Emma Eagan (two-mile, 11:41.42) and Cali Abbatessa (shot put, 33-6); both went on to the All-State meet. Salem News all-stars: Cali Abbatessa, Emma Eagan, Courtney Hinchion; honorable mention: Lily Delafano, Bobbi Serino, Olivia St. Pierre, Katie Walfield" },
+      { year: 2022, captains: "", allLeague: "", note: "Arianna Bezanson, NEC champion in the 300, an NEC Scholar Athlete and a Salem News all-star; honorable mention: Emma Eagan" },
+      { year: 2020, captains: "", allLeague: "", note: "NEC all-stars: Allison Kasprzak, Gabby Sherrick; Salem News all-stars: Jianna Durand (high jump and hurdles), Allison Kasprzak (middle distance), Gabby Sherrick (distance)" },
       { year: 2013, captains: "", allLeague: "", note: "NEC all-stars: Ashley Brooks, Meghan Kellard, Xanthi Pantazelos" },
       { year: 2012, captains: "", allLeague: "", note: "NEC all-stars: Samantha DiBella, Catreida Dominick, Xanthi Pantazelos" }
     ],

@@ -13,7 +13,7 @@
      "note": "Won the two-mile (9:45.39) at the Division 4 meet; 8th in the two-mile (9:39.11) at the Meet of Champions."
     },
     {
-     "name": "William Conklin",
+     "name": "Will Conklin",
      "grade": "Jr.",
      "note": "2nd in the two-mile (9:52.51) at the Division 4 meet."
     },
@@ -155,7 +155,7 @@
    ],
    "2024–25": [
     {
-     "name": "William Conklin",
+     "name": "Will Conklin",
      "grade": "Sr.",
      "note": "NEC All-Conference · Salem News all-star. Won the two-mile (9:32.79) and 13th in the 4x400 relay (3:44.90) at the Division 4 meet."
     },
@@ -187,12 +187,12 @@
     {
      "name": "Michael Rinella",
      "grade": "Sr.",
-     "note": "13th in the 4x400 relay (3:44.90) with William Conklin, Chuck Garlin and Nate Flint at the Division 4 meet."
+     "note": "13th in the 4x400 relay (3:44.90) with Will Conklin, Chuck Garlin and Nate Flint at the Division 4 meet."
     },
     {
      "name": "Nate Flint",
      "grade": "Sr.",
-     "note": "13th in the 4x400 relay (3:44.90) with William Conklin, Michael Rinella and Chuck Garlin at the Division 4 meet."
+     "note": "13th in the 4x400 relay (3:44.90) with Will Conklin, Michael Rinella and Chuck Garlin at the Division 4 meet."
     }
    ],
    "2025–26": [
@@ -259,7 +259,7 @@
      "note": "9th in the mile (4:38.37) at the Division 2 meet; 5th in the mile (4:55.80) at NEC Meet #1."
     },
     {
-     "name": "William Conklin",
+     "name": "Will Conklin",
      "grade": "So.",
      "note": "7th in the two-mile (9:59.77) at the Division 2 meet; 2nd in the two-mile (10:28.93) at NEC Meet #1."
     },

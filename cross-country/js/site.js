@@ -390,7 +390,7 @@
     $("#news").innerHTML = NEWS.map((n) => `
       <a class="card lift video" href="${n.url}" target="_blank" rel="noopener">
         <div class="thumb news"><img src="${LOGO}" alt=""><span class="yr">${esc(n.sub)}</span><span class="len">${esc(n.date)}</span></div>
-        <div class="cap-txt"><h3>${esc(n.title)}</h3><span>${n.site ? `View on ${esc(n.site)}` : "Read at the Salem News"} ↗</span></div>
+        <div class="cap-txt"><h3>${esc(n.title)}</h3><span>${n.site ? `View on ${esc(n.site)}` : "Read at the Salem News"} <span aria-hidden="true">↗</span></span></div>
       </a>`).join("");
     $("#photos").innerHTML = PHOTOS.map((p) => `<figure class="photo has-img"><img src="${esc(p.src)}" alt="${esc(p.caption)}" loading="lazy"><figcaption>${esc(p.caption)}</figcaption></figure>`).join("");
     $("#photos").closest("section").hidden = !PHOTOS.length;   // no photos yet: leave the section out

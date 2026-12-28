@@ -665,7 +665,7 @@ const BANNERS = [
 
 /* Northeastern Conference title years, as listed on the school's athletics page */
 const NEC_TITLES = [2015, 2016, 2017, 2018, 2019, 2020];
-const HISTORY_TILE = ["NEC Players of the Year", "4", "Grace Leete 2017–18 · Lily Eldridge 2019–20"];
+const HISTORY_TILE = ["NEC Players of the Year", "5", "Angela Saggese 2016 · Grace Leete 2017–18 · Lily Eldridge 2019–20"];
 const HISTORY_NOTE = "";
 
 /* [year, wins, losses, ties, coach, NEC finish, postseason, caveat]
@@ -677,7 +677,7 @@ const SEASONS = [
   [2023, 12, 10, 0, "George LeVasseur", "3rd", "Round of 16"],
   [2022, 8, 14, 0, "George LeVasseur", "", "Round of 32"],
   [2021, 7, 15, 1, "George LeVasseur", "", "Second round"],
-  [2020, 15, 0, 0, "George LeVasseur", "NEC North", "No tournament (COVID)"],
+  [2020, 15, 0, 0, "George LeVasseur", "NEC North", "Played in spring 2021 · no tournament (COVID)"],
   [2019, 25, 1, 0, "George LeVasseur", "NEC North", "Division 2 state final — lost 3–2 to Canton"],
   [2018, 18, 3, 0, "George LeVasseur", "NEC North", "First round"],
   [2017, 20, 3, 0, "George LeVasseur", "NEC North", "Division 2 North final"],
@@ -698,19 +698,19 @@ const HONORS = [
   { year: 2023, captains: "Audrey Lapine, Katelyn Cicerone, Riley Devitt", allLeague: "Katelyn Cicerone, Riley Devitt, Audrey Lapine",
     allStars: "Abby Sullivan, Maddie McClearn" },
   { year: 2022, captains: "Emma Callahan, Maxine Lapine, Lauren McCullough", allStars: "Ava Newton" },
-  { year: 2021, captains: "Maxine Lapine, Tess Vontzalids, Alexa Simpson", allStars: "Tess Vontzalids" },
+  { year: 2021, captains: "Maxine Lapine, Tess Vontzalids, Alexia Simpson", allStars: "Tess Vontzalids" },
   { year: 2020, captains: "Megan Murphy, Carly Goodhue, Lily Eldridge", allLeague: "Lily Eldridge (POY), Carly Goodhue, Megan Murphy",
-    allStars: "Shayla Saad, Alexia Simpson, Tess Vontzalids" },
+    allStars: "Shayla Saad, Alexia Simpson, Tess Vontzalids", note: "Lily Eldridge: Salem News Player of the Year" },
   { year: 2019, captains: "Jianna Durand, Megan Murphy, Maddie Montanari", allLeague: "Lily Eldridge (POY), Megan Murphy, Carly Goodhue, Maddie Montanari",
-    allStars: "Jianna Durand, Shayla Saad, Cassidy Malley" },
+    allStars: "Jianna Durand, Shayla Saad, Cassidy Malley", note: "Lily Eldridge: Salem News Player of the Year" },
   { year: 2018, captains: "Grace Leete, Kayla Robinson, Kaylee McHale, Chloe Sharffenberg", allLeague: "Grace Leete (NEC MVP), Carly Goodhue, Lily Eldridge, Maddie Montanari",
     allStars: "Kaylee McHale", note: "George LeVasseur: NEC and MIAA Coach of the Year" },
   { year: 2017, captains: "Grace Leete, Lauren Tivnan, Lilly Montanari", allLeague: "Grace Leete (NEC MVP), Abby Skinner, Lilly Montanari",
-    allStars: "Kaylee McHale, Lauren Tivnan, Kayla Robinson", note: "George LeVasseur: NEC Coach of the Year" },
-  { year: 2016, captains: "Shannon Veilleux, Julia McNulty", allLeague: "Shannon Veilleux, Holly Tobin",
-    allStars: "Grace Leete, Julia McNulty, Brynn O'Neil", note: "George LeVasseur: NEC Coach of the Year" },
+    allStars: "Kaylee McHale, Lauren Tivnan, Kayla Robinson", note: "Grace Leete: Salem News Player of the Year; George LeVasseur: NEC Coach of the Year" },
+  { year: 2016, captains: "Shannon Veilleux, Julia McNulty", allLeague: "Angela Saggese (NEC Player of the Year), Shannon Veilleux, Holly Tobin",
+    allStars: "Grace Leete, Julia McNulty, Brynn O'Neill", note: "George LeVasseur: NEC Coach of the Year" },
   { year: 2015, captains: "Erin St. Pierre, Shannon Veilleux", allLeague: "Erin St. Pierre, Angela Saggese",
-    allStars: "Shannon Veilleux, Brynn O'Neil, Lauren McKinnon" },
+    allStars: "Shannon Veilleux, Brynn O'Neill, Lauren McKinnon", note: "Salem News all-stars: Angela Saggese, Shannon Veilleux" },
   { year: 2014, allLeague: "Erin St. Pierre", allStars: "Shannon Veilleux, Angela Saggese", note: "George LeVasseur: NEC Coach of the Year" }
 ];
 
@@ -718,7 +718,7 @@ const MILESTONES = [
   { year: "2013", text: "The earliest season on record: 0–16 under coach George LeVasseur." },
   { year: "2014", text: "A 12-win turnaround and a trip to the state tournament. LeVasseur is named NEC Coach of the Year." },
   { year: "2015", text: "The first Northeastern Conference title, shared, and a run to the sectional semifinals." },
-  { year: "2016", text: "17–2 and the first of five straight NEC North championships." },
+  { year: "2016", text: "17–2 and the first of five straight NEC North championships. Angela Saggese is the NEC Player of the Year." },
   { year: "2017", text: "A 20–3 team reaches the Division 2 North final. Grace Leete is the conference MVP and sets the season digs record with 232." },
   { year: "2018", text: "18–3, a fourth straight title and a second MVP award for Grace Leete." },
   { year: "2019", text: "25–1: North sectional champions and Division 2 state finalists, a five-set loss to Canton at Worcester State. Lily Eldridge hands out a record 724 assists and Carly Goodhue a record 287 kills." },
@@ -734,7 +734,7 @@ const LEGENDS = [
     tags: ["149 wins", "6 NEC titles", "4× Coach of the Year"] },
   { name: "Lily Eldridge", role: "NEC Player of the Year 2019, 2020 · Captain 2020",
     bio: "The career leader in assists (1,558) and digs (1,200). Her 724 assists in 2019 and 49 in a single match are both program records, and she once served 13 aces in a match.",
-    tags: ["1,558 assists", "1,200 digs", "2× Player of the Year"] },
+    tags: ["1,558 assists", "1,200 digs", "2× NEC Player of the Year"] },
   { name: "Carly Goodhue", role: "All-Conference 2018, 2019, 2020 · Captain 2020",
     bio: "The program's all-time kills leader with 474. Her 287 kills for the 2019 state finalists are the single-season record, and her 21 in one match are the single-match record. A two-time All-State pick, Goodhue went on to play at Assumption.",
     tags: ["474 career kills", "287 in 2019", "2× All-State"] },
@@ -744,6 +744,9 @@ const LEGENDS = [
   { name: "Shannon Veilleux", role: "All-Conference 2016 · Captain 2015, 2016",
     bio: "The career aces leader with 209, including a record-tying 88 in 2014, and she topped 400 assists in three straight seasons as the program rose to the top of the league.",
     tags: ["209 career aces", "3 seasons of 400+ assists"] },
+  { name: "Angela Saggese", role: "NEC Player of the Year 2016 · Outside hitter",
+    bio: "The conference Player of the Year as a senior on a team that went 17–1 before the tournament. A year earlier Saggese led the Falcons with 179 kills, still fifth on the single-season list.",
+    tags: ["NEC Player of the Year", "179 kills in 2015"] },
   { name: "Holly Tobin", role: "All-Conference 2016",
     bio: "The career blocks leader with 143, anchoring the net for the 2015 and 2016 conference champions.",
     tags: ["143 career blocks"] }
@@ -754,7 +757,7 @@ const RECORDS = {
   "Single Season": {
     Kills: [["Carly Goodhue", 287, "2019"], ["Elizabeth Montanari", 215, "2017"], ["Carly Goodhue", 186, "2018"], ["Madelyn Montanari", 181, "2019"], ["Angela Saggese", 179, "2015"]],
     Aces: [["Shannon Veilleux", 88, "2014"], ["Lily Eldridge", 88, "2019"], ["Grace Leete", 80, "2018"], ["Brynn O'Neill", 74, "2015"], ["Megan Murphy", 68, "2020"]],
-    Digs: [["Grace Leete", 232, "2017"], ["Erin St. Pierre", 198, "2014"], ["Erin St. Pierre", 188, "2015"], ["Tess Vontzaldes", 174, "2021"], ["Grace Leete", 170, "2018"]],
+    Digs: [["Grace Leete", 232, "2017"], ["Erin St. Pierre", 198, "2014"], ["Erin St. Pierre", 188, "2015"], ["Tess Vontzalids", 174, "2021"], ["Grace Leete", 170, "2018"]],
     Assists: [["Lily Eldridge", 724, "2019"], ["Kayla Robinson", 545, "2017"], ["Lily Eldridge", 476, "2018"], ["Shannon Veilleux", 440, "2016"], ["Jamie Walsh", 414, "2021"]],
     Blocks: [["Abbey Skinner", 75, "2017"], ["Madelyn Montanari", 59, "2018"], ["Shayla Saad", 59, "2019"], ["Lauren McKinnon", 55, "2014"], ["Megan Murphy", 53, "2019"]]
   },
@@ -850,6 +853,16 @@ const VIDEOS = [
   { title: "Danvers vs. Lynnfield", sub: "Full-Match Replay · Nov. 9, 2019", season: 2019, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "iUukl5mZVxs" },
   { title: "Danvers vs. Bedford", sub: "Full-Match Replay · Nov. 7, 2019", season: 2019, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "xieuCn3W4aY" },
   { title: "Danvers at Beverly", sub: "Full-Match Replay · Sept. 4, 2019", season: 2019, len: "Replay", by: "BevCam (YouTube)", url: "https://www.youtube.com/watch?v=Gs5F7M9EZ0s" }
+];
+
+/* Newspaper stories, newest first. Each card opens the story on the paper's own site. */
+const NEWS = [
+  { date: "2021", title: "Can't spike this streak", blurb: "A second straight unbeaten regular season, sealed against Marblehead.", source: "Salem News", url: "https://www.salemnews.com/sports/cant-spike-this-streak-danvers-volleyball-tops-marblehead-earns-second-straight-unbeaten-regular-season/article_1358d9dc-a3cf-11eb-994e-db7497c42c28.html" },
+  { date: "2019", title: "100th win in program history", blurb: "The Falcons reach the mark against Peabody.", source: "Salem News", url: "https://www.salemnews.com/sports/danvers-volleyball-tops-peabody-earns-th-win-in-program-history/article_c7f6c2bb-cdbf-5a5e-ad2d-d1f4bcc37fe7.html" },
+  { date: "2021", title: "Eldridge named NEC Player of the Year again", blurb: "Setter Lily Eldridge takes the conference's top award for the second straight season.", source: "Salem News", url: "https://www.salemnews.com/sports/danvers-eldridge-named-nec-volleyball-player-of-the-year/article_710fa75f-71fe-51fe-860a-149233758695.html" },
+  { date: "2018", title: "Leete named an NEC Player of the Year", blurb: "Grace Leete shares the honors with Peabody's Correia.", source: "Salem News", url: "https://www.salemnews.com/sports/peabody-s-correia-danvers-leete-named-nec-volleyball-players-of/article_46816eb5-3c50-574b-9ada-625c8b3f7090.html" },
+  { date: "Commitment", title: "Goodhue commits to Assumption", blurb: "The program's single-season kills leader picks a Division 2 college.", source: "Salem News", url: "https://www.salemnews.com/sports/danvers-star-goodhue-commits-to-division-2-assumption/article_4e537fef-414c-53ef-af87-4ce5d46de688.html" },
+  { date: "2015", title: "At home in the back row", blurb: "A feature on the libero in the Falcons' defense.", source: "Boston Globe", url: "https://www.bostonglobe.com/metro/regionals/north/2015/10/02/danvers-high-libero-digs-her-position-volleyball-court/t71dl3oX1Uufj75SeVQhyI/story.html" }
 ];
 
 /* credit shows under the Photos grid; the first photo is also the home page backdrop and link preview */

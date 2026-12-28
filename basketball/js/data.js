@@ -377,7 +377,7 @@ const TEAMS = {
         record: "8–12",
         coach: "Jabari Clarke",
         finish: "3rd in Dunn",
-        captains: "Logan Meteivier, Luke Meteivier, and Michal Kazprzak",
+        captains: "Logan Metivier, Luke Metivier and Michal Kazprzak",
         note: "The season record was 8–12; one game's score isn't available.",
         games: [
           ["2023-12-08", 0, "Salem Academy", "Non-league", "L", 53, 54, ""],
@@ -458,11 +458,11 @@ const TEAMS = {
     honors: [
       { year: 2026, captains: "Connor DiTomaso, Luca Tirella, Kyle Sillars", allLeague: "", note: "NEC All-Stars: Kyle Sillars, Luca Tirella; Salem News all-star: Kyle Sillars; honorable mention: Luca Tirella, Connor DiTomaso" },
       { year: 2025, captains: "Kevin Ahearn, Zach Calabro, Connor DiTomaso", allLeague: "", note: "NEC Dunn Division All-Star: Kyle Sillars" },
-      { year: 2024, captains: "Logan Meteivier, Luke Meteivier, and Michal Kazprzak", allLeague: "", note: "" },
-      { year: 2019, captains: "", allLeague: "Justin DiTomaso", note: "Chris Timson: Salem News Coach of the Year" },
-      { year: 2016, captains: "Devonn Allen, Tre Crittendon, Rashad Francois", allLeague: "Devonn Allen, Rashad Francois", note: "" },
-      { year: 2015, captains: "Devonn Allen, Vinny Clifford, Devan Harris, Peter Merry", allLeague: "Peter Merry NEC Player of the Year, Vinny Clifford, Devan Harris", note: "John Walsh: Boston Globe Coach of the Year" },
-      { year: 2014, captains: "Kieran Beck, Mark McCarthy, Peter Merry, Vinny Clifford", allLeague: "", note: "" },
+      { year: 2024, captains: "Logan Metivier, Luke Metivier and Michal Kazprzak", allLeague: "", note: "" },
+      { year: 2019, captains: "", allLeague: "Justin DiTomaso", note: "Salem News all-star: Justin DiTomaso (15.5 points and 8 rebounds a game); Chris Timson: Salem News Coach of the Year" },
+      { year: 2016, captains: "Devonn Allen, Tre Crittendon, Rashad Francois", allLeague: "Devonn Allen, Rashad Francois", note: "Salem News all-stars: Devonn Allen, Tre Crittendon" },
+      { year: 2015, captains: "Devonn Allen, Vinny Clifford, Devan Harris, Peter Merry", allLeague: "Peter Merry NEC Player of the Year, Vinny Clifford, Devan Harris", note: "NEC all-stars: Devonn Allen, Rashad Francois, Mike Nestor; John Walsh: Boston Globe Coach of the Year" },
+      { year: 2014, captains: "Kieran Beck, Mark McCarthy, Peter Merry, Vinny Clifford", allLeague: "Devan Harris (co-Player of the Year)", note: "Devan Harris: Salem News Player of the Year (18.9 points and 10.4 rebounds a game). NEC all-stars: Kieran Beck, Mark McCarthy, Peter Merry; Salem News all-stars: Devonn Allen, Mark McCarthy, Peter Merry" },
       { year: 2013, captains: "Eric Martin, Nick McKenna, Nick Bates, Dan Connors", allLeague: "", note: "Eric Martin: NEC MVP and Boston Globe All-Scholastic. NEC all-stars: Nicholas Bates, Vincent Clifford, Dan Connors, Eric Martin, Nicholas McKenna" },
       { year: 2012, captains: "George Merry, Jon Amico, Eric Martin", allLeague: "", note: "George Merry: Boston Globe All-Scholastic (15.3 points, 11 rebounds and 8 blocks a game; 19.5 points a game in the tournament). John Walsh: Boston Globe Coach of the Year. NEC all-stars: Nick Bates, Eric Martin, Nick McKenna, George Merry" },
       { year: 2011, captains: "Cormick Powers, Sean Mahegan", allLeague: "", note: "" },
@@ -528,7 +528,7 @@ const TEAMS = {
       {
         name: "Devan Harris",
         role: "2014, 2015 · NEC co-MVP",
-        bio: "The conference co-MVP and Salem News Player of the Year in 2014, then a captain of the 27–0 team. Harris led Danvers with 12 points in the 2015 state final and made four free throws in the last 30 seconds.",
+        bio: "The conference co-Player of the Year and Salem News Player of the Year in 2014, when Harris averaged 18.9 points and 10.4 rebounds, then 23.7 and 14.5 in the tournament. A captain of the 27–0 team a year later, Harris led Danvers with 12 points in the 2015 state final and made four free throws in the last 30 seconds.",
         tags: ["NEC co-MVP 2014", "Captain 2015", "27–0 state champion"]
       }
     ],
@@ -702,7 +702,14 @@ const TEAMS = {
       },
       { kind: "Instagram", title: "@danversfalconsathletics", text: "The Danvers High School athletic department's Instagram: game days, results and photos for every team.", url: "https://www.instagram.com/danversfalconsathletics/", go: "Instagram" }
     ],
-    news: [],
+    news: [
+      { date: "2025", title: "Clifford reflects on Danvers' three state hoop titles", blurb: "Vinny Clifford looks back a decade later at the championship seasons of 2012, 2013 and 2015.", source: "Salem News", url: "https://www.salemnews.com/sports/the-danvers-dynasty-clifford-reflects-on-falcons-three-state-hoop-titles-a-decade-ago/article_1f667ed4-ff5e-11ef-a377-d7d8008a6423.html" },
+      { date: "2020", title: "Looking back at the Danvers dynasty", blurb: "Gary Larrabee's eight-part history of the John Walsh era, from the first tournament wins to 27–0.", source: "Salem News", url: "https://www.salemnews.com/sports/danvers-dynasty-retrospective-looking-back-at-the-walsh-era-five-years-later/collection_1f51ea50-8272-11ea-9af5-036423fa4976.html" },
+      { date: "2020", title: "The road to a perfect regular season", blurb: "Part six of the series: the 2014–15 Falcons go unbeaten all winter.", source: "Salem News", url: "https://www.salemnews.com/sports/danvers-dynasty-retrospective-part-six-the-road-to-a-perfect-regular-season/article_ce8c7228-7e86-11ea-a98a-b74a0119f2ab.html" },
+      { date: "2015", title: "State championship photos", blurb: "A gallery from the 2015 state title win over Marlborough in Worcester.", source: "Salem News", url: "https://www.salemnews.com/sports/danvers-boys-basketball-state-championship-photos/collection_70493d36-cab3-11e4-828a-e3927a131c0c.html" },
+      { date: "2016", title: "From Tacoma to Titletown", blurb: "Tre Crittendon's road from Washington state to a captain's role in Danvers.", source: "Salem News", url: "https://www.salemnews.com/sports/from-tacoma-to-titletown-danvers-crittendon-has-shined-in-classroom-and-on-the-basketball-court/article_8b1ff7f8-7777-5abe-95d3-3500408fb7d9.html" },
+      { date: "2015", title: "Ed Gieras, a standout and a profile in courage", blurb: "Remembering the program's only 1,000-point scorer.", source: "Salem News", url: "https://www.salemnews.com/sports/danvers-gieras-remembered-as-standout-player----and-true-profile-in-courage-in/article_9ae80ca8-3e82-53ff-888f-fab9c659c071.html" }
+    ],
     photos: [
       { src: "images/action/jump-ball.jpg", caption: "Going up for the jump ball", credit: "@danversfalconsathletics" },
       { src: "images/action/attacking-the-defense.jpg", caption: "Attacking off the dribble", credit: "@danversfalconsathletics" },
@@ -1134,14 +1141,15 @@ const TEAMS = {
       { year: 2025, captains: "Kayda Brown, Angie Djoko, Gianna Ferrero, Maddie Shairs", allLeague: "Angie Djoko", note: "NEC Dunn Division All-Stars: Annabel Boyd, Kayda Brown; Salem News all-stars: Angie Djoko, Annabel Boyd; honorable mention: Kayda Brown" },
       { year: 2024, captains: "Reese Holland, Aundrea Guadino, Molly Godfried", allLeague: "Angie Djoko", note: "" },
       { year: 2023, captains: "Eliana Anderson, Kaylee Marsello, Emma McCullough", allLeague: "", note: "" },
-      { year: 2022, captains: "Kristina Yebba, Gabby Chisolm", allLeague: "", note: "" },
-      { year: 2021, captains: "Julia Vaillancourt, Gabby Chisolm", allLeague: "", note: "" },
-      { year: 2020, captains: "Cheyenne Nessinger, Maddie Montanari", allLeague: "Cheyenne Nessinger", note: "" },
-      { year: 2019, captains: "Hailey Chisholm, Ava Lanning", allLeague: "Autumn James", note: "Pat Veilleux: NEC Coach of the Year" },
-      { year: 2018, captains: "Siobhan Moriarty, Sarah Unczur, Lilly Montanari", allLeague: "Sarah Unczur", note: "" },
+      { year: 2022, captains: "Kristina Yebba, Gabby Chisholm", allLeague: "", note: "NEC all-star: Gabby Chisholm; Salem News all-stars: Gabby Chisholm, Kristina Yebba; honorable mention: Eliana Anderson, Emma Dunn" },
+      { year: 2021, captains: "Julia Vaillancourt, Gabby Chisholm", allLeague: "", note: "Salem News all-stars: Gabby Chisholm, Julia Vaillancourt (14 points and 6 rebounds a game); honorable mention: Eliana Anderson, Reese Pszenny, Kristina Yebba" },
+      { year: 2020, captains: "Cheyenne Nessinger, Maddie Montanari", allLeague: "Cheyenne Nessinger", note: "Salem News all-star: Cheyenne Nessinger (304 points, 157 rebounds, 65 blocks)" },
+      { year: 2019, captains: "Hailey Chisholm, Ava Lanning", allLeague: "Autumn James", note: "NEC all-stars: Gabby Chisholm, Hailey Chisholm, Maddie Montanari; Pat Veilleux: NEC Coach of the Year" },
+      { year: 2018, captains: "Siobhan Moriarty, Sarah Unczur, Lilly Montanari", allLeague: "Sarah Unczur", note: "NEC all-stars: Elizabeth Montanari, Siobhan Moriarty, Lydia Runnals" },
       { year: 2017, captains: "Elena Clifford, Julia McNulty, Nicole White", allLeague: "Nicole White", note: "" },
       { year: 2016, captains: "Hannah Llewellyn, Devan Walsh", allLeague: "", note: "" },
-      { year: 2014, captains: "Ashley Arnoldy, Emily McNulty, Allison Walsh, Delaney Zecha", allLeague: "", note: "" },
+      { year: 2015, captains: "", allLeague: "", note: "NEC all-stars: Devan Walsh, Nicole White" },
+      { year: 2014, captains: "Ashley Arnoldy, Emily McNulty, Allison Walsh, Delaney Zecha", allLeague: "", note: "NEC all-stars: Emily McNulty, Delaney Zecha" },
       { year: 2013, captains: "Kasey Sherry, Sarah Potter", allLeague: "", note: "NEC all-stars: Emily McNulty, Kasey Sherry" },
       { year: 2012, captains: "Katie McKenna", allLeague: "", note: "NEC all-star: Kasey Sherry" },
       { year: 2011, captains: "Kellie Macdonald, Allison Tivnan", allLeague: "Sarah Palazola, Kasey Sherry, Kellie Macdonald", note: "" },
@@ -1164,6 +1172,18 @@ const TEAMS = {
         role: "Class of 2026 · 1,001 points",
         bio: "The 2026 Northeastern Conference Player of the Year and a three-time all-league pick. Djoko captained the 19–2 team and holds the single-game rebounding record with 26.",
         tags: ["NEC Player of the Year", "26 rebounds in a game"]
+      },
+      {
+        name: "Gabby Chisholm",
+        role: "2019–2022 · Point guard · Captain 2021, 2022",
+        bio: "A four-year starter known for breaking the press, and an NEC all-star as a freshman in 2019 and as a senior captain in 2022. Chisholm was also first-team All-Conference in soccer as a senior captain.",
+        tags: ["4-year starter", "NEC all-star"]
+      },
+      {
+        name: "Cheyenne Nessinger",
+        role: "Center · Captain 2020 · Assistant coach",
+        bio: "Had 304 points, 157 rebounds and 65 blocks as a senior in 2019–20, and made the NEC All-Conference team. Nessinger is back with the Falcons as an assistant coach.",
+        tags: ["304 points as a senior", "65 blocks", "NEC All-Conference"]
       }
     ],
     records: {
@@ -1349,7 +1369,9 @@ const TEAMS = {
         blurb: "The Salem News on Angie Djoko's senior season and the conference's top award.",
         source: "Salem News",
         url: "https://www.salemnews.com/sports/danvers-star-djoko-named-nec-player-of-the-year/article_cbe94190-178b-4ec5-969d-576d0f0b71fc.html"
-      }
+      },
+      { date: "2022", title: "Chisholm named new Danvers girls basketball coach", blurb: "Dave Chisholm takes over the program, three seasons before the record 19–2 winter of 2025–26.", source: "Salem News", url: "https://www.salemnews.com/sports/veteran-chisholm-named-new-danvers-girls-basketball-coach/article_932cd500-095e-11ed-8f12-5bb0e8835746.html" },
+      { date: "2022", title: "Longtime Danvers coach Veilleux calls it a career", blurb: "Pat Veilleux steps down after leading the Falcons to four conference titles.", source: "Salem News", url: "https://www.salemnews.com/sports/longtime-danvers-basketball-coach-veilleux-calls-it-a-career/article_779e93e2-99a0-11ec-a2cf-9b83b1271fd2.html" }
     ],
     photos: [
       { src: "images/action/girls-on-the-break.jpg", caption: "Bringing the ball up the floor", credit: "@danversfalconsathletics" },
