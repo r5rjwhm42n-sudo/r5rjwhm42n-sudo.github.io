@@ -82,7 +82,7 @@ const TEAMS = {
       "This winter's captains are seniors Hunter DeDominicis and Colby Medeiros, with seniors Keegan Crowley and Reardon Zaccaria as alternates.",
       "The Danvers Hockey Boosters support the program at danversfalconshockey.com."
     ],
-    rosterNote: "The 2026–27 roster will be posted after tryouts, which began Monday, Nov. 30.",
+    rosterNote: "The 2026–27 roster will be posted once the team is set.",
     schedule: [
       { id: 20, date: "2026-12-06T12:00", opponent: "Amherst-Pelham", home: false, league: false, scrimmage: true, site: "Mullins Center practice rink, Amherst", result: null,
         name: "Scrimmage at Amherst-Pelham", notes: ["Preseason, a week into practice", "Not counted in the record"] },
@@ -140,7 +140,7 @@ const TEAMS = {
         neutral: true,
         tag: "Cape Ann Savings Bank Holiday Tournament",
         spotlight: { kicker: "Holiday tournament", blurb: "The Falcons and Marblehead meet in the first round at Talbot Rink in Gloucester. The winner plays for the title on Sunday, Dec. 27." },
-        notes: ["Drew Carlson's goal was his first at the varsity level, assisted by Austin Patuto", "Semifinal of the Cape Ann Savings Bank Holiday Tournament", "Danvers plays Gloucester for the title on Sunday, Dec. 27"]
+        notes: ["Drew Carlson's goal was his first at the varsity level, assisted by Austin Patuto", "Semifinal of the Cape Ann Savings Bank Holiday Tournament", "The win put Danvers in the title game against host Gloucester"]
       },
       {
         id: 6,

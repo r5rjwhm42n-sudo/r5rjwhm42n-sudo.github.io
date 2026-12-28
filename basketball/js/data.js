@@ -86,7 +86,7 @@ const TEAMS = {
       "Junior guard Matthew McCrea is this winter's captain."
     ],
     statsNote: "One point in the Dec. 16 win at Essex Tech isn't credited to a player.",
-    rosterNote: "The 2026–27 roster will be posted after tryouts, which began Monday, Nov. 30.",
+    rosterNote: "The 2026–27 roster will be posted once the team is set.",
     schedule: [
       {
         id: 1,
@@ -130,7 +130,7 @@ const TEAMS = {
         summary: "Danvers beat Winthrop 39–31, its second straight win. Cole Andrews led the Falcons with 12 points and two 3-pointers, Maher Bourote had 6 points, 7 rebounds and 3 steals, Miguelangel Mendez Moreno pulled down 8 rebounds, and Matthew McCrea added 4 assists and 3 steals.",
         notes: ["Nico Ruggieri had 19 points, 8 rebounds and 4 steals for Winthrop"],
         sources: [{ label: "Winthrop Sun Transcript", url: "https://winthroptranscript.com/2026/12/24/annual-david-green-hoop-tournament-is-set-for-dec-28-29/" }, { label: "Box score (MaxPreps)", url: "https://www.maxpreps.com/ma/basketball/game/danvers-vs-winthrop/12-18-2026/?c=52cdb6e6-d31e-4ab7-a1fb-73af2e3d94d1&tab=Stats" }] },
-      { id: 5, date: "2026-12-28T16:30", opponent: "Excel Academy", home: false, league: false, site: "Gloucester High School Field House, Gloucester", result: null, neutral: true, tag: "BankGloucester Holiday Tournament",
+      { id: 5, watch: "https://www.nfhsnetwork.com/events/gloucester-high-school-gloucester-ma/gam7b1933eb35", date: "2026-12-28T16:30", opponent: "Excel Academy", home: false, league: false, site: "Gloucester High School Field House, Gloucester", result: null, neutral: true, tag: "BankGloucester Holiday Tournament",
         notes: ["First round at Gloucester High; host Gloucester plays Salem Academy at 6 p.m.", "Excel Academy is 3–1 and has won two in a row, 57–49 and 62–37 over the two Pioneer Charter schools"] },
       {
         id: 6,
@@ -711,7 +711,7 @@ const TEAMS = {
       "This winter's captains are seniors Kyla Moroney, Annabel Boyd and Kendall Murphy."
     ],
     statsNote: "",
-    rosterNote: "The 2026–27 roster will be posted after tryouts, which began Monday, Nov. 30.",
+    rosterNote: "The 2026–27 roster will be posted once the team is set.",
     schedule: [
       { id: 1, date: "2026-12-07T18:00", opponent: "Somerville", mascot: "Highlanders", home: true, league: false, scrimmage: true, site: "Danvers High School, Danvers", result: null },
       { id: 2, replay: "https://www.youtube.com/watch?v=g9jQgVOl_9Q", replayBy: "Peabody TV (YouTube)", highlights: GIRLS_REEL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YjFkNjUwMWY5MDJhNDUyNzE3M2U3MDE%3D", date: "2026-12-11T19:00", opponent: "Peabody", mascot: "Tanners", home: false, league: true, site: "Peabody Veterans Memorial High School, Peabody", result: "W", us: 52, them: 34,

@@ -85,7 +85,7 @@ const TEAMS = {
         scrimmage: true,
         site: "Marblehead High School, Marblehead",
         result: null,
-        notes: ["A preseason practice meet at Marblehead with the Marblehead/Swampscott co-op and three other teams", "Not counted in the record", "This meet has moved more than once, from Marblehead to Triton and back to Marblehead. Check before you go."]
+        notes: ["A preseason practice meet at Marblehead with the Marblehead/Swampscott co-op and three other teams", "Not counted in the record"]
       },
       { id: 17, date: "2026-12-12T10:00", opponent: "Upper Cape Tech", home: false, neutral: true, league: false, site: "Barnstable High School, Hyannis",
         result: "L", us: 35, them: 48,
@@ -120,7 +120,7 @@ const TEAMS = {
         result: "L", us: 37, them: 42,
         summary: "Triton edged the Falcons 42–37, the closest dual of the home quad.",
         tag: "Home quad",
-        notes: ["Quad meet at Danvers High: the Falcons wrestle Triton, Essex Tech/Masconomet and East Boston", "Each dual counts in the team record"]
+        notes: ["Quad meet at Danvers High: the Falcons wrestled Triton, Essex Tech/Masconomet and East Boston", "Each dual counts in the team record"]
       },
       {
         id: 4, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" },
@@ -132,7 +132,7 @@ const TEAMS = {
         result: "W", us: 48, them: 36,
         summary: "The Falcons beat the Essex Tech/Masconomet co-op 48–36 for their first conference win.",
         tag: "Home quad",
-        notes: ["Quad meet at Danvers High: the Falcons wrestle Triton, Essex Tech/Masconomet and East Boston", "Each dual counts in the team record", "Essex Tech and Masconomet wrestle as one co-op team"]
+        notes: ["Quad meet at Danvers High: the Falcons wrestled Triton, Essex Tech/Masconomet and East Boston", "Each dual counts in the team record", "Essex Tech and Masconomet wrestle as one co-op team"]
       },
       {
         id: 5, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" },
@@ -145,7 +145,7 @@ const TEAMS = {
         result: "W", us: 60, them: 18,
         summary: "The Falcons rolled past East Boston 60–18.",
         tag: "Home quad",
-        notes: ["Quad meet at Danvers High: the Falcons wrestle Triton, Essex Tech/Masconomet and East Boston", "Each dual counts in the team record"]
+        notes: ["Quad meet at Danvers High: the Falcons wrestled Triton, Essex Tech/Masconomet and East Boston", "Each dual counts in the team record"]
       },
       { id: 21, date: "2026-12-23T12:30", opponent: "Scituate", home: false, neutral: true, league: false, site: "Marshfield High School, Marshfield",
         result: "L", us: 18, them: 63,
