@@ -493,7 +493,7 @@ const TEAMS = {
         name: "Ed Gieras",
         role: "Class of 1975 · 1,024 points",
         bio: "The only 1,000-point scorer in program history. Gieras captained the 1975 team that went 16–6 and won the Northeastern Conference, and his 45-point game is still the school record.",
-        tags: ["1,024 career points", "45 in a game", "1975 NEC champions"]
+        tags: ["45 in a game", "1975 NEC champions"]
       },
       {
         name: "Peter Merry",
@@ -504,8 +504,32 @@ const TEAMS = {
       {
         name: "John Walsh",
         role: "Head coach · 2011–2016",
-        bio: "In six seasons Walsh's teams went 115–22, won six straight conference titles and brought home three state championships. He was the Boston Globe's Coach of the Year in 2015.",
-        tags: ["3 state titles", "115–22", "Globe Coach of the Year"]
+        bio: "In six seasons Walsh's teams went 123–24, tournament games included, with five straight Northeastern Conference titles and three state championships. He was the Boston Globe's Coach of the Year in 2012 and 2015.",
+        tags: ["3 state titles", "123–24", "2× Globe Coach of the Year"]
+      },
+      {
+        name: "Dana Skinner",
+        role: "1970s · Celtics draft pick",
+        bio: "Went from Danvers High to Merrimack, where Skinner was a Division II All-American, and was drafted by the Boston Celtics in the third round in 1978. A 31-year career at UMass Lowell followed, the last 23 as athletic director, and a place in the New England Basketball Hall of Fame in 2004.",
+        tags: ["Division II All-American", "Drafted by the Celtics", "New England Hall of Fame"]
+      },
+      {
+        name: "George Merry",
+        role: "Captain 2012 · Globe All-Scholastic",
+        bio: "Averaged 15.3 points, 11 rebounds and 8 blocks for the first state championship team in 2011–12. Merry raised the scoring to 19.5 points a game in the tournament and blocked six shots in the final.",
+        tags: ["2012 state champion", "8 blocks a game", "All-Scholastic"]
+      },
+      {
+        name: "Eric Martin",
+        role: "Captain 2012, 2013 · NEC MVP",
+        bio: "The conference MVP and a Boston Globe All-Scholastic in 2013, and a captain of the state championship teams of 2012 and 2013. Martin's late free throw as a sophomore helped beat No. 2 Wayland in the 2011 tournament.",
+        tags: ["NEC MVP 2013", "2× state champion", "All-Scholastic"]
+      },
+      {
+        name: "Devan Harris",
+        role: "2014, 2015 · NEC co-MVP",
+        bio: "The conference co-MVP and Salem News Player of the Year in 2014, then a captain of the 27–0 team. Harris led Danvers with 12 points in the 2015 state final and made four free throws in the last 30 seconds.",
+        tags: ["NEC co-MVP 2014", "Captain 2015", "27–0 state champion"]
       }
     ],
     records: { Career: { Points: [["Ed Gieras", "1,024", "Class of 1975"]] }, "Single Game": { Points: [["Ed Gieras", "45", ""]] } },
@@ -1132,14 +1156,14 @@ const TEAMS = {
     ],
     legendsNote: "The program's 1,000-point scorers.",
     legends: [
-      { name: "Danielle Sherry", role: "Class of 2008 · 1,202 points", bio: "The program's all-time leading scorer. Sherry also holds the single-game record with 33 points.", tags: ["1,202 career points", "33 in a game"] },
+      { name: "Danielle Sherry", role: "Class of 2008 · 1,202 points", bio: "The program's all-time leading scorer. Sherry also holds the single-game record with 33 points.", tags: ["33 in a game"] },
       { name: "Lindsay Wright", role: "Class of 1998 · 1,059 points", bio: "Second on the all-time scoring list, Wright played on teams that reached the state tournament in three straight seasons from 1996 to 1998.", tags: ["1,059 career points"] },
-      { name: "Kellie Macdonald", role: "Class of 2011 · 1,058 points", bio: "A two-year captain and an all-league pick in 2010 and 2011, when Danvers won back-to-back NEC championships.", tags: ["1,058 career points", "Two NEC titles"] },
+      { name: "Kellie Macdonald", role: "Class of 2011 · 1,058 points", bio: "A two-year captain and an all-league pick in 2010 and 2011, when Danvers won back-to-back NEC championships.", tags: ["Two NEC titles"] },
       {
         name: "Angie Djoko",
         role: "Class of 2026 · 1,001 points",
         bio: "The 2026 Northeastern Conference Player of the Year and a three-time all-league pick. Djoko captained the 19–2 team and holds the single-game rebounding record with 26.",
-        tags: ["1,001 career points", "NEC Player of the Year", "26 rebounds in a game"]
+        tags: ["NEC Player of the Year", "26 rebounds in a game"]
       }
     ],
     records: {

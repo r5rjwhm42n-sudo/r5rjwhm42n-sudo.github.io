@@ -399,7 +399,7 @@ const TEAMS = {
       { year: 2018, captains: "", allLeague: "", note: "Tim Rich: NEC Coach of the Year" },
       { year: 2016, captains: "", allLeague: "", note: "Mark DeCiccio: NEC Coach of the Year" },
       { year: 2015, captains: "", allLeague: "", note: "Mark DeCiccio: NEC Coach of the Year" },
-      { year: 2014, captains: "Chris Behen, Sam Anderson, Chris Davis", allLeague: "", note: "" },
+      { year: 2014, captains: "Chris Behen, Sam Anderson, Chris Davis", allLeague: "", note: "Chris Behen: NEC Wrestler of the Year" },
       { year: 2013, captains: "Matt Chigas, Sam Anderson", allLeague: "", note: "" }
     ],
     legendsNote: "State champions and record holders.",
@@ -407,8 +407,8 @@ const TEAMS = {
       {
         name: "Max Leete",
         role: "State champion 2018, 2019, 2020",
-        bio: "The program's all-time wins leader with 207, and the holder of the single-season record with 57. Leete won three straight Division 2 titles and three straight All-State titles, moving up a weight class each year: 113, 120 and 126 pounds.",
-        tags: ["207 career wins", "57 wins in a season", "3 All-State titles"]
+        bio: "The program's all-time wins leader with 207, and the holder of the single-season record with 57. Leete won three straight Division 2 titles and three straight All-State titles, moving up a weight class each year: 113, 120 and 126 pounds. A New England championship followed in 2020, and later a conference (EIWA) title at American University.",
+        tags: ["207 career wins", "3 All-State titles", "New England champion 2020"]
       },
       {
         name: "Colby Holland",
@@ -422,6 +422,12 @@ const TEAMS = {
         role: "State champion 2019, 2020",
         bio: "Won back-to-back Division 2 titles in the upper weights, at 170 pounds in 2019 and 182 in 2020, when he also won the All-State title alongside Max Leete.",
         tags: ["2 state titles", "All-State champion 2020", "170 · 182 lbs."]
+      },
+      {
+        name: "Chris Behen",
+        role: "State champion 2015 · Captain 2014",
+        bio: "The Northeastern Conference Wrestler of the Year as a junior captain in 2014. A year later Behen won the state title at 138 pounds on the program's first NEC championship team.",
+        tags: ["138 lbs.", "NEC Wrestler of the Year"]
       },
       {
         name: "Adam Guzofski",
@@ -465,7 +471,7 @@ const TEAMS = {
       { year: "2016", text: "The Falcons go 7–0 in dual meets and win the NEC again. Colby Holland takes his second state title, at 132 pounds." },
       { year: "2017", text: "Three more state champions: Jack Anderson at 160 pounds, Colby Holland at 145 and Quintin Holland at 170." },
       { year: "2018", text: "An 8–0 dual-meet season and another NEC championship under Tim Rich, the conference's Coach of the Year. Max Leete wins his first state title, at 113 pounds." },
-      { year: "2020", text: "Max Leete wins his third straight All-State title, at 126 pounds, and Russell Canova takes the All-State crown at 182. With two champions the Falcons finish 6th at All-States and 8th in Division 2." },
+      { year: "2020", text: "Max Leete wins his third straight All-State title, at 126 pounds, and Russell Canova takes the All-State crown at 182. Leete then wins the New England championship. With two champions the Falcons finish 6th at All-States and 8th in Division 2." },
       { year: "2022", text: "The Falcons go 10–1 under Mike Anderson and are NEC champions. Michael Ambliotis wins the Division 3 North title at 170 pounds." },
       { year: "2023", text: "Joseph Baker wins the Division 3 North title at 160 pounds, places 4th at the Division 3 state meet and 6th at All-States." },
       { year: "2024", text: "Adam Guzofski wins the Division 3 state championship at 285 pounds and qualifies for All-States." }

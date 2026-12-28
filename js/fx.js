@@ -67,6 +67,7 @@
           </ul></nav>
           <nav aria-labelledby="fx-follow"><h2 id="fx-follow">Follow</h2><ul>
             <li><a href="${ROOT}newsletter/">Newsletter</a></li>
+            <li><a href="${ROOT}hall-of-fame/">Hall of Fame</a></li>
             <li><a href="https://www.instagram.com/danversfalconsathletics/" ${OUT} aria-label="Instagram, @danversfalconsathletics">Instagram</a></li>
             <li><a href="${ROOT}calendars/all-sports.ics">Calendar feed</a></li>
             <li><a href="https://www.danversfalconsathletics.com/" ${OUT}>Official Falcons Athletics</a></li>
@@ -94,6 +95,11 @@
   }
 
   footer();
+
+  /* ---------- History: a link from the legends to this sport's people in the Danvers High Hall of Fame ---------- */
+  const IN_HALL = ["football", "soccer", "field-hockey", "cross-country", "basketball", "hockey", "indoor-track", "swim-dive", "gymnastics"];   // the sports in hall-of-fame/js/data.js
+  const legends = document.querySelector("#legends, #standouts"), dir = here.split("/")[0];
+  if (legends && IN_HALL.includes(dir)) legends.insertAdjacentHTML("afterend", `<p class="fx-hall"><a href="${ROOT}hall-of-fame/#${dir}">See Danvers High's Hall of Fame →</a></p>`);
 
   /* ---------- Team sites: one round Menu button and a full-screen menu ---------- */
   const REDUCED = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -560,10 +566,12 @@
   })();
 
   /* ---------- Long lists: the first few, then "Show all" (player cards, highlight videos, the schedule),
-     so a team's page isn't fifty screens long on a phone. A search link to a player or a
+     the History legends), so a team's page isn't fifty screens long on a phone. A search link to a player or a
      game opens its list first (extras.js sends fx:show). ---------- */
   (function longLists() {
-    const LISTS = [["#players", 6, "players"], ["#videos", 3, "videos"], ["#upcoming", 6, null], ["#results[data-cap]", 3, null]];
+    const PHONE = matchMedia("(max-width: 760px)").matches;
+    const LISTS = [["#players", 6, "players"], ["#videos", 3, "videos"], ["#upcoming", 6, null], ["#results[data-cap]", 3, null],
+      ["#legends", PHONE ? 3 : 6, null], ["#standouts", PHONE ? 3 : 6, null]];
     const deep = /^#(p|g)=/.test(location.hash);
     const boxes = [];
     for (const [sel, n, word] of LISTS) {

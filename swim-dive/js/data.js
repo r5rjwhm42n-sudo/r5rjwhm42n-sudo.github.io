@@ -209,7 +209,39 @@ const TEAMS = {
       { year: 2017, captains: "", allLeague: "", note: "Meghan Beaulieu, NEC Coach of the Year" },
       { year: 2011, captains: "", allLeague: "", note: "Graham Beck, NEC Male Swimmer of the Year" }
     ],
-    legends: [],
+    legendsNote: "Conference swimmers of the year, a state scorer and two coaches.",
+    legends: [
+      {
+        name: "Jared Casey",
+        role: "Captain 2018–19 · NEC Swimmer of the Year",
+        bio: "The conference's Male Swimmer of the Year in 2019, a winter when Danvers also had the Male Diver of the Year and the Coach of the Year. Casey broke the school record in the 100 backstroke with a 57.06.",
+        tags: ["57.06 backstroke", "NEC Male Swimmer of the Year"]
+      },
+      {
+        name: "Zachary Cotter",
+        role: "2023–2026 · Backstroke and freestyle",
+        bio: "The first Falcon on file to score at the state meet: 16th in the Division 2 100 backstroke in 2025, then 11th in 57.70 a year later. Cotter was NEC All-Conference in 2025.",
+        tags: ["11th in Division 2", "NEC All-Conference"]
+      },
+      {
+        name: "Graham Beck",
+        role: "2011 · NEC Swimmer of the Year",
+        bio: "The NEC Male Swimmer of the Year in 2011, eight years before Jared Casey won the same award.",
+        tags: ["NEC Male Swimmer of the Year"]
+      },
+      {
+        name: "Meghan Beaulieu",
+        role: "Head coach · NEC Coach of the Year 2017, 2019",
+        bio: "Twice the conference's Coach of the Year. Beaulieu's 2022 team lost its first three meets, won the last four and placed third at the NEC Championships.",
+        tags: ["2× NEC Coach of the Year"]
+      },
+      {
+        name: "Barbara Damon",
+        role: "Head coach · 1990–2016",
+        bio: "Coached Danvers swimming for a quarter century while also leading the field hockey team to 251 wins. Damon ran the YMCA district swim meet for 50 years, and it now carries her name.",
+        tags: ["Hall of Fame 2010", "Salem State Hall of Fame"]
+      }
+    ],
     milestones: [
       { year: "1991", text: "Danvers wins the Northeastern Conference swimming championship." },
       { year: "2008", text: "Danvers and Marblehead meet unbeaten for the NEC title at the Danvers YMCA; Marblehead wins, 58–41." },

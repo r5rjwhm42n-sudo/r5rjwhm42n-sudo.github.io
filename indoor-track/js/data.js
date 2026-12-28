@@ -365,12 +365,47 @@ const TEAMS = {
       { year: 2025, captains: "", allLeague: "Owen Shanbar, Will Conklin", note: "William Conklin, Division 4 two-mile champion; Meet of Champions: JJ Rooney (mile), William Conklin (two-mile); Salem News all-star: Will Conklin" },
       { year: 2024, captains: "", allLeague: "", note: "Sean Moore, Division 4 two-mile champion and 8th at the Meet of Champions; William Conklin 2nd in the Division 4 two-mile" },
       { year: 2023, captains: "", allLeague: "", note: "Will Conklin, 7th in the Division 2 two-mile as a sophomore; Chris McCrea, 8th in the 600" },
+      { year: 2022, captains: "", allLeague: "", note: "Colin Kelter, NEC champion in the 300 and an NEC Scholar Athlete" },
+      { year: 2019, captains: "", allLeague: "", note: "Anthony Spignese, Division 3 champion in the 300 (35.38)" },
       { year: 2013, captains: "", allLeague: "", note: "NEC all-stars: James Bailey, Ryan Levesque, Joe Manson, Drew Piazza, Connor Rollins, John Thomas. John Norris, a Boston Globe Coach of the Year" }
     ],
-    legends: [],
+    legendsNote: "Champions, record holders and the coach behind them.",
+    legends: [
+      {
+        name: "Drew Piazza",
+        role: "Class of 2013 · 600 and 1,000 meters",
+        bio: "Still has the fastest 600 (1:23.16) and 1,000 (2:35.18) on the boys' list, both run in 2013. Piazza went on to New Hampshire and Virginia Tech, was second in the 800 at the NCAA indoor championships and placed fifth at the 2017 U.S. outdoor championships.",
+        tags: ["1:23.16 for 600", "2:35.18 for 1,000", "First-team All-American"]
+      },
+      {
+        name: "Anthony Spignese",
+        role: "Division 3 champion 2019 · 300 meters",
+        bio: "Won the Division 3 state title in the 300 in 35.38, more than a second faster than anyone else on the boys' list. Spignese then set the indoor 300 record at Assumption and was the NE10's Track Rookie of the Year.",
+        tags: ["35.38 for 300", "State champion", "Assumption"]
+      },
+      {
+        name: "William Conklin",
+        role: "Division 4 champion 2025 · Two-mile",
+        bio: "Second in the Division 4 two-mile as a junior and first as a senior, in 9:32.79. Conklin's 4:20.95 mile and 9:23.13 two-mile, both from 2025, lead the boys' lists.",
+        tags: ["4:20.95 mile", "9:23.13 two-mile"]
+      },
+      {
+        name: "Sean Moore",
+        role: "Division 4 champion 2024 · Two-mile",
+        bio: "Won the Division 4 two-mile in 9:45.39, placed eighth at the Meet of Champions and ran 9:35.94 at the New England Championship, all in the winter of 2024.",
+        tags: ["9:35.94 two-mile", "State champion"]
+      },
+      {
+        name: "John Norris",
+        role: "Head coach",
+        bio: "Led the boys through an unbeaten 7–0 season in the NEC South in 2013, a 30th year of coaching, and was one of the Boston Globe's Coaches of the Year. Norris was NEC Coach of the Year 17 times between track and cross country.",
+        tags: ["17× NEC Coach of the Year", "7–0 in 2013"]
+      }
+    ],
     milestones: [
       { year: "2013", text: "In his 30th year of coaching, John Norris leads the boys through an unbeaten NEC South season (7–0) and to 2nd at the Division 3 Coaches Relays, and the Boston Globe names him one of its Coaches of the Year. Between track and cross country he had been NEC Coach of the Year 17 times." },
-      { year: "2022", text: "A 4–2 dual-meet winter, with wins over Gloucester, Swampscott, Masconomet and Beverly." },
+      { year: "2019", text: "Anthony Spignese wins the Division 3 state title in the 300 meters in 35.38, still the fastest on the boys' list." },
+      { year: "2022", text: "A 4–2 dual-meet winter, with wins over Gloucester, Swampscott, Masconomet and Beverly. Colin Kelter wins the NEC title in the 300." },
       { year: "2024", text: "Sean Moore wins the Division 4 two-mile in 9:45.39 with William Conklin right behind him in 2nd, the 4x400 relay is 6th, and the Falcons place 7th with 23 points. Moore is 8th in the two-mile at the Meet of Champions." },
       { year: "2025", text: "William Conklin wins the Division 4 two-mile in 9:32.79, JJ Rooney is 2nd in the mile and the Falcons place 7th at the Division 4 meet." },
       { year: "2026", text: "Zach Dunn runs 6.59 for 2nd in the Division 4 55 meters, and Julian Capece clears 6 feet for 5th in the high jump." }
@@ -684,13 +719,40 @@ const TEAMS = {
       { year: 2025, captains: "", allLeague: "Tess Ryan, Jenea Cash, Flavia Locilento, Sabina Sturgeon", note: "Salem News all-star: Tess Ryan" },
       { year: 2024, captains: "", allLeague: "", note: "Bobbi Serino, 8th in the Division 4 mile" },
       { year: 2023, captains: "", allLeague: "", note: "3rd at the Division 2 meet: Emma Eagan (two-mile, 11:41.42) and Cali Abbatessa (shot put, 33-6); both went on to the All-State meet" },
+      { year: 2022, captains: "", allLeague: "", note: "Arianna Bezanson, NEC champion in the 300, an NEC Scholar Athlete and a Salem News all-star" },
       { year: 2013, captains: "", allLeague: "", note: "NEC all-stars: Ashley Brooks, Meghan Kellard, Xanthi Pantazelos" },
       { year: 2012, captains: "", allLeague: "", note: "NEC all-stars: Samantha DiBella, Catreida Dominick, Xanthi Pantazelos" }
     ],
-    legends: [],
+    legendsNote: "Names from the top of the record lists.",
+    legends: [
+      {
+        name: "Heather Wilson",
+        role: "Class of 2004 · Two-mile",
+        bio: "The fastest two-mile on the girls' list, 11:14.45 at the 2004 New England Championships. Wilson went on to Amherst, placed 12th at the 2007 NCAA Division III cross country championships as the top finisher on the national championship team, and entered the Danvers High Hall of Fame in 2018.",
+        tags: ["11:14.45 two-mile", "All-American", "Hall of Fame 2018"]
+      },
+      {
+        name: "Catalina Dominick",
+        role: "2012 · Distance",
+        bio: "Leads the girls' list in the 1,000 with 3:01.70 at the 2012 All-State meet and is second in the two-mile at 11:17.81, from the same winter. The next year brought a Division 4 Eastern Mass. cross country title.",
+        tags: ["3:01.70 for 1,000", "11:17.81 two-mile"]
+      },
+      {
+        name: "Christina Kaczynski",
+        role: "2007–2010 · 300 to 1,000 meters",
+        bio: "On the girls' all-time lists at four distances: 43.53 for the 300, 1:40.85 for the 600, 2:28.74 for the 800 and 3:05.71 for the 1,000.",
+        tags: ["43.53 for 300", "1:40.85 for 600"]
+      },
+      {
+        name: "Arianna Bezanson",
+        role: "NEC champion 2022 · 300 meters",
+        bio: "Won the Northeastern Conference title in the 300 in 2022, the same school year as an All-American season in soccer, and was an NEC Scholar Athlete.",
+        tags: ["NEC champion", "Two-sport star"]
+      }
+    ],
     milestones: [
       { year: "1978", text: "The Danvers girls win the MIAA state track championship, and repeat in 1979 (both in the spring season)." },
-      { year: "2022", text: "Dual-meet wins over Gloucester and Swampscott." },
+      { year: "2022", text: "Dual-meet wins over Gloucester and Swampscott, and an NEC title for Arianna Bezanson in the 300." },
       { year: "2023", text: "Seniors Emma Eagan (two-mile) and Cali Abbatessa (shot put) each take 3rd at the Division 2 meet and qualify for All-States; the girls score 14 points for 13th." },
       { year: "2025", text: "Grace Conklin is 4th in the Division 4 two-mile as a sophomore and Tess Ryan 7th in the 55 meters." },
       { year: "2026", text: "Tess Ryan takes 3rd in the Division 4 55 meters in 7.30, and Grace Conklin is 6th in the two-mile." }

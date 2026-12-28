@@ -313,7 +313,7 @@ const MILESTONES = [
   { year: "2008–11", text: "Four straight NEC championships — the longest run in program history." },
   { year: "2009", text: "Kyle Larson, Christian Russo and Patrick Saunders are NEC all-stars in the second of four straight title seasons." },
   { year: "2015–18", text: "Four more in a row, with a second sectional title in 2016." },
-  { year: "2018", text: "NEC Player of the Year Jared Mscisz shares medalist honors with a 1-under 71 as Danvers wins the Division 2 North tournament with a 305, then finishes second in the state, six shots behind Hopkinton." },
+  { year: "2018", text: "NEC Player of the Year Jared Mscisz shares medalist honors with a 71 as Danvers wins the Division 2 North tournament with a 305, four shots ahead of Belmont, then finishes second in the state, six shots behind Hopkinton." },
   { year: "2021", text: "Ryan Hayes takes over as head coach." },
   { year: "2023", text: "Bobby Fish goes 10–0–2 in the regular season, is named NEC Player of the Year and finishes 11th at the Division 2 state final." },
   { year: "2026", text: "A 9–8–1 season and a trip to the last MIAA sectional — from 2027 every fall golf match in Massachusetts switches to stroke play and sectionals give way to divisional championships. Wes Maylor makes the Salem News all-star team." }
@@ -321,8 +321,8 @@ const MILESTONES = [
 
 const LEGENDS = [
   { name: "Jared Mscisz", pos: "NEC Player of the Year", era: "2018 season",
-    bio: "The conference's top player on the last Danvers team to win the NEC. He shot a 1-under 71 to share first place at the Division 2 North tournament and led the Falcons to a runner-up finish at the state final.",
-    tags: ["2018 NEC Player of the Year", "Sectional co-medalist", "State runner-up team"] },
+    bio: "The conference's top player on the last Danvers team to win the NEC. Mscisz shot a 71 to share first place at the Division 2 North tournament and led the Falcons to a runner-up finish at the state final, then won the North Shore Amateur in 2020 and played at Southern New Hampshire University.",
+    tags: ["2018 NEC Player of the Year", "Sectional co-medalist", "North Shore Amateur champion"] },
   { name: "Bobby Fish", pos: "NEC Player of the Year", era: "Class of 2024",
     bio: "A three-time team MVP who went unbeaten in the 2023 regular season at 10–0–2. He tied for fourth with a 74 at the Division 2 North sectional at Stow Acres and placed 11th at the state final.",
     tags: ["2023 NEC Player of the Year", "3× team MVP", "11th in the state"] },

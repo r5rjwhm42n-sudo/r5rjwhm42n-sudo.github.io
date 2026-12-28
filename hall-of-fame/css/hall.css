@@ -1,0 +1,32 @@
+/* Hall of Fame page. The header, cards, headings and footer come from css/home.css and css/fx.css. */
+.hof-hero { position: relative; overflow: hidden; color: var(--white); background: linear-gradient(115deg, var(--navy) 0%, var(--royal) 100%); }
+.hof-hero::after { content: ""; position: absolute; top: -20%; bottom: -20%; right: 14%; width: 90px; background: rgba(255, 255, 255, .06); transform: skewX(-18deg); box-shadow: 130px 0 0 rgba(255, 255, 255, .035); }
+.hof-hero .wrap { position: relative; z-index: 1; padding-top: 60px; padding-bottom: 52px; }
+.hof-hero .eyebrow { display: inline-block; background: var(--white); color: var(--royal); padding: 4px 12px 3px; border-radius: 4px; }
+.hof-hero h1 { font-size: clamp(48px, 7.4vw, 92px); margin: 18px 0 14px; }
+.hof-hero p { max-width: 600px; margin: 0; font-size: 18.5px; color: #dbe5fb; }
+
+.hof-body { padding-top: 26px; padding-bottom: 64px; }
+.hof-years { display: flex; flex-wrap: wrap; gap: 8px; }
+.hof-years a { flex: 0 0 auto; min-height: 44px; display: grid; place-items: center; padding: 0 16px; font-family: var(--display); font-weight: 700; font-size: 19px; letter-spacing: .04em;
+  color: var(--royal); background: var(--white); border: 1px solid var(--line); border-radius: var(--r); text-decoration: none; transition: background .15s, color .15s; }
+.hof-years a:hover { background: var(--royal); color: var(--white); }
+.hof-filter { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; margin: 0 0 16px; }
+.hof-filter a { display: inline-block; padding: 10px 0; font-weight: 700; }
+
+.hof-class { padding-top: 40px; scroll-margin-top: 60px; }
+.hof-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 18px; }
+.hof-row { background: var(--white); border: 1px solid var(--line); border-left: 5px solid var(--royal); border-radius: var(--r); box-shadow: var(--shadow); padding: 13px 18px 13px; }
+.hof-row.team { border-left-color: var(--gold); }
+.hof-row h3 { font-size: 25px; color: var(--navy); }
+.hof-meta { margin-top: 4px; font-size: 14px; font-weight: 700; color: var(--muted); }
+.hof-row p { margin: 5px 0 0; font-size: 16px; line-height: 1.4; }
+
+@media (max-width: 760px) {
+  .hof-hero .wrap { padding-top: 46px; padding-bottom: 38px; }
+  .hof-list { grid-template-columns: 1fr; gap: 10px; }
+  /* the years stay on screen under the header, in one row */
+  .hof-years { position: sticky; top: 58px; z-index: 20; gap: 4px; flex-wrap: nowrap; margin: 0 -16px; padding: 14px 16px 8px; background: var(--bg); }
+  .hof-years a { flex: 1 1 0; min-width: 0; padding: 0; font-size: 18px; letter-spacing: 0; }
+  .hof-class { padding-top: 28px; scroll-margin-top: 104px; }
+}

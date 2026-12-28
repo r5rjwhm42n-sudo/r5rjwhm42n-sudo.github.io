@@ -1012,3 +1012,35 @@ Still in the data files, but not shown on the pages:
 - Boys hockey standings: tools/standings.py adds the goals the Globe's 4-0 left out (Danvers 10-24, Gloucester 17-15, the same as adding up each team's games). It stops when the Globe's game page changes.
 - Excel Academy boys basketball, before Dec. 28: MaxPreps has 3-1 with a 65-35 win over Pioneer Charter II; the Globe has that game 62-37 and also lists a 59-32 loss to Revere on Dec. 23 that MaxPreps doesn't have.
 - Masconomet boys basketball: 4-0 (Globe). MaxPreps shows 5-0 because it lists the Dec. 27 win over Burke twice.
+
+## Dec. 28, 2026 deep search (history, records, legends, Hall of Fame)
+How sites may be read (robots.txt, checked Dec. 28): www.bostonglobe.com, www.maxpreps.com, www.gloucestertimes.com, patch.com, marbleheadweeklynews.com and peabodyweeklynews.com name Anthropic's crawlers; archive.boston.com turns every crawler away. For all of these use web search results only and don't open pages. tools/standings.py and the daily update still read the Globe's data files: waiting for the site owner to decide.
+
+hall-of-fame/js/data.js
+- 2010, 2012, 2018, 2023 and 2025 classes: Salem News stories, read as web search text. 2018 also in a Patch list. 2025: story of Nov. 26, 2025 (three state champion boys basketball teams, a dozen athletes, one coach); the athletes and the coach aren't named in the text a search shows.
+- 2014: the preview (seven athletes, coach Phil Sullivan, 2001 baseball team, "Nov. 25") dates to October 2014, and Nov. 25, 2014 was a Tuesday like every other gala. The August 2015 Salem News profile of Anne Flynn Michalski (age 74, Class of 1959) says "last November".
+- Jack Flynn: South Portland head coach 1966-1984 and Maine Sports Hall of Fame (South Portland's hall of fame class of 2023 in the Press Herald, and the 2026 obituary). The obituary alone has the football, basketball and track letters at Holten. The Salem News profile alone has Anne Flynn Michalski's sports (field hockey, softball), so neither is on the page.
+- Jean Ellsworth: the paper prints the maiden name Sparkas, the funeral home Spakas, so it is left out. The obituary's Class of 1959 is left out too.
+- Held back until a second source turns up: Rodger Budgell (2024 obituary), Brian Forster (obituary: elected 2008), Ryan Hayes (Top Gun Hockey post of November 2025, which would make it the 2025 class).
+- Becky Macdonald: Class of 2003 (Salem News, and a 2002 soccer captain); Patch prints 1998. Jeff McGonagle: 1996 (Salem News) or 1997 (Patch). Bob Bolduc: 1966 (Salem News, obituary); Patch prints 1965. Nicole Theberge: the paper drops the last e; the school record book has it.
+- Hall established in 1992: the school's Hall of Fame application form.
+- 2001 baseball title: MIAA champions list (Division 2). Don't call it the program's first: the paper also wrote about an earlier Class B championship team.
+
+football/js/data.js
+- Northeastern Conference founding: the conference bylaws as quoted by the Salem News (1931: principal Cornelius Dunn, faculty manager Lewis Crosby, coach Charlie Vye); a 1973 Danvers yearbook tribute to Vye says 1933, so the milestone says 1930s. 1932 season scoring (243-19, tie with Salem): Salem News history of Danvers football.
+- Ken St. Pierre: the old card (mid 1980s, Rhode Island) was wrong. Fullback 1967-69, captain 1969, 1,450 yards in 1969, Indiana football and baseball (Salem News "Fantastic Five", obituary, Sports-Reference for 1,301 yards in 1971-73).
+- 61-12 at Gloucester, Thanksgiving 2019, and 26-13 over unbeaten Gloucester in 2004: Salem News.
+basketball/js/data.js
+- John Walsh: 123-24 with tournament games, five straight NEC titles (Gary Larrabee, Salem News). The season rows for 2011 and 2016 leave tournament games out, so they don't add up to it.
+- Dana Skinner: UMass Lowell release, Salem News, RealGM (1978, round 3, No. 50). Wikipedia's 1,746 college points has no second source and isn't used. Vinny Clifford's "952 points" is a garbled line: don't use it.
+hockey/js/data.js
+- Championship details for 1994 and 2001, Bryan Duggan, Brian Thibodeau: Salem News and the school record book. Cobblestone Cup 2021 and 2022: Salem News, Globe.
+- Kristen McCarthy: 154 points (Globe, Dec. 10, 2024; Endicott). Caitlin McBride: 121 points and NEC Player of the Year (Salem News 2015; Merrimack softball bio). McKinley Karpa: 155 points (another count has 153); the assists don't add up in the story, so only goals and points are used.
+- "Joe Stangie" corrected to Joe Strangie.
+field-hockey/js/data.js, soccer/js/data.js: tournament finals from the MIAA champions lists (www.miaa.net PDFs). The 1991 Division 1 North field hockey title (Danvers 2, Reading 1) isn't on the school's page.
+soccer/js/data.js: Jimmy Hinchion's 400th win, Oct. 2, 2024 (Salem News, Globe). The paper counts 10 NEC titles, the record book more. Arianna Bezanson: Gatorade story (Salem News, Item), Globe, Colgate bio; the paper's 86 career goals aren't in the record book, so they aren't used.
+golf/js/data.js: Jared Mscisz's 71 in 2018 is one over par in one paper and one under in another, so the site gives no par.
+wrestling/js/data.js: Max Leete (National Wrestling Hall of Fame bio, American University), Chris Behen (Salem News, school page).
+indoor-track/js/data.js, cross-country/js/data.js: Drew Piazza (Virginia Tech and New Hampshire athletics), Anthony Spignese (Salem News, Assumption), Heather Wilson (Amherst roster, 2007 NCAA champions), Catalina Dominick, Steve Perkins and Bob Cosgrove (MIAA champions lists). Bezanson's 43.14 for 300 meters in 2022 is faster than the listed record of 43.53; ask the coach.
+swim-dive/js/data.js: Barbara Damon coached swimming 1990-2016 (obituary, Patch, Salem State Hall of Fame bio; the Eastern Mass YMCA league's Barbara Damon District Championships). Jared Casey's 57.06 (Salem News, January 2019). gymnastics/js/data.js: Salem News all-decade team, MIAA lists. Kaylee Wescott is committed to Arizona according to the school newsletter; a fan site says Arizona State.
+volleyball/js/data.js: 2019 final, five sets, to Canton (MIAA). Goodhue: MAVCA All-State 2019 and 2020-21, Assumption.

@@ -3,7 +3,7 @@
 // Optional: node tools/check-pages.js football/ basketball/   (only those pages)
 const { chromium, devices } = require('playwright');
 const ALL = ['', 'fall.html', 'football/', 'soccer/', 'soccer/?team=boys', 'field-hockey/', 'volleyball/', 'cross-country/', 'golf/', 'esports/',
-  'basketball/', 'basketball/?team=girls', 'hockey/', 'hockey/?team=girls', 'wrestling/', 'indoor-track/', 'indoor-track/?team=girls', 'swim-dive/', 'gymnastics/'];
+  'basketball/', 'basketball/?team=girls', 'hockey/', 'hockey/?team=girls', 'wrestling/', 'indoor-track/', 'indoor-track/?team=girls', 'swim-dive/', 'gymnastics/', 'hall-of-fame/', 'hall-of-fame/#hockey'];
 const PAGES = process.argv.length > 2 ? process.argv.slice(2) : ALL;
 (async () => {
   const b = await chromium.launch();

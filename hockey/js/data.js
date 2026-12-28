@@ -153,8 +153,8 @@ const TEAMS = {
         league: false,
         site: "Dorothy Talbot Rink, Gloucester",
         result: "L", us: 1, them: 6,
-        summary: "Gloucester beat the Falcons 6–1 in the tournament championship at Talbot Rink. Jackson Harnish scored twice for the Fishermen, and goalie Trey Marrone made 15 saves and was named tournament MVP. The Falcons reached the final with a 3–0 win over Marblehead.",
-        sources: [{ label: "Salem News game story", url: "https://www.salemnews.com/sports/falcons-fall-in-finale-of-cape-ann-savings-bank-hockey-tournament/article_8fd9e4ea-53af-489e-9b95-f25c6eb3de64.html" }, { label: "Salem News photos", url: "https://www.salemnews.com/sports/tourney-champs-fishermen-dominate-danvers-in-casb-finals-capture-first-trophy-in-three-years/article_487214c0-6c2d-5418-8f22-0a695b3658ee.html" }],
+        summary: "Gloucester beat the Falcons 6–1 in the tournament championship at Talbot Rink. Jackson Harnish scored twice for the Fishermen, and goalie Trey Marrone made 15 saves and was named tournament MVP. Danvers junior Aiden Hockney made the All-Tournament Team on defense, a day after scoring in the 3–0 semifinal win over Marblehead.",
+        sources: [{ label: "Salem News game story", url: "https://www.salemnews.com/sports/falcons-fall-in-finale-of-cape-ann-savings-bank-hockey-tournament/article_8fd9e4ea-53af-489e-9b95-f25c6eb3de64.html" }, { label: "Salem News photos", url: "https://www.salemnews.com/sports/tourney-champs-fishermen-dominate-danvers-in-casb-finals-capture-first-trophy-in-three-years/article_487214c0-6c2d-5418-8f22-0a695b3658ee.html" }, { label: "All-Tournament Team", url: "https://goodmorninggloucester.com/2026/12/28/fishermen-win-cape-ann-savings-bank-holiday-hockey-tournament/" }],
         spotlight: { kicker: "Championship game", blurb: "Danvers and Gloucester play for the Cape Ann Savings Bank Holiday Tournament title at Talbot Rink." },
         tournament: true,
         neutral: true,
@@ -600,7 +600,7 @@ const TEAMS = {
         name: "Jeff McGonagle",
         role: "1993–96 · 169 points",
         bio: "The program's all-time leading scorer with 72 goals and 97 assists. His 47 assists in 1995–96 are still the single-season record, and he skated on the 1994 state championship team.",
-        tags: ["169 career points", "47 assists in a season", "1994 state champion"]
+        tags: ["1994 state champion", "Hall of Fame 2018"]
       },
       {
         name: "Chris McNeill",
@@ -616,16 +616,28 @@ const TEAMS = {
         tags: ["2 state titles", "7 NEC titles", "20 seasons"]
       },
       {
+        name: "Bryan Duggan",
+        role: "1999–2002 · 142 points",
+        bio: "Scored the goal that won the 2001 state championship, in the final minute against Boston Latin. Duggan's 43 assists that winter are second on the season list, and 97 for a career are tied for second with Jeff McGonagle.",
+        tags: ["2001 title-winning goal", "Hall of Fame 2018"]
+      },
+      {
+        name: "Brian Thibodeau",
+        role: "1988–91 · 104 points",
+        bio: "The Northeastern Conference MVP in 1991, leading the league with 17 goals and 32 assists as Danvers went 16–0 in the conference. Thibodeau finished with 50 goals and 54 assists.",
+        tags: ["NEC MVP 1991", "Hall of Fame 2012"]
+      },
+      {
         name: "Tommy Mento",
         role: "2015–18 · 137 points",
-        bio: "Second in program history with 79 career goals, including 30 in 2016–17. A captain of the 2018 team that went 16–5–1 and won a second straight NEC North title.",
+        bio: "Finished with 79 career goals, one short of the program record, including 30 in 2016–17. A captain of the 2018 team that went 16–5–1 and won a second straight NEC North title.",
         tags: ["79 career goals", "Two NEC North titles"]
       },
       {
         name: "Steve Baldassare",
         role: "Player 1988–91 · Head coach 2016–2020",
         bio: "A 100-point scorer as a player, with 31 goals in 1990–91, Baldassare came back to coach the Falcons to NEC North championships in 2017 and 2018.",
-        tags: ["101 career points", "NEC North champions 2017, 2018"]
+        tags: ["101 career points", "Hall of Fame 2010"]
       }
     ],
     records: {
@@ -653,17 +665,19 @@ const TEAMS = {
       },
       "100-Point Club": {
         "Career points": [["Jeff McGonagle", "169", "1993–96"], ["Ryan Hayes", "160", "2000–03"], ["Kyle McCullough", "151", "1999–2002"], ["Chris McNeill", "150", "1994–96"], ["Dustin Hayes", "150", "2003–06"], ["Bryan Duggan", "142", "1999–2002"]],
-        "\u200b": [["Tommy Mento", "137", "2015–18"], ["Bob Caron", "124", "1991–93"], ["Gary Munzing", "123", "1976–78"], ["Sean McNeill", "121", "1990–94"], ["Connor Purtell", "119", "2015–18"], ["Joe Stangie", "114", "2010–13"]],
+        "\u200b": [["Tommy Mento", "137", "2015–18"], ["Bob Caron", "124", "1991–93"], ["Gary Munzing", "123", "1976–78"], ["Sean McNeill", "121", "1990–94"], ["Connor Purtell", "119", "2015–18"], ["Joe Strangie", "114", "2010–13"]],
         "\u200b\u200b": [["John O'Neill", "107", "1984–86"], ["Brian Thibodeau", "104", "1988–91"], ["Duke St. Pierre", "102", "1981–84"], ["Cooper Dunham", "101", "2023–26"], ["Steve Baldassare", "101", "1988–91"]]
       }
     },
     milestones: [
       { year: "1981", text: "First Northeastern Conference championship. The Falcons go 17–5–2 and reach the state semifinals at Boston Garden." },
       { year: "1991", text: "The Falcons become the first NEC team to go 16–0–0 in the conference, the second of five straight league titles." },
-      { year: "1994", text: "State champions. A 20–1–3 season ends with a 5–4 overtime win over Taunton for the Division 2 title." },
+      { year: "1994", text: "State champions. A 20–1–3 season ends with a 5–4 win over Taunton for the Division 2 title, on Bobby Caron's goal 4:12 into overtime." },
       { year: "1996", text: "A 19–1–2 team reaches the state semifinals. Chris McNeill sets the single-season marks of 42 goals and 76 points." },
-      { year: "2001", text: "A second state title. Seeded fifth in Division 2 North, Danvers beats Bishop Fenwick, Saugus, top-seeded Wilmington and Lynnfield, then Boston Latin 4–3 at the FleetCenter on March 18 to finish 18–4–3." },
+      { year: "2001", text: "A second state title. Seeded fifth in Division 2 North, Danvers beats Bishop Fenwick, Saugus, top-seeded Wilmington and Lynnfield, then Boston Latin 4–3 at the FleetCenter on March 18 to finish 18–4–3. Bryan Duggan scores the winner in the final minute." },
       { year: "2018", text: "A 16–5–1 season brings a second straight NEC North championship." },
+      { year: "2021", text: "Kevin Fessette's first two games behind the bench are shutouts: 5–0 over North Reading and 6–0 over Lowell at the Tsongas Center for the Cobblestone Cup. Freshman goalie Brayden Holt has both." },
+      { year: "2022", text: "The Falcons reach the Division 3 quarterfinals and take top-seeded Marlborough, the eventual state champion, to overtime. In December they win a second straight Cobblestone Cup, 2–1 in a shootout, with 17 saves from Braedyn Oteri." },
       { year: "2026", text: "The Falcons win a state tournament game at Westfield and reach the Division 3 Round of 16. Cooper Dunham joins the 100-point club." }
     ],
     videos: [
@@ -1111,7 +1125,27 @@ const TEAMS = {
     historyTile: ["State tournament", "12 trips", "2011 to 2017 and 2022 to 2026"],
     banners: [{ year: 2026, label: "Northeast Hockey League Champions" }],
     necTitles: [],
-    legends: [],
+    legendsNote: "Scorers and league MVPs from the three-town team.",
+    legends: [
+      {
+        name: "Caitlin McBride",
+        role: "Defense · Captain 2015 · Danvers",
+        bio: "The Northeastern Conference Player of the Year in 2014–15 and the first North Shore defenseman to reach 100 career points. McBride finished with 121, then played softball at Merrimack.",
+        tags: ["121 career points", "NEC Player of the Year"]
+      },
+      {
+        name: "McKinley Karpa",
+        role: "Forward · 2015–2017 · Ipswich",
+        bio: "Put up 155 points in three seasons, 84 of them goals, and was a Boston Globe All-Scholastic. In 2016–17 Karpa and linemate Izzy Primack each finished with 73 points as the Panthers went 17–2–3.",
+        tags: ["155 career points", "84 goals", "Globe All-Scholastic"]
+      },
+      {
+        name: "Kristen McCarthy",
+        role: "Forward · Class of 2016 · Danvers",
+        bio: "Finished with 154 career points and came back as an assistant, then as head coach in 2024–25. McCarthy was also the conference's field hockey Player of the Year for Danvers in 2015.",
+        tags: ["154 career points", "Head coach 2024–25"]
+      }
+    ],
     seasons: [
       [2026, 15, 6, 0, "Chris LeBlanc", "NEHL Champions (10–1)", "Round of 32 (lost in a shootout at Malden Catholic)"],
       [2025, 8, 13, 0, "Kristen McCarthy", "5–7", "Division 2 Round of 32 as the No. 28 seed: lost 9–2 at No. 5 Burlington/Central Catholic"],
@@ -1135,7 +1169,8 @@ const TEAMS = {
       { year: "2005", text: "The co-operative girls hockey program begins play, bringing together players from Danvers, Beverly and Ipswich, with Fiona Rice as its first coach." },
       { year: "2012", text: "Brian Seabury takes over. In six seasons his teams go 87–35–10 and win four league titles." },
       { year: "2013", text: "A 16–2–2 regular season earns the No. 2 seed in Division 1; the Panthers beat Medford 8–1 before falling to Arlington Catholic in the quarterfinals." },
-      { year: "2014", text: "No. 2 seed again at 17–2–2, and an 18–3–2 finish, the most wins on file." },
+      { year: "2014", text: "No. 2 seed again at 17–2–2, and an 18–3–2 finish, the most wins on file, with 115 goals." },
+      { year: "2015", text: "Defenseman Caitlin McBride of Danvers is the Northeastern Conference Player of the Year and passes 100 career points." },
       { year: "2017", text: "17–1–3 in the regular season and a third No. 2 seed, before Masconomet wins a first-round shootout. It closes seven straight state tournament trips." },
       { year: "2021", text: "Matt Lampert, a Beverly High hockey alum who had coached goalies and assisted the three coaches before him, becomes the program's fourth head coach." },
       { year: "2022", text: "Back in the state tournament for the first time in five seasons, in Division 1." },

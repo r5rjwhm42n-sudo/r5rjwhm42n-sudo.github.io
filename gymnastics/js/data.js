@@ -213,7 +213,39 @@ const TEAMS = {
       { year: 2013, captains: "", allLeague: "", note: "NEC/CAL all-stars: Roni Levine, Emily McPherson, Jackie Veatch" },
       { year: 2012, captains: "", allLeague: "Roni Levine", note: "Roni Levine: Boston Globe All-Scholastic, team MVP for the second straight year and an NEC/CAL All-Star for the third; 5th in the all-around and 3rd on vault (9.5) at the North sectional" }
     ],
-    legends: [],
+    legendsNote: "State champions, all-scholastics and members of the area's all-decade team.",
+    legends: [
+      {
+        name: "Kaylee Wescott",
+        role: "State all-around champion 2025 · NEC/CAL MVP",
+        bio: "Tied for second in the state all-around as an eighth grader in 2023, won the North sectional all-around in 2024 and the MIAA State Individuals all-around in 2025. Wescott has committed to the University of Arizona.",
+        tags: ["2025 state champion", "9.875 on floor", "Globe All-Scholastic"]
+      },
+      {
+        name: "Roni Levine",
+        role: "Class of 2013 · Globe All-Scholastic",
+        bio: "Fifth in the all-around and third on vault, with a 9.5, at the 2012 North sectional. Levine was a Boston Globe All-Scholastic, the team MVP three times and a Salem News all-star four years running.",
+        tags: ["All-Scholastic 2012", "3× team MVP", "All-decade team"]
+      },
+      {
+        name: "Jackie Veatch",
+        role: "Class of 2015",
+        bio: "Fifth on beam at the 2015 North sectional and 13th in the all-around at the state meet, as Danvers finished second in the North. Veatch was an NEC/CAL all-star and made the area's all-decade team.",
+        tags: ["13th in the state, 2015", "All-decade team"]
+      },
+      {
+        name: "Julia Valenti",
+        role: "Class of 2016",
+        bio: "Ninth in the all-around at the 2015 North sectional and 14th at the state meet with a 34.35, one place behind Veatch. Also a member of the all-decade team.",
+        tags: ["14th in the state, 2015", "All-decade team"]
+      },
+      {
+        name: "Jessica Mandri",
+        role: "Class of 2020",
+        bio: "Placed in the top 15 in the all-around at the North sectional in both 2019 and 2020, with a seventh on beam as a senior, and made the all-decade team.",
+        tags: ["2× top 15 in the North", "All-decade team"]
+      }
+    ],
     milestones: [
       { year: "1984", text: "Danvers wins its first MIAA state gymnastics championship." },
       { year: "1986", text: "A second state title." },

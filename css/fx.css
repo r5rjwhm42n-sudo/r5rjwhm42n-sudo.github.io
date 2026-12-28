@@ -370,3 +370,7 @@ table.pg-table td { vertical-align: top; }
 
 /* a note left empty (its text was only a source) takes no space */
 main p.sub.fine:empty, main p.fine:empty, p.credit:empty { display: none; }
+
+/* Under a sport's legends: the way to its people in the Hall of Fame page */
+.fx-hall { margin: 18px 0 0; }
+.fx-hall a { display: inline-block; padding: 10px 0; font-weight: 700; }
