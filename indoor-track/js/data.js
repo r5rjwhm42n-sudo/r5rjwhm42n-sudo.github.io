@@ -260,7 +260,7 @@ const TEAMS = {
     ],
     players: [
       { name: "Benjamin Blum", pos: ["Throws"], grade: "Sr.", captain: false },
-      { name: "Jason Rooney", pos: ["Distance"], grade: "Sr.", captain: false },
+      { name: "Jason Rooney", pos: ["Distance"], grade: "Sr.", captain: true },
       { name: "Joshua Theriault", pos: ["Sprints"], grade: "Sr.", captain: false },
       { name: "Marcus Morais", pos: ["Distance"], grade: "Sr.", captain: false },
       { name: "Mason Agganis", pos: ["Throws"], grade: "Sr.", captain: false },
