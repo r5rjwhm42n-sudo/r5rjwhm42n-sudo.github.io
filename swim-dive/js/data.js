@@ -120,7 +120,7 @@ const TEAMS = {
       { name: "Eddie Nardone", pos: ["Freestyle"], grade: null, captain: false },
       { name: "Olivia Zamore", pos: ["Freestyle"], grade: null, captain: false }
     ],
-    pastIntro: "The last three winters, meet by meet, with team scores.",
+    pastIntro: "The last five winters, meet by meet, with team scores.",
     past: [
       {
         season: "2025–26",

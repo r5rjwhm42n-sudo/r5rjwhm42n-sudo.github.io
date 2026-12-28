@@ -294,7 +294,7 @@ const TEAMS = {
       { name: "Hayden Irgens", pos: ["Throws"], grade: null, captain: false },
       { name: "Riley Hinchion", pos: ["Middle distance"], grade: null, captain: false }
     ],
-    pastIntro: "The last three winters: every meet, the MIAA Division 4 championship and the athletes who scored there.",
+    pastIntro: "The last five winters: every meet, the MIAA Division 4 championship and the athletes who scored there.",
     past: [
       {
         season: "2025–26",
@@ -666,7 +666,7 @@ const TEAMS = {
       { name: "Mary Margaret Andrews", pos: ["Sprints"], grade: null, captain: false },
       { name: "Serena Magee", pos: ["Middle distance"], grade: null, captain: false }
     ],
-    pastIntro: "The last three winters: every meet, the MIAA Division 4 championship and the athletes who scored there.",
+    pastIntro: "The last five winters: every meet, the MIAA Division 4 championship and the athletes who scored there.",
     past: [
       {
         season: "2025–26",

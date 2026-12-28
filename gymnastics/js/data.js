@@ -96,7 +96,7 @@ const TEAMS = {
       { name: "Delainy Murphy", pos: ["All-around"], grade: "Sr.", captain: false },
       { name: "Cali Wiley", pos: [], grade: "8th gr.", captain: false }
     ],
-    pastIntro: "The last three winters, meet by meet, with team scores.",
+    pastIntro: "The last five winters, meet by meet, with team scores.",
     past: [
       {
         season: "2025–26",

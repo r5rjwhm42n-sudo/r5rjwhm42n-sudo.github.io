@@ -1105,3 +1105,20 @@ How it was read: MSO News Sports pages directly (msonewsports.com, robots.txt al
 - Boys hockey 2021–22: 9–7–4 is the regular season (the paper had 11–7–4 after the second tournament win).
 - Girls soccer 2021: the games on file show two ties and the paper had 15–2–3 after Holliston; the record book's 13–2–1 is the regular season as the school lists it. Ask the coach.
 - Boys hockey, Dec. 30, 2021: the schedule has the Lions Cup consolation game at the Tsongas Center, though the first round was at the Chelmsford Forum.
+
+## Dec. 28, 2026, fourth search round (basketball, 2011–12 to 2016–17)
+How it was read: Gary Larrabee's posts on www.garylarrabee.com (first-hand reports of Danvers games, 2012 to 2017; robots.txt allows everything except /wp-admin/, 10 seconds between pages), about 150 of them, checked against each other's running records, the state brackets, and Boston Globe, Salem News, Item, Patch, ESPN Boston and Winthrop Transcript text. Injuries and illnesses in the posts were left off the site.
+- In js/archive.js a row's date can be a month ("2013-01") or "" when the posts don't give the day. The page shows the month, or a dash. Scores can be null.
+- Boys 2014–15: all 27 games. Boys 2015–16: all 23. Boys 2011–12: the five state games only. The rest are partial, and each season's note gives the total the listed games add up to.
+- Season records changed: 2011 is 13–10 (was 11–9), 2013 is 24–2 (21–2), 2014 is 20–3 (19–3) and 2016 is 18–5 (16–4). The old numbers left out some tournament games. Six seasons now add up to John Walsh's 123–24, the total in both the posts and the Salem News. For 2014 the Globe and the school's list have 19–3; the posts say 20–3 five times.
+- 2012 tournament: "beat No. 10 Stoneham 64–54" was removed. Danvers had a first-round bye; that was Pentucket's win over Stoneham.
+- 2011 "NEC Champs" was removed: the school's title list starts the run in 2012, and so do the posts.
+- 1970 NEC title added to the list, which now has eight: the school's season table already had 14–2 and "NEC Champs", and three posts name 1964, 1970 and 1975 as the only titles before 2012. The school's list of title years leaves 1970 out. Ask to check the gym banner.
+- Devan Harris: Globe All-Scholastic in 2014 and 2015 (Globe lists and the posts). Career points are 936 in one post and 952 in another, so no total is shown.
+- Scores that disagree (the site's choice first): Winthrop Dec. 16, 2014, 62–28 in three posts, one written to correct the Globe's "59–37"; the Winthrop Transcript has 62–26. Revere Jan. 20, 2015, 94–49 (Globe) or 94–47. Beverly Jan. 5, 2016, 51–47 or 53–49. Salem Jan. 8, 2016, 69–63 (Item) or 68–63. Gloucester Jan. 19, 2016, 48–23 or 47–23. Masconomet Feb. 21, 2016, 80–51 or 80–49, with Devonn Allen on 21 or 23. Greater Lawrence 2013, 78–41 (ESPN, Patch), 78–31 or 79–41. Minuteman 2013, 81–42 or 82–41. Pentucket 2012, 65–45 (bracket) or 75–45.
+- Brighton, Feb. 17, 2013: 66–58 and 74–66 are both in print, so the score is blank.
+- Winthrop, early February 2015: one post says Monday night and the schedule said Tuesday; the site uses Tuesday, Feb. 3. Belmont 2014: March 4 or 5; the site uses the 5th, from the March 6 post.
+- George Merry's 20 or 22 points against Saugus in 2012 is left out for the same reason.
+- Girls 2012–13: the record book has 12–9 and the posts reach 13–8 before the tournament. Not changed; ask the coach. Girls 2016–17 opener at Lynn English: the day isn't given, so only the month shows.
+- Football: the 24–21 win at Beverly is 2017 (Zach Dillon was captain, the team was 5–1 and Matt McCarthy a junior); the 28–14 opener over Masconomet is 2018 (McCarthy a senior). Salem News and MSO search text.
+- Lydia Runnals: 2018 winner on the Salem News Student-Athlete Award's own list of winners.

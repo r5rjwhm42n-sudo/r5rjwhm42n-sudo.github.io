@@ -258,7 +258,7 @@ const TEAMS = {
       { name: "Evan Sewyck", num: null, pos: [], grade: "Jr.", captain: false },
       { name: "Cameron Stewart", num: null, pos: ["132"], grade: "Jr.", captain: true, totals: { w: 4 }, lines: [["Dec. 12 at Barnstable", "4–0 at 132 pounds"]] }
     ],
-    pastIntro: "The last three winters: each season's record, coach, captains and honors.",
+    pastIntro: "The last five winters: each season's record, coach, captains and honors.",
     past: [
       {
         season: "2025–26",

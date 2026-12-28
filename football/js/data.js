@@ -805,7 +805,7 @@ const HONORS = [
   { year: 2020, captains: "Isaac Flores, Andrew Chronis, Darren McDermott", allLeague: "James Carmilia, Andrew Chronis, Colin Kelter, Brad Wilichoski", note: "NEC honorable mention: Joey Parisi" },
   { year: 2019, captains: "Tom Walfield, Ezra Lombardi, Rich Canova, Russ Canova, Jack Strangie, JP Kelter", note: "Russ Canova: All-State linebacker, and Defensive Player of the Year for both the NEC and the Salem News" },
   { year: 2018, captains: "Tom Walfield, Matt McCarthy, plus game-day captains" },
-  { year: 2017, captains: "Zach Dillon, Justin Mullaney", note: "Salem News all-stars: Colby Holland (72 tackles), Justin Mullaney; honorable mention: Franco Abbatessa, Russ Canova, Zach Dillon, Isaac Downs, Matt McCarthy, Tom Walfield" },
+  { year: 2017, captains: "Zach Dillon, Justin Mullaney", note: "Zach Dillon's 38-yard field goal with 22 seconds left beat Beverly 24–21. Salem News all-stars: Colby Holland (72 tackles), Justin Mullaney; honorable mention: Franco Abbatessa, Russ Canova, Zach Dillon, Isaac Downs, Matt McCarthy, Tom Walfield" },
   { year: 2016, captains: "Matt Andreas, Quinn Holland, Kieran Moriarty", note: "Matt Andreas: Super 26 All-State team, defensive back" },
   { year: 2015, captains: "Mike Nestor, Danny Lynch, Sam Vitale, Marco LaGambina" },
   { year: 2014, captains: "Chris Behen, Richie Martino, Cris Valles, Nick Andreas" },
@@ -899,7 +899,7 @@ const LEGENDS = [
     bio: "Ran for 1,325 yards and 20 touchdowns for the 2019 NEC champions, the most rushing yards on the North Shore that fall.",
     tags: ["1,325 yards in 2019", "20 touchdowns", "Captain 2019"] },
   { name: "Matt McCarthy", pos: "Running Back / Defensive Back", era: "2017–18",
-    bio: "Led the area with 1,840 yards from scrimmage in 2018: 1,330 rushing on 227 carries and 510 on a team-high 29 catches, with 20 touchdowns. The Falcons reached the Division 3 North final.",
+    bio: "Led the area with 1,840 yards from scrimmage in 2018: 1,330 rushing on 227 carries and 510 on a team-high 29 catches, with 20 touchdowns. That season opened with a 93-yard kickoff return for a touchdown in a 28–14 win over Masconomet, and the Falcons reached the Division 3 North final. A year earlier, McCarthy ran for 173 yards and three touchdowns in a 24–21 comeback at Beverly.",
     tags: ["1,840 yards in 2018", "20 touchdowns", "Captain 2018"] }
 ];
 

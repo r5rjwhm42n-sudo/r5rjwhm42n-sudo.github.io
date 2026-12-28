@@ -39,7 +39,7 @@
     document.head.appendChild(c);
   }
   if (MANY) document.title = document.title.replace(S.name, T.label);
-  $$("[data-t]").forEach((el) => { el.textContent = { label: T.label, season: S.season, intro: T.historyIntro || "", bygame: `${S.game} by ${S.game}`.replace(/\b[a-z]/g, (c) => c.toUpperCase()).replace(" By ", " by "), past: T.pastIntro || "The last three winters, game by game, with each season's record, captains and honors.",
+  $$("[data-t]").forEach((el) => { el.textContent = { label: T.label, season: S.season, intro: T.historyIntro || "", bygame: `${S.game} by ${S.game}`.replace(/\b[a-z]/g, (c) => c.toUpperCase()).replace(" By ", " by "), past: T.pastIntro || "Past winters, game by game, with each season's record, captains and honors.",
     statsH1: S.players === "players" ? "Player Stats" : S.players[0].toUpperCase() + S.players.slice(1),   // as fall names it ("Runners" on cross country)
     players: S.players === "players" ? "Players" : "Roster" }[el.dataset.t]; });
   const US = T.teamName || "Danvers";   // a co-op team plays under its own name
@@ -836,11 +836,12 @@
        so only tournament and state games are tagged here */
     const MON = ["Jan.", "Feb.", "March", "April", "May", "June", "July", "Aug.", "Sept.", "Oct.", "Nov.", "Dec."];
     const DAY = ["Sun.", "Mon.", "Tue.", "Wed.", "Thu.", "Fri.", "Sat."];
-    const when = (iso) => { const d = new Date(`${iso}T12:00`); return `<span class="pg-dow">${DAY[d.getDay()]} </span>${MON[d.getMonth()]} ${d.getDate()}`; };
+    const when = (iso) => { if (!/^\d{4}-\d\d-\d\d$/.test(iso)) return /^\d{4}-\d\d$/.test(iso) ? MON[+iso.slice(5) - 1] : "—";   // only the month is on file, or no date at all
+      const d = new Date(`${iso}T12:00`); return `<span class="pg-dow">${DAY[d.getDay()]} </span>${MON[d.getMonth()]} ${d.getDate()}`; };
     let storyN = 0;
     const pastRow = ([date, isHome, opp, type, result, us, them, note, recap]) => {
       const sid = recap ? `pg-story-${++storyN}` : "";
-      const res = ["W", "L", "T"].includes(result) ? `<b class="pg-res pg-${result.toLowerCase()}">${result}</b> ${us}–${them}`
+      const res = ["W", "L", "T"].includes(result) ? `<b class="pg-res pg-${result.toLowerCase()}">${result}</b>${us == null ? ' <span class="sub fine">no score</span>' : ` ${us}–${them}`}`
         : result ? `<b class="pg-res">${esc(result)}</b>${us != null ? ` ${esc(us)}` : ""}`   // a placing, with its score
         : '<span class="pg-none">—</span>';
       const tag = type && !/^(NEC|Non-league|League)$/i.test(type) ? type : "";
@@ -858,13 +859,14 @@
     const draw = () => {
       const s = past[active];
       const games = s.games || [];
-      const done = games.filter((g) => ["W", "L", "T"].includes(g[4]));
+      const done = games.filter((g) => ["W", "L", "T"].includes(g[4]) && g[5] != null);
       const us = done.reduce((n, g) => n + g[5], 0), them = done.reduce((n, g) => n + g[6], 0);
+      const whole = done.length === (String(s.record || "").match(/\d+/g) || []).reduce((n, x) => n + +x, 0);   // false when some of the season's games aren't listed
       $("#season-tiles").innerHTML = (s.tiles ? s.tiles.map(([k, v, d]) => [esc(k), /^[A-Za-z][A-Za-z ]{5,}$/.test(v) ? `<span class="words">${esc(v)}</span>` : esc(v), esc(d || "")]) : [
         ["Record", esc(s.record), esc(s.coach ? `Coach ${s.coach}` : "")],
         ...(s.finish ? [["Conference", finishOf(s.finish)[0].length > 5 ? `<span class="words">${esc(finishOf(s.finish)[0])}</span>` : esc(finishOf(s.finish)[0]), esc(finishOf(s.finish)[1] || T.league || SCHOOL.conference)]] : []),
         ...(s.post ? [postTile(s.post)] : []),
-        ...(done.length ? [[S.scoreWord, `${us}–${them}`, `${(us / done.length).toFixed(1)} scored · ${(them / done.length).toFixed(1)} allowed per ${S.game}`]] : [])
+        ...(done.length ? [[S.scoreWord, `${us}–${them}`, `${(us / done.length).toFixed(1)} scored · ${(them / done.length).toFixed(1)} allowed per ${whole ? "" : "listed "}${S.game}`]] : [])
       ]).map(tile).join("");
       $("#season-honors").innerHTML = [
         s.captains && ["Captains", s.captains], s.allLeague && ["All-conference", s.allLeague], s.allStars && ["NEC All-Stars", s.allStars], s.awards && ["Awards", s.awards], s.roster && [s.rosterTitle || "Team", s.roster]
@@ -879,7 +881,7 @@
       const other = games.filter((g) => !["W", "L", "T"].includes(g[4]));
       const cx = other.filter((g) => !g[4] && /cancel/i.test(g[7] || "")).length, placed = other.filter((g) => g[4]).length;
       const why = [cx && `${cx} cancelled`, placed && plural(placed, "team placing"), other.length - cx - placed && `${other.length - cx - placed} without a score`].filter(Boolean).join(" · ");
-      $("#season-sum").innerHTML = games.length ? `<b>${esc(s.season)}</b> · ${plural(games.length, S.game)} on file${s.record ? S.game === "meet" ? ` · ${esc(s.record)} in duals` : ` · results ${esc(s.record)}` : ""}${why ? ` · ${why}` : ""}` : "";   // a meet's record counts duals, and one meet can hold several
+      $("#season-sum").innerHTML = games.length ? `<b>${esc(s.season)}</b> · ${plural(games.length, S.game)} on file${s.record ? S.game === "meet" ? ` · ${esc(s.record)} in duals` : ` · ${whole || !/^\d+–\d+/.test(s.record) ? "results" : "season record"} ${esc(s.record)}` : ""}${why ? ` · ${why}` : ""}` : "";   // a meet's record counts duals, and one meet can hold several
       $("#season-sum").hidden = !games.length;
       $("#season-games").innerHTML = games.length ? games.map(pastRow).join("") : `<tr><td colspan="3" class="pg-none">${esc(s.gamesNote || "Game-by-game results for this season aren't on file.")}</td></tr>`;
       /* results (optional): a season's state meets, athlete by athlete —
@@ -1075,7 +1077,7 @@
           <td class="rec">${wlt(r.w, r.l, r.t)}</td>
           <td><div class="bar" title="${(pct(r) * 100).toFixed(0)}%${TIES ? " (ties count as half a win)" : ""}"><i style="width:${pct(r) * 100}%"></i></div></td>
           <td>${r.f.toFixed(1)}–${r.a.toFixed(1)}</td>
-          <td>${esc(r.last.res)} ${r.last.us}–${r.last.them}, ${esc(fmt(r.last.date + "T12:00", { month: "short", day: "numeric", year: "numeric" }))}</td>
+          <td>${esc(r.last.res)} ${r.last.us}–${r.last.them}, ${esc(r.last.date.length === 10 ? fmt(r.last.date + "T12:00", { month: "short", day: "numeric", year: "numeric" }) : r.last.date.slice(0, 4))}</td>
         </tr>`).join("");
       hide(h2h, !rows.length);
       const seasons = [...new Set(games.map((g) => g.season))].sort();

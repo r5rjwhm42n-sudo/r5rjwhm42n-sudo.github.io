@@ -81,7 +81,7 @@ const TEAMS = {
     },
     staff: [["Head coach", "Jabari Clarke", "Fourth season"], ["Assistant coach", "Jared McCarron"], ["JV coach", "Jani Mired"], ["Freshman coach", "Peter Spiros"]],
     about: [
-      "Danvers boys basketball has won seven Northeastern Conference titles and three state championships. All three state titles came in a four-year run under coach John Walsh: Division 3 in 2012 and 2013, then Division 2 in 2015, when the Falcons went 27–0.",
+      "Danvers boys basketball has won eight Northeastern Conference titles and three state championships. All three state titles came in a four-year run under coach John Walsh: Division 3 in 2012 and 2013, then Division 2 in 2015, when the Falcons went 27–0.",
       "The Falcons play their home games in the Danvers High School Field House and face Northeastern Conference rivals Beverly, Peabody, Marblehead, Masconomet, Gloucester, Salem, Saugus, Swampscott and Winthrop.",
       "Junior guard Matthew McCrea is this winter's captain."
     ],
@@ -403,9 +403,10 @@ const TEAMS = {
         ]
       }
     ],
-    historyIntro: "Seven conference titles, three state championships and a 27–0 season. The seasons and players behind Danvers boys basketball.",
+    pastIntro: "Past winters, game by game, with each season's record, captains and honors. The seasons from 2017–18 to 2020–21 aren't listed yet.",
+    historyIntro: "Eight conference titles, three state championships and a 27–0 season. The seasons and players behind Danvers boys basketball.",
     banners: [{ year: 2015, label: "Division 2 State Champions" }, { year: 2013, label: "Division 3 State Champions" }, { year: 2012, label: "Division 3 State Champions" }],
-    necTitles: [1964, 1975, 2012, 2013, 2014, 2015, 2016],
+    necTitles: [1964, 1970, 1975, 2012, 2013, 2014, 2015, 2016],
     historyNote: "",
     historyTile: ["Perfect season", "27–0", "2015 · Division 2 state champions"],
     seasons: [
@@ -419,12 +420,12 @@ const TEAMS = {
       [2019, 10, 11, 0, "Chris Timson", "3rd", "Division 2 North first round as the No. 12 seed: lost 67–58 to No. 5 Gloucester"],
       [2018, 2, 18, 0, "Chris Timson", "", ""],
       [2017, 3, 17, 0, "Jahron Giddings", "", ""],
-      [2016, 16, 4, 0, "John Walsh", "NEC Champs", "Division 2 North quarterfinals as the No. 4 seed: beat No. 13 Melrose 49–40, lost 74–62 to No. 12 Brighton"],
+      [2016, 18, 5, 0, "John Walsh", "NEC Champs", "Division 2 North quarterfinals as the No. 4 seed: beat No. 13 Melrose 49–40, lost 74–62 to No. 12 Brighton"],
       [2015, 27, 0, 0, "John Walsh", "NEC Champs", "MIAA Division 2 state champions as the North's No. 1 seed: beat No. 17 Wakefield 69–52, No. 9 Latin Academy 64–48, No. 4 Brighton 65–58 and No. 2 Arlington 50–47 for the North title, then Bishop Feehan 51–40 at TD Garden and Marlborough 52–49 in the final"],
-      [2014, 19, 3, 0, "John Walsh", "NEC Champs", "Division 2 North finalists as the No. 2 seed: beat No. 15 Marblehead 67–49, No. 10 North Andover 56–45 and No. 6 Belmont 62–59, lost 61–50 to No. 1 New Mission"],
-      [2013, 21, 2, 0, "John Walsh", "NEC Champs", "MIAA Division 3 state champions as the North's No. 2 seed: beat No. 15 Greater Lawrence 78–41, No. 7 Minuteman 81–42, No. 3 Whittier 69–51 and No. 4 Wayland 57–52 for the North title, then Martha's Vineyard 50–47 at TD Garden and Smith Academy 66–50 in the final"],
-      [2012, 21, 4, 0, "John Walsh", "NEC Champs", "MIAA Division 3 state champions as the North's No. 2 seed: beat No. 10 Stoneham 64–54, No. 7 Pentucket 65–45, No. 3 Wayland 70–67 and No. 8 Saugus 53–40 for the North title, then Wareham 68–45 at TD Garden and St. Joseph's Central 59–47 in the final"],
-      [2011, 11, 9, 0, "John Walsh", "NEC Champs", "Division 3 North semifinals as the No. 7 seed: beat No. 10 Greater Lowell 62–47 and No. 2 Wayland 50–46, lost 52–35 to No. 3 Watertown"],
+      [2014, 20, 3, 0, "John Walsh", "NEC Champs", "Division 2 North finalists as the No. 2 seed: beat No. 15 Marblehead 67–49, No. 10 North Andover 56–45 and No. 6 Belmont 62–59, lost 61–50 to No. 1 New Mission"],
+      [2013, 24, 2, 0, "John Walsh", "NEC Champs", "MIAA Division 3 state champions as the North's No. 2 seed: beat No. 15 Greater Lawrence 78–41, No. 7 Minuteman 81–42, No. 3 Whittier 69–51 and No. 4 Wayland 57–52 for the North title, then Martha's Vineyard 50–47 at TD Garden and Smith Academy 66–50 in the final"],
+      [2012, 21, 4, 0, "John Walsh", "NEC Champs", "MIAA Division 3 state champions as the North's No. 2 seed: beat No. 7 Pentucket 65–45, No. 3 Wayland 70–67 and No. 8 Saugus 53–40 for the North title, then Wareham 68–45 at TD Garden and St. Joseph's Central 59–47 in the final"],
+      [2011, 13, 10, 0, "John Walsh", "", "Division 3 North semifinals as the No. 7 seed: beat No. 10 Greater Lowell 62–47 and No. 2 Wayland 50–46, lost 52–35 to No. 3 Watertown"],
       [2010, 9, 10, 0, "Peter Sklars", "", ""],
       [2009, 2, 18, 0, "Peter Sklars", "", ""],
       [2008, 2, 18, 0, "Mark Malley", "", ""],
@@ -459,9 +460,10 @@ const TEAMS = {
       { year: 2025, captains: "Kevin Ahearn, Zach Calabro, Connor DiTomaso", allLeague: "", note: "NEC Dunn Division All-Star: Kyle Sillars" },
       { year: 2024, captains: "Logan Metivier, Luke Metivier and Michal Kazprzak", allLeague: "", note: "" },
       { year: 2019, captains: "", allLeague: "Justin DiTomaso", note: "Salem News all-star: Justin DiTomaso (15.5 points and 8 rebounds a game); Chris Timson: Salem News Coach of the Year" },
+      { year: 2017, captains: "Tahg Coakley, Kieran Moriarty", allLeague: "", note: "" },
       { year: 2016, captains: "Devonn Allen, Tre Crittendon, Rashad Francois", allLeague: "Devonn Allen, Rashad Francois", note: "Salem News all-stars: Devonn Allen, Tre Crittendon" },
-      { year: 2015, captains: "Devonn Allen, Vinny Clifford, Devan Harris, Peter Merry", allLeague: "Peter Merry NEC Player of the Year, Vinny Clifford, Devan Harris", note: "NEC all-stars: Devonn Allen, Rashad Francois, Mike Nestor; John Walsh: Boston Globe Coach of the Year" },
-      { year: 2014, captains: "Kieran Beck, Mark McCarthy, Peter Merry, Vinny Clifford", allLeague: "Devan Harris (co-Player of the Year)", note: "Devan Harris: Salem News Player of the Year (18.9 points and 10.4 rebounds a game). NEC all-stars: Kieran Beck, Mark McCarthy, Peter Merry; Salem News all-stars: Devonn Allen, Mark McCarthy, Peter Merry" },
+      { year: 2015, captains: "Devonn Allen, Vinny Clifford, Devan Harris, Peter Merry", allLeague: "Peter Merry NEC Player of the Year, Vinny Clifford, Devan Harris", note: "Devan Harris: Boston Globe All-Scholastic (19.9 points and 10.3 rebounds a game). NEC all-stars: Devonn Allen, Rashad Francois, Mike Nestor; John Walsh: Boston Globe Division 2 Coach of the Year" },
+      { year: 2014, captains: "Kieran Beck, Mark McCarthy, Peter Merry, Vinny Clifford", allLeague: "Devan Harris (co-Player of the Year)", note: "Devan Harris: Boston Globe All-Scholastic and Salem News Player of the Year (18.9 points and 10.4 rebounds a game). NEC all-stars: Kieran Beck, Mark McCarthy, Peter Merry; Salem News all-stars: Devonn Allen, Mark McCarthy, Peter Merry" },
       { year: 2013, captains: "Eric Martin, Nick McKenna, Nick Bates, Dan Connors", allLeague: "", note: "Eric Martin: NEC MVP and Boston Globe All-Scholastic. NEC all-stars: Nicholas Bates, Vincent Clifford, Dan Connors, Eric Martin, Nicholas McKenna" },
       { year: 2012, captains: "George Merry, Jon Amico, Eric Martin", allLeague: "", note: "George Merry: Boston Globe All-Scholastic (15.3 points, 11 rebounds and 8 blocks a game; 19.5 points a game in the tournament). John Walsh: Boston Globe Coach of the Year. NEC all-stars: Nick Bates, Eric Martin, Nick McKenna, George Merry" },
       { year: 2011, captains: "Cormick Powers, Sean Mahegan", allLeague: "", note: "" },
@@ -497,7 +499,7 @@ const TEAMS = {
       {
         name: "Peter Merry",
         role: "Class of 2015 · NEC Player of the Year",
-        bio: "A two-year captain, Merry was the Northeastern Conference Player of the Year in 2015, when Danvers finished 27–0 and won the Division 2 state title.",
+        bio: "A two-year captain, Merry was the Northeastern Conference Player of the Year in 2015, when Danvers finished 27–0 and won the Division 2 state title. The 6-foot-10 center blocked more than 100 shots that winter and had 36 points, 12 rebounds and six blocks against Lynn Classical.",
         tags: ["NEC Player of the Year", "Captain 2014, 2015", "27–0 state champions"]
       },
       {
@@ -515,8 +517,8 @@ const TEAMS = {
       {
         name: "George Merry",
         role: "Captain 2012 · Globe All-Scholastic",
-        bio: "Averaged 15.3 points, 11 rebounds and 8 blocks for the first state championship team in 2011–12. Merry raised the scoring to 19.5 points a game in the tournament and blocked six shots in the final.",
-        tags: ["2012 state champion", "8 blocks a game", "All-Scholastic"]
+        bio: "Averaged 15.3 points, 11 rebounds and 8 blocks for the first state championship team in 2011–12. Merry raised the scoring to 19.5 points a game in the tournament and blocked six shots in the final. A win at Revere brought a 40-point, 24-rebound game.",
+        tags: ["2012 state champion", "8 blocks a game", "40 points in a game"]
       },
       {
         name: "Eric Martin",
@@ -526,22 +528,30 @@ const TEAMS = {
       },
       {
         name: "Devan Harris",
-        role: "2014, 2015 · NEC co-MVP",
-        bio: "The conference co-Player of the Year and Salem News Player of the Year in 2014, when Harris averaged 18.9 points and 10.4 rebounds, then 23.7 and 14.5 in the tournament. A captain of the 27–0 team a year later, Harris led Danvers with 12 points in the 2015 state final and made four free throws in the last 30 seconds.",
+        role: "2014, 2015 · 2× Globe All-Scholastic",
+        bio: "The conference co-Player of the Year and Salem News Player of the Year in 2014, when Harris averaged 18.9 points and 10.4 rebounds, then 23.7 and 14.5 in the tournament. A captain of the 27–0 team a year later, Harris averaged 19.9 points, led Danvers with 12 in the state final and made four free throws in the last 23 seconds. Only Ed Gieras had scored more points for Danvers.",
         tags: ["NEC co-MVP 2014", "Captain 2015", "27–0 state champion"]
+      },
+      {
+        name: "Vinny Clifford",
+        role: "Class of 2015 · Captain",
+        bio: "The shooter of the championship years. Clifford made eight three-pointers in a game twice, at St. Mary's in 2013 and at Lynn English in 2015, and seven in a 2013 tournament game. A starter for the 2013 state champions and an all-conference captain of the 27–0 team.",
+        tags: ["8 threes in a game", "2× state champion", "All-conference 2015"]
       }
     ],
     records: { Career: { Points: [["Ed Gieras", "1,024", "Class of 1975"]] }, "Single Game": { Points: [["Ed Gieras", "45", ""]] } },
     milestones: [
-      { year: "1964", text: "First Northeastern Conference championship." },
+      { year: "1964", text: "First Northeastern Conference championship, in John McGrath's first season as coach. Jeff Ryback, a 6-foot-2 forward, leads the team." },
       { year: "1966", text: "Len Elwin averages 19 points a game and becomes the first Danvers player named to the Boston Record American's All-Scholastic team." },
+      { year: "1970", text: "A 14–2 season and a second NEC championship, with Lon Cohen, Jay Veilleux and Dana White." },
+      { year: "1973", text: "Dana Skinner is the first Danvers basketball player named a Boston Globe All-Scholastic." },
       { year: "1975", text: "Ed Gieras, the program's only 1,000-point scorer, captains the Falcons to a 16–6 season and the NEC title." },
       { year: "2011", text: "In John Walsh's first season the No. 7 Falcons upset No. 2 Wayland 50–46, on a late free throw from sophomore Eric Martin, and reach the Division 3 North semifinals. It was their first tournament trip since 2005." },
       { year: "2012", text: "First state championship: the Falcons go 21–4, the first 20-win season in program history, beat Wareham 68–45 at TD Garden and St. Joseph's Central 59–47 in Worcester. Nick McKenna scores 18 in the final, Dan Connors 17, and George Merry blocks six shots. Merry is a Boston Globe All-Scholastic and John Walsh the Globe's Coach of the Year." },
-      { year: "2013", text: "Back-to-back. The Falcons win their first three North games by 18 points or more, then beat Wayland 57–52 for the North title at the Tsongas Center, Martha's Vineyard 50–47 at TD Garden and Smith Academy 66–50 in the final, with Nick McKenna scoring 20. Eric Martin, the NEC MVP, is a Boston Globe All-Scholastic." },
-      { year: "2014", text: "Up in Division 2, the Falcons reach the North final at the Tsongas Center and fall to New Mission, 61–50. Devan Harris scores 25." },
-      { year: "2015", text: "A perfect 27–0 and the Division 2 state championship: Arlington 50–47 for the North title, Bishop Feehan 51–40 at TD Garden and Marlborough 52–49 in the final. Peter Merry is the NEC Player of the Year and John Walsh the Globe's Coach of the Year." },
-      { year: "2016", text: "A 16–4 season brings a fifth straight NEC championship on the school's list." },
+      { year: "2013", text: "Back-to-back, in a 24–2 season. The Falcons start 18–0 and spend two weeks at No. 1 in the Globe poll. They win their first three North games by 18 points or more, then beat Wayland 57–52 for the North title at the Tsongas Center, Martha's Vineyard 50–47 at TD Garden and Smith Academy 66–50 in the final, with Nick McKenna scoring 20. Eric Martin, the NEC MVP, is a Boston Globe All-Scholastic." },
+      { year: "2014", text: "Up in Division 2 with one regular back from the title team, the Falcons go 20–3, reach the North final at the Tsongas Center and fall to New Mission, 61–50. Devan Harris, who scores 25, is the co-Player of the Year in the NEC." },
+      { year: "2015", text: "A perfect 27–0 and the Division 2 state championship. The regular season survives a 79–78 night at Lynn English, won on a Devan Harris free throw after time ran out. Then the tournament: Arlington 50–47 for the North title, Bishop Feehan 51–40 at TD Garden and Marlborough 52–49 in the final. Peter Merry is the NEC Player of the Year and John Walsh the Globe's Division 2 Coach of the Year." },
+      { year: "2016", text: "An 18–5 season brings a fifth straight NEC championship, won in the Large Division in the Falcons' first year there. A 30-game home winning streak that began in 2014 ends in the state tournament. John Walsh steps down that year with a 123–24 record." },
       { year: "2023", text: "Jabari Clarke takes over as head coach for the 2023–24 season." }
     ],
     videos: [
@@ -702,6 +712,7 @@ const TEAMS = {
       { kind: "Instagram", title: "@danversfalconsathletics", text: "The Danvers High School athletic department's Instagram: game days, results and photos for every team.", url: "https://www.instagram.com/danversfalconsathletics/", go: "Instagram" }
     ],
     news: [
+      { date: "2026", title: "Gary Larrabee, a local sportswriting legend, fondly remembered", blurb: "Phil Stacey's column on the Salem News sportswriter who played basketball for Danvers High in the 1960s.", source: "Salem News", url: "https://www.salemnews.com/sports/phil-stacey-column-one-of-a-kind-golf-scribe-and-local-sportswriting-legend-larrabee-fondly/article_f1779781-e5c4-46d7-aa9a-817668e7eb04.html" },
       { date: "2025", title: "Clifford reflects on Danvers' three state hoop titles", blurb: "Vinny Clifford looks back a decade later at the championship seasons of 2012, 2013 and 2015.", source: "Salem News", url: "https://www.salemnews.com/sports/the-danvers-dynasty-clifford-reflects-on-falcons-three-state-hoop-titles-a-decade-ago/article_1f667ed4-ff5e-11ef-a377-d7d8008a6423.html" },
       { date: "2020", title: "Looking back at the Danvers dynasty", blurb: "Gary Larrabee's eight-part history of the John Walsh era, from the first tournament wins to 27–0.", source: "Salem News", url: "https://www.salemnews.com/sports/danvers-dynasty-retrospective-looking-back-at-the-walsh-era-five-years-later/collection_1f51ea50-8272-11ea-9af5-036423fa4976.html" },
       { date: "2020", title: "The road to a perfect regular season", blurb: "Part six of the series: the 2014–15 Falcons go unbeaten all winter.", source: "Salem News", url: "https://www.salemnews.com/sports/danvers-dynasty-retrospective-part-six-the-road-to-a-perfect-regular-season/article_ce8c7228-7e86-11ea-a98a-b74a0119f2ab.html" },
@@ -1096,6 +1107,7 @@ const TEAMS = {
         ]
       }
     ],
+    pastIntro: "Past winters, game by game, with each season's record, captains and honors. 2015–16 and the seasons from 2017–18 to 2020–21 aren't listed yet.",
     historyIntro: "Five conference titles, four 1,000-point scorers and a school-record 19–2 season in 2026. The seasons and players behind Danvers girls basketball.",
     banners: [],
     necTitles: [2010, 2011, 2018, 2019, 2026],
@@ -1145,7 +1157,7 @@ const TEAMS = {
       { year: 2021, captains: "Julia Vaillancourt, Gabby Chisholm", allLeague: "", note: "Salem News all-stars: Gabby Chisholm, Julia Vaillancourt (14 points and 6 rebounds a game); honorable mention: Eliana Anderson, Reese Pszenny, Kristina Yebba" },
       { year: 2020, captains: "Cheyenne Nessinger, Maddie Montanari", allLeague: "Cheyenne Nessinger", note: "Salem News all-star: Cheyenne Nessinger (304 points, 157 rebounds, 65 blocks)" },
       { year: 2019, captains: "Hailey Chisholm, Ava Lanning", allLeague: "Autumn James", note: "NEC all-stars: Gabby Chisholm, Hailey Chisholm, Maddie Montanari; Pat Veilleux: NEC Coach of the Year" },
-      { year: 2018, captains: "Siobhan Moriarty, Sarah Unczur, Lilly Montanari", allLeague: "Sarah Unczur", note: "NEC all-stars: Elizabeth Montanari, Siobhan Moriarty, Lydia Runnals" },
+      { year: 2018, captains: "Siobhan Moriarty, Sarah Unczur, Lilly Montanari", allLeague: "Sarah Unczur", note: "NEC all-stars: Elizabeth Montanari, Siobhan Moriarty, Lydia Runnals. Runnals also won the 2018 Salem News Student-Athlete Award" },
       { year: 2017, captains: "Elena Clifford, Julia McNulty, Nicole White", allLeague: "Nicole White", note: "" },
       { year: 2016, captains: "Hannah Llewellyn, Devan Walsh", allLeague: "", note: "" },
       { year: 2015, captains: "", allLeague: "", note: "NEC all-stars: Devan Walsh, Nicole White" },
