@@ -154,7 +154,7 @@ const TEAMS = {
         site: "Dorothy Talbot Rink, Gloucester",
         result: "L", us: null, them: null,
         resultNote: "Final score to come",
-        summary: "Gloucester beat the Falcons in the tournament championship at Talbot Rink. Jackson Harnish had two goals and an assist for the Fishermen. The Falcons reached the final with a 3–0 win over Marblehead.",
+        summary: "Gloucester beat the Falcons in the tournament championship at Talbot Rink. The Falcons reached the final with a 3–0 win over Marblehead.",
         sources: [{ label: "Boston Globe", url: "https://www.bostonglobe.com/sports/high-schools/story/?sport=boys-hockey&id=20261227-1-danvers-gloucester" }],
         spotlight: { kicker: "Championship game", blurb: "Danvers and Gloucester play for the Cape Ann Savings Bank Holiday Tournament title at Talbot Rink." },
         tournament: true,
