@@ -1,0 +1,100 @@
+/* The stat book — shared by the fall and winter team sites, on the history page.
+   1. Season Leaders: each site's js/leaders.js sets window.STAT_LEADERS (one set, or one per team for sites with girls
+      and boys), a list of tables picked with a row of buttons. A stats table: { cols: ["G", "A"], rows: [[season, name, …]] },
+      where "" is a number that isn't on file. A big-games table: { games: [[date, name, the line, the game]] }.
+   2. Team Stats: every season with all of its games on file, worked out from the games themselves, this season's included.
+      window.STAT_TEAM sets the sport's words. Nothing here is typed in by hand.
+   Load it after the site's own scripts and after pastgames.js. */
+(function () {
+  const anchor = document.getElementById("records");
+  if (!anchor) return;
+  const team = document.body.dataset.team;
+  const pick = (x) => (!x ? null : x.tables || x.scored ? x : x[team] || null);
+  const L = pick(window.STAT_LEADERS), C = pick(window.STAT_TEAM);
+  const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const years = anchor.closest("section");   // the Year by Year table
+  const TOP = 12;
+
+  /* ---------- Season Leaders ---------- */
+  if (L && L.tables.length) {
+    years.insertAdjacentHTML("beforebegin", `<section class="block" id="season-leaders"><div class="wrap">
+  <div class="section-head"><h2>Season Leaders</h2></div>
+  <p class="sub">${esc(L.sub || "The top player numbers on file, season by season.")}</p>
+  ${L.tables.length > 1 ? `<div class="filters" role="group" aria-label="Choose a table">${L.tables.map((t, i) => `<button class="chip" type="button" aria-pressed="${i === 0}" data-i="${i}">${esc(t.name)}</button>`).join("")}</div>` : ""}
+  <div class="card table-scroll" id="sl-table"></div>
+  <button class="chip show-more" type="button" id="sl-more" hidden></button>
+  <p class="sub fine" id="sl-note"></p>
+</div></section>`);
+    const sec = document.getElementById("season-leaders");
+    const draw = (t) => {
+      const older = (i) => (i >= TOP ? ' class="older" hidden' : "");
+      const n = (t.games || t.rows).length;
+      sec.querySelector("#sl-table").innerHTML = t.games
+        ? `<table class="records sb-games"><caption class="vh">${esc(t.name)}</caption><thead><tr><th>Player</th><th>The line</th><th>Game</th></tr></thead><tbody>${t.games.map(([when, name, line, game], i) => `<tr${older(i)}>
+      <th scope="row">${esc(name)}</th><td>${esc(line)}</td><td>${esc(game)}<small>${esc(when)}</small></td></tr>`).join("")}</tbody></table>`
+        : `<table class="records sb-stats"><caption class="vh">${esc(t.name)}, by season</caption><thead><tr><th>Season</th><th>Player</th>${t.cols.map((c) => { const [short, long] = [].concat(c); return `<th class="n">${long ? `<abbr title="${esc(long)}">${esc(short)}</abbr>` : esc(short)}</th>`; }).join("")}</tr></thead><tbody>${t.rows.map(([when, name, ...v], i) => `<tr${older(i)}>
+      <td class="yr">${i && t.rows[i - 1][0] === when && i !== TOP ? `<span class="vh">${esc(when)}</span>` : esc(when)}</td><th scope="row">${esc(name)}</th>${t.cols.map((c, j) => `<td class="n">${v[j] === "" || v[j] == null ? '<span class="pg-none">–</span>' : esc(typeof v[j] === "number" ? v[j].toLocaleString("en-US") : v[j])}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
+      sec.querySelector("#sl-note").textContent = t.note || "";
+      const more = sec.querySelector("#sl-more");
+      more.hidden = n <= TOP;
+      more.textContent = `Show all ${n}`;
+    };
+    sec.querySelector("#sl-more").addEventListener("click", (e) => {
+      sec.querySelectorAll("#sl-table .older").forEach((tr) => { tr.hidden = false; });
+      e.currentTarget.hidden = true;
+    });
+    sec.querySelector(".filters")?.addEventListener("click", (e) => {
+      const chip = e.target.closest(".chip");
+      if (!chip) return;
+      sec.querySelectorAll(".filters .chip").forEach((c) => c.setAttribute("aria-pressed", c === chip));
+      draw(L.tables[+chip.dataset.i]);
+    });
+    draw(L.tables[0]);
+  }
+
+  /* ---------- Team Stats ---------- */
+  if (!C) return;
+  const row = ([date, home, opp, , res, us, them]) => ({ date, home, opp, res, us, them });
+  const live = (list) => (list || []).filter((g) => !g.scrimmage && g.result).map((g) => ({ date: g.date.slice(0, 10), home: g.neutral ? null : g.home ? 1 : 0, opp: g.opponent, res: g.result, us: g.us, them: g.them }));
+  const total = (rec) => (String(rec || "").match(/\d+/g) || []).slice(0, 3).reduce((n, x) => n + +x, 0);
+  const seasons = [];
+  if (C.now) seasons.push({ season: C.now.season, games: live(C.now.schedule), so: C.now.live });
+  if (C.past) { for (const p of C.past) if (!(C.skip || []).includes(p.season)) seasons.push({ season: p.season, games: (p.games || []).map(row), of: total(p.record) }); }
+  else if (window.PAST_GAMES) {
+    const P = window.PAST_GAMES, D = P.seasons ? P : P[team];
+    for (const y of Object.keys(D.seasons).sort((a, b) => b - a)) if (!(C.skip || []).includes(y)) seasons.push({ season: y, games: D.seasons[y].rows.map(row), of: total(D.seasons[y].record) });
+  }
+  const tie = seasons.some((s) => s.games.some((g) => g.res === "T"));
+  const wlt = (gs) => { const n = (r) => gs.filter((g) => g.res === r).length; return `${n("W")}–${n("L")}${tie ? `–${n("T")}` : ""}`; };
+  const avg = (gs, k) => (gs.reduce((n, g) => n + g[k], 0) / gs.length).toFixed(1);
+  const rows = seasons.map((s) => {
+    const all = s.games.filter((g) => /^[WLT]$/.test(g.res || ""));
+    const gs = all.filter((g) => typeof g.us === "number" && typeof g.them === "number");
+    if (!gs.length || gs.length < all.length || (s.of && gs.length < s.of) || gs.some((g) => g.date.length < 10)) return null;   // a season with a game or a score missing is left out
+    let best = 0, run = 0;
+    for (const g of [...gs].sort((a, b) => a.date.localeCompare(b.date))) { run = g.res === "W" ? run + 1 : 0; best = Math.max(best, run); }
+    const wins = gs.filter((g) => g.res === "W").sort((a, b) => (b.us - b.them) - (a.us - a.them) || b.us - a.us);
+    return { season: s.season, so: s.so, cells: [
+      ["Record", wlt(gs)], [C.scored[0], avg(gs, "us")], [C.scored[1], avg(gs, "them")],
+      ["Home", wlt(gs.filter((g) => g.home === 1))], ["Away", wlt(gs.filter((g) => g.home === 0))],
+      ["Best run", best ? `${best} win${best === 1 ? "" : "s"}` : "–"], [C.extra[0], C.extra[1](gs)],
+      ["Biggest win", wins.length ? `${wins[0].us}–${wins[0].them}` : "–", wins.length ? wins[0].opp : ""]
+    ] };
+  }).filter(Boolean);
+  if (rows.length < 2) return;
+  const SHOWN = 6;
+  years.insertAdjacentHTML("afterend", `<section class="block" id="team-stats"><div class="wrap">
+  <div class="section-head"><h2>Team Stats</h2></div>
+  <p class="sub">How each season adds up${C.unit ? `, with ${esc(C.unit)}` : ""}.</p>
+  <div class="card table-scroll"><table class="records sb-team">
+    <thead><tr><th>Season</th>${rows[0].cells.map(([k]) => `<th>${esc(k)}</th>`).join("")}</tr></thead>
+    <tbody>${rows.map((r, i) => `<tr${i >= SHOWN ? ' class="older" hidden' : ""}><th scope="row" class="yr">${esc(r.season)}${r.so ? "<small>So far</small>" : ""}</th>${r.cells.map(([k, v, sub]) => `<td data-label="${esc(k)}">${esc(v)}${sub ? `<small>${esc(sub).replace(/\//g, "/<wbr>")}</small>` : ""}</td>`).join("")}</tr>`).join("")}</tbody>
+  </table></div>
+  <button class="chip show-more" type="button" id="ts-more"${rows.length > SHOWN ? "" : " hidden"}>Show all ${rows.length} seasons</button>
+  <p class="sub fine">${esc([C.note, "Only seasons with every game and score on file are listed, and tournament games count. Neutral-site games count in the record but not as home or away."].filter(Boolean).join(" "))}</p>
+</div></section>`);
+  document.getElementById("ts-more").addEventListener("click", (e) => {
+    document.querySelectorAll("#team-stats .older").forEach((tr) => { tr.hidden = false; });
+    e.currentTarget.hidden = true;
+  });
+})();

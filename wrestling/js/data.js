@@ -409,7 +409,7 @@ const TEAMS = {
       {
         name: "Max Leete",
         role: "State champion 2018, 2019, 2020",
-        bio: "The program's all-time wins leader with 207, and the holder of the single-season record with 57. Leete won three straight Division 2 titles and three straight All-State titles, moving up a weight class each year: 113, 120 and 126 pounds. A New England championship followed in 2020, and later a conference (EIWA) title at American University.",
+        bio: "The program's all-time wins leader with 207, and the holder of the single-season record with 57. Leete went 52–3 as a freshman and won three straight Division 2 titles and three straight All-State titles, moving up a weight class each year: 113, 120 and 126 pounds. A New England championship followed in 2020, and later a conference (EIWA) title at American University.",
         tags: ["207 career wins", "3 All-State titles", "New England champion 2020"]
       },
       {
@@ -434,7 +434,7 @@ const TEAMS = {
       {
         name: "Adam Guzofski",
         role: "State champion 2024 · Assistant coach",
-        bio: "The Division 3 state champion at 285 pounds in 2024, an All-State qualifier and a team captain. His 36 wins are second on the single-season list. He now coaches the Falcons as an assistant.",
+        bio: "The Division 3 state champion at 285 pounds in 2024, an All-State qualifier and a team captain. Guzofski won 36 matches in one season and now coaches the Falcons as an assistant.",
         tags: ["D3 state champion", "36 wins in a season", "Captain"]
       },
       {
@@ -462,7 +462,7 @@ const TEAMS = {
     records: {
       "Program Records": {
         "Career wins": [["Max Leete", "207", ""], ["Colby Holland", "160", "Class of 2018"]],
-        "Wins in a season": [["Max Leete", "57", ""], ["Adam Guzofski", "36", ""]],
+        "Wins in a season": [["Max Leete", "57", ""], ["Max Leete", "52", "2017–18"], ["Quintin Holland", "41", "2016–17"], ["Colby Holland", "40", "2015–16"], ["Max Leete", "40", "2016–17"]],
         "State titles": [["Colby Holland", "3", "2015 · 2016 · 2017"], ["Max Leete", "3", "2018 · 2019 · 2020"], ["Quintin Holland", "2", "2015 · 2017"], ["Russ Canova", "2", "2019 · 2020"]],
         "Best dual-meet seasons": [["2017–18", "8–0", "Coach Tim Rich · NEC champions"], ["2015–16", "7–0", "Coach Mark DeCiccio · NEC champions"], ["2021–22", "10–1", "Coach Mike Anderson · NEC champions"]]
       }
