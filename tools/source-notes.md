@@ -996,4 +996,6 @@ Still in the data files, but not shown on the pages:
   - Opponents' results in the notes for the next games: Swampscott and Woburn from their MyHockeyLive team sheets; Wakefield, Medfield, Masconomet and Malden Catholic from the Globe scoreboard.
   - Left out because only the Globe has them: Thomas Denton's points for Masconomet, and Savannah Powers' and Aislin Grammer's goals for Woburn.
   - Not posted: Danvers scorers at Saugus, the girls' scorers on Dec. 16 and Dec. 26, wrestling results by weight on Dec. 19, the Dec. 19 diving meet, and individual swimming results on Dec. 23.
-  - Waiting for the site owner: the Globe's football notebook of Oct. 26, 2026 says Colby Medeiros is headed to Hamilton. No second source, so it isn't on the site. A Yahoo story on the Eastern Mass. girls soccer coaches' awards may list Mia St. Pierre as All-State and All-New England; MassLive's 14-player All-New England list doesn't have her.
+  - Waiting for the site owner: the Globe's football notebook of Oct. 26, 2026 says Colby Medeiros is headed to Hamilton. No second source, so it isn't on the site.
+  - Girls soccer honors: the coaches' official 2026 list (emgsca.org/2026-emgsca-awards.html, a Google Doc inside the page) has Mia St. Pierre on the first team and Ali Doucette on the second team, as the site says. Neither is listed as All-State or All-New England.
+  - highschoolsports.masslive.com: its robots.txt turns Claude away, so don't open it. Search snippets only.
