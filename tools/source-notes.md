@@ -1124,3 +1124,8 @@ How it was read: Gary Larrabee's posts on www.garylarrabee.com (first-hand repor
 - Girls 2012–13: the record book has 12–9 and the posts reach 13–8 before the tournament. Not changed; ask the coach. Girls 2016–17 opener at Lynn English: the day isn't given, so only the month shows.
 - Football: the 24–21 win at Beverly is 2017 (Zach Dillon was captain, the team was 5–1 and Matt McCarthy a junior); the 28–14 opener over Masconomet is 2018 (McCarthy a senior). Salem News and MSO search text.
 - Lydia Runnals: 2018 winner on the Salem News Student-Athlete Award's own list of winners.
+
+## Dec. 28, 2026, evening check
+- danversgirlsbasketball.org (the boosters' site; robots.txt allows everything): its varsity schedule matches ours game for game. New from there: Senior Night on Feb. 5, 2027, Tuesday's bracket times in the holiday tournament, and the JV scores. It has no player photos yet.
+- Indoor track, Dec. 10: Marblehead beat Winthrop 70–8 (boys) and 84–2 (girls) in the Marblehead Current, Dec. 28. Those add up to the same totals as the Danvers meets (78 and 86 points); the 56–8 and 71–2 on ArbiterLive don't, so the paper's scores are used.
+- Boys hockey, Dec. 26: the Marblehead Current has the first two goals unassisted in the second period and shots 36–32 for Marblehead. Danvers and the Globe have Foster Bittner with 18 saves, which stays; ask the team which is right.

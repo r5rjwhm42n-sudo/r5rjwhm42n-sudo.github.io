@@ -135,7 +135,7 @@ const TEAMS = {
         us: 3,
         them: 0,
         stats: { "Keegan Crowley": { g: 1 }, "Aiden Hockney": { g: 1 }, "Drew Carlson": { g: 1 }, "Austin Patuto": { a: 1 }, "Foster Bittner": { sv: 18 } },
-        summary: "The Falcons got their first win of the season and reached the tournament final, shutting out Marblehead 3–0 at Talbot Rink. Keegan Crowley, Aiden Hockney and Drew Carlson scored, in that order. Foster Bittner made 18 saves for his first varsity shutout.",
+        summary: "The Falcons got their first win of the season and reached the tournament final, shutting out Marblehead 3–0 at Talbot Rink. After a scoreless first period, Keegan Crowley and Aiden Hockney scored unassisted goals in the second, and Drew Carlson added the third. Foster Bittner made 18 saves for his first varsity shutout.",
         sources: [{ label: "Boston Globe roundup", url: "https://www.bostonglobe.com/2026/12/26/sports/pope-francis-bc-high-frates-classic-boys-hockey/" }, { label: "Danvers hockey on Instagram", url: "https://www.instagram.com/dhs_falconshockey/" }],
         neutral: true,
         tag: "Cape Ann Savings Bank Holiday Tournament",

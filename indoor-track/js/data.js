@@ -114,8 +114,8 @@ const TEAMS = {
         headline: "Falcons split opening tri-meet, move to 1–1",
         unofficial: "Partial, unofficial count: Danvers 48, Winthrop 15 in the 7 individual events with posted results (dual-meet scoring: 5-3-1). Relays and the other events aren't counted yet, so this isn't the final score.",
         summary: "The Falcons lost to Marblehead and beat Winthrop in the season-opening tri-meet at Marblehead, for a 1–1 start. Their event-by-event results are with the Marblehead meet.",
-        notes: ["Scores against Marblehead: Danvers 22–56, Winthrop 8–56. The Danvers–Winthrop score will be added when it's available."],
-        sources: [{ label: "Winthrop's score vs. Marblehead (ArbiterLive)", url: "https://www.arbiterlive.com/Teams/Schedule/9558152?activeEntityId=26112" }]
+        notes: ["Scores against Marblehead: Danvers 22–56, Winthrop 8–70. The Danvers–Winthrop score will be added when it's available."],
+        sources: [{ label: "Winthrop's schedule (ArbiterLive)", url: "https://www.arbiterlive.com/Teams/Schedule/9558152?activeEntityId=26112" }]
       },
       {
         id: 2,
@@ -510,8 +510,8 @@ const TEAMS = {
         headline: "Falcons split opening tri-meet, move to 1–1",
         unofficial: "Partial, unofficial count: Danvers 60, Winthrop 11 in the 8 individual events with posted results (dual-meet scoring: 5-3-1). Relays and the other events aren't counted yet, so this isn't the final score.",
         summary: "The Falcons lost to Marblehead and beat Winthrop in the season-opening tri-meet at Marblehead, for a 1–1 start. Their event-by-event results are with the Marblehead meet.",
-        notes: ["Scores against Marblehead: Danvers 15–71, Winthrop 2–71. The Danvers–Winthrop score will be added when it's available."],
-        sources: [{ label: "Winthrop's score vs. Marblehead (ArbiterLive)", url: "https://www.arbiterlive.com/Teams/Schedule/9563463?activeEntityId=26112" }]
+        notes: ["Scores against Marblehead: Danvers 15–71, Winthrop 2–84. The Danvers–Winthrop score will be added when it's available."],
+        sources: [{ label: "Winthrop's schedule (ArbiterLive)", url: "https://www.arbiterlive.com/Teams/Schedule/9563463?activeEntityId=26112" }]
       },
       {
         id: 2,
