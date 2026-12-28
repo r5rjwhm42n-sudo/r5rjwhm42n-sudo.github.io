@@ -29,6 +29,12 @@ SPELLING = {"Swampcott": "Swampscott"}
 # The Globe has these two in each other's division. Danvers plays Beverly, Marblehead, Masconomet and Peabody
 # twice, and the Winthrop Sun Transcript (Dec. 10, 2026) lists Danvers in the Dunn and Salem in the Lynch.
 DIVISION = {"basketball": {"Danvers": "Dunn", "Salem": "Lynch"}}
+# Finals the Globe has wrong, so its goal totals are off: the headline on its game page, and the goals each team is short.
+# A fix stops by itself once that headline changes. Remove it then.
+GAME = "https://www.bostonglobe.com/partners/data-high-school-sports-services/prd/{}/story/{}.js"
+FIXES = {
+    "boys-hockey": [("boys-hockey/20261227-1-danvers-gloucester", "Gloucester 4, Danvers 0", {"Gloucester": 2, "Danvers": 1})],   # it was 6-1
+}
 HEAD = """/* Conference standings on the basketball and hockey pages.
    Written by tools/standings.py. Don't edit by hand: run python3 tools/standings.py
    Each row: team, league record, overall record, scored, allowed (per game in basketball, total in hockey). */
@@ -60,10 +66,25 @@ def move(groups, where):
         g["rows"].sort(key=lambda r: (-pct(r[1]), -pct(r[2])))
 
 
-def load(sport, league, folder_season, where):
-    req = urllib.request.Request(URL.format(folder_season, sport), headers={"User-Agent": UA})
+def fetch(url):
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
     with urllib.request.urlopen(req, timeout=40) as r:
-        page = r.read().decode("utf-8", "ignore")
+        return r.read().decode("utf-8", "ignore")
+
+
+def fix(groups, sport, folder_season):
+    """Add the goals a wrong Globe final left out: each team's own to its scored, the other team's to its allowed."""
+    rows = {r[0]: r for g in groups for r in g["rows"]}
+    for game, wrong, short in FIXES.get(sport, []):
+        if f">{wrong}<" not in fetch(GAME.format(folder_season, game)):
+            continue
+        for team, n in short.items():
+            other = next(v for t, v in short.items() if t != team)
+            rows[team][3], rows[team][4] = str(int(rows[team][3]) + n), str(int(rows[team][4]) + other)
+
+
+def load(sport, league, folder_season, where):
+    page = fetch(URL.format(folder_season, sport))
     when = re.search(r"update: \w+\.?, (\w+\.? \d+), \d{4}", html.unescape(page))
     groups, on, name = [], False, ""
     for row in re.findall(r"<tr[^>]*>(.*?)</tr>", page, re.S):
@@ -78,6 +99,7 @@ def load(sport, league, folder_season, where):
             if not groups or groups[-1]["name"] != name:
                 groups.append({"name": name, "rows": []})
             groups[-1]["rows"].append([SPELLING.get(c[0], c[0]), c[1], c[2], c[5], c[6]])
+    fix(groups, sport, folder_season)
     if where:
         move(groups, where)
     groups.sort(key=lambda g: not any("Danvers" in r[0] for r in g["rows"]))   # Danvers' division first

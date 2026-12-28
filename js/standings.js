@@ -4,7 +4,7 @@
 window.STANDINGS = {
  "basketball": {
   "boys": {
-   "asOf": "Dec. 27",
+   "asOf": "Dec. 28",
    "groups": [
     {
      "name": "Dunn",
@@ -29,7 +29,7 @@ window.STANDINGS = {
    ]
   },
   "girls": {
-   "asOf": "Dec. 27",
+   "asOf": "Dec. 28",
    "groups": [
     {
      "name": "Dunn",
@@ -56,7 +56,7 @@ window.STANDINGS = {
  },
  "hockey": {
   "boys": {
-   "asOf": "Dec. 27",
+   "asOf": "Dec. 28",
    "groups": [
     {
      "name": "",
@@ -64,8 +64,8 @@ window.STANDINGS = {
       ["Winthrop", "2-0-0", "3-1-0", "11", "7"],
       ["Masconomet", "2-0-0", "2-1-1", "16", "13"],
       ["Saugus", "1-0-0", "4-2-0", "27", "24"],
-      ["Danvers", "1-2-0", "1-4-1", "9", "22"],
-      ["Gloucester", "0-0-0", "3-2-0", "15", "14"],
+      ["Danvers", "1-2-0", "1-4-1", "10", "24"],
+      ["Gloucester", "0-0-0", "3-2-0", "17", "15"],
       ["Swampscott", "0-1-0", "1-2-0", "9", "10"],
       ["Beverly", "0-1-0", "1-3-0", "4", "11"],
       ["Marblehead", "0-2-0", "0-5-0", "5", "20"]
@@ -74,7 +74,7 @@ window.STANDINGS = {
    ]
   },
   "girls": {
-   "asOf": "Dec. 27",
+   "asOf": "Dec. 28",
    "groups": [
     {
      "name": "North",

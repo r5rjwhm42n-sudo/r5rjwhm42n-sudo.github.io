@@ -131,7 +131,7 @@ const TEAMS = {
         notes: ["Nico Ruggieri had 19 points, 8 rebounds and 4 steals for Winthrop"],
         sources: [{ label: "Winthrop Sun Transcript", url: "https://winthroptranscript.com/2026/12/24/annual-david-green-hoop-tournament-is-set-for-dec-28-29/" }, { label: "Box score (MaxPreps)", url: "https://www.maxpreps.com/ma/basketball/game/danvers-vs-winthrop/12-18-2026/?c=52cdb6e6-d31e-4ab7-a1fb-73af2e3d94d1&tab=Stats" }] },
       { id: 5, watch: "https://www.nfhsnetwork.com/events/gloucester-high-school-gloucester-ma/gam7b1933eb35", date: "2026-12-28T16:30", opponent: "Excel Academy", home: false, league: false, site: "Gloucester High School Field House, Gloucester", result: null, neutral: true, tag: "BankGloucester Holiday Tournament",
-        notes: ["First round at Gloucester High; host Gloucester plays Salem Academy at 6 p.m.", "Excel Academy is 3–1 and has won two in a row, 57–49 and 62–37 over the two Pioneer Charter schools"] },
+        notes: ["First round at Gloucester High; host Gloucester plays Salem Academy at 6 p.m.", "Excel Academy won three of its first four games, over East Boston and both Pioneer Charter schools"] },
       {
         id: 6,
         date: "2026-12-29T16:30",

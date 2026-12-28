@@ -159,7 +159,7 @@ const TEAMS = {
         tournament: true,
         neutral: true,
         tag: "Cape Ann Savings Bank Holiday Tournament",
-        notes: ["Danvers beat Marblehead 3–0 in the semifinals", "Gloucester (2–2) beat Medfield 2–1 in overtime on a goal by Jackson Harnish, who also had three goals against Woburn on Dec. 23", "Medfield beat Marblehead 1–0 in the consolation game"]
+        notes: ["Danvers beat Marblehead 3–0 in the semifinals", "Gloucester reached the final by beating Medfield 2–1 in overtime on a goal by Jackson Harnish", "Medfield beat Marblehead 1–0 in the consolation game"]
       },
       { id: 7, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, date: "2026-12-30T12:00", opponent: "Swampscott", mascot: "Big Blue", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null,
         notes: ["Swampscott is 1–2: a 4–1 loss to Masconomet, a 5–2 win over Greater Lowell/Nashoba Tech and a 4–3 loss to Manchester Essex"] },
