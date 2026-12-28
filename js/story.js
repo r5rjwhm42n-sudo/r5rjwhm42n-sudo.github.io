@@ -24,7 +24,7 @@
 
   /* ---------- The season as a list of results ---------- */
   function season() {
-    const vs = (g) => `${g.home ? "vs" : "at"} ${g.opponent}`;
+    const vs = (g) => `${g.home || g.neutral ? "vs" : "at"} ${g.opponent}`;
     if (SPORT === "cross-country") {
       const lines = [["boys", "Boys"], ["girls", "Girls"]].map(([k, label]) => ({
         label,

@@ -69,7 +69,7 @@ const TEAMS = {
     short: "Boys",
     headCoach: "Jabari Clarke",
     heroTitle: "Two straight wins after a 39–31 win at Winthrop",
-    preview: "Tryouts began Monday, Nov. 30. After scrimmages against Mystic Valley on Dec. 7 and at Lynn Tech on Dec. 9, the season opened at Salem Academy's Zach Markowitz Memorial Tournament with losses to Marblehead (58–36) and the host Navigators (53–49). The Falcons got their first win, 50–45 at Essex Tech on Dec. 16, then won 39–31 at Winthrop on Dec. 18 to reach 2–2. Next is Excel Academy on Monday, Dec. 28 at Gloucester High's field house. Jabari Clarke is in his fourth season as coach; Danvers went 9–11 last winter.",
+    preview: "The Falcons are 2–2 and have won two in a row, 50–45 at Essex Tech on Dec. 16 and 39–31 at Winthrop on Dec. 18. They opened at Salem Academy's Zach Markowitz Memorial Tournament with losses to Marblehead (58–36) and the host Navigators (53–49). Next is Excel Academy on Monday, Dec. 28 at Gloucester High's field house. Jabari Clarke is in his fourth season as coach; Danvers went 9–11 last winter.",
     stripTile: ["State titles", 3, "2012 · 2013 · 2015"],
     scheduleNote: "Dates, times and gyms can change.",
     links: {
@@ -144,7 +144,8 @@ const TEAMS = {
         notes: ["If Danvers beats Excel Academy on Monday, this is the championship game at 6 p.m.", "If not, it's the consolation game at 4:30 p.m."],
         neutral: true, tag: "BankGloucester Holiday Tournament"
       },
-      { id: 7, date: "2027-01-04T19:00", opponent: "Masconomet", mascot: "Chieftains", home: false, league: true, site: "Masconomet Regional High School, Boxford", result: null },
+      { id: 7, date: "2027-01-04T19:00", opponent: "Masconomet", mascot: "Chieftains", home: false, league: true, site: "Masconomet Regional High School, Boxford", result: null,
+        notes: ["Masconomet is 4–0, including wins over Gloucester (79–46) and Lynn English (47–39)"] },
       { id: 8, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, spotlight: { kicker: "Home opener", blurb: "The Falcons' first regular-season game at Danvers High this winter, a Northeastern Conference rematch of the Dec. 11 opener with Marblehead." }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gamd8bba79071", date: "2027-01-07T19:00", opponent: "Marblehead", mascot: "Magicians", home: true, league: true, site: "Danvers High School Gym, Danvers", result: null },
       { id: 9, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gama398c40a0c", watchNote: "The stream opens a few minutes before the start.", date: "2027-01-10T13:00", opponent: "Salem Academy", mascot: "Navigators", home: true, league: false, site: "Danvers High School Gym, Danvers", result: null,
         notes: ["Opponent changed from Peabody to Salem Academy", "A rematch of the Dec. 12 game at Salem Academy's tournament"] },
@@ -748,7 +749,8 @@ const TEAMS = {
         notes: ["Day 2 of the holiday tournament at Danvers High", "The opponent depends on Monday's results"],
         sources: [{ label: "The Advocate", url: "https://advocatenews.net/revere/sports/rhs-patriots-sports-roundup-boys-basketball-battles-somerville-to-the-wire-roach-continues-to-make-impact-on-ice" }]
       },
-      { id: 7, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/game6e0c9e927", date: "2027-01-04T18:30", opponent: "Masconomet", mascot: "Chieftains", home: true, league: true, site: "Danvers High School Field House, Danvers", result: null },
+      { id: 7, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/game6e0c9e927", date: "2027-01-04T18:30", opponent: "Masconomet", mascot: "Chieftains", home: true, league: true, site: "Danvers High School Field House, Danvers", result: null,
+        notes: ["Masconomet beat Gloucester 47–35 on Dec. 18"] },
       { id: 8, date: "2027-01-07T18:00", opponent: "Marblehead", mascot: "Magicians", home: false, league: true, site: "Marblehead High School, Marblehead", result: null },
       { id: 9, tickets: { label: "Buy tickets", note: "Wakefield sells tickets online on GoFan.", url: "https://gofan.co/event/7160985?schoolId=MA14553" }, date: "2027-01-11T18:30", opponent: "Wakefield", mascot: "Warriors", home: false, league: false, site: "Wakefield Memorial High School, Wakefield", result: null },
       { id: 10, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gam37d0abff1f", date: "2027-01-13T18:30", opponent: "Melrose", mascot: "Red Hawks", home: true, league: false, site: "Danvers High School, Danvers", result: null },

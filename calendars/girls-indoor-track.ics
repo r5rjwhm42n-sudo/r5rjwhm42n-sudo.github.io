@@ -56,20 +56,6 @@ DESCRIPTION:Northeastern Conference\nFinal: Danvers won (score not posted y
 URL:https://danversfalconsathletics.org/indoor-track/?team=girls#schedule
 END:VEVENT
 BEGIN:VEVENT
-UID:girls-indoor-track-11@danversfalconsathletics.org
-DTSTAMP:20260801T000000Z
-DTSTART;TZID=America/New_York:20261217T163000
-DURATION:PT3H
-SUMMARY:Danvers Girls Indoor Track at Swampscott (L 24–28.5)
-LOCATION:Swampscott High School\, Swampscott
-DESCRIPTION:Northeastern Conference\nFinal: Danvers 24\, Swampscott 28.5\nH
- ost Swampscott won the four-team meet with 28.5 points\, ahead of Masconom
- et with 24.5 and Danvers with 24. The Falcons' event-by-event results are 
- with the Masconomet meet.\nSchedule and results: https://danversfalconsath
- letics.org/indoor-track/?team=girls#schedule
-URL:https://danversfalconsathletics.org/indoor-track/?team=girls#schedule
-END:VEVENT
-BEGIN:VEVENT
 UID:girls-indoor-track-2@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261217T163000

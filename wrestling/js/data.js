@@ -183,7 +183,7 @@ const TEAMS = {
         tag: "Home quad",
         site: "Danvers High School (Vye Gym), Danvers",
         result: null,
-        notes: ["A Saturday-morning quad meet in the Vye Gym at Danvers High: the Falcons wrestle Foxborough, Malden Catholic and one other team"]
+        notes: ["A Saturday-morning quad meet in the Vye Gym at Danvers High: the Falcons wrestle Foxborough, Malden Catholic and one other team", "Malden Catholic beat East Boston 56–24 on Dec. 22. Danvers beat East Boston 60–18 on Dec. 19"]
       },
       { id: 8, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gam1b345ca22c", date: "2027-01-06T17:30", opponent: "Salem", mascot: "Witches", home: true, league: true, site: "Danvers High School (Vye Gym), Danvers", result: null },
       {

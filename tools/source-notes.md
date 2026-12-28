@@ -960,7 +960,7 @@ Still in the data files, but not shown on the pages:
   - Dec. 19 goals and assists: the Globe box score and its Dec. 20 leaders list. It spells the name "Janine Medeiros"; the Salem News has "Jeanine" (used). Confirm with the team.
   - League games: marked on ArbiterLive, and they match the co-op's 2-0 league record on MyHockeyLive.
   - Not found: scorers on Dec. 11 and Dec. 16, and the third goal on Dec. 19.
-- hockey/js/data.js (boys), not found: the second goal against Somerville, all three goals at Saugus, and every goalie's saves. ArbiterLive has the Winthrop game on Dec. 23 (used); MyHockeyLive has it on Jan. 8.
+- hockey/js/data.js (boys), not found: the second goal against Somerville, all three Danvers goals at Saugus, and every goalie's saves. ArbiterLive has the Winthrop game on Dec. 23 (used); MyHockeyLive has it on Jan. 8.
 - soccer/js/data.js (girls), not found: three of the seven goals and the assists at Gloucester on Oct. 28; no goalie saves were published for either team.
 - Checked again on Dec. 22: basketball (21 players) and volleyball (15 players) against the stat pages, every column; football, field hockey and girls hockey against the Globe box scores. No differences.
 - Not reachable from the update sessions: the soccer boosters' site (danversfalconsoccer.com), which has posted goalie saves in past seasons, and the Saugus Advocate's weekly roundups (advocatenews.net).
@@ -989,3 +989,11 @@ Still in the data files, but not shown on the pages:
   - winthroptranscript.com: fine, with ten seconds between pages. It comes out on Thursdays; the Dec. 31 paper should have the Dec. 23 hockey game at Bourque Arena.
 - js/standings.js (tools/standings.py): the Globe has Danvers in the Lynch and Salem in the Dunn for basketball. Danvers plays Beverly, Marblehead, Masconomet and Peabody twice, and the Winthrop paper of Dec. 10 lists the Falcons in the Dunn, so the tool swaps them.
   - Only basketball and hockey have a table. The Globe is missing Danvers results in track, gymnastics, wrestling and swimming.
+- Indoor track, Dec. 17 at Swampscott: the site owner says Danvers was only scored against Masconomet, so the page has one result for the day (boys 22-29, girls 24-24.5). Don't add Swampscott or Salem as opponents. The Globe counts all four teams (boys Swampscott 34, Masconomet 29, Danvers 22, Salem 1; girls Swampscott 28.5, Masconomet 24.5, Danvers 24), so its standings differ from the site's record.
+- Checked again on the evening of Dec. 27, 2026:
+  - Every Danvers and co-op score from Dec. 17 on, in every sport, matches the Globe scoreboard. Basketball leaders match the MaxPreps team pages. MyHockeyLive's scores match too.
+  - Boys hockey at Saugus, Dec. 19: all five Saugus goals (O'Leary 2, Kelley, Morello, Cronin) are from two Advocate stories, as shown by a web search. The stories spell one name two ways (Kelley, Kelly), so the recap names only O'Leary. Danvers' scorers aren't named. One story credits Kelley and Morello with three assists each; not used, since the other doesn't.
+  - Opponents' results in the notes for the next games: Swampscott and Woburn from their MyHockeyLive team sheets; Wakefield, Medfield, Masconomet and Malden Catholic from the Globe scoreboard.
+  - Left out because only the Globe has them: Thomas Denton's points for Masconomet, and Savannah Powers' and Aislin Grammer's goals for Woburn.
+  - Not posted: Danvers scorers at Saugus, the girls' scorers on Dec. 16 and Dec. 26, wrestling results by weight on Dec. 19, the Dec. 19 diving meet, and individual swimming results on Dec. 23.
+  - Waiting for the site owner: the Globe's football notebook of Oct. 26, 2026 says Colby Medeiros is headed to Hamilton. No second source, so it isn't on the site. A Yahoo story on the Eastern Mass. girls soccer coaches' awards may list Mia St. Pierre as All-State and All-New England; MassLive's 14-player All-New England list doesn't have her.
