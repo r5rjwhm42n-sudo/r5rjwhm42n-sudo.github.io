@@ -93,6 +93,7 @@ button { font: inherit; cursor: pointer; color: inherit; }
 .card.lift:hover { transform: translateY(-3px); box-shadow: 0 2px 4px rgba(11, 31, 77, .08), 0 14px 28px rgba(11, 31, 77, .13); border-color: #c3cde2; }
 .grid { display: grid; gap: 18px; }
 .g2 { grid-template-columns: repeat(2, 1fr); }
+.g2 > * { min-width: 0; }
 .g3 { grid-template-columns: repeat(3, 1fr); }
 .g4 { grid-template-columns: repeat(4, 1fr); }
 

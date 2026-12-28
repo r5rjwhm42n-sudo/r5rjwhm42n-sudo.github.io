@@ -428,7 +428,7 @@ const TEAMS = {
       {
         name: "Chris Behen",
         role: "State champion 2015 · Captain 2014",
-        bio: "The Northeastern Conference Wrestler of the Year as a junior captain in 2014. A year later Behen won the state title at 138 pounds on the program's first NEC championship team.",
+        bio: "The Northeastern Conference Wrestler of the Year as a junior captain in 2014. A year later Behen won the state title at 138 pounds on the program's first NEC championship team, and went into that state meet with a 131–25 career record.",
         tags: ["138 lbs.", "NEC Wrestler of the Year"]
       },
       {
@@ -462,7 +462,7 @@ const TEAMS = {
     records: {
       "Program Records": {
         "Career wins": [["Max Leete", "207", ""], ["Colby Holland", "160", "Class of 2018"]],
-        "Wins in a season": [["Max Leete", "57", ""], ["Max Leete", "52", "2017–18"], ["Quintin Holland", "41", "2016–17"], ["Colby Holland", "40", "2015–16"], ["Max Leete", "40", "2016–17"]],
+        "Wins in a season": [["Max Leete", "57", ""]],
         "State titles": [["Colby Holland", "3", "2015 · 2016 · 2017"], ["Max Leete", "3", "2018 · 2019 · 2020"], ["Quintin Holland", "2", "2015 · 2017"], ["Russ Canova", "2", "2019 · 2020"]],
         "Best dual-meet seasons": [["2017–18", "8–0", "Coach Tim Rich · NEC champions"], ["2015–16", "7–0", "Coach Mark DeCiccio · NEC champions"], ["2021–22", "10–1", "Coach Mike Anderson · NEC champions"]]
       }

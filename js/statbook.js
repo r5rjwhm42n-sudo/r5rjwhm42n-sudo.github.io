@@ -1,7 +1,8 @@
 /* The stat book — shared by the fall and winter team sites, on the history page.
    1. Season Leaders: each site's js/leaders.js sets window.STAT_LEADERS (one set, or one per team for sites with girls
       and boys), a list of tables picked with a row of buttons. A stats table: { cols: ["G", "A"], rows: [[season, name, …]] },
-      where "" is a number that isn't known. A big-games table: { games: [[date, name, the line, the game]] }.
+      where "" is a number that isn't known. A big-games table: { games: [[date, name, the line, the game]] }
+      ("line" and "last" rename the headings over the last two).
    2. Team Stats: every season whose games on file add up to its record in Year by Year, worked out from the games
       themselves, this season's included.
       window.STAT_TEAM sets the sport's words. Nothing here is typed in by hand.
@@ -42,7 +43,7 @@
     const sec = document.getElementById("season-leaders");
     const draw = (t) => {
       sec.querySelector("#sl-table").innerHTML = t.games
-        ? `<table class="records sb-games"><caption class="vh">${esc(t.name)}</caption><thead><tr><th>Player</th><th>Stat line</th><th>Game</th></tr></thead><tbody>${t.games.map(([when, name, line, game], i) => `<tr>
+        ? `<table class="records sb-games"><caption class="vh">${esc(t.name)}</caption><thead><tr><th>Player</th><th>${esc(t.line || "Stat line")}</th><th>${esc(t.last || "Game")}</th></tr></thead><tbody>${t.games.map(([when, name, line, game], i) => `<tr>
       <th scope="row">${esc(name)}</th><td>${esc(line)}</td><td>${esc(game)}<small><span class="nw">${esc(when)}</span></small></td></tr>`).join("")}</tbody></table>`
         : `<table class="records sb-stats"><caption class="vh">${esc(t.name)}, by season</caption><thead><tr><th>Season</th><th>Player</th>${t.cols.map((c) => { const [short, long] = [].concat(c); return `<th class="n"${long ? ` aria-label="${esc(long)}"` : ""}>${esc(short)}</th>`; }).join("")}</tr></thead><tbody>${t.rows.map(([when, name, ...v], i) => `<tr>
       <td class="yr">${i && t.rows[i - 1][0] === when ? `<span class="vh">${esc(when)}</span>` : esc(when)}</td><th scope="row">${esc(name)}</th>${t.cols.map((c, j) => `<td class="n${/[a-z].* /i.test(v[j]) ? " w" : ""}">${v[j] === "" || v[j] == null ? '<span class="pg-none">–</span>' : esc(typeof v[j] === "number" ? v[j].toLocaleString("en-US") : v[j])}</td>`).join("")}</tr>`).join("")}</tbody></table>`;

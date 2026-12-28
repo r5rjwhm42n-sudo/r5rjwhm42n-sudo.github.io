@@ -678,7 +678,8 @@ TEAMS["girls"].past.push(...[
     "L",
     53,
     57,
-    "Peabody High School"
+    "Peabody High School",
+    "Gabby Chisholm had a triple-double: 14 points, 10 rebounds and 10 assists."
    ],
    [
     "2022-01-11",

@@ -80,7 +80,7 @@
     [
      "All-around",
      "Allie Taylor",
-     "T-15th",
+     "T-14th",
      "35.350 · vault 8.850 (28th), bars 8.400 (T-19th), beam 8.950 (T-21st), floor 9.150 (T-15th)"
     ],
     [
@@ -255,7 +255,7 @@
     [
      "All-around",
      "Kaylee Wescott",
-     "T-3rd",
+     "T-2nd",
      "38.600 · vault 9.650 (4th), bars 9.575 (3rd), beam 9.600 (2nd), floor 9.775 (2nd)"
     ],
     [
@@ -353,7 +353,7 @@
     ],
     [
      "Vault, floor",
-     "Dee Figueiredo",
+     "DeAnna Figueiredo",
      "—",
      "vault 8.600 (T-60th), floor 9.125 (T-37th)"
     ],
@@ -422,7 +422,7 @@
     ],
     [
      "Bars",
-     "Madison Wescott",
+     "Maddie Wescott",
      "—",
      "bars 8.850 (13th)"
     ],
@@ -467,7 +467,7 @@
      "Vault, floor",
      "Sophia Catinazzo",
      "—",
-     "vault 9.250 (T-16th), floor 8.500 (38th)"
+     "vault 9.250 (T-15th), floor 8.500 (38th)"
     ],
     [
      "Vault, floor",
@@ -480,5 +480,5 @@
  ]
 };
   for (const p of TEAMS.varsity.past) if (R[p.season]) p.results = R[p.season];
-  TEAMS.varsity.records = { "Best scores at the MIAA meets, 2016–2025": {"All-around": [["Kaylee Wescott", "38.725", "North sectional, 2024"], ["Camryn Donovan", "37.250", "State meet, 2025"], ["Maddie Migliero", "36.750", "State meet, 2023"], ["Jessica Mandri", "35.350", "North sectional, 2019"], ["Allie Taylor", "35.350", "North sectional, 2019"]], "Vault": [["Kaylee Wescott", "9.750", "North sectional, 2024"], ["Camryn Donovan", "9.650", "North sectional, 2025"], ["Maddie Migliero", "9.450", "State meet, 2023"], ["Sophia Catinazzo", "9.450", "North sectional, 2025"], ["Caroline Boucher", "9.275", "North sectional, 2019"]], "Bars": [["Kaylee Wescott", "9.650", "North sectional, 2024"], ["Camryn Donovan", "9.600", "State meet, 2023"], ["Maddie Wescott", "9.400", "State meet, 2023"], ["Madison Wescott", "8.850", "North sectional, 2025"], ["Delainy Murphy", "8.700", "State meet, 2025"]], "Beam": [["Kaylee Wescott", "9.700", "North sectional, 2025"], ["Maddie Wescott", "9.575", "North sectional, 2023"], ["Camryn Donovan", "9.500", "North sectional, 2025"], ["Maddie Migliero", "9.450", "State meet, 2023"], ["Jessica Mandri", "9.300", "North sectional, 2020"]], "Floor": [["Kaylee Wescott", "9.875", "North sectional, 2025"], ["Maddie Migliero", "9.675", "North sectional, 2023"], ["Camryn Donovan", "9.650", "North sectional, 2024"], ["Callie Donovan", "9.400", "North sectional, 2024"], ["Jessica Mandri", "9.175", "North sectional, 2019"]]} };
+  TEAMS.varsity.records = { "Best scores at the MIAA meets, 2016–2025": {"All-around": [["Kaylee Wescott", "38.725", "North sectional, 2024"], ["Camryn Donovan", "37.250", "State meet, 2025"], ["Maddie Migliero", "36.750", "State meet, 2023"], ["Jessica Mandri", "35.350", "North sectional, 2019"], ["Allie Taylor", "35.350", "North sectional, 2019"]], "Vault": [["Kaylee Wescott", "9.750", "North sectional, 2024"], ["Camryn Donovan", "9.650", "North sectional, 2025"], ["Maddie Migliero", "9.450", "State meet, 2023"], ["Sophia Catinazzo", "9.450", "North sectional, 2025"], ["Caroline Boucher", "9.275", "North sectional, 2019"]], "Bars": [["Kaylee Wescott", "9.650", "North sectional, 2024"], ["Camryn Donovan", "9.600", "State meet, 2023"], ["Maddie Wescott", "9.400", "State meet, 2023"], ["Delainy Murphy", "8.700", "State meet, 2025"], ["Maddie Migliero", "8.550", "North sectional, 2023"]], "Beam": [["Kaylee Wescott", "9.700", "North sectional, 2025"], ["Maddie Wescott", "9.575", "North sectional, 2023"], ["Camryn Donovan", "9.500", "North sectional, 2025"], ["Maddie Migliero", "9.450", "State meet, 2023"], ["Jessica Mandri", "9.300", "North sectional, 2020"]], "Floor": [["Kaylee Wescott", "9.875", "North sectional, 2025"], ["Maddie Migliero", "9.675", "North sectional, 2023"], ["Camryn Donovan", "9.650", "North sectional, 2024"], ["Callie Donovan", "9.400", "North sectional, 2024"], ["Jessica Mandri", "9.175", "North sectional, 2019"]]} };
 })();

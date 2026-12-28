@@ -329,7 +329,7 @@
     $("#rushing").innerHTML = totals("Rush Yds", (p) => `${count(statOf(p, "Carries"), "carry", "carries")} · ${(statOf(p, "Rush Yds") / statOf(p, "Carries")).toFixed(1)} per carry`, "Rush TD")
       + (typeof RUSHING_NOTE !== "undefined" ? `<p class="sub fine">${esc(RUSHING_NOTE)}</p>` : "");
     $("#receiving").innerHTML = totals("Rec Yds", (p) => `${count(statOf(p, "Rec"), "catch", "catches")} · ${(statOf(p, "Rec Yds") / statOf(p, "Rec")).toFixed(1)} per catch`, "Rec TD") + uncredited();
-    $("#rushing-asof").textContent = `Yards through ${YARDS_THROUGH}`;
+    $("#rushing-asof").textContent = `Yards through ${RUSHING_THROUGH}`;
     $("#receiving-asof").textContent = `Through ${YARDS_THROUGH}`;
     passing();
 

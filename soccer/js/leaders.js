@@ -5,14 +5,15 @@ window.STAT_LEADERS = {
     sub: "Top scorers and goalkeepers, season by season.",
     tables: [
       { name: "Scoring", cols: [["G", "Goals"], ["A", "Assists"], ["Pts", "Points"]],
-        note: "A goal and an assist each count one point.",
+        note: "A goal and an assist each count one point. The 2022 numbers for Eliana Anderson and Olivia St. Pierre are through Nov. 7.",
         rows: [
           ["2024", "Georgia Prouty", 30, 14, 44],
           ["2023", "Georgia Prouty", 26, 26, 52], ["2023", "Olivia St. Pierre", "", 20, ""],
-          ["2022", "Georgia Prouty", 17, 10, 27],
-          ["2021", "Georgia Prouty", 10, 13, 23], ["2021", "Reese Pszenny", 6, "", ""],
+          ["2022", "Georgia Prouty", 17, 10, 27], ["2022", "Eliana Anderson", 12, "", ""], ["2022", "Olivia St. Pierre", "", 13, ""],
+          ["2021", "Arianna Bezanson", 22, 12, 34], ["2021", "Georgia Prouty", 10, 13, 23], ["2021", "Eliana Anderson", 10, 7, 17], ["2021", "Reese Pszenny", 6, "", ""],
           ["2020", "Arianna Bezanson", 22, 6, 28],
-          ["2019", "Abby Cash", "", 20, ""], ["2019", "Riley DiGilio", "", 17, ""],
+          ["2019", "Arianna Bezanson", 20, "", ""], ["2019", "Abby Cash", "", 20, ""], ["2019", "Riley DiGilio", "", 17, ""],
+          ["2018", "Arianna Bezanson", 22, "", ""],
           ["2017", "Hannah Lejeune", 29, "", ""],
           ["2009", "Corey Persson", 42, 13, 55], ["2009", "Brittany Russo", 38, 16, 54],
           ["1999", "Lindsay Williamson", 31, 11, 42]
@@ -38,15 +39,18 @@ window.STAT_LEADERS = {
     ]
   },
   boys: {
-    sub: "The biggest games and top season totals.",
+    sub: "Top season totals and the biggest games.",
     tables: [
+      { name: "Scoring", cols: [["G", "Goals"], ["A", "Assists"], ["Pts", "Points"]],
+        note: "A goal and an assist each count one point. Jay McPherson finished with 68 goals and 60 assists for a career.",
+        rows: [["2021", "Chance Prouty", 8, "", ""], ["2017", "Jay McPherson", 20, 24, 44]] },
+      { name: "Goalkeepers", cols: ["Shutouts"], rows: [["2021", "Sean Ouellette", 7]] },
       { name: "Big Games", games: [
         ["Sept. 17, 2025", "Luca Tirella", "4 goals", "Beat Winthrop 8–5"],
         ["Oct. 17, 2025", "Luca Tirella", "4 goals, 3 of them in the second half", "Beat Salem 6–1"],
         ["Sept. 17, 2025", "Connor DiTomaso", "3 assists", "Beat Winthrop 8–5"],
         ["Oct. 17, 2025", "Gianluca Locilento", "3 assists", "Beat Salem 6–1"]
-      ] },
-      { name: "2021 Leaders", cols: ["Goals", "Shutouts"], rows: [["2021", "Chance Prouty", 8, ""], ["2021", "Sean Ouellette", "", 7]] }
+      ] }
     ]
   }
 };

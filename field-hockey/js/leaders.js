@@ -4,13 +4,14 @@ window.STAT_LEADERS = {
   sub: "Top scorers and goalkeepers, season by season.",
   tables: [
     { name: "Scoring", cols: [["G", "Goals"], ["A", "Assists"], ["Pts", "Points"]],
-      note: "A goal and an assist each count one point.",
+      note: "A goal and an assist each count one point. 2023 is through Nov. 1.",
       rows: [
         ["2025", "Kyla Moroney", 8, 6, 14],
-        ["2022", "Katherine Purcell", 12, 8, 20], ["2022", "Emma Wilichoski", "", "", 17], ["2022", "Bobbi Serino", 10, "", ""],
-        ["2021", "Katherine Purcell", 3, 12, 15],
+        ["2023", "Bobbi Serino", 16, 5, 21], ["2023", "Gabby Griffin-Fetsch", 10, 7, 17],
+        ["2022", "Katherine Purcell", 12, 8, 20], ["2022", "Emma Wilichoski", 11, 6, 17], ["2022", "Bobbi Serino", 10, "", ""],
+        ["2021", "Grace Brinkley", 10, 11, 21], ["2021", "Katherine Purcell", 3, 12, 15], ["2021", "Bobbi Serino", 8, "", ""], ["2021", "Emma Wilichoski", 7, "", ""],
         ["2019", "Emma Thibodeau", 19, 12, 31],
-        ["2018", "Emma Thibodeau", 10, "", ""],
+        ["2018", "Emma Thibodeau", 10, "", ""], ["2018", "Bella Silva", 4, 7, 11],
         ["2004", "Jacki Lapointe", 28, "", ""],
         ["1981", "Nancy Skarmeas", 26, 13, 39],
         ["1980", "Laurie Griffin", 23, "", ""]
@@ -21,7 +22,7 @@ window.STAT_LEADERS = {
         ["2024", "Grace McLaughlin", 124, "", ""],
         ["2023", "Megan McGinnity", 117, "", 10],
         ["2022", "Megan McGinnity", 65, "0.73", ""], ["2022", "Grace McLaughlin", 8, "0.10", 4],
-        ["2021", "Megan McGinnity", 114, "", 12]
+        ["2021", "Megan McGinnity", 114, "0.53", 12]
       ] },
     { name: "Big Games", games: [
       ["Sept. 15, 2026", "Zoie Abell", "4 goals, tying the team record", "Beat Peabody 8–3"],

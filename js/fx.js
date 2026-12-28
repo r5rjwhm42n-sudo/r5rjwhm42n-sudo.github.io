@@ -618,7 +618,7 @@
 
   /* ---------- Long notes: two lines, then "Show more" for the rest ---------- */
   (function notes() {
-    const fold = () => document.querySelectorAll("main p.sub.fine").forEach((el) => {
+    const fold = () => document.querySelectorAll("main p.sub.fine:not(#sl-note)").forEach((el) => {
       if (el.hidden || el.dataset.fxNote === "open") return;
       let btn = el.nextElementSibling?.classList.contains("fx-note-btn") ? el.nextElementSibling : null;
       if (!btn && el.textContent.trim().length < 220) return;

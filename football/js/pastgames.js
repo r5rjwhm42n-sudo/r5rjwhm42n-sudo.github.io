@@ -121,7 +121,7 @@ window.PAST_GAMES = {
 },
 "2024": {
 "record": "5–6",
-"note": "",
+"note": "The Falcons ran for more than 2,000 yards as a team.",
 "rows": [
 [
 "2024-09-06",
@@ -297,7 +297,7 @@ window.PAST_GAMES = {
 "W",
 27,
 14,
-""
+"Owen Gasinowski ran for 135 yards and a touchdown, and caught passes for 70 yards and two more."
 ],
 [
 "2023-10-20",
@@ -357,7 +357,7 @@ window.PAST_GAMES = {
 "W",
 35,
 0,
-"Owen Gasinowski scored five touchdowns."
+"Owen Gasinowski ran for 115 yards and scored five touchdowns, finishing the season with 1,120 yards and 18 touchdowns."
 ]
 ]
 },
@@ -473,7 +473,7 @@ window.PAST_GAMES = {
 "W",
 28,
 0,
-""
+"Owen Gasinowski ran for 191 yards and a touchdown on 32 carries, and Travis Voisine threw three touchdown passes."
 ]
 ]
 },

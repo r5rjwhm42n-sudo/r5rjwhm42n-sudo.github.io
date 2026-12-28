@@ -422,7 +422,7 @@ const TEAMS = {
             "Newburyport Bank Classic · Graf Rink",
             "First round of the Newburyport Bank Classic. Cody Standring made 21 saves for the shutout, Josh Henry scored twice, and Jake Langlais and Gaven Cooper had one each."
           ],
-          ["2025-02-19", 0, "Norwell", "Tournament", "W", 3, 0, "Newburyport Bank Classic championship · Graf Rink", "A second straight shutout won Danvers the Newburyport Bank Classic's Fournier Division."],
+          ["2025-02-19", 0, "Norwell", "Tournament", "W", 3, 0, "Newburyport Bank Classic championship · Graf Rink", "Cody Standring made 18 saves for a second straight shutout and was the tournament MVP as Danvers won the Fournier Division. Colby Medeiros scored the winner in the first period, and Cooper Dunham added two goals."],
           [
             "2025-02-27",
             1,
@@ -451,7 +451,7 @@ const TEAMS = {
           { name: "Seamus Cary", note: "Captain. A hat trick in the 5–2 win at Beverly." },
           { name: "Josh Henry", note: "Captain, NEC All-Conference and a Salem News all-star." },
           { name: "Colby Medeiros", note: "A first-period hat trick in the 3–2 win at Winthrop." },
-          { name: "Cody Standring", note: "A 21-save shutout at Haverhill." }
+          { name: "Cody Standring", note: "MVP of the Newburyport Bank Classic, with shutouts of Haverhill (21 saves) and Norwell (18)." }
         ],
         awards: "Salem News all-stars: Cooper Dunham, Josh Henry"
       },

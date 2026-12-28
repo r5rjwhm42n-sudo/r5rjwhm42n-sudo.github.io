@@ -444,7 +444,9 @@ const SCHEDULE = [
       { q: "4th", play: "Tewksbury: Dominic Curreri 4 run (Teddy Vorreth kick)", score: "7–28" }
     ],
     performers: [
-      { name: "Zach Fultz", line: "46-yd TD run in the 2nd quarter, Danvers' only score" },
+      { name: "Zach Fultz", line: "18 carries, 151 yds, 46-yd TD run · 1 catch, 12 yds" },
+      { name: "Nate Wise", line: "3-of-7 passing for 27 yards" },
+      { name: "Tim Nikiforov", line: "1 catch, 12 yds" },
       { name: "Colby Medeiros", line: "Extra point" }
     ],
     summary: "Danvers' unbeaten season ended in the MIAA Division 4 semifinals, 28–7 to No. 2 Tewksbury at Burlington High School. Tewksbury quarterback Will Harrison completed nine passes for 125 yards and a touchdown and ran for 82 yards and another score. Vinny Lacount returned a blocked punt for the first touchdown, Nick Colametta caught an 11-yard touchdown pass and Dominic Curreri added a 4-yard run.",
@@ -518,15 +520,19 @@ const SCHEDULE = [
 
    NOTE: No official stat sheet is published for 2026. Carries, rushing,
    passing and receiving totals are the newspaper's updated Danvers table
-   before the semifinal (nine games, through Nov. 13). Tim Nikiforov's
+   before the semifinal (nine games, through Nov. 13), plus the paper's
+   semifinal box score of Nov. 20: passing, receiving and Zach Fultz's
+   rushing (18 for 151; the story gives the same 1,198 for the season).
+   The other backs' semifinal carries aren't on file. Tim Nikiforov's
    receiving line adds his 8-yard touchdown catch of Nov. 13, which that
    table leaves out. Touchdown and points totals are complete through all
    11 games, checked against the Boston Globe's scoring summaries.
    Defensive numbers are from game stories, so they're PARTIAL.
    Replace with the team's official numbers when you get them.
    --------------------------------------------------------------------- */
-const YARDS_THROUGH = "Nov. 13";   // the last game counted in the rushing, passing and receiving yards
-const STATS_AS_OF = "Touchdowns and points: all 11 games · yardage: through Nov. 13 · defense: partial";
+const YARDS_THROUGH = "Nov. 20";   // the last game counted in the passing and receiving yards
+const RUSHING_THROUGH = "Nov. 13"; // the same for rushing yards; Zach Fultz's line also counts Nov. 20 (RUSHING_NOTE says so)
+const STATS_AS_OF = "Touchdowns and points: all 11 games · yardage: through Nov. 20, rushing through Nov. 13 · defense: partial";
 
 /* ---------------------------------------------------------------------
    PASSING
@@ -539,7 +545,7 @@ const STATS_AS_OF = "Touchdowns and points: all 11 games · yardage: through Nov
 const PASSING = {
   passer: "Nate Wise",
   seasons: [
-    { year: 2026, comp: 28, att: 38, yds: 460, td: 9, int: 2 },
+    { year: 2026, comp: 31, att: 45, yds: 487, td: 9, int: 4 },
     { year: 2025, comp: 20, att: 38, yds: 403, td: 5 }
   ],
   best: [
@@ -548,25 +554,25 @@ const PASSING = {
     { id: 6, line: "5-for-6", note: "43 yards and a touchdown" }
   ]
 };
-const RUSHING_NOTE = "Zach Fultz ran for 1,120 yards and 16 touchdowns in 2025, so this was his second straight 1,000-yard season.";
+const RUSHING_NOTE = "Zach Fultz's line also counts the Nov. 20 semifinal. Fultz ran for 1,120 yards and 16 touchdowns in 2025, so this was a second straight 1,000-yard season.";
 
 const PLAYERS = [
   { name: "Zach Fultz", num: 9, pos: ["RB", "DB"], grade: "Jr.", captain: false,
-    stats: [["Carries", 158], ["Rush Yds", 1047], ["Rush TD", 16], ["Rec", 3], ["Rec Yds", 71], ["Rec TD", 1], ["Points", 106]],
+    stats: [["Carries", 176], ["Rush Yds", 1198], ["Rush TD", 16], ["Rec", 4], ["Rec Yds", 83], ["Rec TD", 1], ["Points", 106]],
     log: { 1: "14 car, 121 yds, 23-yd TD run", 2: "56 rushing yds, TD runs of 1 and 2 yards", 3: "19 car, 101 yds, 3 TD · 1 catch for 7 yards",
-           5: "125 rushing yds, 2 TD", 6: "15 car, 179 yds, TD runs of 1 and 4 yards", 8: "14 car, 96 yds, 4-yd TD run on the opening drive", 10: "137 rushing yds, 3 TD runs in the 2nd quarter, 22 points", 11: "161 rushing yds · 53-yd game-winning TD catch from Nate Wise with 38 seconds left", 12: "46-yd TD run, Danvers' only score" } },
+           5: "125 rushing yds, 2 TD", 6: "15 car, 179 yds, TD runs of 1 and 4 yards", 8: "14 car, 96 yds, 4-yd TD run on the opening drive", 10: "137 rushing yds, 3 TD runs in the 2nd quarter, 22 points", 11: "161 rushing yds · 53-yd game-winning TD catch from Nate Wise with 38 seconds left", 12: "18 car, 151 yds, 46-yd TD run · 1 catch for 12 yards" } },
   { name: "Jack Houston", num: 5, pos: ["RB", "LB"], grade: "Sr.", captain: true,
-    stats: [["Carries", 126], ["Rush Yds", 801], ["Rush TD", 6], ["Rec", 19], ["Rec Yds", 335], ["Rec TD", 7], ["INT", 2], ["Points", 78]],
+    stats: [["Carries", 126], ["Rush Yds", 801], ["Rush TD", 6], ["Rec", 20], ["Rec Yds", 338], ["Rec TD", 7], ["INT", 2], ["Points", 78]],
     log: { 1: "16 car, 106 yds", 2: "79 rushing yds · 2 catches for 45 yards", 3: "22 car, 136 yds, 2 TD · interception",
            5: "TD catches of 15 and 11 yards from Nate Wise", 6: "59 rushing yds, 2-yd TD run · 11-yard TD catch",
-           7: "187 yards of offense · 32-yd TD run · 2 TD catches from Nate Wise", 8: "15 car, 68 yds · 1 catch for 8 yards", 10: "Go-ahead TD catch in the 4th quarter", 11: "TD runs of 23 and 11 yards · 22-yard TD catch · interception on the final play" } },
+           7: "187 yards of offense · 32-yd TD run · 2 TD catches from Nate Wise", 8: "15 car, 68 yds · 1 catch for 8 yards", 10: "Go-ahead TD catch in the 4th quarter", 11: "TD runs of 23 and 11 yards · 22-yard TD catch · interception on the final play", 12: "1 catch for 3 yards" } },
   { name: "Evan Kaciqi", num: 26, pos: ["RB", "DB"], grade: "So.", captain: false,
     stats: [["Carries", 45], ["Rush Yds", 311], ["Rush TD", 2]],
     log: { 1: "21 car, 114 yds, 1-yd TD run (varsity debut)", 6: "12 car, 111 yds, 25-yd TD run", 8: "3 car, 20 yds" } },
   { name: "Nate Wise", num: 2, pos: ["QB"], grade: "Sr.", captain: true,
-    stats: [["Comp/Att", "28/38"], ["Pass Yds", 460], ["Pass TD", 9], ["INT Thrown", 2], ["Carries", 39], ["Rush Yds", 108], ["Rush TD", 2]],
+    stats: [["Comp/Att", "31/45"], ["Pass Yds", 487], ["Pass TD", 9], ["INT Thrown", 4], ["Carries", 39], ["Rush Yds", 108], ["Rush TD", 2]],
     log: { 1: "3 car, 13 yds · 2-of-4 passing for 29 yards", 3: "5 car, 5 yds · 1-of-2 passing for 7 yards", 5: "120 passing yards (career high), 2 TD",
-           6: "5-of-6 passing for 43 yards, TD", 7: "2 TD passes to Jack Houston · 1-yd TD run", 8: "3 car, 2 yds · 1-of-2 passing for 8 yards", 10: "18-yard go-ahead TD pass to Jack Houston in the 4th quarter", 11: "5-of-5 passing for 110 yards, 3 TD · 1-yd TD run" } },
+           6: "5-of-6 passing for 43 yards, TD", 7: "2 TD passes to Jack Houston · 1-yd TD run", 8: "3 car, 2 yds · 1-of-2 passing for 8 yards", 10: "18-yard go-ahead TD pass to Jack Houston in the 4th quarter", 11: "5-of-5 passing for 110 yards, 3 TD · 1-yd TD run", 12: "3-of-7 passing for 27 yards" } },
   { name: "Colby Medeiros", num: 11, pos: ["K"], grade: "Sr.", captain: true,
     stats: [["FG Made", 5], ["Long FG", 40], ["INT", 1], ["Punt Ret TD", 1]],
     log: { 1: "19-yd FG · extra point", 2: "35-yd FG · 2 extra points · onside kick to open the 2nd half", 3: "36-yd FG · 4 extra points · interception",
@@ -587,8 +593,8 @@ const PLAYERS = [
   { name: "Dylan Kinney", num: 75, pos: ["OL", "DL"], grade: "Sr.", captain: true,
     stats: [], log: { 1: "Started at right guard" } },
   { name: "Tim Nikiforov", num: 3, pos: ["LB"], grade: "So.", captain: false,
-    stats: [["Rec", 2], ["Rec Yds", 29], ["Rec TD", 1], ["Forced Fum", 1]],
-    log: { 1: "1 catch for 21 yards", 5: "Forced a fumble · tipped a pass", 11: "8-yard TD catch" } },
+    stats: [["Rec", 3], ["Rec Yds", 41], ["Rec TD", 1], ["Forced Fum", 1]],
+    log: { 1: "1 catch for 21 yards", 5: "Forced a fumble · tipped a pass", 11: "8-yard TD catch", 12: "1 catch for 12 yards" } },
   { name: "Alexander Mimo", num: 58, pos: ["DL"], grade: "Jr.", captain: false,
     stats: [["Fum Rec", 2]],
     log: { 5: "Fumble recovery", 6: "Fumble recovery on 4th-and-goal at the 7" } },
@@ -824,7 +830,7 @@ const HONORS = [
   { year: 2001, captains: "Chris Horn, Bryan Duggan, Brett Mullen, Daryle Crowley" },
   { year: 2000, captains: "Aaron Larcom" },
   { year: 1999, captains: "Jovan Tyler, Nathaniel Tiplady, Jason Ingemi" },
-  { year: 1998, captains: "Jim Mysliwy, Nate Leung, Pat Negegin", note: "Randy Dinsmore ran for more than 1,000 yards, the single-season school record at the time" },
+  { year: 1998, captains: "Jim Mysliwy, Nate Leung, Pat Negegin", note: "Randy Dinsmore ran for more than 1,000 yards" },
   { year: 1997, captains: "Brian Drozdowicz, Bob Mullen" },
   { year: 1996, captains: "Joey Campbell, P. Martin" },
   { year: 1995, captains: "Matt Haibon, Derel Estella, Matt Newbegin, Steve Crowe" },
@@ -884,13 +890,13 @@ const LEGENDS = [
     bio: "A two-time All-Northeastern Conference quarterback who threw for more than 2,700 yards and 33 touchdowns in his Danvers career — and led the team in rushing, too.",
     tags: ["2× All-NEC QB", "33 TD passes"] },
   { name: "Brian Forster", pos: "Tight End", era: "Early 1980s",
-    bio: "Caught 22 passes for 600 yards and 10 touchdowns as a senior, then helped lead Rhode Island to two NCAA Division I-AA playoff appearances.",
+    bio: "Caught 32 passes for 700 yards and 10 touchdowns as a senior in 1982, then helped lead Rhode Island to two NCAA Division I-AA playoff appearances.",
     tags: ["URI", "10 TD senior year"] },
   { name: "Charlie Vye", pos: "Head coach", era: "1931–1944",
     bio: "Coached the Falcons for 14 seasons, including the unbeaten 9–0–1 team of 1932 and the 9–1 team of 1941, the school's first Northeastern Conference champion. Vye also helped found the conference.",
     tags: ["14 seasons", "1932 unbeaten", "1941 NEC champions"] },
   { name: "Owen Gasinowski", pos: "Running Back / Defensive Back", era: "2021–23",
-    bio: "The conference MVP and a captain on the 2023 team that reached the state Final Four, with a 97-yard touchdown run in a shutout of Beverly. As a junior, Gasinowski led Danvers in rushing, receiving and scoring, with 15 touchdowns before Thanksgiving.",
+    bio: "The conference MVP and a captain on the 2023 team that reached the state Final Four, with 1,120 rushing yards, 18 touchdowns and a 97-yard run in a shutout of Beverly. As a junior, Gasinowski led Danvers in rushing, receiving and scoring, with 15 touchdowns before Thanksgiving.",
     tags: ["2023 NEC MVP", "97-yard touchdown run", "Captain 2023"] },
   { name: "Russ Canova", pos: "Linebacker", era: "2017–19",
     bio: "An All-State linebacker in 2019, with more than 100 tackles that fall and more than 300 for a career. The NEC's Defensive Player of the Year on the 9–2 conference champions, Canova also won two state wrestling titles.",

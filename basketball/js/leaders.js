@@ -10,14 +10,14 @@ window.STAT_LEADERS = {
           ["2025–26", "Kyle Sillars", "14.5", "5", "3.5", "34 threes"],
           ["2024–25", "Kevin Ahearn", "11.6", "", "3.8", ""], ["2024–25", "Kyle Sillars", "11.5", "6", "3.5", "27 threes"],
           ["2022–23", "Deryn Lanphere", "17.6", "10.1", "", ""],
-          ["2021–22", "Quinton Shairs", "", "", "", "31 threes"],
+          ["2021–22", "Aris Xerras", "", "7.5", "", ""], ["2021–22", "Quinton Shairs", "", "", "", "31 threes"],
           ["2020–21", "Jared Berry", "21.6", "6.7", "", "2.6 steals a game"],
           ["2019–20", "Jared Berry", "16.7", "", "", ""], ["2019–20", "Max Beuvelet", "12.8", "11.4", "", ""],
           ["2018–19", "Justin DiTomaso", "15.5", "8.2", "2.5", ""],
           ["2014–15", "Devan Harris", "19.9", "10.3", "", ""],
           ["2013–14", "Devan Harris", "18.9", "10.4", "", ""],
           ["2012–13", "Eric Martin", "", "", "7.9", "4 steals a game"],
-          ["2011–12", "George Merry", "15.3", "11", "", "8 blocks a game"],
+          ["2011–12", "George Merry", "15.3", "11", "", "8 blocks a game, 19.5 points in the tournament"],
           ["1965–66", "Len Elwin", "19", "", "", ""]
         ] },
       { name: "Big Games", games: [
@@ -50,8 +50,8 @@ window.STAT_LEADERS = {
         rows: [
           ["2025–26", "Angie Djoko", "16.8", "11.3", "", ""],
           ["2024–25", "Angie Djoko", "15.4", "11.2", "", ""], ["2024–25", "Annabel Boyd", "6.7", "", "4.2", ""],
-          ["2021–22", "Kristina Yebba", "10.1", "", "", "20 threes"], ["2021–22", "Gabby Chisholm", "", "", "4.5", "4.1 steals a game"],
-          ["2019–20", "Cheyenne Nessinger", "", "", "", "304 points, 157 rebounds"],
+          ["2021–22", "Kristina Yebba", "10.1", "", "", "20 threes"], ["2021–22", "Gabby Chisholm", "", "", "4.5", "4.1 steals a game; 67 assists and 61 steals in all"],
+          ["2019–20", "Cheyenne Nessinger", "", "", "", "304 points, 157 rebounds, 65 blocks"],
           ["2018–19", "Autumn James", "18.3", "10.0", "5.6", ""]
         ] },
       { name: "Big Games", games: [
@@ -67,7 +67,8 @@ window.STAT_LEADERS = {
         ["Jan. 23, 2026", "Angie Djoko", "23 points and 9 rebounds", "Beat Gloucester 52–38"],
         ["Jan. 16, 2026", "Angie Djoko", "22 points and 20 rebounds", "Beat Peabody 57–52"],
         ["Dec. 22, 2016", "Sarah Unczur", "21 points, 10 rebounds and 3 blocks", "Beat Lynn Classical 59–55, overtime"],
-        ["December 2014", "Elena Clifford", "20 points and 14 rebounds", "Against Saugus"]
+        ["December 2014", "Elena Clifford", "20 points and 14 rebounds", "Against Saugus"],
+        ["Jan. 4, 2022", "Gabby Chisholm", "14 points, 10 rebounds and 10 assists", "Lost to Peabody 57–53"]
       ] }
     ]
   }

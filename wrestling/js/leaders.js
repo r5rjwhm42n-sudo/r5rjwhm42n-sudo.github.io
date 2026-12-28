@@ -4,7 +4,7 @@ window.STAT_LEADERS = {
   sub: "Top individual records, season by season.",
   tables: [
     { name: "Season Records", cols: [["W–L", "Wins and losses"], ["Win %", "Winning percentage"]],
-      note: "The 2020–21 season was shortened.",
+      note: "The 2020–21 season was shortened. Max Leete wrestled for Danvers as an eighth grader in 2016–17.",
       rows: [
         ["2020–21", "Max Leete", "8–0"],
         ["2017–18", "Max Leete", "52–3"], ["2017–18", "Colby Holland", "36–5"],

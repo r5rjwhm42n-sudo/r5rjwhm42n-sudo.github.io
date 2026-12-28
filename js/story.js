@@ -268,7 +268,7 @@
     nowEl.innerHTML = g ? `${esc(md(g.date))} · ${esc(g.title)} <em class="${g.result}">${g.result} ${esc(g.score)}</em>` : "Ready";
     if (formEl) formEl.innerHTML = `<span>Last 5</span>${games.slice(Math.max(0, n - 5), n).map((x) => `<i class="${x.result}">${x.result}</i>`).join("")}`;
     drawBars(n);
-    if (raceAt) raceAt.textContent = R.fixed ? (typeof YARDS_THROUGH !== "undefined" ? `Through ${YARDS_THROUGH}` : "Season totals") : n ? `After ${S.unit} ${n}` : "Season leaders";
+    if (raceAt) raceAt.textContent = R.fixed ? "Season totals" : n ? `After ${S.unit} ${n}` : "Season leaders";
   }
   function play() {
     clearInterval(timer);

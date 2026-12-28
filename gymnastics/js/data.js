@@ -207,7 +207,7 @@ const TEAMS = {
       { year: 2023, captains: "Maddie Wescott", allLeague: "Maddie Wescott, Kaylee Wescott, Maddie Migliero, Camryn Donovan", note: "Salem News all-stars: Camryn Donovan, Maddie Migliero, Kaylee Wescott (team MVP as an eighth grader), Maddie Wescott. State meet: Wescott tied for 2nd in the all-around (38.6), Migliero 5th (36.75); North sectional: Wescott 3rd all-around and 1st on floor (9.8)" },
       { year: 2022, captains: "Allie Taylor", allLeague: "Maddie Wescott (all-around)", note: "A Danvers–North Reading co-op that season; Maddie Wescott competed at State Individuals as a freshman" },
       { year: 2020, captains: "", allLeague: "", note: "North sectional: Jessica Mandri 15th in the all-around and 7th on beam; Allie Taylor 16th" },
-      { year: 2019, captains: "", allLeague: "", note: "North sectional: Jessica Mandri and Allie Taylor tied for 14th and 15th in the all-around (35.35). Salem News all-stars: Caroline Boucher, Jessica Mandri, Allie Taylor" },
+      { year: 2019, captains: "", allLeague: "", note: "North sectional: Jessica Mandri and Allie Taylor tied for 14th in the all-around (35.35). Salem News all-stars: Caroline Boucher, Jessica Mandri, Allie Taylor" },
       { year: 2016, captains: "", allLeague: "", note: "North sectional: Rachel Hill 11th in the all-around (34.625), Alyson Kelleher 17th" },
       { year: 2015, captains: "", allLeague: "", note: "State meet all-around: Jacquelyn Veatch 13th (34.375), Julia Valenti 14th (34.35). North sectional: Rachel Hill 4th on beam (9.175), Jacquelyn Veatch 5th; Julia Valenti 9th all-around" },
       { year: 2013, captains: "", allLeague: "", note: "NEC/CAL all-stars: Roni Levine, Emily McPherson, Jackie Veatch" },

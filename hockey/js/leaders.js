@@ -8,12 +8,13 @@ window.STAT_LEADERS = {
         note: "2025–26 is the regular season, and 2022–23 is through Feb. 22. (D) marks a defenseman.",
         rows: [
           ["2025–26", "Cooper Dunham", 21, 16, 37], ["2025–26", "Owen Swanton", 9, 12, 21], ["2025–26", "Drew Godfried (D)", 3, 17, 20], ["2025–26", "Thomas Fish", 4, 9, 13],
-          ["2023–24", "Mike DeLisio", 14, 20, 34], ["2023–24", "Cooper Dunham", "", "", 27], ["2023–24", "Ty Langlais (D)", 6, 10, 16],
+          ["2023–24", "Mike DeLisio", 14, 20, 34], ["2023–24", "Cooper Dunham", "", "", 27], ["2023–24", "Josh Henry (D)", 6, 14, 20], ["2023–24", "Ty Langlais (D)", 6, 10, 16],
           ["2022–23", "Ty Langlais (D)", 10, 5, 15], ["2022–23", "Josh Henry (D)", 3, 10, 13], ["2022–23", "Nick Robinson", 11, "", ""],
           ["2021–22", "Jimmy Thibodeau", 22, 16, 38], ["2021–22", "Connor Horn (D)", 7, 9, 16], ["2021–22", "Trevor McNeill", 15, "", ""], ["2021–22", "Brady Plaza (D)", 7, 5, 12],
           ["2019–20", "Brett Baldassare", 20, 19, 39], ["2019–20", "Calvin Mansfield", 19, 19, 38], ["2019–20", "Cam DiMeglio (D)", 1, 5, 6],
           ["2018–19", "Jared Mscisz", 15, 15, 30], ["2018–19", "Jack Thibodeau", "", "", 21], ["2018–19", "Cody Plaza (D)", 2, 10, 12],
           ["2016–17", "Tommy Mento", 30, "", ""],
+          ["2011–12", "Joe Strangie", 21, 21, 42],
           ["2000–01", "Kyle McCullough", 37, 27, 64], ["2000–01", "Bryan Duggan", "", 43, ""],
           ["1995–96", "Chris McNeill", 42, 34, 76], ["1995–96", "Jeff McGonagle", 24, 47, 71],
           ["1993–94", "Bobby Caron", 29, 33, 62],
@@ -55,7 +56,7 @@ window.STAT_LEADERS = {
       { name: "Skaters", cols: [["G", "Goals"], ["A", "Assists"], ["Pts", "Points"]],
         note: "2025–26 is through Feb. 19 for Meredith Johnston, and 2024–25 is the regular season. (D) marks a defenseman.",
         rows: [
-          ["2025–26", "Meredith Johnston", 23, 18, 41], ["2025–26", "Ashley Freitas", 3, 10, ""],
+          ["2025–26", "Meredith Johnston", 23, 18, 41],
           ["2024–25", "Asuka Keough", "", "", 27],
           ["2022–23", "Halle Greenleaf", 15, 7, 22], ["2022–23", "Clara Cary", "", "", 22],
           ["2021–22", "Halle Greenleaf", "", "", 34], ["2021–22", "Jamie Dupont", "", "", 33], ["2021–22", "Kayleigh Crowell", "", "", 24], ["2021–22", "Shea Nemeskal", "", "", 20], ["2021–22", "Bradie Arnold", "", "", 16], ["2021–22", "Sadie Papamechail (D)", 4, 5, 9]

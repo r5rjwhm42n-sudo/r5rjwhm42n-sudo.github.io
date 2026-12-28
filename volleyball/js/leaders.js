@@ -9,7 +9,7 @@ window.STAT_LEADERS = {
         .sort((a, b) => b.totals.k - a.totals.k).map((p) => ["2026", p.name, p.totals.k, p.totals.as, p.totals.a, p.totals.d, p.totals.b]).concat([
         ["2021", "Jamie Walsh", "", 414, "", "", ""], ["2021", "Tess Vontzalids", "", "", "", 174, ""],
         ["2020", "Lily Eldridge", 66, 358, 50, "", ""], ["2020", "Megan Murphy", "", "", 68, "", ""],
-        ["2019", "Carly Goodhue", 287, "", "", "", ""], ["2019", "Madelyn Montanari", 181, "", "", "", ""], ["2019", "Lily Eldridge", "", 724, 88, "", ""], ["2019", "Shayla Saad", "", "", "", "", 59], ["2019", "Megan Murphy", "", "", "", "", 53],
+        ["2019", "Carly Goodhue", 287, "", "", 139, ""], ["2019", "Madelyn Montanari", 181, "", "", "", ""], ["2019", "Lily Eldridge", "", 724, 88, "", ""], ["2019", "Shayla Saad", "", "", "", "", 59], ["2019", "Megan Murphy", "", "", "", "", 53],
         ["2018", "Carly Goodhue", 186, "", "", "", ""], ["2018", "Lily Eldridge", "", 476, "", "", ""], ["2018", "Grace Leete", "", "", 80, 170, ""], ["2018", "Madelyn Montanari", "", "", "", "", 59],
         ["2017", "Elizabeth Montanari", 215, "", "", "", ""], ["2017", "Kayla Robinson", "", 545, "", "", ""], ["2017", "Grace Leete", "", "", "", 232, ""], ["2017", "Abbey Skinner", "", "", "", "", 75],
         ["2016", "Shannon Veilleux", "", 440, "", "", ""],
