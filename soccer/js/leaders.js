@@ -10,7 +10,7 @@ window.STAT_LEADERS = {
           ["2024", "Georgia Prouty", 30, 14, 44],
           ["2023", "Georgia Prouty", 26, 26, 52], ["2023", "Olivia St. Pierre", "", 20, ""],
           ["2022", "Georgia Prouty", 17, 10, 27], ["2022", "Eliana Anderson", 12, "", ""], ["2022", "Olivia St. Pierre", "", 13, ""],
-          ["2021", "Arianna Bezanson", 22, 12, 34], ["2021", "Georgia Prouty", 10, 13, 23], ["2021", "Eliana Anderson", 10, 7, 17], ["2021", "Reese Pszenny", 6, "", ""],
+          ["2021", "Arianna Bezanson", 22, "", ""], ["2021", "Georgia Prouty", 10, 13, 23], ["2021", "Eliana Anderson", 10, 7, 17], ["2021", "Reese Pszenny", 6, "", ""],
           ["2020", "Arianna Bezanson", 22, 6, 28],
           ["2019", "Arianna Bezanson", 20, "", ""], ["2019", "Abby Cash", "", 20, ""], ["2019", "Riley DiGilio", "", 17, ""],
           ["2018", "Arianna Bezanson", 22, "", ""],

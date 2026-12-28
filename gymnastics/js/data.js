@@ -201,7 +201,7 @@ const TEAMS = {
         year: 2025,
         captains: "Maddie Wescott, Camryn Donovan",
         allLeague: "Kaylee Wescott (MVP), Camryn Donovan, Callie Donovan, Sophia Catinazzo",
-        note: "Boston Globe All-Scholastics: Kaylee Wescott, all-around champion at the MIAA State Individuals, and Camryn Donovan. At the state team meet (March 1) Wescott was 2nd in the all-around (38.4) and won vault (9.7), and Donovan was 4th; at the North sectional Wescott won floor (9.875) and was 2nd in the all-around (38.275)"
+        note: "Boston Globe All-Scholastics: Kaylee Wescott, all-around champion at the MIAA State Individuals, and Camryn Donovan. At the state team meet (March 1) Wescott was 2nd in the all-around (38.4) won vault (9.7) and tied for first on floor (9.65), and Donovan was 4th; at the North sectional Wescott won floor (9.875) and was 2nd in the all-around (38.275)"
       },
       { year: 2024, captains: "Maddie Wescott", allLeague: "Kaylee Wescott (all-around), Camryn Donovan (bars), Callie Donovan (vault)", note: "Kaylee Wescott, North sectional all-around (38.725) and beam (9.6) champion; Camryn Donovan 7th all-around and 4th on floor" },
       { year: 2023, captains: "Maddie Wescott", allLeague: "Maddie Wescott, Kaylee Wescott, Maddie Migliero, Camryn Donovan", note: "Salem News all-stars: Camryn Donovan, Maddie Migliero, Kaylee Wescott (team MVP as an eighth grader), Maddie Wescott. State meet: Wescott tied for 2nd in the all-around (38.6), Migliero 5th (36.75); North sectional: Wescott 3rd all-around and 1st on floor (9.8)" },
@@ -209,7 +209,7 @@ const TEAMS = {
       { year: 2020, captains: "", allLeague: "", note: "North sectional: Jessica Mandri 15th in the all-around and 7th on beam; Allie Taylor 16th" },
       { year: 2019, captains: "", allLeague: "", note: "North sectional: Jessica Mandri and Allie Taylor tied for 14th in the all-around (35.35). Salem News all-stars: Caroline Boucher, Jessica Mandri, Allie Taylor" },
       { year: 2016, captains: "", allLeague: "", note: "North sectional: Rachel Hill 11th in the all-around (34.625), Alyson Kelleher 17th" },
-      { year: 2015, captains: "", allLeague: "", note: "State meet all-around: Jacquelyn Veatch 13th (34.375), Julia Valenti 14th (34.35). North sectional: Rachel Hill 4th on beam (9.175), Jacquelyn Veatch 5th; Julia Valenti 9th all-around" },
+      { year: 2015, captains: "", allLeague: "", note: "State meet all-around: Jackie Veatch 13th (34.375), Julia Valenti 14th (34.35). North sectional: Rachel Hill 4th on beam (9.175), Jackie Veatch 5th; Julia Valenti 9th all-around" },
       { year: 2013, captains: "", allLeague: "", note: "NEC/CAL all-stars: Roni Levine, Emily McPherson, Jackie Veatch" },
       { year: 2012, captains: "", allLeague: "Roni Levine", note: "Roni Levine: Boston Globe All-Scholastic, team MVP for the second straight year and an NEC/CAL All-Star for the third; 5th in the all-around and 3rd on vault (9.5) at the North sectional" }
     ],
@@ -252,7 +252,7 @@ const TEAMS = {
       { year: "1996", text: "The first of three straight state championships, 1996 through 1998." },
       { year: "2005", text: "State champions for the sixth time, and North sectional champions too." },
       { year: "2010", text: "North sectional champions." },
-      { year: "2015", text: "2nd at the North sectional and 8th at the MIAA state meet, led by Jacquelyn Veatch and Julia Valenti, 13th and 14th in the state all-around." },
+      { year: "2015", text: "2nd at the North sectional and 8th at the MIAA state meet, led by Jackie Veatch and Julia Valenti, 13th and 14th in the state all-around." },
       { year: "2022", text: "Gymnasts from Danvers and North Reading compete as one team. Freshman Maddie Wescott is an NEC/CAL all-star in the all-around and competes at State Individuals." },
       { year: "2023", text: "Runners-up at the MIAA state meet, 0.45 behind Masconomet (148.6 to 148.15). Eighth grader Kaylee Wescott ties for 2nd in the all-around (38.6) and freshman Maddie Migliero is 5th." },
       { year: "2024", text: "Kaylee Wescott wins the North sectional all-around title as a freshman (38.725), and the Falcons place 3rd in the state." },

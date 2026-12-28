@@ -75,19 +75,19 @@
      "All-around",
      "Jessica Mandri",
      "T-14th",
-     "35.350 · vault 9.175 (T-15th), bars 8.100 (T-32nd), beam 8.900 (T-26th), floor 9.175 (T-12th)"
+     "35.350 · vault 9.175 (T-14th), bars 8.100 (T-31st), beam 8.900 (T-25th), floor 9.175 (T-12th)"
     ],
     [
      "All-around",
      "Allie Taylor",
      "T-14th",
-     "35.350 · vault 8.850 (28th), bars 8.400 (T-19th), beam 8.950 (T-21st), floor 9.150 (T-15th)"
+     "35.350 · vault 8.850 (28th), bars 8.400 (T-18th), beam 8.950 (T-21st), floor 9.150 (T-14th)"
     ],
     [
      "Vault, bars, floor",
      "Caroline Boucher",
      "—",
-     "vault 9.275 (13th), bars 8.000 (T-35th), floor 8.500 (T-39th)"
+     "vault 9.275 (13th), bars 8.000 (T-34th), floor 8.500 (T-39th)"
     ],
     [
      "Vault, beam, floor",
@@ -99,13 +99,13 @@
      "Bars, beam, floor",
      "Aria Serino",
      "—",
-     "bars 7.850 (T-41st), beam 8.750 (T-34th), floor 8.300 (T-51st)"
+     "bars 7.850 (T-41st), beam 8.750 (T-33rd), floor 8.300 (T-51st)"
     ],
     [
      "Vault, bars, floor",
      "Annie Maclellan",
      "—",
-     "vault 8.250 (63rd), bars 6.550 (T-63rd), floor 7.250 (71st)"
+     "vault 8.250 (63rd), bars 6.550 (T-62nd), floor 7.250 (71st)"
     ],
     [
      "Vault",
@@ -117,7 +117,7 @@
      "Beam",
      "Jessica Davis",
      "—",
-     "beam 8.150 (T-51st)"
+     "beam 8.150 (T-49th)"
     ],
     [
      "Beam",
@@ -256,7 +256,7 @@
      "All-around",
      "Kaylee Wescott",
      "T-2nd",
-     "38.600 · vault 9.650 (4th), bars 9.575 (3rd), beam 9.600 (2nd), floor 9.775 (2nd)"
+     "38.600 · vault 9.650 (4th), bars 9.575 (3rd), beam 9.600 (T-2nd), floor 9.775 (2nd)"
     ],
     [
      "All-around",
@@ -268,7 +268,7 @@
      "Bars, beam, floor",
      "Camryn Donovan",
      "—",
-     "bars 9.600 (2nd), beam 9.250 (T-9th), floor 9.400 (7th)"
+     "bars 9.600 (2nd), beam 9.250 (T-8th), floor 9.400 (7th)"
     ],
     [
      "Vault, bars, beam",
@@ -292,7 +292,7 @@
      "Vault, floor",
      "Kailyn Richards",
      "—",
-     "vault 8.300 (T-36th), floor 7.700 (T-43rd)"
+     "vault 8.300 (T-35th), floor 7.700 (T-43rd)"
     ],
     [
      "Bars",
@@ -325,43 +325,43 @@
      "All-around",
      "Camryn Donovan",
      "7th",
-     "37.050 · vault 9.100 (T-35th), bars 9.000 (T-17th), beam 9.300 (T-7th), floor 9.650 (4th)"
+     "37.050 · vault 9.100 (T-35th), bars 9.000 (T-17th), beam 9.300 (T-5th), floor 9.650 (4th)"
     ],
     [
      "Bars, beam, floor",
      "Callie Donovan",
      "—",
-     "bars 7.900 (T-74th), beam 8.800 (T-36th), floor 9.400 (T-17th)"
+     "bars 7.900 (T-72nd), beam 8.800 (T-31st), floor 9.400 (T-15th)"
     ],
     [
      "Vault, beam, floor",
      "Sophia Catinazzo",
      "—",
-     "vault 9.400 (T-15th), beam 8.100 (T-81st), floor 8.150 (T-113th)"
+     "vault 9.400 (T-11th), beam 8.100 (T-79th), floor 8.150 (T-113th)"
     ],
     [
      "Bars, beam, floor",
      "Delainy Murphy",
      "—",
-     "bars 8.150 (T-59th), beam 7.800 (T-101st), floor 8.825 (60th)"
+     "bars 8.150 (T-56th), beam 7.800 (T-100th), floor 8.825 (60th)"
     ],
     [
      "Vault, bars, beam",
      "Romane Bareyre",
      "—",
-     "vault 8.850 (47th), bars 7.100 (103rd), beam 8.100 (T-83rd)"
+     "vault 8.850 (47th), bars 7.100 (103rd), beam 8.100 (T-79th)"
     ],
     [
      "Vault, floor",
      "DeAnna Figueiredo",
      "—",
-     "vault 8.600 (T-60th), floor 9.125 (T-37th)"
+     "vault 8.600 (T-56th), floor 9.125 (T-36th)"
     ],
     [
      "Vault",
      "Ollie Marshall",
      "—",
-     "vault 8.350 (T-102nd)"
+     "vault 8.350 (T-95th)"
     ],
     [
      "Bars",
@@ -388,19 +388,19 @@
      "All-around",
      "Camryn Donovan",
      "6th",
-     "37.200 · vault 9.650 (3rd), bars 8.600 (18th), beam 9.500 (5th), floor 9.450 (T-8th)"
+     "37.200 · vault 9.650 (3rd), bars 8.600 (18th), beam 9.500 (5th), floor 9.450 (T-7th)"
     ],
     [
      "Vault, bars, floor",
      "Sophia Catinazzo",
      "—",
-     "vault 9.450 (T-7th), bars 8.300 (31st), floor 9.000 (T-25th)"
+     "vault 9.450 (T-6th), bars 8.300 (31st), floor 9.000 (T-24th)"
     ],
     [
      "Vault, bars, beam",
      "Delainy Murphy",
      "—",
-     "vault 9.150 (13th), bars 8.500 (T-23rd), beam 8.350 (T-42nd)"
+     "vault 9.150 (13th), bars 8.500 (T-21st), beam 8.350 (T-41st)"
     ],
     [
      "Bars, beam, floor",
@@ -412,13 +412,13 @@
      "Beam, floor",
      "Callie Donovan",
      "—",
-     "beam 8.600 (T-34th), floor 9.150 (T-18th)"
+     "beam 8.600 (T-33rd), floor 9.150 (T-17th)"
     ],
     [
      "Vault, floor",
      "DeAnna Figueiredo",
      "—",
-     "vault 8.450 (T-40th), floor 8.825 (31st)"
+     "vault 8.450 (T-38th), floor 8.825 (31st)"
     ],
     [
      "Bars",
@@ -428,9 +428,9 @@
     ],
     [
      "Vault",
-     "Olivia Marshall",
+     "Ollie Marshall",
      "—",
-     "vault 8.300 (T-44th)"
+     "vault 8.300 (T-43rd)"
     ]
    ]
   },
@@ -443,19 +443,19 @@
      "All-around",
      "Kaylee Wescott",
      "2nd",
-     "38.400 · vault 9.700 (1st), bars 9.500 (2nd), beam 9.550 (T-4th), floor 9.650 (T-2nd)"
+     "38.400 · vault 9.700 (1st), bars 9.500 (2nd), beam 9.550 (T-4th), floor 9.650 (T-1st)"
     ],
     [
      "All-around",
      "Camryn Donovan",
      "4th",
-     "37.250 · vault 9.450 (T-6th), bars 9.050 (T-11th), beam 9.350 (13th), floor 9.400 (8th)"
+     "37.250 · vault 9.450 (T-6th), bars 9.050 (T-10th), beam 9.350 (13th), floor 9.400 (8th)"
     ],
     [
      "Vault, bars, beam",
      "Delainy Murphy",
      "—",
-     "vault 9.250 (T-15th), bars 8.700 (23rd), beam 9.225 (T-15th)"
+     "vault 9.250 (T-14th), bars 8.700 (23rd), beam 9.225 (T-15th)"
     ],
     [
      "Bars, beam, floor",
@@ -467,18 +467,18 @@
      "Vault, floor",
      "Sophia Catinazzo",
      "—",
-     "vault 9.250 (T-15th), floor 8.500 (38th)"
+     "vault 9.250 (T-14th), floor 8.500 (38th)"
     ],
     [
      "Vault, floor",
      "DeAnna Figueiredo",
      "—",
-     "vault 8.500 (T-32nd), floor 8.550 (T-36th)"
+     "vault 8.500 (T-31st), floor 8.550 (T-35th)"
     ]
    ]
   }
  ]
 };
   for (const p of TEAMS.varsity.past) if (R[p.season]) p.results = R[p.season];
-  TEAMS.varsity.records = { "Best scores at the MIAA meets, 2016–2025": {"All-around": [["Kaylee Wescott", "38.725", "North sectional, 2024"], ["Camryn Donovan", "37.250", "State meet, 2025"], ["Maddie Migliero", "36.750", "State meet, 2023"], ["Jessica Mandri", "35.350", "North sectional, 2019"], ["Allie Taylor", "35.350", "North sectional, 2019"]], "Vault": [["Kaylee Wescott", "9.750", "North sectional, 2024"], ["Camryn Donovan", "9.650", "North sectional, 2025"], ["Maddie Migliero", "9.450", "State meet, 2023"], ["Sophia Catinazzo", "9.450", "North sectional, 2025"], ["Caroline Boucher", "9.275", "North sectional, 2019"]], "Bars": [["Kaylee Wescott", "9.650", "North sectional, 2024"], ["Camryn Donovan", "9.600", "State meet, 2023"], ["Maddie Wescott", "9.400", "State meet, 2023"], ["Delainy Murphy", "8.700", "State meet, 2025"], ["Maddie Migliero", "8.550", "North sectional, 2023"]], "Beam": [["Kaylee Wescott", "9.700", "North sectional, 2025"], ["Maddie Wescott", "9.575", "North sectional, 2023"], ["Camryn Donovan", "9.500", "North sectional, 2025"], ["Maddie Migliero", "9.450", "State meet, 2023"], ["Jessica Mandri", "9.300", "North sectional, 2020"]], "Floor": [["Kaylee Wescott", "9.875", "North sectional, 2025"], ["Maddie Migliero", "9.675", "North sectional, 2023"], ["Camryn Donovan", "9.650", "North sectional, 2024"], ["Callie Donovan", "9.400", "North sectional, 2024"], ["Jessica Mandri", "9.175", "North sectional, 2019"]]} };
+  TEAMS.varsity.records = { "Best scores at the North sectional and state team meets, 2016–2025": {"All-around": [["Kaylee Wescott", "38.725", "North sectional, 2024"], ["Camryn Donovan", "37.250", "State meet, 2025"], ["Maddie Migliero", "36.750", "State meet, 2023"], ["Jessica Mandri", "35.350", "North sectional, 2019"], ["Allie Taylor", "35.350", "North sectional, 2019"]], "Vault": [["Kaylee Wescott", "9.750", "North sectional, 2024"], ["Camryn Donovan", "9.650", "North sectional, 2025"], ["Maddie Migliero", "9.450", "State meet, 2023"], ["Sophia Catinazzo", "9.450", "North sectional, 2025"], ["Caroline Boucher", "9.275", "North sectional, 2019"]], "Bars": [["Kaylee Wescott", "9.650", "North sectional, 2024"], ["Camryn Donovan", "9.600", "State meet, 2023"], ["Maddie Wescott", "9.400", "State meet, 2023"], ["Delainy Murphy", "8.700", "State meet, 2025"], ["Maddie Migliero", "8.550", "North sectional, 2023"]], "Beam": [["Kaylee Wescott", "9.700", "North sectional, 2025"], ["Maddie Wescott", "9.575", "North sectional, 2023"], ["Camryn Donovan", "9.500", "North sectional, 2025"], ["Maddie Migliero", "9.450", "State meet, 2023"], ["Jessica Mandri", "9.300", "North sectional, 2020"]], "Floor": [["Kaylee Wescott", "9.875", "North sectional, 2025"], ["Maddie Migliero", "9.675", "North sectional, 2023"], ["Camryn Donovan", "9.650", "North sectional, 2024"], ["Callie Donovan", "9.400", "North sectional, 2024"], ["Jessica Mandri", "9.175", "North sectional, 2019"]]} };
 })();

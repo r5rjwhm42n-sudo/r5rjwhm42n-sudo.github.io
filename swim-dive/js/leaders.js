@@ -1,7 +1,7 @@
 /* Swim & dive: the best times on file each season, drawn by ../js/statbook.js. MIAA meet times are in results.js.
    Where the others came from: tools/source-notes.md (Dec. 28, 2026, season leaders). */
 window.STAT_LEADERS = { varsity: {
-  sub: "The best times, season by season. All distances are in yards.",
+  sub: "The best times from the meets listed, season by season. All distances are in yards.",
   tables: [
     { name: "100 Back", cols: ["Time", "Meet"], note: "Jared Casey holds the school record, 57.06.",
       rows: [["2025–26", "Zachary Cotter", "57.70", "State meet"], ["2024–25", "Zachary Cotter", "57.84", "State meet"]] },

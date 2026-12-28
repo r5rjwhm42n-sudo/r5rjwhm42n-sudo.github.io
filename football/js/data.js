@@ -824,7 +824,7 @@ const HONORS = [
   { year: 2007, captains: "Chris Martin, Kevin Keogh, Pat Hennessey", allLeague: "Chris Martin" },
   { year: 2006, captains: "Nick Steele, Pete Spiros, Brett Fravel" },
   { year: 2005, captains: "Alexander Perry, Kevin McCarthy, Derek McDonald", note: "Unbeaten at home since Thanksgiving 2002" },
-  { year: 2004, captains: "Chris Small, Anthony Wijeyesinghe, Ned Grady", note: "An estimated 7,000 fans at the Thanksgiving game" },
+  { year: 2004, captains: "Chris Small, Anthony Wijeyesinghe, Ned Grady", note: "Chris Small threw for 1,100 yards, accounted for 22 touchdowns and intercepted six passes. An estimated 7,000 fans at the Thanksgiving game" },
   { year: 2003, captains: "Nick Hennessy, Nick Pisanelli, Sete King" },
   { year: 2002, captains: "Matt Smith, Jared Newbegin, Pat McGlaughlin" },
   { year: 2001, captains: "Chris Horn, Bryan Duggan, Brett Mullen, Daryle Crowley" },
@@ -905,7 +905,7 @@ const LEGENDS = [
     bio: "Ran for 1,325 yards and 20 touchdowns for the 2019 NEC champions, the most rushing yards on the North Shore that fall.",
     tags: ["1,325 yards in 2019", "20 touchdowns", "Captain 2019"] },
   { name: "Matt McCarthy", pos: "Running Back / Defensive Back", era: "2017–18",
-    bio: "Led the area with 1,840 yards from scrimmage in 2018: 1,330 rushing on 227 carries and 510 on a team-high 29 catches, with 20 touchdowns. That season opened with a 93-yard kickoff return for a touchdown in a 28–14 win over Masconomet, and the Falcons reached the Division 3 North final. A year earlier, McCarthy ran for 173 yards and three touchdowns in a 24–21 comeback at Beverly.",
+    bio: "Led the area with 1,840 yards from scrimmage in 2018: 1,330 rushing on 227 carries and 510 on a team-high 29 catches, with 20 rushing and receiving touchdowns and 23 in all. That season opened with a 93-yard kickoff return for a touchdown in a 28–14 win over Masconomet, and the Falcons reached the Division 3 North final. A year earlier, McCarthy ran for 173 yards and three touchdowns in a 24–21 comeback at Beverly.",
     tags: ["1,840 yards in 2018", "20 touchdowns", "Captain 2018"] }
 ];
 
