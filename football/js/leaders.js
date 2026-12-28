@@ -15,11 +15,11 @@
           ["2024", "Owen Shanbar", 14, "", "", "", 84], ["2024", "Connor Akerman", "", 18, 1, "", 21], ["2024", "Mike Albano", 2, "", "", "", 12], ["2024", "Nate Wise", 2, "", "", "", 12],
           ["2023", "Owen Gasinowski", 18, "", "", 1, 110], ["2023", "Connor Akerman", "", 27, 2, "", 33], ["2023", "Travis Voisine", 4, "", "", 1, 26], ["2023", "Logan Metivier", 4, "", "", "", 24], ["2023", "Mike Kasprzyk", 4, "", "", "", 24],
           ["2022", "Owen Gasinowski", 17, "", "", "", 102], ["2022", "Travis Voisine", 6, "", "", 2, 40], ["2022", "Joe Baker", 5, "", "", "", 30], ["2022", "Aris Xerras", 4, "", "", "", 24], ["2022", "Aidan Smith", "", 23, "", "", 23],
-          ["2021", "Owen Gasinowski", 8, "", "", "", 48], ["2021", "Colin Kelter", 7, "", "", "", 42], ["2021", "Aidan Smith", "", 21, 2, "", 27], ["2021", "Max Gasinowski", 4, "", "", "", 24], ["2021", "Dom Baez", 3, "", "", "", 18], ["2021", "Steve Reardon", 2, "", "", 1, 14], ["2021", "Aris Xerras", 2, "", "", "", 12],
+          ["2021", "Owen Gasinowski", 8, "", "", "", 48], ["2021", "Colin Kelter", 7, "", "", "", 42], ["2021", "Aidan Smith", "", 21, 2, "", 27], ["2021", "Max Gasinowski", 4, "", "", "", 24], ["2021", "Dominic Baez", 3, "", "", "", 18], ["2021", "Steve Reardon", 2, "", "", 1, 14], ["2021", "Aris Xerras", 2, "", "", "", 12],
           ["2017", "Tahg Coakley", 10, "", "", "", 60]
         ] },
       { name: "Rushing", cols: [["Att", "Carries"], ["Yds", "Yards"], ["TD", "Touchdowns"]],
-        note: "2026 is through Nov. 13. Owen Gasinowski's 2022 yards and Ezra Lombardi's 2019 line are through 10 games.",
+        note: "2026 is through Nov. 13. Owen Gasinowski's 2022 yards and Ezra Lombardi's 2019 line are through 10 games. 2020 was played in spring 2021.",
         rows: by("Rush Yds").map((p) => ["2026", p.name, now(p, "Carries"), now(p, "Rush Yds"), now(p, "Rush TD")]).filter((r) => r[3] >= 100).concat([
           ["2025", "Zach Fultz", 200, 1120, 16],
           ["2022", "Owen Gasinowski", "", 547, ""],
@@ -31,7 +31,7 @@
           ["1969", "Ken St. Pierre", "", 1450, ""]
         ]) },
       { name: "Passing", cols: [["Comp", "Completions"], ["Att", "Attempts"], ["Yds", "Yards"], ["TD", "Touchdowns"], ["INT", "Interceptions"]],
-        note: "2026 is through Nov. 13, and 2019 through 10 of 11 games. Justin Mullaney completed 54 percent in 2017, and the 1,279 yards were the second most in a Danvers season at the time.",
+        note: "2026 is through Nov. 13, and 2019 through 10 of 11 games. Justin Mullaney completed 54 percent in 2017, and the 1,279 yards were the second most in a Danvers season at the time. 2020 was played in spring 2021.",
         rows: PASSING.seasons.filter((s) => s.year === 2026 || s.year === 2025).map((s) => [String(s.year), PASSING.passer, s.comp, s.att, s.yds, s.td ?? "", s.int ?? ""]).concat([
           ["2020", "Travis Voisine", 24, 55, 267, 2, ""],
           ["2019", "Ezra Lombardi", 38, 71, 566, 5, 8], ["2019", "Darren McDermott", 12, 28, 146, 2, 1],
@@ -39,7 +39,7 @@
           ["2017", "Justin Mullaney", "", "", 1279, 11, ""]
         ]) },
       { name: "Receiving", cols: [["Rec", "Catches"], ["Yds", "Yards"], ["TD", "Touchdowns"]],
-        note: "2026 is through Nov. 13. The 2022 and 2019 lines are through 10 games.",
+        note: "2026 is through Nov. 13. The 2022 and 2019 lines are through 10 games. 2020 was played in spring 2021.",
         rows: by("Rec Yds").map((p) => ["2026", p.name, now(p, "Rec"), now(p, "Rec Yds"), now(p, "Rec TD")]).filter((r) => r[3] >= 50).concat([
           ["2022", "Owen Gasinowski", 33, 447, ""],
           ["2021", "Colin Kelter", "", 285, ""], ["2021", "Aris Xerras", 11, 273, 2],

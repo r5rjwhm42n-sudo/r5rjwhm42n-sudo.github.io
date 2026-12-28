@@ -356,7 +356,7 @@ table.pg-table td { vertical-align: top; }
 @media (prefers-reduced-motion: reduce) { .fx-swipe span { animation: none; } }
 
 /* the smallest phones: beside the Boys/Girls switch there's room for "All Sports" but not the school's team page link too */
-@media (max-width: 400px) { .teamswitch ~ .tb-links a:first-child { display: none; } }
+@media (max-width: 430px) { .teamswitch ~ .tb-links a:first-child { display: none; } }
 
 /* long lists folded to their first few (js/fx.js) */
 .fx-cut { display: none !important; }
@@ -383,7 +383,9 @@ main p.sub.fine:empty, main p.fine:empty, p.credit:empty { display: none; }
 table.records.sb-stats tbody th, table.records.sb-games tbody th { background: none; color: var(--ink); font-size: 15.5px; font-weight: 700; letter-spacing: 0; text-transform: none; padding: 8px 14px; border-top: 1px solid var(--line); border-radius: 0; }
 table.records.sb-stats tr:nth-child(even) th[scope], table.records.sb-games tr:nth-child(even) th[scope], table.records.sb-team tr:nth-child(even) th[scope] { background: #f8f9fc; }
 table.records.sb-stats .n { text-align: right; min-width: 0; white-space: nowrap; }
-table.records.sb-stats thead abbr { text-decoration: none; }
+table.records.sb-games .nw { white-space: nowrap; }
+table.records.sb-stats .n.w { white-space: normal; }
+#season-leaders #sl-note { max-width: 860px; }
 table.records.sb-games td, table.records.sb-games td:last-child { white-space: normal; min-width: 0; vertical-align: top; }
 table.records.sb-games tbody th { vertical-align: top; white-space: nowrap; }
 table.records.sb-games small, table.records.sb-team small { display: block; font-size: 12.5px; font-weight: 600; color: var(--muted); }
@@ -410,5 +412,20 @@ table.records.sb-team td, table.records.sb-team td:last-child { min-width: 0; wh
   table.records.sb-team tbody th { grid-column: 1 / -1; padding: 0; border: 0; background: none !important; }
   table.records.sb-team tbody th small { display: inline; margin-left: 8px; }
   table.records.sb-team td { padding: 0; border: 0; background: none !important; font-size: 15.5px; white-space: normal; }
-  table.records.sb-team td::before { content: attr(data-label); display: block; font-size: 11px; font-weight: 700; letter-spacing: .03em; color: var(--muted); }
+  table.records.sb-team td::before { content: attr(data-label); content: attr(data-label) / ""; display: block; font-size: 11px; font-weight: 700; letter-spacing: .03em; color: var(--muted); }
 }
+@media (max-width: 480px) {
+  table.records.sb-team tr { grid-template-columns: repeat(3, 1fr); }
+  table.records.sb-team td:last-child { grid-column: span 2; }
+}
+@media (max-width: 400px) {
+  table.records.sb-stats th, table.records.sb-stats td, table.records.sb-stats tbody th { padding-left: 5px; padding-right: 5px; }
+  table.records.sb-stats .yr { font-size: 15px; }
+}
+@media (min-width: 721px) and (max-width: 1000px) {
+  table.records.sb-team th, table.records.sb-team td, table.records.sb-team tbody th { padding: 8px 7px; }
+  table.records.sb-team thead th { font-size: 11px; letter-spacing: .02em; white-space: normal; vertical-align: bottom; }
+  table.records.sb-team tbody th { font-size: 18px; }
+  table.records.sb-team td, table.records.sb-team td:last-child { font-size: 14.5px; white-space: normal; }
+}
+@media (max-width: 340px) { #history-tiles > .tile .v.long:not(:has(.words)) { font-size: 22px; } }

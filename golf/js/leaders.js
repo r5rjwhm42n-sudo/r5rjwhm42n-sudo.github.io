@@ -3,7 +3,7 @@
 window.STAT_LEADERS = {
   sub: "Top nine-hole scoring averages, season by season.",
   tables: [
-    { name: "Scoring", cols: [["Avg", "Average score for nine holes"], ["W–L–T", "Match record"]],
+    { name: "Scoring", cols: [["Avg", "Average score for nine holes"], "Record"],
       rows: [["2023", "Bobby Fish", "38", "10–0–2"], ["2023", "Bryce Clark", "39", ""], ["2020", "Mike Papamechail", "37.75", ""], ["2019", "Mike Papamechail", "41", ""]] }
   ]
 };

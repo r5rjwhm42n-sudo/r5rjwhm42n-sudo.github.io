@@ -9,7 +9,8 @@ window.STAT_LEADERS = {
         ["2025", "Kyla Moroney", 8, 6, 14],
         ["2022", "Katherine Purcell", 12, 8, 20], ["2022", "Emma Wilichoski", "", "", 17], ["2022", "Bobbi Serino", 10, "", ""],
         ["2021", "Katherine Purcell", 3, 12, 15],
-        ["2018", "Emma Thibodeau", 10, 19, 29],
+        ["2019", "Emma Thibodeau", 19, 12, 31],
+        ["2018", "Emma Thibodeau", 10, "", ""],
         ["2004", "Jacki Lapointe", 28, "", ""],
         ["1981", "Nancy Skarmeas", 26, 13, 39],
         ["1980", "Laurie Griffin", 23, "", ""]

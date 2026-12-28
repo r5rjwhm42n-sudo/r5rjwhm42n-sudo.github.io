@@ -279,7 +279,7 @@ const TEAMS = {
           {
             name: "Kyle Sillars",
             grade: "Sr.",
-            note: "Captain, NEC All-Star and MVP of the Gloucester Holiday Tournament. Led the team with 15 points a game, plus 5 rebounds and 3.5 assists."
+            note: "Captain, NEC All-Star and MVP of the Gloucester Holiday Tournament. Led the team with 14.5 points a game, plus 5 rebounds and 3.5 assists."
           },
           { name: "Luca Tirella", note: "Captain and NEC All-Star, with double-doubles in three straight wins." },
           { name: "Connor DiTomaso", grade: "Sr.", note: "Captain. His late 3-pointer sealed the 66–62 win over Peabody." },

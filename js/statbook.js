@@ -15,6 +15,19 @@
   const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const years = anchor.closest("section");   // the Year by Year table
   const TOP = 12;
+  /* long lists: the first few rows and a button that opens and closes the rest (as in fx.js, only when it saves more than two) */
+  const cutter = (btn, list, max, word) => {
+    let open = false;
+    const apply = () => {
+      const trs = [...list().querySelectorAll("tbody tr")], cut = trs.length > max + 2;
+      trs.forEach((tr, i) => { tr.hidden = cut && !open && i >= max; });
+      btn.hidden = !cut;
+      btn.setAttribute("aria-expanded", String(open));
+      btn.textContent = open ? "Show fewer" : `Show all ${trs.length}${word ? ` ${word}` : ""}`;
+    };
+    btn.addEventListener("click", () => { open = !open; apply(); if (!open) list().scrollIntoView({ block: "nearest" }); });
+    return () => { open = false; apply(); };
+  };
 
   /* ---------- Season Leaders ---------- */
   if (L && L.tables.length) {
@@ -28,23 +41,17 @@
 </div></section>`);
     const sec = document.getElementById("season-leaders");
     const draw = (t) => {
-      const older = (i) => (i >= TOP ? ' class="older" hidden' : "");
-      const n = (t.games || t.rows).length;
       sec.querySelector("#sl-table").innerHTML = t.games
-        ? `<table class="records sb-games"><caption class="vh">${esc(t.name)}</caption><thead><tr><th>Player</th><th>Stat line</th><th>Game</th></tr></thead><tbody>${t.games.map(([when, name, line, game], i) => `<tr${older(i)}>
-      <th scope="row">${esc(name)}</th><td>${esc(line)}</td><td>${esc(game)}<small>${esc(when)}</small></td></tr>`).join("")}</tbody></table>`
-        : `<table class="records sb-stats"><caption class="vh">${esc(t.name)}, by season</caption><thead><tr><th>Season</th><th>Player</th>${t.cols.map((c) => { const [short, long] = [].concat(c); return `<th class="n">${long ? `<abbr title="${esc(long)}">${esc(short)}</abbr>` : esc(short)}</th>`; }).join("")}</tr></thead><tbody>${t.rows.map(([when, name, ...v], i) => `<tr${older(i)}>
-      <td class="yr">${i && t.rows[i - 1][0] === when && i !== TOP ? `<span class="vh">${esc(when)}</span>` : esc(when)}</td><th scope="row">${esc(name)}</th>${t.cols.map((c, j) => `<td class="n">${v[j] === "" || v[j] == null ? '<span class="pg-none">–</span>' : esc(typeof v[j] === "number" ? v[j].toLocaleString("en-US") : v[j])}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
+        ? `<table class="records sb-games"><caption class="vh">${esc(t.name)}</caption><thead><tr><th>Player</th><th>Stat line</th><th>Game</th></tr></thead><tbody>${t.games.map(([when, name, line, game], i) => `<tr>
+      <th scope="row">${esc(name)}</th><td>${esc(line)}</td><td>${esc(game)}<small><span class="nw">${esc(when)}</span></small></td></tr>`).join("")}</tbody></table>`
+        : `<table class="records sb-stats"><caption class="vh">${esc(t.name)}, by season</caption><thead><tr><th>Season</th><th>Player</th>${t.cols.map((c) => { const [short, long] = [].concat(c); return `<th class="n"${long ? ` aria-label="${esc(long)}"` : ""}>${esc(short)}</th>`; }).join("")}</tr></thead><tbody>${t.rows.map(([when, name, ...v], i) => `<tr>
+      <td class="yr">${i && t.rows[i - 1][0] === when ? `<span class="vh">${esc(when)}</span>` : esc(when)}</td><th scope="row">${esc(name)}</th>${t.cols.map((c, j) => `<td class="n${/[a-z].* /i.test(v[j]) ? " w" : ""}">${v[j] === "" || v[j] == null ? '<span class="pg-none">–</span>' : esc(typeof v[j] === "number" ? v[j].toLocaleString("en-US") : v[j])}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
+      const keys = (t.cols || []).filter(Array.isArray).map(([s, l]) => `${s}: ${l.toLowerCase()}`).join(" · ");
       const gaps = t.rows && t.rows.some((r) => t.cols.some((c, j) => r[j + 2] === "" || r[j + 2] == null));
-      sec.querySelector("#sl-note").textContent = [t.note, gaps && "A dash means the number isn't available."].filter(Boolean).join(" ");
-      const more = sec.querySelector("#sl-more");
-      more.hidden = n <= TOP;
-      more.textContent = `Show all ${n}`;
+      sec.querySelector("#sl-note").innerHTML = [keys, [t.note, gaps && "A dash means the number isn't available."].filter(Boolean).join(" ")].filter(Boolean).map(esc).join("<br>");
+      reset();
     };
-    sec.querySelector("#sl-more").addEventListener("click", (e) => {
-      sec.querySelectorAll("#sl-table .older").forEach((tr) => { tr.hidden = false; });
-      e.currentTarget.hidden = true;
-    });
+    const reset = cutter(sec.querySelector("#sl-more"), () => sec.querySelector("#sl-table"), TOP);
     sec.querySelector(".filters")?.addEventListener("click", (e) => {
       const chip = e.target.closest(".chip");
       if (!chip) return;
@@ -87,7 +94,7 @@
     return { season: s.season, so: s.so, cells: [
       ["Record", wlt(gs), whole ? "" : `${wlt(reg)} before the tournament`], [C.scored[0], avg(gs, "us")], [C.scored[1], avg(gs, "them")],
       ["Home", wlt(gs.filter((g) => g.home === 1))], ["Away", wlt(gs.filter((g) => g.home === 0))],
-      ["Best run", best ? `${best} win${best === 1 ? "" : "s"}` : "–"], [C.extra[0], C.extra[1](gs)],
+      ["Win streak", String(best || "–")], [C.extra[0], C.extra[1](gs)],
       ...(C.noBest ? [] : [["Biggest win", wins.length ? `${wins[0].us}–${wins[0].them}` : "–", wins.length ? wins[0].opp : ""]])
     ], even: gs.some((g) => g.home !== 1 && g.home !== 0) };
   }).filter(Boolean);
@@ -98,13 +105,10 @@
   <p class="sub">Season by season. ${esc(C.avg)}</p>
   <div class="card table-scroll"><table class="records sb-team">
     <thead><tr><th>Season</th>${rows[0].cells.map(([k]) => `<th>${esc(k)}</th>`).join("")}</tr></thead>
-    <tbody>${rows.map((r, i) => `<tr${i >= SHOWN ? ' class="older" hidden' : ""}><th scope="row" class="yr">${esc(r.season)}${r.so ? "<small>So far</small>" : ""}</th>${r.cells.map(([k, v, sub]) => `<td data-label="${esc(k)}">${esc(v)}${sub ? `<small>${esc(sub).replace(/\//g, "/<wbr>")}</small>` : ""}</td>`).join("")}</tr>`).join("")}</tbody>
+    <tbody>${rows.map((r, i) => `<tr><th scope="row" class="yr">${esc(r.season)}${r.so ? " <small>So far</small>" : ""}</th>${r.cells.map(([k, v, sub]) => `<td data-label="${esc(k)}">${esc(v)}${sub ? `<small>${esc(sub).replace(/\//g, "/<wbr>")}</small>` : ""}</td>`).join("")}</tr>`).join("")}</tbody>
   </table></div>
-  <button class="chip show-more" type="button" id="ts-more"${rows.length > SHOWN ? "" : " hidden"}>Show all ${rows.length} seasons</button>
+  <button class="chip show-more" type="button" id="ts-more" hidden></button>
   <p class="sub fine">${esc([C.note, `Only seasons with a complete list of ${word === "match" ? "matches" : `${word}s`} are shown.`, word !== "meet" && "State tournament results count.", rows.some((r) => r.even) && `Neutral-site ${word === "match" ? "matches" : `${word}s`} count in the record but not as home or away.`].filter(Boolean).join(" "))}</p>
 </div></section>`);
-  document.getElementById("ts-more").addEventListener("click", (e) => {
-    document.querySelectorAll("#team-stats .older").forEach((tr) => { tr.hidden = false; });
-    e.currentTarget.hidden = true;
-  });
+  cutter(document.getElementById("ts-more"), () => document.querySelector("#team-stats .card"), SHOWN, "seasons")();
 })();
