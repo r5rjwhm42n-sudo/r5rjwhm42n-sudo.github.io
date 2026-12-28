@@ -672,6 +672,7 @@ const HISTORY_NOTE = "";
    null record = not in the record book. Title years come from NEC_TITLES,
    so "NEC finish" only needs filling in for the other seasons. */
 const SEASONS = [
+  [2026, 15, 6, 0, "Sarah Griffin", "8–4 in the NEC", "Round of 32 — lost 3–0 at Notre Dame Academy (Worcester)"],
   [2025, 4, 16, 0, "Thalia Urena", "5th", "Did not qualify"],
   [2024, 11, 11, 0, "John Gehan", "3rd", "Round of 32"],
   [2023, 12, 10, 0, "George LeVasseur", "3rd", "Round of 16"],

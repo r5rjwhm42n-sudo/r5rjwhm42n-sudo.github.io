@@ -2,7 +2,7 @@
    Where each number came from: tools/source-notes.md (Dec. 28, 2026, season leaders). */
 window.STAT_LEADERS = {
   boys: {
-    sub: "The Falcons' top scorers and goalies on file, season by season.",
+    sub: "Top scorers and goalies, season by season.",
     tables: [
       { name: "Skaters", cols: [["G", "Goals"], ["A", "Assists"], ["Pts", "Points"]],
         note: "2025–26 is the regular season, and 2022–23 is through Feb. 22. (D) marks a defenseman.",
@@ -50,7 +50,7 @@ window.STAT_LEADERS = {
     ]
   },
   girls: {
-    sub: "The team's top scorers and goalies on file, season by season.",
+    sub: "Top scorers and goalies, season by season.",
     tables: [
       { name: "Skaters", cols: [["G", "Goals"], ["A", "Assists"], ["Pts", "Points"]],
         note: "2025–26 is through Feb. 19 for Meredith Johnston, and 2024–25 is the regular season. (D) marks a defenseman.",
@@ -81,6 +81,6 @@ window.STAT_LEADERS = {
   }
 };
 window.STAT_TEAM = Object.fromEntries(["boys", "girls"].map((k) => [k, {
-  now: { season: SPORT.season, schedule: TEAMS[k].schedule, live: true }, past: TEAMS[k].past, scored: ["Goals for", "Goals against"], unit: "average goals a game",
+  now: { season: SPORT.season, schedule: TEAMS[k].schedule, live: true }, past: TEAMS[k].past, scored: ["Goals for", "Goals against"], avg: "Goals for and against are averages per game.",
   extra: ["Shutouts", (gs) => gs.filter((g) => g.them === 0).length]
 }]));

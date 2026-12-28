@@ -2,7 +2,7 @@
    Where each number came from: tools/source-notes.md (Dec. 28, 2026, season leaders). */
 window.STAT_LEADERS = {
   boys: {
-    sub: "The Falcons' top season averages and biggest scoring games on file.",
+    sub: "Top season averages and the biggest scoring games.",
     tables: [
       { name: "Season Averages", cols: [["Pts", "Points a game"], ["Reb", "Rebounds a game"], ["Ast", "Assists a game"], "Also"],
         note: "2022–23 is through January, 2020–21 through early February and 2012–13 through 16 games.",
@@ -44,7 +44,7 @@ window.STAT_LEADERS = {
     ]
   },
   girls: {
-    sub: "The Falcons' top season averages and biggest scoring games on file.",
+    sub: "Top season averages and the biggest scoring games.",
     tables: [
       { name: "Season Averages", cols: [["Pts", "Points a game"], ["Reb", "Rebounds a game"], ["Ast", "Assists a game"], "Also"],
         rows: [
@@ -73,7 +73,7 @@ window.STAT_LEADERS = {
   }
 };
 window.STAT_TEAM = Object.fromEntries(["boys", "girls"].map((k) => [k, {
-  now: { season: SPORT.season, schedule: TEAMS[k].schedule, live: true }, past: TEAMS[k].past, scored: ["Points for", "Points against"], unit: "average points a game",
+  now: { season: SPORT.season, schedule: TEAMS[k].schedule, live: true }, past: TEAMS[k].past, scored: ["Points for", "Points against"], avg: "Points for and against are averages per game.",
   extra: ["Within 5", (gs) => { const c = gs.filter((g) => Math.abs(g.us - g.them) <= 5), n = (r) => c.filter((g) => g.res === r).length; return `${n("W")}–${n("L")}`; }],
   note: "Within 5 is the record in games decided by five points or fewer."
 }]));

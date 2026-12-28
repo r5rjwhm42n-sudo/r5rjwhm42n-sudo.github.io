@@ -6,7 +6,7 @@
   const by = (k) => PLAYERS.filter((p) => now(p, k)).sort((a, b) => now(b, k) - now(a, k));
   const td = (p) => (now(p, "Rush TD") || 0) + (now(p, "Rec TD") || 0);
   window.STAT_LEADERS = {
-    sub: "The Falcons' top rushers, passers, receivers and scorers on file, season by season.",
+    sub: "Top scorers, rushers, passers and receivers, season by season.",
     tables: [
       { name: "Scoring", cols: [["TD", "Touchdowns"], ["PAT", "Extra points"], ["FG", "Field goals"], ["2-pt", "Two-point conversions"], ["Pts", "Points"]],
         note: "2024 is through 10 of 11 games.",
@@ -70,7 +70,7 @@
     ]
   };
   window.STAT_TEAM = {
-    now: { season: "2026", schedule: SCHEDULE }, scored: ["Points for", "Points against"], unit: "average points a game",
+    now: { season: "2026", schedule: SCHEDULE }, scored: ["Points for", "Points against"], avg: "Points for and against are averages per game.", years: SEASONS,
     extra: ["Shutouts", (gs) => gs.filter((g) => g.them === 0).length], note: "2020 was played in spring 2021."
   };
 })();

@@ -1,7 +1,7 @@
 /* Field hockey: past season leaders and biggest games, drawn by ../js/statbook.js. "" = not on file.
    Where each number came from: tools/source-notes.md (Dec. 28, 2026, season leaders). */
 window.STAT_LEADERS = {
-  sub: "The Falcons' top scorers and goalkeepers on file, season by season.",
+  sub: "Top scorers and goalkeepers, season by season.",
   tables: [
     { name: "Scoring", cols: [["G", "Goals"], ["A", "Assists"], ["Pts", "Points"]],
       note: "A goal and an assist each count one point.",
@@ -43,6 +43,6 @@ window.STAT_LEADERS = {
 };
 /* 2021 and 2022 are left out: the games on file for those two falls are fewer than the team played */
 window.STAT_TEAM = {
-  now: { season: "2026", schedule: SCHEDULE }, skip: ["2021", "2022"], scored: ["Goals for", "Goals against"], unit: "average goals a game",
+  now: { season: "2026", schedule: SCHEDULE }, skip: ["2021", "2022"], scored: ["Goals for", "Goals against"], avg: "Goals for and against are averages per game.", years: SEASONS,
   extra: ["Shutouts", (gs) => gs.filter((g) => g.them === 0).length]
 };

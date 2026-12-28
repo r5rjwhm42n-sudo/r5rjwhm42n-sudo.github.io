@@ -1,7 +1,7 @@
 /* Wrestling: past season records, drawn by ../js/statbook.js.
    Where each number came from: tools/source-notes.md (Dec. 28, 2026, season leaders). */
 window.STAT_LEADERS = {
-  sub: "The Falcons' best season records on file.",
+  sub: "Top individual records, season by season.",
   tables: [
     { name: "Season Records", cols: [["W–L", "Wins and losses"], ["Win %", "Winning percentage"]],
       note: "The 2020–21 season was shortened.",

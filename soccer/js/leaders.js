@@ -2,7 +2,7 @@
    Where each number came from: tools/source-notes.md (Dec. 28, 2026, season leaders). */
 window.STAT_LEADERS = {
   girls: {
-    sub: "The Falcons' top scorers and goalkeepers on file, season by season.",
+    sub: "Top scorers and goalkeepers, season by season.",
     tables: [
       { name: "Scoring", cols: [["G", "Goals"], ["A", "Assists"], ["Pts", "Points"]],
         note: "A goal and an assist each count one point.",
@@ -39,7 +39,7 @@ window.STAT_LEADERS = {
     ]
   },
   boys: {
-    sub: "The Falcons' biggest games and season leaders on file.",
+    sub: "The biggest games and top season totals.",
     tables: [
       { name: "Big Games", games: [
         ["Sept. 17, 2025", "Luca Tirella", "4 goals", "Beat Winthrop 8–5"],
@@ -47,12 +47,12 @@ window.STAT_LEADERS = {
         ["Sept. 17, 2025", "Connor DiTomaso", "3 assists", "Beat Winthrop 8–5"],
         ["Oct. 17, 2025", "Gianluca Locilento", "3 assists", "Beat Salem 6–1"]
       ] },
-      { name: "Season", cols: ["Goals", "Shutouts"], rows: [["2021", "Chance Prouty", 8, ""], ["2021", "Sean Ouellette", "", 7]] }
+      { name: "2021 Leaders", cols: ["Goals", "Shutouts"], rows: [["2021", "Chance Prouty", 8, ""], ["2021", "Sean Ouellette", "", 7]] }
     ]
   }
 };
 /* 2021 and 2022 are left out: the games on file for those two falls are fewer than the teams played */
 window.STAT_TEAM = Object.fromEntries(["girls", "boys"].map((k) => [k, {
-  now: { season: "2026", schedule: TEAMS[k].schedule }, skip: ["2021", "2022"], scored: ["Goals for", "Goals against"], unit: "average goals a game",
+  now: { season: "2026", schedule: TEAMS[k].schedule }, skip: ["2021", "2022"], scored: ["Goals for", "Goals against"], avg: "Goals for and against are averages per game.", years: TEAMS[k].seasons,
   extra: ["Shutouts", (gs) => gs.filter((g) => g.them === 0).length]
 }]));

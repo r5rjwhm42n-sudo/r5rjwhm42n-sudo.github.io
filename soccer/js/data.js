@@ -516,6 +516,7 @@ const TEAMS = {
 
     /* [year, wins, losses, ties, coach, NEC finish, postseason] — null record = not in the record book */
     seasons: [
+      [2026, 8, 7, 4, "Jimmy Hinchion", "6–6–1 in the NEC", "Round of 32 — lost 1–0 at Westwood"],
       [2025, 11, 7, 2, "Jimmy Hinchion", "4th", "Round of 32 — lost 1–0 at Newburyport"],
       [2024, 14, 4, 3, "Jimmy Hinchion", "2nd", "Elite 8 — lost 5–3 at Medfield"],
       [2023, 14, 4, 2, "Jimmy Hinchion", "2nd", "Round of 16"],
@@ -1062,6 +1063,7 @@ const TEAMS = {
     historyNote: "",
 
     seasons: [
+      [2026, 1, 16, 1, "Sam Perel", "1–11–1 in the NEC", "Did not qualify"],
       [2025, 8, 8, 3, "Sam Perel", "4th", "Preliminary round — lost 2–1 to Chelsea"],
       [2024, 9, 8, 3, "Sam Perel", "4th", "Round of 32 — lost 2–0 to Weston"],
       [2023, 4, 12, 2, "Tony Vatousios", "5th", ""],

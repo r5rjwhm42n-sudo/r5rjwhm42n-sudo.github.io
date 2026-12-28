@@ -1,7 +1,7 @@
 /* Volleyball: season leaders and biggest matches, drawn by ../js/statbook.js. "" = not on file.
    This fall's rows are read from PLAYERS in data.js. Where each number came from: tools/source-notes.md (Dec. 28, 2026, season leaders). */
 window.STAT_LEADERS = {
-  sub: "The Falcons' top season totals on file.",
+  sub: "Top player totals, season by season.",
   tables: [
     { name: "Season Totals", cols: ["Kills", ["Ast", "Assists"], "Aces", "Digs", ["Blk", "Blocks"]],
       note: "2020 was played in spring 2021.",
@@ -19,6 +19,6 @@ window.STAT_LEADERS = {
   ]
 };
 window.STAT_TEAM = {
-  now: { season: "2026", schedule: SCHEDULE }, skip: ["2022"], scored: ["Sets for", "Sets against"], unit: "average sets a match",
+  now: { season: "2026", schedule: SCHEDULE }, skip: ["2022"], scored: ["Sets for", "Sets against"], avg: "Sets for and against are averages per match.", word: "match", noBest: true, years: SEASONS,
   extra: ["3–0 wins", (gs) => gs.filter((g) => g.us === 3 && g.them === 0).length]
 };
