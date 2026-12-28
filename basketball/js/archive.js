@@ -834,14 +834,14 @@ TEAMS["boys"].past.push(...[
    ["2016-01-22", 0, "Marblehead", "NEC", "W", 51, 48, "", "Rashad Francois scored 16. Sophomore Justin Roberto made five three-pointers for 15 points, and Mike Nestor had 10."],
    ["2016-01-26", 1, "Swampscott", "NEC", "W", 73, 42, "", "Justin Roberto made six of seven three-pointers. Tahg Coakley scored 15, Tre Crittendon 14 and Rashad Francois 12."],
    ["2016-01-29", 1, "Revere", "NEC", "W", 65, 31, "", "Danvers forced 30 turnovers for its sixth win in a row. Tre Crittendon scored 14 and Rashad Francois 11."],
-   ["2016-02-02", 1, "Lynn English", "NEC", "W", 91, 65, "", "Senior Night, and first place in the league. Rashad Francois scored 20 of a career-high 30 in the first quarter, and Danvers set a team record with 54 points in the first half. It was the 29th straight home win."],
+   ["2016-02-02", 1, "Lynn English", "NEC", "W", 91, 65, "", "Senior Night, and first place in the league. Rashad Francois scored 20 of a career-high 30 in the first quarter, and Danvers set a team record with 54 points in the first half."],
    ["2016-02-10", 0, "Lynn Classical", "NEC", "W", 68, 63, "", "The eighth straight win. Tre Crittendon and Mike Nestor scored 16 each, and Devonn Allen and Rashad Francois 15 each."],
    ["2016-02-11", 0, "Beverly", "NEC", "L", 66, 68, "", "Danvers came back from 12 down in the third quarter. Rashad Francois scored 28 and Devonn Allen 24."],
    ["2016-02-14", null, "Natick", "Tournament", "W", 66, 54, "Keough Tournament, Holliston", "Danvers outscored Natick 23–10 in the fourth quarter. Rashad Francois scored 15, Devonn Allen had 11 in the fourth, and Mike Nestor finished with 11 points and nine rebounds."],
    ["2016-02-15", null, "Framingham", "Tournament", "W", 74, 62, "Keough Tournament, Holliston", "Tournament champions. Rashad Francois scored a career-high 31, Tre Crittendon 18 and Devonn Allen 17."],
    ["2016-02-21", 0, "Masconomet", "Non-league", "W", 80, 51, "", "Devonn Allen scored 21, Rashad Francois 16 and Tre Crittendon 11."],
    ["2016-02-24", 0, "Peabody", "NEC", "W", 62, 53, "", "Danvers wins the NEC Large Division outright, a fifth straight conference title. Rashad Francois scored 19 and Tahg Coakley a career-high 16."],
-   ["2016-03-02", 1, "Melrose", "State", "W", 49, 40, "Division 2 North first round", "Danvers trailed 22–10 in the second quarter, then won it with defense, forcing 24 turnovers. Devonn Allen scored 17. It was the 30th straight home win."],
+   ["2016-03-02", 1, "Melrose", "State", "W", 49, 40, "Division 2 North first round", "Danvers trailed 22–10 in the second quarter, then won it with defense, forcing 24 turnovers. Devonn Allen scored 17."],
    ["2016-03-05", 1, "Brighton", "State", "L", 62, 74, "Division 2 North quarterfinals", "John Walsh's last game as Danvers coach. Danvers led 42–39 in the third quarter. Rashad Francois scored 17, Tre Crittendon 14, and Devonn Allen and Mike Nestor 11 each."]
   ],
   "keyPlayers": [
@@ -870,7 +870,7 @@ TEAMS["boys"].past.push(...[
    ["2014-12-22", 0, "Gloucester", "NEC", "W", 74, 49, "", "Vinny Clifford scored a career-high 29 in three quarters."],
    ["2015-01-05", 0, "Saugus", "NEC", "W", 88, 66, "", "Tied at 41 at halftime. Devan Harris finished with 35 points and 10 rebounds, and Peter Merry had 12 points, nine rebounds and nine blocks."],
    ["2015-01-07", 1, "Marblehead", "NEC", "W", 46, 43, "", "Down 43–41 with less than a minute left. Rashad Francois made the go-ahead three-pointer, and Vinny Clifford added two free throws."],
-   ["2015-01-09", 1, "Lynn Classical", "NEC", "W", 67, 56, "", "Peter Merry made the first 10 shots and finished with 36 points, 12 rebounds and six blocks. Devan Harris scored 10 of 14 points in the fourth quarter."],
+   ["2015-01-09", 1, "Lynn Classical", "NEC", "W", 67, 56, "", "Peter Merry started 10-for-10 from the floor and finished with 36 points, 12 rebounds and six blocks. Devan Harris scored 10 of 14 points in the fourth quarter."],
    ["2015-01-13", 0, "Beverly", "NEC", "W", 66, 42, "", "Rashad Francois came off the bench for 21 points and five three-pointers. Danvers won the third quarter 20–2, and Peter Merry blocked 12 shots."],
    ["2015-01-16", 1, "Salem", "NEC", "W", 39, 37, "", "Devonn Allen scored the last six points on three drives, then grabbed two rebounds in the final 20 seconds. Devan Harris led Danvers with 14."],
    ["2015-01-20", 0, "Revere", "NEC", "W", 94, 49, "", "Danvers led 44–11 in the second quarter. Devan Harris and Vinny Clifford scored 20 each, Clifford on six of seven three-pointers."],
@@ -898,7 +898,7 @@ TEAMS["boys"].past.push(...[
    {"name": "Vinny Clifford", "grade": "Sr.", "note": "A career-high 29 at Gloucester, and eight three-pointers in the 79–78 win at Lynn English."},
    {"name": "Devonn Allen", "grade": "So.", "note": "The point guard. Scored the last six points against Salem, was MVP of the February tournament, and won the North final at the line."},
    {"name": "Rashad Francois", "grade": "Jr.", "note": "The sixth man. Five three-pointers at Beverly, the go-ahead one against Marblehead, and 11 points in the first half of the state final."},
-   {"name": "Mike Nestor", "grade": "Jr.", "note": "The defensive specialist. In the state final, Marlborough's 6-foot-6 center had two points in the first half."}
+   {"name": "Mike Nestor", "grade": "Jr.", "note": "The defensive specialist. Guarded Marlborough's 6-foot-6 center, who had two points in the first half of the state final."}
   ]
  },
  {
@@ -972,16 +972,16 @@ TEAMS["boys"].past.push(...[
   "record": "21–4",
   "coach": "John Walsh",
   "finish": "NEC Champs",
-  "post": "Division 3 state champions as the No. 2 seed: beat Pentucket, Wayland and Saugus for the North title, then Wareham and St. Joseph's",
+  "post": "Division 3 state champions as the No. 2 seed: beat Pentucket, Wayland and Saugus for the North title, then Wareham and St. Joseph's Central",
   "captains": "George Merry, Jon Amico, Eric Martin",
   "allStars": "Nick Bates, Eric Martin, Nick McKenna, George Merry",
-  "awards": "Boston Globe All-Scholastic: George Merry; Boston Globe Coach of the Year: John Walsh",
+  "awards": "Boston Globe All-Scholastic: George Merry; Boston Globe Division 3 Coach of the Year: John Walsh",
   "games": [
    ["2012-03-03", 1, "Pentucket", "State", "W", 65, 45, "Division 3 North quarterfinals", "Eric Martin scored 19 in the first half."],
    ["2012-03", null, "Wayland", "State", "W", 70, 67, "Division 3 North semifinals, overtime", "Down 10 with 1:28 left, Danvers tied it on a three-pointer with 6.9 seconds to go. George Merry scored 23, including all nine Danvers points in overtime, and Dan Connors had 17."],
    ["2012-03-10", null, "Saugus", "State", "W", 53, 40, "Division 3 North final, Tsongas Center", "The defense held Saugus to three points in the fourth quarter."],
    ["2012-03", null, "Wareham", "State", "W", 68, 45, "Division 3 semifinals, TD Garden", "Wareham came in 24–0 and took a 32–30 lead. Danvers answered with a 22–2 run."],
-   ["2012-03-17", null, "St. Joseph's", "State", "W", 59, 47, "Division 3 final, Worcester", "The first state title in program history. Danvers trailed 37–31 late in the third quarter. Nick McKenna scored 15 of 18 points in the second half, Dan Connors had 17, and George Merry 11 points and six blocks."]
+   ["2012-03-17", null, "St. Joseph's Central", "State", "W", 59, 47, "Division 3 final, Worcester", "The first state title in program history. Danvers trailed 37–31 late in the third quarter. Nick McKenna scored 15 of 18 points in the second half, Dan Connors had 17, and George Merry 11 points and six blocks."]
   ],
   "keyPlayers": [
    {"name": "George Merry", "grade": "Sr.", "note": "Averaged 15.3 points, 11 rebounds and 8 blocks, and scored 23 in the overtime win over Wayland."},
@@ -1040,7 +1040,7 @@ TEAMS["girls"].past.push(...[
    ["2015-01-13", 1, "Beverly", "NEC", "W", 48, 44, "", "Devan Walsh scored a career-high 27 against a 6–1 team, with only seven Falcons in uniform."],
    ["2015-01-20", null, "Revere", "NEC", "L", 34, 50],
    ["", 0, "Saugus", "NEC", "W", 49, 27, "", "Freshman Siobhan Moriarty had 11 points and 14 rebounds, and Danvers won the third quarter 17–2."],
-   ["", 1, "Peabody", "NEC", "W", 38, 31, "", "Sophomore Angele Saggese scored 14 against a team that had won the first meeting by 20."],
+   ["", 1, "Peabody", "NEC", "W", 38, 31, "", "Sophomore Angela Saggese scored 14 against a team that had won the first meeting by 20."],
    ["2015-02-03", 0, "Winthrop", "NEC", "L", 19, 33],
    ["2015-02", null, "Ipswich", "Non-league", "W", 42, 28, "", "Devan Walsh had 14 points and 10 rebounds, and Elena Clifford and Siobhan Moriarty 10 rebounds each."],
    ["2015-02", 1, "Swampscott", "NEC", "W", 38, 25, "", "Hannah Llewellyn made three three-pointers, and Tina Gigli had nine rebounds."],

@@ -465,7 +465,7 @@ const TEAMS = {
       { year: 2015, captains: "Devonn Allen, Vinny Clifford, Devan Harris, Peter Merry", allLeague: "Peter Merry NEC Player of the Year, Vinny Clifford, Devan Harris", note: "Devan Harris: Boston Globe All-Scholastic (19.9 points and 10.3 rebounds a game). NEC all-stars: Devonn Allen, Rashad Francois, Mike Nestor; John Walsh: Boston Globe Division 2 Coach of the Year" },
       { year: 2014, captains: "Kieran Beck, Mark McCarthy, Peter Merry, Vinny Clifford", allLeague: "Devan Harris (co-Player of the Year)", note: "Devan Harris: Boston Globe All-Scholastic and Salem News Player of the Year (18.9 points and 10.4 rebounds a game). NEC all-stars: Kieran Beck, Mark McCarthy, Peter Merry; Salem News all-stars: Devonn Allen, Mark McCarthy, Peter Merry" },
       { year: 2013, captains: "Eric Martin, Nick McKenna, Nick Bates, Dan Connors", allLeague: "", note: "Eric Martin: NEC MVP and Boston Globe All-Scholastic. NEC all-stars: Nicholas Bates, Vincent Clifford, Dan Connors, Eric Martin, Nicholas McKenna" },
-      { year: 2012, captains: "George Merry, Jon Amico, Eric Martin", allLeague: "", note: "George Merry: Boston Globe All-Scholastic (15.3 points, 11 rebounds and 8 blocks a game; 19.5 points a game in the tournament). John Walsh: Boston Globe Coach of the Year. NEC all-stars: Nick Bates, Eric Martin, Nick McKenna, George Merry" },
+      { year: 2012, captains: "George Merry, Jon Amico, Eric Martin", allLeague: "", note: "George Merry: Boston Globe All-Scholastic (15.3 points, 11 rebounds and 8 blocks a game; 19.5 points a game in the tournament). John Walsh: Boston Globe Division 3 Coach of the Year. NEC all-stars: Nick Bates, Eric Martin, Nick McKenna, George Merry" },
       { year: 2011, captains: "Cormick Powers, Sean Mahegan", allLeague: "", note: "" },
       { year: 2010, captains: "Mike Warren, Greg Ladd", allLeague: "Dan Skinner", note: "" },
       { year: 2009, captains: "Mike Warren, Kevin Coughlin", allLeague: "", note: "" },
@@ -517,7 +517,7 @@ const TEAMS = {
       {
         name: "George Merry",
         role: "Captain 2012 · Globe All-Scholastic",
-        bio: "Averaged 15.3 points, 11 rebounds and 8 blocks for the first state championship team in 2011–12. Merry raised the scoring to 19.5 points a game in the tournament and blocked six shots in the final. A win at Revere brought a 40-point, 24-rebound game.",
+        bio: "Averaged 15.3 points, 11 rebounds and 8 blocks for the first state championship team in 2011–12. Merry raised the scoring to 19.5 points a game in the tournament and blocked six shots in the final. As a junior, Merry had 40 points and 24 rebounds in a 73–60 win over Revere.",
         tags: ["2012 state champion", "8 blocks a game", "40 points in a game"]
       },
       {
@@ -529,7 +529,7 @@ const TEAMS = {
       {
         name: "Devan Harris",
         role: "2014, 2015 · 2× Globe All-Scholastic",
-        bio: "The conference co-Player of the Year and Salem News Player of the Year in 2014, when Harris averaged 18.9 points and 10.4 rebounds, then 23.7 and 14.5 in the tournament. A captain of the 27–0 team a year later, Harris averaged 19.9 points, led Danvers with 12 in the state final and made four free throws in the last 23 seconds. Only Ed Gieras had scored more points for Danvers.",
+        bio: "The conference co-Player of the Year and Salem News Player of the Year in 2014, when Harris averaged 18.9 points and 10.4 rebounds, then 23.7 and 14.5 in the tournament. A captain of the 27–0 team a year later, Harris averaged 19.9 points, led Danvers with 12 in the state final and made four free throws in the last 23 seconds. Only Ed Gieras had scored more points for the Danvers boys.",
         tags: ["NEC co-MVP 2014", "Captain 2015", "27–0 state champion"]
       },
       {
@@ -551,7 +551,7 @@ const TEAMS = {
       { year: "2013", text: "Back-to-back, in a 24–2 season. The Falcons start 18–0 and spend two weeks at No. 1 in the Globe poll. They win their first three North games by 18 points or more, then beat Wayland 57–52 for the North title at the Tsongas Center, Martha's Vineyard 50–47 at TD Garden and Smith Academy 66–50 in the final, with Nick McKenna scoring 20. Eric Martin, the NEC MVP, is a Boston Globe All-Scholastic." },
       { year: "2014", text: "Up in Division 2 with one regular back from the title team, the Falcons go 20–3, reach the North final at the Tsongas Center and fall to New Mission, 61–50. Devan Harris, who scores 25, is the co-Player of the Year in the NEC." },
       { year: "2015", text: "A perfect 27–0 and the Division 2 state championship. The regular season survives a 79–78 night at Lynn English, won on a Devan Harris free throw after time ran out. Then the tournament: Arlington 50–47 for the North title, Bishop Feehan 51–40 at TD Garden and Marlborough 52–49 in the final. Peter Merry is the NEC Player of the Year and John Walsh the Globe's Division 2 Coach of the Year." },
-      { year: "2016", text: "An 18–5 season brings a fifth straight NEC championship, won in the Large Division in the Falcons' first year there. A 30-game home winning streak that began in 2014 ends in the state tournament. John Walsh steps down that year with a 123–24 record." },
+      { year: "2016", text: "An 18–5 season brings a fifth straight NEC championship, won in the Large Division in the Falcons' first year there. A home winning streak that began in 2014 ends in the state tournament. John Walsh steps down that year with a 123–24 record." },
       { year: "2023", text: "Jabari Clarke takes over as head coach for the 2023–24 season." }
     ],
     videos: [
