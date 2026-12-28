@@ -607,7 +607,7 @@ window.PAST_GAMES = {
 "L",
 2,
 3,
-"Danvers won the first two sets before Peabody came back. Audrey Lapine had 27 assists, and Riley Devitt had 18 digs and seven kills."
+"Danvers won the first two sets, 25–22 and 25–23, before Peabody came back. Audrey Lapine had 27 assists, 10 kills and three blocks, and Riley Devitt had 18 digs and seven kills."
 ],
 [
 "2023-10-24",
@@ -703,7 +703,7 @@ window.PAST_GAMES = {
 "W",
 3,
 0,
-"The sets were 25–16, 25–10 and 25–6. Jamie Walsh had nine assists and five aces."
+"The sets were 25–16, 25–10 and 25–6. Ava Newton had 12 aces and seven kills, and Jamie Walsh had nine assists and five aces."
 ],
 [
 "2022-09-16",
