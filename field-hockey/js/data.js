@@ -642,7 +642,7 @@ const MILESTONES = [
   { year: "1991", text: "Division 1 North champions, 2–1 over Reading in the final." },
   { year: "1992", text: "A 9–0–3 team is not scored on in the regular season, and Amanda Noyes posts 12 shutouts." },
   { year: "1994", text: "Barb Damon earns her 100th win and is named Coach of the Year. She finishes with 251." },
-  { year: "2000", text: "An unbeaten 14–0–2 regular season with 55 goals, the most the program had scored to that point." },
+  { year: "2000", text: "An unbeaten 14–0–2 regular season. The team's 55 goals are the most the program had scored to that point." },
   { year: "2019", text: "Emma Thibodeau is the conference Player of the Year as Danvers goes 15–1–2 and 11–0–1 in the league." },
   { year: "2022", text: "A 16–3–3 team reaches the MIAA Division 2 Final Four, with a 2–1 quarterfinal win over Reading. It is the program's first state semifinal since 1991." },
   { year: "2023", text: "The most recent conference title: 14–3–3 overall and 13–0–1 in the NEC." },
