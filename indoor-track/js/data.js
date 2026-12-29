@@ -317,7 +317,7 @@ const TEAMS = {
         ],
         photo: { src: "../images/teams/boys-indoor-track.jpg", caption: "The 2025–26 Danvers boys indoor track team. Photo: Danvers High School Athletics" },
         tiles: [["Record", "3–6", "Coach Tom Walsh"], ["Division 4 meet", "13th", "13 points · The Track at New Balance"], ["MSTCA ranking", "Unranked", "Not in the Division 4 top 10 (Jan. 28)"]],
-        note: "Multi-team meets are scored by place, and some duals have no score on file.",
+        note: "For multi-team meets, the result shows Danvers' place when it's known. Some duals have no score listed.",
         awards: "Salem News all-star: Zach Dunn"
       },
       {
@@ -331,7 +331,7 @@ const TEAMS = {
           ["2025-02-15", 0, "MIAA Division 4 Championship", "State", "7th", "19 pts", null, "Reggie Lewis Center, Boston"]
         ],
         tiles: [["Dual meets with scores", "1–1", "Of the meets on file"], ["NEC meet", "5th", "35 points · Reggie Lewis Center"], ["Division 4 meet", "7th", "19 points · Reggie Lewis Center"]],
-        note: "Multi-team meets are scored by place, and some duals have no score on file.",
+        note: "For multi-team meets, the result shows Danvers' place when it's known. Some duals have no score listed.",
         awards: "Salem News all-star: Will Conklin"
       },
       {
@@ -346,7 +346,7 @@ const TEAMS = {
           ["2024-02-18", 0, "MIAA Division 4 Championship", "State", "7th", "23 pts", null, "Reggie Lewis Center, Boston"]
         ],
         tiles: [["Dual meets with scores", "0–2", "Of the meets on file"], ["Division 4 meet", "7th", "23 points · Reggie Lewis Center"]],
-        note: "Multi-team meets are scored by place, and some duals have no score on file.",
+        note: "For multi-team meets, the result shows Danvers' place when it's known. Some duals have no score listed.",
       }
     ],
     historyIntro: "Division 4 two-mile champions two winters running, Sean Moore in 2024 and Will Conklin in 2025, 7th-place teams at the Division 4 meet both years, and a sprinter who ran 6.59 in 2026.",
@@ -689,13 +689,13 @@ const TEAMS = {
         ],
         photo: { src: "../images/teams/girls-indoor-track.jpg", caption: "The 2025–26 Danvers girls indoor track team. Photo: Danvers High School Athletics" },
         tiles: [["Record", "3–5–1", "Coach Erin St. Pierre"], ["Division 4 meet", "19th", "13 points · The Track at New Balance"], ["MSTCA ranking", "Unranked", "Not in the Division 4 top 10 (Jan. 22)"]],
-        note: "Multi-team meets are scored by place, and some duals have no score on file.",
+        note: "For multi-team meets, the result shows Danvers' place when it's known. Some duals have no score listed.",
       },
       {
         season: "2024–25",
         games: [["2024-12-30", 0, "NEC Freshman/Sophomore meet", "NEC", "4th", "49 pts", null, "Gloucester High · 4th of 10; Peabody won with 99"], ["2025-01-15", 1, "Peabody", "NEC", "L", 33, 48, ""], ["2025-01-15", 0, "Marblehead", "NEC", "L", 22, 55, "A tri-meet at Swampscott", "Sabina Sturgeon won the 300 and Grace Conklin the 2-mile."], ["2025-01-15", 0, "Swampscott", "NEC", "L", 29, 48, "A tri-meet at Swampscott", "Sabina Sturgeon won the 300, Grace Conklin the 2-mile and Ava Patch the 600."], ["2025-01-22", 0, "Salem", "NEC", "W", 70, 0, "", "Danvers won every event: Tess Ryan (dash), Ella Stefanek (hurdles), Sabina Sturgeon (300), Madyson Danish (600), Paige Sherman (1000), Emily Sullivan (2-mile), Flavia Locilento (high jump), Sabrina Stoney (shot put) and the 4x400 relay among them."], ["2025-01-30", 1, "Beverly", "NEC", null, null, null, "No score on file"], ["2025-02-09", 0, "NEC Championship", "NEC", "5th", "48 pts", null, "Reggie Lewis Center, Roxbury · 5th of 8; Peabody won with 80"], ["2025-02-15", 0, "MIAA Division 4 Championship", "State", "19th", "8 pts", null, "Reggie Lewis Center, Boston"]],
         tiles: [["Dual meets with scores", "1–1", "Of the meets on file"], ["NEC meet", "5th", "48 points · Reggie Lewis Center"], ["Division 4 meet", "19th", "8 points · Reggie Lewis Center"]],
-        note: "Multi-team meets are scored by place, and some duals have no score on file.",
+        note: "For multi-team meets, the result shows Danvers' place when it's known. Some duals have no score listed.",
         awards: "Salem News all-star: Tess Ryan"
       },
       {
@@ -710,7 +710,7 @@ const TEAMS = {
           ["2024-02-18", 0, "MIAA Division 4 Championship", "State", "34th", "1 pt", null, "Reggie Lewis Center, Boston"]
         ],
         tiles: [["Dual meets with scores", "0–2", "Of the meets on file"], ["NEC meet", "6th", "16 points · Reggie Lewis Center"], ["Division 4 meet", "34th", "1 pt · Reggie Lewis Center"]],
-        note: "Multi-team meets are scored by place, and some duals have no score on file.",
+        note: "For multi-team meets, the result shows Danvers' place when it's known. Some duals have no score listed.",
       }
     ],
     historyIntro: "State champions in 1978 and 1979 in the spring, and a sprinter and a distance runner scoring at the Division 4 meet the last two winters.",

@@ -429,7 +429,7 @@
         <td class="rec">${recStr(s)}</td>
         <td>${s.lw}–${s.ll}${s.lt ? `–${s.lt}` : ""}</td>
         <td><div class="bar" title="${(pct(s) * 100).toFixed(0)}% of matches"><i style="width:${pct(s) * 100}%"></i></div></td>
-        <td>${s.note ? `<span class="note-pill">${esc(s.note)}</span>` : ""}</td>
+        <td class="post">${s.note ? `<span class="note-pill">${esc(s.note)}</span>` : ""}</td>
       </tr>`).join("");
     const best = [...SEASONS].sort((a, b) => pct(b) - pct(a))[0];
     $("#history-tiles").innerHTML = [

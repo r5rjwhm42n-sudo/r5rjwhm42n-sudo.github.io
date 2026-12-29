@@ -375,7 +375,7 @@ const TEAMS = {
       [2024, 2, 18, 0, "Jake Almon", "8th", "State champion: Adam Guzofski (285)"],
       [2023, 3, 6, 0, "Jake Almon", "", "7th at the D3 North sectional (119 points); 18th at the Division 3 state meet (39.5)"],
       [2022, 10, 1, 0, "Mike Anderson", "NEC Champions", "Sectional champion: Michael Ambliotis (170); Mark Haskins 7th at the Division 3 state meet (120)"],
-      [2021, 3, 4, 1, "Mike Anderson", "", "Division 2 North quarterfinals as the No. 5 seed: lost 54–14 to No. 4 North Andover"],
+      [2021, 3, 5, 1, "Mike Anderson", "", "Division 2 North quarterfinals as the No. 5 seed: lost 54–14 to No. 4 North Andover"],
       [2020, 4, 3, 0, "", "", "6th at All-States (59.5 points) and 8th in Division 2 (68); champions Max Leete (126), Russ Canova (182)"],
       [2019, 6, 2, 0, "", "", "State champions: Max Leete (120), Russ Canova (170)"],
       [2018, 8, 0, 0, "Tim Rich", "NEC Champions", "State champion: Max Leete (113)"],

@@ -88,7 +88,7 @@ TEAMS["boys"].past.push(...[
     "Reggie Lewis Center, Boston"
    ]
   ],
-  "note": "The record counts only meets with a team score. Multi-team meets are scored by place."
+  "note": "The record counts only meets with a team score. For multi-team meets, the result shows Danvers' place when it's known."
  },
  {
   "season": "2021–22",
@@ -155,7 +155,7 @@ TEAMS["boys"].past.push(...[
     "Beverly HS Gym"
    ]
   ],
-  "note": "Multi-team meets are scored by place."
+  "note": "For multi-team meets, the result shows Danvers' place when it's known."
  }
 ]);
 TEAMS["girls"].past.push(...[
@@ -246,7 +246,7 @@ TEAMS["girls"].past.push(...[
     "Reggie Lewis Center, Boston"
    ]
   ],
-  "note": "The record counts only meets with a team score. Multi-team meets are scored by place."
+  "note": "The record counts only meets with a team score. For multi-team meets, the result shows Danvers' place when it's known."
  },
  {
   "season": "2021–22",
@@ -324,6 +324,6 @@ TEAMS["girls"].past.push(...[
     "Beverly HS Gym"
    ]
   ],
-  "note": "Multi-team meets are scored by place."
+  "note": "For multi-team meets, the result shows Danvers' place when it's known."
  }
 ]);

@@ -1174,15 +1174,15 @@ Read straight from miaa.net, which allows it: result PDFs named `results-SPORT-Y
 - Olivia Viel: three MIAA files spell it Viel, so the page does too (it had Veil).
 - Grace Conklin, 2026 state meet: 34th in 20:44.17 in the MIAA's results. The newsletter says 35th.
 - Golf: North sectional 2019 and 2021 to 2025, state final 2019, 2023 and 2024.
-- Indoor track 2019–20 and 2021–22. The 2020 file prints "Aidann Smith" (grade 12) and "Aidan Smith" (grade 11); the page lists Aidan Smith.
-- Swimming 2018–19 and 2019–20. Jack O'Neill is printed John. The third leg of the 2020 state relay is blank in the file.
+- Indoor track 2019–20 and 2021–22. The 2022 file prints "Aidann Smith" (No. 1965, grade 12) in the 55 hurdles prelims, 29th in 9.18, and "Aidan Smith" (No. 1964, grade 11) on the relay. They may be two people, so the hurdles result is left off until a coach confirms.
+- Swimming 2018–19 and 2019–20. Jack O'Neill is printed John. The third leg of the 2019 state medley relay is blank in the file.
 - Wrestling 2019–20: Division 2 North sectional, Division 2 state meet and All-State. Max Leete is printed Maximillian and was 52–0 after the All-State final; Russ Canova was 50–2. Leete's record 57-win season is probably this one, but nothing says so.
 - Names cut short in the files and written in full on the site: Catherine Nemeskal, Gabby Sherrick, the Lauretti-Pereira entry.
 
 ### Brackets (the postseason column in Year by Year)
-- Boys and girls soccer 1998 on, field hockey 1997 on (the 2000 file is a scan with no text), volleyball 2014 on, boys hockey 1989 to 1997, girls hockey 2011 to 2017, boys basketball 1992 and 1993, girls basketball 1990, 1992 and 1993, and the 2021 wrestling team tournament. Seeds are the numbers in the seed list.
+- Boys and girls soccer 1998 on, field hockey 1997 on (the 2000 file is a scan, read by eye), volleyball 2014 on, boys hockey 1989 to 1997, girls hockey 2011 to 2017, boys basketball 1992 and 1993, girls basketball 1990, 1992 and 1993, and the 2021 wrestling team tournament. Seeds are the numbers in the seed list.
 - In a printed bracket each box is one game: team, score, team. The winner is the team in the next box.
-- Boys hockey 1994 and 1996. The site had 20–1–3 and 19–1–2, from the school's record book. The MIAA seed lists have Danvers at 16–3–1 and 17–2–1 going into those tournaments, so there were already three and two losses. With the four wins in 1994 and the two wins and a loss in 1996 that makes 20–3–1 and 19–3–1. The book seems to have ties and losses switched in those two years.
+- Boys hockey 1994 and 1996. The site had 20–1–3 and 19–1–2, from the school's record book. The MIAA seed lists have Danvers at 16–3–1 and 17–2–1 going into those tournaments, so there were already three and two losses. With the four wins in 1994 and the two wins and a loss in 1996 that makes 20–3–1 and 19–3–1. The book's numbers can't include every loss: in both years Danvers had more losses before the tournament or during it than the book shows.
 - Boys basketball 1992 and 1993: 14–6 and 8–12 in the seed lists (full 20-game schedules), plus the tournament games.
 - Field hockey 1998: 11–0–1 is the seed list's record, so the row says regular season only.
 - Scores left out because two sources disagree: 2015 girls soccer North semifinal (5–0 on the bracket, 5–1 in the record book), 2021 field hockey against Dartmouth (3–1 on the bracket and in the paper, 4–2 on the school's schedule, which the games list still uses). The 2016 field hockey score against Acton-Boxborough is misprinted on the bracket, and the 2004 girls soccer semifinal has none.
@@ -1190,3 +1190,8 @@ Read straight from miaa.net, which allows it: result PDFs named `results-SPORT-Y
 - Two scores that were missing from the games lists: field hockey beat Notre Dame Academy (Hingham) 3–1 in 2022, and volleyball beat Agawam 3–2 in 2021.
 - Boys soccer 2004 North final: 2–1 in the record book and in the MIAA's championship history, 2–0 on the bracket. The page uses 2–1.
 - The MIAA's championship histories (miaa.net/SPORT-history and the state champions PDFs) list Danvers in 35 or so state and sectional finals from 1981 to 2024 in soccer, field hockey, basketball, football and hockey. Every score on the site matches them. The All-State wrestling list has Max Leete in 2018, 2019 and 2020 and Russ Canova in 2020.
+- JJ Rooney (track) and Jonathan Rooney (cross country) are the same runner: same grades in every MIAA file. Each page uses the name its own results use.
+- Nick Figuerido is the spelling in the MIAA's 2023 and 2024 track files, Nick Figueiredo in the 2023 golf results and the paper. Both left as printed; ask the coaches.
+- "Regular season only" in Year by Year: the record on that row is exactly the one in the MIAA seed list, so the tournament games in the same row aren't counted in it.
+- Girls soccer 2003: 15–1–2 in the seed list, then five wins and the state final loss, so 20–2–2. The record book's 17–1–3 can't be right with two losses that year. Wrestling 2021: 3–4–1 in the seed list, then the loss to North Andover, so 3–5–1.
+- Soccer records that match neither the seed list nor the seed list plus the tournament, left as the record book has them. Ask the coaches. Girls 2004 (15–4–3; seed list 12–3–3) and 2022 (11–4–2; 11–4–3). Boys 2005 (11–3–1; 11–5–2), 2008 (8–7–4; 8–7–3), 2009 (15–3–4; 13–2–3), 2011 (16–4–2; 14–2–2), 2013 (12–3–6; 11–1–6), 2014 (8–8–2; 8–6–2) and 2017 (12–4–4; 11–3–3).

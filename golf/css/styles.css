@@ -438,3 +438,12 @@ figure { margin: 0; }
 @keyframes vt-out { to { opacity: 0; } }
 @keyframes vt-in { from { opacity: 0; transform: translateY(12px); } }
 @media (prefers-reduced-motion: reduce) { @view-transition { navigation: none; } }
+
+/* Year by Year: long notes wrap inside their label, and on phones the league record says what it is */
+#records .note-pill { white-space: normal; display: inline-block; max-width: 100%; text-align: left; }
+@media (max-width: 940px) {
+  #records td:nth-child(3) { color: var(--muted); font-size: 14.5px; }
+  #records td:nth-child(3)::before { content: "League "; }
+  #records td:nth-child(4) { grid-column: 1 / -1; }
+  #records td.post { justify-self: start; text-align: left; }
+}

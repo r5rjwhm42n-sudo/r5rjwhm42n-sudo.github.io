@@ -21,7 +21,7 @@ const CLASSES = [
     { name: "Suzanne Chavis Paulin", grad: "", what: "Gymnastics and track and field", sports: ["gymnastics"], why: "" },
     { name: "Jean Ellsworth", grad: "", what: "", sports: [], why: "Inducted posthumously." },
     { name: "Roger Day", grad: "", what: "Baseball coach, assistant football coach", sports: ["football"], why: "31 seasons running the baseball team, more than 500 wins and the 2001 state championship." },
-    { name: "Gerry Hills", grad: "", what: "Coach", sports: ["soccer"], why: "Coached the girls soccer team to its first conference title in 1995 and a 20–0–1 record in 1996." },
+    { name: "Gerry Hills", grad: "", what: "Coach", sports: ["soccer"], why: "Coached the girls soccer team to its first conference title in 1995 and a 20–0–1 regular season in 1996." },
     { name: "Bob Brinkley", grad: "", what: "Coach", sports: [], why: "" },
     { name: "Doug Woods", grad: "", what: "Special contributor", sports: [], why: "" }
   ] },

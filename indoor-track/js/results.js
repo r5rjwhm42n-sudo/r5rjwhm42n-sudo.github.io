@@ -1540,7 +1540,7 @@
   Object.assign(R.boys, {
     "2021–22": [
       { meet: "MIAA Division 3 Championship", date: "Feb. 16, 2022", team: "11th as a team, 22 points",
-        rows: [["55 hurdles", "Aidan Smith", "29th in prelims", "9.18"], ["300 meters", "Colin Kelter", "11th", "37.74"], ["300 meters", "Bryce Kassiotis", "26th", "39.63"],
+        rows: [["300 meters", "Colin Kelter", "11th", "37.74"], ["300 meters", "Bryce Kassiotis", "26th", "39.63"],
           ["1000 meters", "Luke Llewellyn", "3rd", "2:38.63"], ["Mile", "Mekonnen Eon", "3rd", "4:27.33"], ["Mile", "Sean Moore", "22nd", "4:58.34"], ["Mile", "Chuck Garlin", "27th", "5:10.62"],
           ["Two-mile", "Kevin Rogers", "5th", "9:50.36"], ["Two-mile", "Evan Laws", "25th", "10:39.42"], ["4x200 relay", "Aidan Smith, Colin Kelter, Owen Gasinowski, Luke Llewellyn", "3rd", "1:35.41"],
           ["Shot put", "Aidan Drislane", "14th", "39-00.25"]] },

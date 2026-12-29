@@ -424,7 +424,7 @@
     $("#win-chart").innerHTML = winChart();
 
     const sum = (k) => full.reduce((n, s) => n + s[k], 0);
-    const best = [...full].sort((a, b) => pct(b) - pct(a) || b.w - a.w)[0];
+    const best = full.filter((s) => !s.caveat).sort((a, b) => pct(b) - pct(a) || b.w - a.w)[0];
     $("#history-tiles").innerHTML = [
       ["NEC titles", T.necTitles.length, `First in ${T.necTitles[0]} · latest in ${T.necTitles[T.necTitles.length - 1]}`],
       ["All-time record", `${sum("w")}–${sum("l")}–${sum("t")}`, `${full.length} seasons on record`],

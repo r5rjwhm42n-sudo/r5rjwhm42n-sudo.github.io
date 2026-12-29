@@ -459,3 +459,4 @@ table.alltime .yr { color: var(--muted); width: 36px; }
 .show-more { display: block; margin: 14px auto 0; }
 .fine { font-size: 13px; margin: 12px 0 0; }
 @media (max-width: 700px) { #season-leaders .n.w { white-space: pre-line; } }
+@media (max-width: 400px) { #history-tiles > .tile:last-child .v { font-size: min(44px, 9.5vw); } }
