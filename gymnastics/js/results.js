@@ -1,12 +1,142 @@
 /* Gymnastics: every Danvers gymnast at the MIAA North sectional and state meets for the seasons on this site, and the best
-   Danvers scores at those meets (2016-2025), from the MIAA's official ProScore results (miaa.net). Loaded after archive.js. */
+   Danvers scores at those meets (2015-2025), from the MIAA's official ProScore results (miaa.net). Loaded after archive.js. */
 (function () {
   const R = {
+ "2014–15": [
+  {
+   "meet": "MIAA state meet",
+   "date": "Feb. 28, 2015",
+   "team": "Danvers: 8th as a team with 136.975 (vault 34.925 (6th), bars 34.225 (7th), beam 34.275 (7th), floor 33.550 (6th))",
+   "rows": [
+    [
+     "All-around",
+     "Jackie Veatch",
+     "13th",
+     "34.375 · vault 9.000 (T-14th), bars 8.250 (T-31st), beam 8.775 (16th), floor 8.350 (T-24th)"
+    ],
+    [
+     "All-around",
+     "Julia Valenti",
+     "14th",
+     "34.350 · vault 9.000 (T-14th), bars 8.750 (17th), beam 7.850 (T-40th), floor 8.750 (T-15th)"
+    ],
+    [
+     "Vault, beam, floor",
+     "Rachel Hill",
+     "—",
+     "vault 8.775 (21st), beam 9.100 (T-10th), floor 8.550 (19th)"
+    ],
+    [
+     "Bars, beam, floor",
+     "Alyson Kelleher",
+     "—",
+     "bars 8.775 (16th), beam 8.450 (26th), floor 7.900 (T-33rd)"
+    ],
+    [
+     "Vault, bars, beam",
+     "Emily McPherson",
+     "—",
+     "vault 8.150 (T-33rd), bars 8.450 (28th), beam 7.950 (37th)"
+    ],
+    [
+     "Vault, beam",
+     "Lauren Geissler",
+     "—",
+     "vault 7.950 (T-40th), beam 7.850 (T-40th)"
+    ],
+    [
+     "Bars, floor",
+     "Hannah Burns",
+     "—",
+     "bars 7.000 (46th), floor 7.350 (T-44th)"
+    ],
+    [
+     "Vault, floor",
+     "Alyssa Kellard",
+     "—",
+     "vault 7.350 (48th), floor 6.900 (T-47th)"
+    ],
+    [
+     "Bars",
+     "Sophia Cawlina",
+     "—",
+     "bars 6.550 (48th)"
+    ]
+   ]
+  },
+  {
+   "meet": "MIAA North sectional",
+   "date": "Feb. 21, 2015",
+   "team": "Danvers: 2nd as a team with 141.355 (vault 35.050 (5th), bars 35.100 (3rd), beam 35.450 (2nd), floor 35.755 (1st))",
+   "rows": [
+    [
+     "All-around",
+     "Julia Valenti",
+     "9th",
+     "35.855 · vault 9.200 (T-6th), bars 8.950 (T-8th), beam 8.600 (T-24th), floor 9.105 (T-7th)"
+    ],
+    [
+     "All-around",
+     "Jackie Veatch",
+     "11th",
+     "35.425 · vault 8.675 (21st), bars 8.650 (T-18th), beam 9.100 (T-5th), floor 9.000 (T-11th)"
+    ],
+    [
+     "Vault, beam, floor",
+     "Rachel Hill",
+     "—",
+     "vault 8.875 (15th), beam 9.175 (4th), floor 9.000 (T-11th)"
+    ],
+    [
+     "Bars, beam, floor",
+     "Alyson Kelleher",
+     "—",
+     "bars 8.900 (T-11th), beam 8.575 (27th), floor 8.650 (26th)"
+    ],
+    [
+     "Bars, beam, floor",
+     "Emily McPherson",
+     "—",
+     "bars 8.600 (T-20th), beam 8.100 (T-46th), floor 8.250 (T-42nd)"
+    ],
+    [
+     "Vault, beam",
+     "Lauren Geissler",
+     "—",
+     "vault 8.300 (T-38th), beam 8.350 (T-38th)"
+    ],
+    [
+     "Vault, floor",
+     "Alex Galuppo",
+     "—",
+     "vault 8.100 (T-49th), floor 7.350 (73rd)"
+    ],
+    [
+     "Vault",
+     "Alyssa Kellard",
+     "—",
+     "vault 8.225 (41st)"
+    ],
+    [
+     "Bars",
+     "Hannah Burns",
+     "—",
+     "bars 7.450 (54th)"
+    ],
+    [
+     "Bars",
+     "Sophia Cawlina",
+     "—",
+     "bars 6.300 (T-71st)"
+    ]
+   ]
+  }
+ ],
  "2015–16": [
   {
    "meet": "MIAA North sectional",
    "date": "Feb. 20, 2016",
-   "team": "",
+   "team": "Danvers: 12th as a team with 128.725 (vault 33.000 (12th), bars 30.200 (12th), beam 31.600 (13th), floor 33.925 (9th))",
    "rows": [
     [
      "All-around",
@@ -479,6 +609,13 @@
   }
  ]
 };
+  /* winters with sectional or state results on file but no list of dual meets */
+  const noDuals = "Dual-meet scores for this season aren't on file.";
+  TEAMS.varsity.past.push(
+    { season: "2019–20", gamesNote: noDuals, tiles: [["North sectional", "9th", "132.350 as a team"], ["Top all-around", "34.175", "Jessica Mandri, 15th"]] },
+    { season: "2018–19", gamesNote: noDuals, awards: "Salem News all-stars: Caroline Boucher, Jessica Mandri, Allie Taylor", tiles: [["North sectional", "9th", "138.225 as a team"], ["Top all-around", "35.350", "Jessica Mandri and Allie Taylor"]] },
+    { season: "2015–16", gamesNote: noDuals, tiles: [["North sectional", "12th", "128.725 as a team"], ["Top all-around", "34.625", "Rachel Hill, 11th"]] },
+    { season: "2014–15", gamesNote: noDuals, tiles: [["North sectional", "2nd", "141.355 as a team"], ["State meet", "8th", "136.975 as a team"], ["Top all-around", "35.855", "Julia Valenti, 9th in the North"]] });
   for (const p of TEAMS.varsity.past) if (R[p.season]) p.results = R[p.season];
-  TEAMS.varsity.records = { "Best scores at the North sectional and state team meets, 2016–2025": {"All-around": [["Kaylee Wescott", "38.725", "North sectional, 2024"], ["Camryn Donovan", "37.250", "State meet, 2025"], ["Maddie Migliero", "36.750", "State meet, 2023"], ["Jessica Mandri", "35.350", "North sectional, 2019"], ["Allie Taylor", "35.350", "North sectional, 2019"]], "Vault": [["Kaylee Wescott", "9.750", "North sectional, 2024"], ["Camryn Donovan", "9.650", "North sectional, 2025"], ["Maddie Migliero", "9.450", "State meet, 2023"], ["Sophia Catinazzo", "9.450", "North sectional, 2025"], ["Caroline Boucher", "9.275", "North sectional, 2019"]], "Bars": [["Kaylee Wescott", "9.650", "North sectional, 2024"], ["Camryn Donovan", "9.600", "State meet, 2023"], ["Maddie Wescott", "9.400", "State meet, 2023"], ["Delainy Murphy", "8.700", "State meet, 2025"], ["Maddie Migliero", "8.550", "North sectional, 2023"]], "Beam": [["Kaylee Wescott", "9.700", "North sectional, 2025"], ["Maddie Wescott", "9.575", "North sectional, 2023"], ["Camryn Donovan", "9.500", "North sectional, 2025"], ["Maddie Migliero", "9.450", "State meet, 2023"], ["Jessica Mandri", "9.300", "North sectional, 2020"]], "Floor": [["Kaylee Wescott", "9.875", "North sectional, 2025"], ["Maddie Migliero", "9.675", "North sectional, 2023"], ["Camryn Donovan", "9.650", "North sectional, 2024"], ["Callie Donovan", "9.400", "North sectional, 2024"], ["Jessica Mandri", "9.175", "North sectional, 2019"]]} };
+  TEAMS.varsity.records = { "Best scores at the North sectional and state team meets, 2015–2025": {"All-around": [["Kaylee Wescott", "38.725", "North sectional, 2024"], ["Camryn Donovan", "37.250", "State meet, 2025"], ["Maddie Migliero", "36.750", "State meet, 2023"], ["Julia Valenti", "35.855", "North sectional, 2015"], ["Jackie Veatch", "35.425", "North sectional, 2015"]], "Vault": [["Kaylee Wescott", "9.750", "North sectional, 2024"], ["Camryn Donovan", "9.650", "North sectional, 2025"], ["Maddie Migliero", "9.450", "State meet, 2023"], ["Sophia Catinazzo", "9.450", "North sectional, 2025"], ["Caroline Boucher", "9.275", "North sectional, 2019"]], "Bars": [["Kaylee Wescott", "9.650", "North sectional, 2024"], ["Camryn Donovan", "9.600", "State meet, 2023"], ["Maddie Wescott", "9.400", "State meet, 2023"], ["Julia Valenti", "8.950", "North sectional, 2015"], ["Alyson Kelleher", "8.900", "North sectional, 2015"]], "Beam": [["Kaylee Wescott", "9.700", "North sectional, 2025"], ["Maddie Wescott", "9.575", "North sectional, 2023"], ["Camryn Donovan", "9.500", "North sectional, 2025"], ["Maddie Migliero", "9.450", "State meet, 2023"], ["Jessica Mandri", "9.300", "North sectional, 2020"]], "Floor": [["Kaylee Wescott", "9.875", "North sectional, 2025"], ["Maddie Migliero", "9.675", "North sectional, 2023"], ["Camryn Donovan", "9.650", "North sectional, 2024"], ["Callie Donovan", "9.400", "North sectional, 2024"], ["Jessica Mandri", "9.175", "North sectional, 2019"]]} };
 })();

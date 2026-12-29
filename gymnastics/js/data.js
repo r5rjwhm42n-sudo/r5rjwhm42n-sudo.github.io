@@ -209,7 +209,7 @@ const TEAMS = {
       { year: 2020, captains: "", allLeague: "", note: "North sectional: Jessica Mandri 15th in the all-around and 7th on beam; Allie Taylor 16th" },
       { year: 2019, captains: "", allLeague: "", note: "North sectional: Jessica Mandri and Allie Taylor tied for 14th in the all-around (35.35). Salem News all-stars: Caroline Boucher, Jessica Mandri, Allie Taylor" },
       { year: 2016, captains: "", allLeague: "", note: "North sectional: Rachel Hill 11th in the all-around (34.625), Alyson Kelleher 17th" },
-      { year: 2015, captains: "", allLeague: "", note: "State meet all-around: Jackie Veatch 13th (34.375), Julia Valenti 14th (34.35). North sectional: Rachel Hill 4th on beam (9.175), Jackie Veatch 5th; Julia Valenti 9th all-around" },
+      { year: 2015, captains: "", allLeague: "", note: "State meet all-around: Jackie Veatch 13th (34.375), Julia Valenti 14th (34.35). North sectional: Danvers had the top floor score of the 13 teams (35.755); Julia Valenti 9th in the all-around (35.855) and Jackie Veatch 11th (35.425); Rachel Hill 4th on beam (9.175) and Veatch tied for 5th (9.1)" },
       { year: 2013, captains: "", allLeague: "", note: "NEC/CAL all-stars: Roni Levine, Emily McPherson, Jackie Veatch" },
       { year: 2012, captains: "", allLeague: "Roni Levine", note: "Roni Levine: Boston Globe All-Scholastic, team MVP for the second straight year and an NEC/CAL All-Star for the third; 5th in the all-around and 3rd on vault (9.5) at the North sectional" }
     ],
@@ -230,7 +230,7 @@ const TEAMS = {
       {
         name: "Jackie Veatch",
         role: "Class of 2015",
-        bio: "Fifth on beam at the 2015 North sectional and 13th in the all-around at the state meet, as Danvers finished second in the North. Veatch was an NEC/CAL all-star four times, with a career-best 35.775 in the all-around, and made the area's all-decade team.",
+        bio: "Tied for fifth on beam at the 2015 North sectional and 13th in the all-around at the state meet, as Danvers finished second in the North. Veatch was an NEC/CAL all-star four times, with a career-best 35.775 in the all-around, and made the area's all-decade team.",
         tags: ["13th in the state, 2015", "All-decade team"]
       },
       {
@@ -278,7 +278,7 @@ const TEAMS = {
     photos: [
       { src: "images/action/on-the-beam.jpg", caption: "On the beam", credit: "@danversfalconsathletics" }
     ],
-    historyNote: "Danvers didn\'t reach the state meet in 2017, 2018, 2022 or 2026. Every Danvers gymnast's scores at the sectional and state meets since 2022–23 are under Meet by Meet, and the Record Book lists the best Danvers scores at those meets since 2016.",
+    historyNote: "Danvers didn\'t reach the state meet in 2017, 2018, 2022 or 2026. Every Danvers gymnast's scores at the sectional and state meets in 2015, 2016, 2019, 2020 and since 2023 are under Meet by Meet, and the Record Book lists the best of them.",
     titlesLabel: "MIAA state championships",
     titlesShort: "State titles",
     titleYear: "State title year",
