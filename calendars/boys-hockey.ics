@@ -31,7 +31,7 @@ UID:boys-hockey-20@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261206T120000
 DURATION:PT1H45M
-SUMMARY:Danvers Boys Hockey at Scrimmage at Amherst-Pelham (scrimmage)
+SUMMARY:Danvers Boys Hockey: Scrimmage at Amherst-Pelham
 LOCATION:Mullins Center practice rink\, Amherst
 DESCRIPTION:Scrimmage\nSchedule and results: https://danversfalconsathletic
  s.org/hockey/?team=boys#schedule
@@ -42,7 +42,7 @@ UID:boys-hockey-21@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261207T191500
 DURATION:PT1H45M
-SUMMARY:Danvers Boys Hockey at Scrimmage at Bishop Fenwick (scrimmage)
+SUMMARY:Danvers Boys Hockey: Scrimmage at Bishop Fenwick
 LOCATION:McVann-O'Keefe Skating Rink\, Peabody
 DESCRIPTION:Scrimmage\nSchedule and results: https://danversfalconsathletic
  s.org/hockey/?team=boys#schedule
@@ -278,7 +278,7 @@ UID:boys-hockey-19@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
-SUMMARY:Danvers Boys Hockey vs Newburyport Bank Classic: final round
+SUMMARY:Danvers Boys Hockey: Newburyport Bank Classic: final round
 LOCATION:Graf Rink\, Newburyport
 DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
  cs.org/hockey/?team=boys#schedule

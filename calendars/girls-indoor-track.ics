@@ -76,7 +76,7 @@ UID:girls-indoor-track-3@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261228T140000
 DURATION:PT3H
-SUMMARY:Danvers Girls Indoor Track at NEC Invitational
+SUMMARY:Danvers Girls Indoor Track: NEC Invitational
 LOCATION:The Track at New Balance\, Brighton
 DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
  alconsathletics.org/indoor-track/?team=girls#schedule
@@ -87,7 +87,7 @@ UID:girls-indoor-track-4@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261229T093000
 DURATION:PT3H
-SUMMARY:Danvers Girls Indoor Track at NEC Freshman/Sophomore Championship
+SUMMARY:Danvers Girls Indoor Track: NEC Freshman/Sophomore Championship
 LOCATION:Gloucester High School\, Gloucester
 DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
  alconsathletics.org/indoor-track/?team=girls#schedule
@@ -98,8 +98,8 @@ UID:girls-indoor-track-5@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20270106T163000
 DURATION:PT3H
-SUMMARY:Danvers Girls Indoor Track vs Home meet: Beverly\, Saugus and Winth
- rop
+SUMMARY:Danvers Girls Indoor Track: Home meet: Beverly\, Saugus and Winthro
+ p
 LOCATION:Danvers High School Field House\, Danvers
 DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
  alconsathletics.org/indoor-track/?team=girls#schedule
@@ -110,7 +110,7 @@ UID:girls-indoor-track-6@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20270113T163000
 DURATION:PT3H
-SUMMARY:Danvers Girls Indoor Track at NEC meet at Swampscott
+SUMMARY:Danvers Girls Indoor Track: NEC meet at Swampscott
 LOCATION:Swampscott High School\, Swampscott
 DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
  alconsathletics.org/indoor-track/?team=girls#schedule
@@ -132,7 +132,7 @@ UID:girls-indoor-track-8@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20270127T163000
 DURATION:PT3H
-SUMMARY:Danvers Girls Indoor Track vs Home meet: Salem and Saugus
+SUMMARY:Danvers Girls Indoor Track: Home meet: Salem and Saugus
 LOCATION:Danvers High School Field House\, Danvers
 DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
  alconsathletics.org/indoor-track/?team=girls#schedule
@@ -143,7 +143,7 @@ UID:girls-indoor-track-9@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20270130T083000
 DURATION:PT3H
-SUMMARY:Danvers Girls Indoor Track at NEC Championship Meet
+SUMMARY:Danvers Girls Indoor Track: NEC Championship Meet
 LOCATION:Reggie Lewis Center\, Boston
 DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
  alconsathletics.org/indoor-track/?team=girls#schedule

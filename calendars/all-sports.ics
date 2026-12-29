@@ -2102,7 +2102,7 @@ UID:wrestling-1@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261205T090000
 DURATION:PT2H30M
-SUMMARY:Danvers Wrestling at Preseason practice meet (scrimmage)
+SUMMARY:Danvers Wrestling: Preseason practice meet (scrimmage)
 LOCATION:Marblehead High School\, Marblehead
 DESCRIPTION:Scrimmage\nSchedule and results: https://danversfalconsathletic
  s.org/wrestling/#schedule
@@ -2113,7 +2113,7 @@ UID:boys-hockey-20@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261206T120000
 DURATION:PT1H45M
-SUMMARY:Danvers Boys Hockey at Scrimmage at Amherst-Pelham (scrimmage)
+SUMMARY:Danvers Boys Hockey: Scrimmage at Amherst-Pelham
 LOCATION:Mullins Center practice rink\, Amherst
 DESCRIPTION:Scrimmage\nSchedule and results: https://danversfalconsathletic
  s.org/hockey/?team=boys#schedule
@@ -2124,7 +2124,7 @@ UID:girls-hockey-21@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261206T173000
 DURATION:PT1H45M
-SUMMARY:Danvers Girls Hockey vs Scrimmage vs. Masconomet (scrimmage)
+SUMMARY:Danvers Girls Hockey: Scrimmage vs. Masconomet
 LOCATION:Raymond J. Bourque Arena\, Endicott College\, Beverly
 DESCRIPTION:Scrimmage\nSchedule and results: https://danversfalconsathletic
  s.org/hockey/?team=girls#schedule
@@ -2135,7 +2135,7 @@ UID:boys-basketball-1@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261207T161500
 DURATION:PT1H45M
-SUMMARY:Danvers Boys Basketball vs Scrimmage: Mystic Valley (scrimmage)
+SUMMARY:Danvers Boys Basketball: Scrimmage: Mystic Valley
 LOCATION:Danvers High School Field House\, Danvers
 DESCRIPTION:Scrimmage\nSchedule and results: https://danversfalconsathletic
  s.org/basketball/?team=boys#schedule
@@ -2157,7 +2157,7 @@ UID:boys-hockey-21@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261207T191500
 DURATION:PT1H45M
-SUMMARY:Danvers Boys Hockey at Scrimmage at Bishop Fenwick (scrimmage)
+SUMMARY:Danvers Boys Hockey: Scrimmage at Bishop Fenwick
 LOCATION:McVann-O'Keefe Skating Rink\, Peabody
 DESCRIPTION:Scrimmage\nSchedule and results: https://danversfalconsathletic
  s.org/hockey/?team=boys#schedule
@@ -2168,7 +2168,7 @@ UID:boys-basketball-21@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261209T183000
 DURATION:PT1H45M
-SUMMARY:Danvers Boys Basketball at Scrimmage at Lynn Tech (scrimmage)
+SUMMARY:Danvers Boys Basketball: Scrimmage at Lynn Tech
 LOCATION:Lynn Tech\, Lynn
 DESCRIPTION:Scrimmage\nSchedule and results: https://danversfalconsathletic
  s.org/basketball/?team=boys#schedule
@@ -2581,7 +2581,7 @@ UID:swim-dive-9@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261219T130000
 DURATION:PT2H
-SUMMARY:Danvers Swim & Dive at NEC diving meet
+SUMMARY:Danvers Swim & Dive: NEC diving meet
 LOCATION:Peabody YMCA\, Peabody
 DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
  alconsathletics.org/swim-dive/#schedule
@@ -2804,7 +2804,7 @@ UID:boys-indoor-track-3@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261228T140000
 DURATION:PT3H
-SUMMARY:Danvers Boys Indoor Track at NEC Invitational
+SUMMARY:Danvers Boys Indoor Track: NEC Invitational
 LOCATION:The Track at New Balance\, Brighton
 DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
  alconsathletics.org/indoor-track/?team=boys#schedule
@@ -2815,7 +2815,7 @@ UID:girls-indoor-track-3@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261228T140000
 DURATION:PT3H
-SUMMARY:Danvers Girls Indoor Track at NEC Invitational
+SUMMARY:Danvers Girls Indoor Track: NEC Invitational
 LOCATION:The Track at New Balance\, Brighton
 DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
  alconsathletics.org/indoor-track/?team=girls#schedule
@@ -2828,11 +2828,11 @@ DTSTART;TZID=America/New_York:20261228T163000
 DURATION:PT1H45M
 SUMMARY:Danvers Boys Basketball vs Excel Academy (W 62–41)
 LOCATION:Gloucester High School Field House\, Gloucester
-DESCRIPTION:Non-league\nFinal: Danvers 62\, Excel Academy 41\nDanvers won i
- ts third straight\, beating Excel Academy 62–41 with its highest score o
- f the season to reach the championship game of the BankGloucester Holiday 
- Tournament.\nSchedule and results: https://danversfalconsathletics.org/bas
- ketball/?team=boys#schedule
+DESCRIPTION:Non-league\nFinal: Danvers 62\, Excel Academy 41\nDanvers beat 
+ Excel Academy 62–41\, its highest score of the season and third straight
+  win\, to reach the BankGloucester Holiday Tournament final.\nSchedule and
+  results: https://danversfalconsathletics.org/basketball/?team=boys#schedu
+ le
 URL:https://danversfalconsathletics.org/basketball/?team=boys#schedule
 END:VEVENT
 BEGIN:VEVENT
@@ -2844,9 +2844,9 @@ SUMMARY:Danvers Girls Basketball vs Hamilton-Wenham (W 37–33)
 LOCATION:Danvers High School Field House\, Danvers
 DESCRIPTION:Non-league\nFinal: Danvers 37\, Hamilton-Wenham 33\nDanvers bea
  t Hamilton-Wenham 37–33 in the first round of its own holiday tournament
-  and plays for the title on Tuesday. The Generals had beaten the Falcons 2
- 6–21 in the same round last December.\nSchedule and results: https://dan
- versfalconsathletics.org/basketball/?team=girls#schedule
+  to reach the championship game. The Generals had beaten the Falcons 26–
+ 21 in the same round last December.\nSchedule and results: https://danvers
+ falconsathletics.org/basketball/?team=girls#schedule
 URL:https://danversfalconsathletics.org/basketball/?team=girls#schedule
 END:VEVENT
 BEGIN:VEVENT
@@ -2854,7 +2854,7 @@ UID:boys-indoor-track-4@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261229T093000
 DURATION:PT3H
-SUMMARY:Danvers Boys Indoor Track at NEC Freshman/Sophomore Championship
+SUMMARY:Danvers Boys Indoor Track: NEC Freshman/Sophomore Championship
 LOCATION:Gloucester High School\, Gloucester
 DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
  alconsathletics.org/indoor-track/?team=boys#schedule
@@ -2865,7 +2865,7 @@ UID:girls-indoor-track-4@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261229T093000
 DURATION:PT3H
-SUMMARY:Danvers Girls Indoor Track at NEC Freshman/Sophomore Championship
+SUMMARY:Danvers Girls Indoor Track: NEC Freshman/Sophomore Championship
 LOCATION:Gloucester High School\, Gloucester
 DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
  alconsathletics.org/indoor-track/?team=girls#schedule
@@ -2876,8 +2876,7 @@ UID:boys-basketball-6@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261229T180000
 DURATION:PT1H45M
-SUMMARY:Danvers Boys Basketball vs Holiday tournament championship vs. Glou
- cester
+SUMMARY:Danvers Boys Basketball: Holiday tournament final: Gloucester
 LOCATION:Gloucester High School Field House\, Gloucester
 DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
  cs.org/basketball/?team=boys#schedule
@@ -2888,8 +2887,8 @@ UID:girls-basketball-6@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261229T183000
 DURATION:PT1H45M
-SUMMARY:Danvers Girls Basketball vs Holiday tournament championship vs. Rev
- ere or Essex Tech
+SUMMARY:Danvers Girls Basketball: Holiday tournament final: Revere or Essex
+  Tech
 LOCATION:Danvers High School Field House\, Danvers
 DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
  cs.org/basketball/?team=girls#schedule
@@ -2922,8 +2921,8 @@ UID:wrestling-7@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20270102T090000
 DURATION:PT2H30M
-SUMMARY:Danvers Wrestling vs Home quad meet: Foxborough\, Malden Catholic a
- nd one more team
+SUMMARY:Danvers Wrestling: Home quad meet: Foxborough\, Malden Catholic and
+  one more team
 LOCATION:Danvers High School (Vye Gym)\, Danvers
 DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
  cs.org/wrestling/#schedule
@@ -2989,8 +2988,7 @@ UID:boys-indoor-track-5@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20270106T163000
 DURATION:PT3H
-SUMMARY:Danvers Boys Indoor Track vs Home meet: Beverly\, Saugus and Winthr
- op
+SUMMARY:Danvers Boys Indoor Track: Home meet: Beverly\, Saugus and Winthrop
 LOCATION:Danvers High School Field House\, Danvers
 DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
  alconsathletics.org/indoor-track/?team=boys#schedule
@@ -3001,8 +2999,8 @@ UID:girls-indoor-track-5@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20270106T163000
 DURATION:PT3H
-SUMMARY:Danvers Girls Indoor Track vs Home meet: Beverly\, Saugus and Winth
- rop
+SUMMARY:Danvers Girls Indoor Track: Home meet: Beverly\, Saugus and Winthro
+ p
 LOCATION:Danvers High School Field House\, Danvers
 DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
  alconsathletics.org/indoor-track/?team=girls#schedule
@@ -3079,7 +3077,7 @@ UID:wrestling-9@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20270109T090000
 DURATION:PT2H30M
-SUMMARY:Danvers Wrestling at Tri-meet at Wilmington
+SUMMARY:Danvers Wrestling: Tri-meet at Wilmington
 LOCATION:Wilmington High School\, Wilmington
 DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
  cs.org/wrestling/#schedule
@@ -3101,7 +3099,7 @@ UID:swim-dive-10@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20270109T130000
 DURATION:PT2H
-SUMMARY:Danvers Swim & Dive at NEC meet at the Peabody YMCA
+SUMMARY:Danvers Swim & Dive: NEC meet at the Peabody YMCA
 LOCATION:Peabody YMCA\, Peabody
 DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
  alconsathletics.org/swim-dive/#schedule
@@ -3178,7 +3176,7 @@ UID:boys-indoor-track-6@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20270113T163000
 DURATION:PT3H
-SUMMARY:Danvers Boys Indoor Track at NEC meet at Swampscott
+SUMMARY:Danvers Boys Indoor Track: NEC meet at Swampscott
 LOCATION:Swampscott High School\, Swampscott
 DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
  alconsathletics.org/indoor-track/?team=boys#schedule
@@ -3200,7 +3198,7 @@ UID:girls-indoor-track-6@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20270113T163000
 DURATION:PT3H
-SUMMARY:Danvers Girls Indoor Track at NEC meet at Swampscott
+SUMMARY:Danvers Girls Indoor Track: NEC meet at Swampscott
 LOCATION:Swampscott High School\, Swampscott
 DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
  alconsathletics.org/indoor-track/?team=girls#schedule
@@ -3266,7 +3264,7 @@ UID:wrestling-20@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:Danvers Wrestling at Quad meet at King Philip
+SUMMARY:Danvers Wrestling: Quad meet at King Philip
 LOCATION:King Philip Regional High School\, Wrentham
 DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
  cs.org/wrestling/#schedule
@@ -3431,7 +3429,7 @@ UID:wrestling-12@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20270123T100000
 DURATION:PT2H30M
-SUMMARY:Danvers Wrestling at Quad meet at North Reading
+SUMMARY:Danvers Wrestling: Quad meet at North Reading
 LOCATION:North Reading High School\, North Reading
 DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
  cs.org/wrestling/#schedule
@@ -3464,7 +3462,7 @@ UID:boys-indoor-track-8@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20270127T163000
 DURATION:PT3H
-SUMMARY:Danvers Boys Indoor Track vs Home meet: Salem and Saugus
+SUMMARY:Danvers Boys Indoor Track: Home meet: Salem and Saugus
 LOCATION:Danvers High School Field House\, Danvers
 DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
  alconsathletics.org/indoor-track/?team=boys#schedule
@@ -3475,7 +3473,7 @@ UID:girls-indoor-track-8@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20270127T163000
 DURATION:PT3H
-SUMMARY:Danvers Girls Indoor Track vs Home meet: Salem and Saugus
+SUMMARY:Danvers Girls Indoor Track: Home meet: Salem and Saugus
 LOCATION:Danvers High School Field House\, Danvers
 DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
  alconsathletics.org/indoor-track/?team=girls#schedule
@@ -3541,7 +3539,7 @@ UID:swim-dive-11@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20270129T190000
 DURATION:PT2H
-SUMMARY:Danvers Swim & Dive at NEC meet at the Peabody YMCA
+SUMMARY:Danvers Swim & Dive: NEC meet at the Peabody YMCA
 LOCATION:Peabody YMCA\, Peabody
 DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
  alconsathletics.org/swim-dive/#schedule
@@ -3552,7 +3550,7 @@ UID:boys-indoor-track-9@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20270130T083000
 DURATION:PT3H
-SUMMARY:Danvers Boys Indoor Track at NEC Championship Meet
+SUMMARY:Danvers Boys Indoor Track: NEC Championship Meet
 LOCATION:Reggie Lewis Center\, Boston
 DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
  alconsathletics.org/indoor-track/?team=boys#schedule
@@ -3563,7 +3561,7 @@ UID:girls-indoor-track-9@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20270130T083000
 DURATION:PT3H
-SUMMARY:Danvers Girls Indoor Track at NEC Championship Meet
+SUMMARY:Danvers Girls Indoor Track: NEC Championship Meet
 LOCATION:Reggie Lewis Center\, Boston
 DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
  alconsathletics.org/indoor-track/?team=girls#schedule
@@ -3574,7 +3572,7 @@ UID:wrestling-15@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20270130T100000
 DURATION:PT2H30M
-SUMMARY:Danvers Wrestling at Tournament at North Reading
+SUMMARY:Danvers Wrestling: Tournament at North Reading
 LOCATION:North Reading High School\, North Reading
 DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
  cs.org/wrestling/#schedule
@@ -3827,7 +3825,7 @@ UID:boys-hockey-19@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
-SUMMARY:Danvers Boys Hockey vs Newburyport Bank Classic: final round
+SUMMARY:Danvers Boys Hockey: Newburyport Bank Classic: final round
 LOCATION:Graf Rink\, Newburyport
 DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
  cs.org/hockey/?team=boys#schedule

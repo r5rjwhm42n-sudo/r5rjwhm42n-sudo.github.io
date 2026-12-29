@@ -46,7 +46,7 @@ UID:swim-dive-9@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261219T130000
 DURATION:PT2H
-SUMMARY:Danvers Swim & Dive at NEC diving meet
+SUMMARY:Danvers Swim & Dive: NEC diving meet
 LOCATION:Peabody YMCA\, Peabody
 DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
  alconsathletics.org/swim-dive/#schedule
@@ -92,7 +92,7 @@ UID:swim-dive-10@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20270109T130000
 DURATION:PT2H
-SUMMARY:Danvers Swim & Dive at NEC meet at the Peabody YMCA
+SUMMARY:Danvers Swim & Dive: NEC meet at the Peabody YMCA
 LOCATION:Peabody YMCA\, Peabody
 DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
  alconsathletics.org/swim-dive/#schedule
@@ -147,7 +147,7 @@ UID:swim-dive-11@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20270129T190000
 DURATION:PT2H
-SUMMARY:Danvers Swim & Dive at NEC meet at the Peabody YMCA
+SUMMARY:Danvers Swim & Dive: NEC meet at the Peabody YMCA
 LOCATION:Peabody YMCA\, Peabody
 DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
  alconsathletics.org/swim-dive/#schedule

@@ -31,7 +31,7 @@ UID:wrestling-1@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261205T090000
 DURATION:PT2H30M
-SUMMARY:Danvers Wrestling at Preseason practice meet (scrimmage)
+SUMMARY:Danvers Wrestling: Preseason practice meet (scrimmage)
 LOCATION:Marblehead High School\, Marblehead
 DESCRIPTION:Scrimmage\nSchedule and results: https://danversfalconsathletic
  s.org/wrestling/#schedule
@@ -233,8 +233,8 @@ UID:wrestling-7@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20270102T090000
 DURATION:PT2H30M
-SUMMARY:Danvers Wrestling vs Home quad meet: Foxborough\, Malden Catholic a
- nd one more team
+SUMMARY:Danvers Wrestling: Home quad meet: Foxborough\, Malden Catholic and
+  one more team
 LOCATION:Danvers High School (Vye Gym)\, Danvers
 DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
  cs.org/wrestling/#schedule
@@ -256,7 +256,7 @@ UID:wrestling-9@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20270109T090000
 DURATION:PT2H30M
-SUMMARY:Danvers Wrestling at Tri-meet at Wilmington
+SUMMARY:Danvers Wrestling: Tri-meet at Wilmington
 LOCATION:Wilmington High School\, Wilmington
 DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
  cs.org/wrestling/#schedule
@@ -278,7 +278,7 @@ UID:wrestling-20@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:Danvers Wrestling at Quad meet at King Philip
+SUMMARY:Danvers Wrestling: Quad meet at King Philip
 LOCATION:King Philip Regional High School\, Wrentham
 DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
  cs.org/wrestling/#schedule
@@ -300,7 +300,7 @@ UID:wrestling-12@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20270123T100000
 DURATION:PT2H30M
-SUMMARY:Danvers Wrestling at Quad meet at North Reading
+SUMMARY:Danvers Wrestling: Quad meet at North Reading
 LOCATION:North Reading High School\, North Reading
 DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
  cs.org/wrestling/#schedule
@@ -311,7 +311,7 @@ UID:wrestling-15@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20270130T100000
 DURATION:PT2H30M
-SUMMARY:Danvers Wrestling at Tournament at North Reading
+SUMMARY:Danvers Wrestling: Tournament at North Reading
 LOCATION:North Reading High School\, North Reading
 DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
  cs.org/wrestling/#schedule

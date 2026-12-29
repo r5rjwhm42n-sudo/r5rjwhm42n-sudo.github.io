@@ -131,7 +131,7 @@ const TEAMS = {
         notes: ["Nico Ruggieri had 19 points, 8 rebounds and 4 steals for Winthrop"],
         sources: [{ label: "Winthrop Sun Transcript", url: "https://winthroptranscript.com/2026/12/24/annual-david-green-hoop-tournament-is-set-for-dec-28-29/" }, { label: "Box score (MaxPreps)", url: "https://www.maxpreps.com/ma/basketball/game/danvers-vs-winthrop/12-18-2026/?c=52cdb6e6-d31e-4ab7-a1fb-73af2e3d94d1&tab=Stats" }] },
       { id: 5, watch: "https://www.nfhsnetwork.com/events/gloucester-high-school-gloucester-ma/gam7b1933eb35", date: "2026-12-28T16:30", opponent: "Excel Academy", home: false, league: false, site: "Gloucester High School Field House, Gloucester", result: "W", us: 62, them: 41, neutral: true, tag: "BankGloucester Holiday Tournament",
-        summary: "Danvers won its third straight, beating Excel Academy 62–41 with its highest score of the season to reach the championship game of the BankGloucester Holiday Tournament.",
+        summary: "Danvers beat Excel Academy 62–41, its highest score of the season and third straight win, to reach the BankGloucester Holiday Tournament final.",
         notes: [] },
       {
         id: 6,
@@ -141,8 +141,8 @@ const TEAMS = {
         league: false,
         site: "Gloucester High School Field House, Gloucester",
         result: null,
-        name: "Holiday tournament championship vs. Gloucester",
-        notes: ["Host Gloucester beat Salem Academy 49–41 on Monday", "Danvers won last year's tournament"],
+        name: "Holiday tournament final: Gloucester",
+        notes: ["Host Gloucester beat Salem Academy on Monday", "Danvers won last year's tournament"],
         neutral: true, tag: "BankGloucester Holiday Tournament"
       },
       { id: 7, date: "2027-01-04T19:00", opponent: "Masconomet", mascot: "Chieftains", home: false, league: true, site: "Masconomet Regional High School, Boxford", result: null,
@@ -776,7 +776,7 @@ const TEAMS = {
         notes: [],
         sources: [{ label: "MaxPreps recap", url: "https://www.maxpreps.com/news/B_6UPWwUi0OGRnfojBmT6g/basketball-recap-danvers-skates-past-winthrop-with-ease--how-to-watch.htm" }] },
       { id: 5, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gam80b8b571d4", date: "2026-12-28T17:00", opponent: "Hamilton-Wenham", mascot: "Generals", home: true, league: false, site: "Danvers High School Field House, Danvers", result: "W", us: 37, them: 33, tag: "Holiday tournament",
-        summary: "Danvers beat Hamilton-Wenham 37–33 in the first round of its own holiday tournament and plays for the title on Tuesday. The Generals had beaten the Falcons 26–21 in the same round last December.",
+        summary: "Danvers beat Hamilton-Wenham 37–33 in the first round of its own holiday tournament to reach the championship game. The Generals had beaten the Falcons 26–21 in the same round last December.",
         notes: [],
         sources: [{ label: "The Advocate", url: "https://advocatenews.net/revere/sports/rhs-patriots-sports-roundup-boys-basketball-battles-somerville-to-the-wire-roach-continues-to-make-impact-on-ice" }] },
       {
@@ -787,9 +787,9 @@ const TEAMS = {
         league: false,
         site: "Danvers High School Field House, Danvers",
         result: null,
-        name: "Holiday tournament championship vs. Revere or Essex Tech",
+        name: "Holiday tournament final: Revere or Essex Tech",
         tag: "Holiday tournament",
-        notes: ["Danvers beat Hamilton-Wenham 37–33 on Monday to reach the final", "The consolation game is at 5:00 p.m."],
+        notes: ["Danvers beat Hamilton-Wenham 37–33 on Monday to reach the final", "The consolation game is at 5 p.m."],
         sources: [{ label: "The Advocate", url: "https://advocatenews.net/revere/sports/rhs-patriots-sports-roundup-boys-basketball-battles-somerville-to-the-wire-roach-continues-to-make-impact-on-ice" }]
       },
       { id: 7, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/game6e0c9e927", date: "2027-01-04T18:30", opponent: "Masconomet", mascot: "Chieftains", home: true, league: true, site: "Danvers High School Field House, Danvers", result: null,

@@ -76,7 +76,7 @@ UID:boys-indoor-track-3@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261228T140000
 DURATION:PT3H
-SUMMARY:Danvers Boys Indoor Track at NEC Invitational
+SUMMARY:Danvers Boys Indoor Track: NEC Invitational
 LOCATION:The Track at New Balance\, Brighton
 DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
  alconsathletics.org/indoor-track/?team=boys#schedule
@@ -87,7 +87,7 @@ UID:boys-indoor-track-4@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261229T093000
 DURATION:PT3H
-SUMMARY:Danvers Boys Indoor Track at NEC Freshman/Sophomore Championship
+SUMMARY:Danvers Boys Indoor Track: NEC Freshman/Sophomore Championship
 LOCATION:Gloucester High School\, Gloucester
 DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
  alconsathletics.org/indoor-track/?team=boys#schedule
@@ -98,8 +98,7 @@ UID:boys-indoor-track-5@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20270106T163000
 DURATION:PT3H
-SUMMARY:Danvers Boys Indoor Track vs Home meet: Beverly\, Saugus and Winthr
- op
+SUMMARY:Danvers Boys Indoor Track: Home meet: Beverly\, Saugus and Winthrop
 LOCATION:Danvers High School Field House\, Danvers
 DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
  alconsathletics.org/indoor-track/?team=boys#schedule
@@ -110,7 +109,7 @@ UID:boys-indoor-track-6@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20270113T163000
 DURATION:PT3H
-SUMMARY:Danvers Boys Indoor Track at NEC meet at Swampscott
+SUMMARY:Danvers Boys Indoor Track: NEC meet at Swampscott
 LOCATION:Swampscott High School\, Swampscott
 DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
  alconsathletics.org/indoor-track/?team=boys#schedule
@@ -132,7 +131,7 @@ UID:boys-indoor-track-8@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20270127T163000
 DURATION:PT3H
-SUMMARY:Danvers Boys Indoor Track vs Home meet: Salem and Saugus
+SUMMARY:Danvers Boys Indoor Track: Home meet: Salem and Saugus
 LOCATION:Danvers High School Field House\, Danvers
 DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
  alconsathletics.org/indoor-track/?team=boys#schedule
@@ -143,7 +142,7 @@ UID:boys-indoor-track-9@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20270130T083000
 DURATION:PT3H
-SUMMARY:Danvers Boys Indoor Track at NEC Championship Meet
+SUMMARY:Danvers Boys Indoor Track: NEC Championship Meet
 LOCATION:Reggie Lewis Center\, Boston
 DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
  alconsathletics.org/indoor-track/?team=boys#schedule

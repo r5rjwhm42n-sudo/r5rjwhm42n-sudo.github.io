@@ -95,7 +95,7 @@ const games = (key, label, dir, list, minutes, query, extra = () => []) => list
   .filter((g) => !g.cancelled && !g.dateTbd)   // a playoff game joins the feed once its day is set
   .map((g) => ({
     uid: `${key}-${g.id}`, date: g.date, allDay: !!g.timeTbd, minutes, url: page(dir, query),
-    title: `Danvers ${label} ${vs(g.neutral ? null : g.home)} ${g.opponent}${g.scrimmage ? " (scrimmage)" : ""}${final(g)}`,
+    title: `Danvers ${label}${g.name ? `: ${g.name}` : ` ${vs(g.neutral ? null : g.home)} ${g.opponent}`}${g.scrimmage && !/scrimmage/i.test(g.name || "") ? " (scrimmage)" : ""}${final(g)}`,
     location: g.site,
     lines: [
       g.scrimmage ? "Scrimmage" : g.postseason ? `MIAA state tournament${g.round ? ` · ${g.round}` : ""}` : g.league ? "Northeastern Conference" : "Non-league",
