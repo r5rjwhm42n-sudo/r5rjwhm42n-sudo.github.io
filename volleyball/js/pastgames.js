@@ -818,8 +818,8 @@ null,
 ]
 },
 "2021": {
-"record": "6–12",
-"note": "The season record was 7–15–1; scores for 5 of those games aren't available.",
+"record": "7–12",
+"note": "The season record was 7–15–1; scores for 4 of those games aren't available.",
 "rows": [
 [
 "2021-09-14",
@@ -1006,10 +1006,10 @@ null,
 1,
 "Agawam",
 "Postseason",
-null,
-null,
-null,
-"No score on file"
+"W",
+3,
+2,
+""
 ]
 ]
 }

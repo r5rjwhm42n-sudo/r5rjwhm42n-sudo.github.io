@@ -379,6 +379,7 @@ main p.sub.fine:empty, main p.fine:empty, p.credit:empty { display: none; }
 #season-leaders .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 #season-leaders .filters { margin-bottom: 14px; }
 #season-leaders .show-more, #team-stats .show-more { margin-top: 14px; }
+.show-more[hidden] { display: none; }
 #season-leaders [hidden], #team-stats [hidden] { display: none !important; }
 table.records.sb-stats tbody th, table.records.sb-games tbody th { background: none; color: var(--ink); font-size: 15.5px; font-weight: 700; letter-spacing: 0; text-transform: none; padding: 8px 14px; border-top: 1px solid var(--line); border-radius: 0; }
 table.records.sb-stats tr:nth-child(even) th[scope], table.records.sb-games tr:nth-child(even) th[scope], table.records.sb-team tr:nth-child(even) th[scope] { background: #f8f9fc; }
@@ -429,3 +430,23 @@ table.records.sb-team td, table.records.sb-team td:last-child { min-width: 0; wh
   table.records.sb-team td, table.records.sb-team td:last-child { font-size: 14.5px; white-space: normal; }
 }
 @media (max-width: 340px) { #history-tiles > .tile .v.long:not(:has(.words)) { font-size: 22px; } }
+
+/* Year by Year: a score never splits over two lines. On phones and tablets each season is a small card with the tournament run underneath, so nothing needs swiping */
+.nb { white-space: nowrap; }
+@media (max-width: 940px) {
+  .table-scroll:has(td.post) { position: relative; overflow: hidden; }
+  table.records:has(td.post), table.records:has(td.post) tbody { display: block; }
+  table.records:has(td.post) thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  table.records:has(td.post) tr:not([hidden]) { display: grid; grid-template-columns: auto auto 1fr; column-gap: 14px; row-gap: 3px; align-items: center; padding: 12px 16px; border-top: 1px solid var(--line); }
+  table.records:has(td.post) tr:nth-child(even) { background: #f8f9fc; }
+  table.records:has(td.post) td { display: block; padding: 0; border: 0; background: none !important; min-width: 0 !important; white-space: normal; }
+  table.records:has(td.post) td:empty { display: none; }
+  table.records:has(td.post) td:nth-child(3) { justify-self: end; }
+  table.records:has(td.post) td:nth-child(4) { grid-column: 1 / 3; font-size: 14.5px; color: var(--muted); }
+  table.records:has(td.post) td:nth-child(5) { grid-column: 3; justify-self: end; text-align: right; font-size: 14.5px; color: var(--muted); }
+  table.records:has(td.post) td.post { grid-column: 1 / -1; font-size: 15px; line-height: 1.45; }
+}
+@media (min-width: 941px) and (max-width: 1100px) {
+  table.records:has(td.post) td:nth-child(4), table.records:has(td.post) td:nth-child(5) { white-space: normal; }
+  table.records:has(td.post) td.post { min-width: 200px; }
+}

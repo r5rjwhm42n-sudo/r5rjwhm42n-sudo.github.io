@@ -153,3 +153,25 @@
 
   window.DFA = { place, mapsUrl, weather, weatherText, state, icon, badge, hasColors };
 })();
+
+/* Year by Year and Honors: the newest 15 seasons show, and one button opens and closes the rest
+   (only when it saves more than two rows). The rows past 15 carry class "older". */
+(function () {
+  for (const id of ["records", "honors"]) {
+    const body = document.getElementById(id), btn = document.getElementById(`${id}-more`);
+    if (!body || !btn) continue;
+    const rows = body.rows, older = [...body.querySelectorAll("tr.older")], cut = older.length > 2;
+    let open = false;
+    const apply = () => {
+      older.forEach((tr) => { tr.hidden = cut && !open; });
+      btn.hidden = !cut;
+      btn.setAttribute("aria-expanded", String(open));
+      btn.textContent = open ? "Show fewer" : `Show all ${rows.length} seasons`;
+    };
+    btn.addEventListener("click", () => {
+      open = !open; apply();
+      if (!open) body.closest(".card").scrollIntoView({ block: "nearest" });
+    });
+    apply();
+  }
+})();

@@ -1165,3 +1165,28 @@ How it was read: search-result text only for the Salem News and Gloucester Times
 - Dec. 28, 2026 basketball. Boys 62–41 over Excel Academy: SI and MaxPreps. ArbiterLive has 62–31, so ask the coach. Girls 37–33 over Hamilton-Wenham: ArbiterLive (SI's 5–0 was entered during the game). Gloucester beat Salem Academy: SI (49–41, the only source for the score, so the page leaves it out) and the MaxPreps schedule.
 - Bobby Fish, 2023 Division 2 North golf sectional: 75, tied for 4th, in the MIAA results (the page had 74).
 - Gymnastics, 2025 state meet: Callie Donovan, Maddie Wescott (printed Madison) and Ollie Marshall (printed Olivia) were missing and are now listed. Every meet on the page was then checked name by name against the MIAA files.
+
+## Dec. 28–29, 2026, fourth search round (official state meet results and tournament brackets)
+Read straight from miaa.net, which allows it: result PDFs named `results-SPORT-YEAR.pdf` and bracket PDFs named `brackets-SPORT-YEAR.pdf`, linked from each sport page and kept in dated folders under https://www.miaa.net/sites/default/files/ (2024-11 to 2026-11).
+
+### Result files
+- Cross country (js/leaders.js and the state meet dates in data.js): divisional and state meets, 2016 to 2026. The 2021 boys file isn't posted, and the 2019 girls file has no state meet. Through 2019 the divisional race was the Eastern Massachusetts championship.
+- Olivia Viel: three MIAA files spell it Viel, so the page does too (it had Veil).
+- Grace Conklin, 2026 state meet: 34th in 20:44.17 in the MIAA's results. The newsletter says 35th.
+- Golf: North sectional 2019 and 2021 to 2025, state final 2019, 2023 and 2024.
+- Indoor track 2019–20 and 2021–22. The 2020 file prints "Aidann Smith" (grade 12) and "Aidan Smith" (grade 11); the page lists Aidan Smith.
+- Swimming 2018–19 and 2019–20. Jack O'Neill is printed John. The third leg of the 2020 state relay is blank in the file.
+- Wrestling 2019–20: Division 2 North sectional, Division 2 state meet and All-State. Max Leete is printed Maximillian and was 52–0 after the All-State final; Russ Canova was 50–2. Leete's record 57-win season is probably this one, but nothing says so.
+- Names cut short in the files and written in full on the site: Catherine Nemeskal, Gabby Sherrick, the Lauretti-Pereira entry.
+
+### Brackets (the postseason column in Year by Year)
+- Boys and girls soccer 1998 on, field hockey 1997 on (the 2000 file is a scan with no text), volleyball 2014 on, boys hockey 1989 to 1997, girls hockey 2011 to 2017, boys basketball 1992 and 1993, girls basketball 1990, 1992 and 1993, and the 2021 wrestling team tournament. Seeds are the numbers in the seed list.
+- In a printed bracket each box is one game: team, score, team. The winner is the team in the next box.
+- Boys hockey 1994 and 1996. The site had 20–1–3 and 19–1–2, from the school's record book. The MIAA seed lists have Danvers at 16–3–1 and 17–2–1 going into those tournaments, so there were already three and two losses. With the four wins in 1994 and the two wins and a loss in 1996 that makes 20–3–1 and 19–3–1. The book seems to have ties and losses switched in those two years.
+- Boys basketball 1992 and 1993: 14–6 and 8–12 in the seed lists (full 20-game schedules), plus the tournament games.
+- Field hockey 1998: 11–0–1 is the seed list's record, so the row says regular season only.
+- Scores left out because two sources disagree: 2015 girls soccer North semifinal (5–0 on the bracket, 5–1 in the record book), 2021 field hockey against Dartmouth (3–1 on the bracket and in the paper, 4–2 on the school's schedule, which the games list still uses). The 2016 field hockey score against Acton-Boxborough is misprinted on the bracket, and the 2004 girls soccer semifinal has none.
+- Records that differ from the seed lists and were left as they were: boys hockey 1989 (14–3–1 going in, 13–4–3 on the site) and 1990 (12–2–2 going in), boys soccer 2007 (10–7–1, 11–8 on the site), field hockey 2002 (12–3–0, 10–2 on the site) and 2016 (11–5–2, 10–5–2 on the site). Ask the coaches.
+- Two scores that were missing from the games lists: field hockey beat Notre Dame Academy (Hingham) 3–1 in 2022, and volleyball beat Agawam 3–2 in 2021.
+- Boys soccer 2004 North final: 2–1 in the record book and in the MIAA's championship history, 2–0 on the bracket. The page uses 2–1.
+- The MIAA's championship histories (miaa.net/SPORT-history and the state champions PDFs) list Danvers in 35 or so state and sectional finals from 1981 to 2024 in soccer, field hockey, basketball, football and hockey. Every score on the site matches them. The All-State wrestling list has Max Leete in 2018, 2019 and 2020 and Russ Canova in 2020.

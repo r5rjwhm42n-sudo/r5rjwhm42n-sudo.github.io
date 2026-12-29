@@ -672,19 +672,19 @@ const HISTORY_NOTE = "";
    null record = not in the record book. Title years come from NEC_TITLES,
    so "NEC finish" only needs filling in for the other seasons. */
 const SEASONS = [
-  [2026, 15, 6, 0, "Sarah Griffin", "8–4 in the NEC", "Round of 32 — lost 3–0 at Notre Dame Academy (Worcester)"],
+  [2026, 15, 6, 0, "Sarah Griffin", "8–4 in the NEC", "Round of 32 as the No. 19 seed: lost 3–0 at No. 14 Notre Dame Academy (Worcester)"],
   [2025, 4, 16, 0, "Thalia Urena", "5th", "Did not qualify"],
-  [2024, 11, 11, 0, "John Gehan", "3rd", "Round of 32"],
-  [2023, 12, 10, 0, "George LeVasseur", "3rd", "Round of 16"],
-  [2022, 8, 14, 0, "George LeVasseur", "", "Round of 32"],
-  [2021, 7, 15, 1, "George LeVasseur", "", "Second round"],
+  [2024, 11, 11, 0, "John Gehan", "3rd", "Round of 32 as the No. 24 seed: beat No. 41 Taconic 3–1 in the preliminary round, lost 3–0 at No. 9 Newburyport"],
+  [2023, 12, 10, 0, "George LeVasseur", "3rd", "Round of 16 as the No. 13 seed: beat No. 20 Arlington Catholic 3–2, lost 3–0 at No. 4 Amherst-Pelham"],
+  [2022, 8, 14, 0, "George LeVasseur", "", "Round of 32 as the No. 30 seed: beat No. 35 Somerset Berkley 3–0 in the preliminary round, lost 3–0 to No. 3 Duxbury"],
+  [2021, 7, 15, 1, "George LeVasseur", "", "Round of 32 as the No. 30 seed: beat No. 35 Agawam 3–2 in the preliminary round, lost 3–0 to No. 3 Hopkinton"],
   [2020, 15, 0, 0, "George LeVasseur", "NEC North", "Played in spring 2021 · no tournament (COVID)"],
-  [2019, 25, 1, 0, "George LeVasseur", "NEC North", "Division 2 state final — lost 3–2 to Canton"],
-  [2018, 18, 3, 0, "George LeVasseur", "NEC North", "First round"],
-  [2017, 20, 3, 0, "George LeVasseur", "NEC North", "Division 2 North final"],
-  [2016, 17, 2, 0, "George LeVasseur", "NEC North", "Qualified"],
-  [2015, 15, 6, 0, "George LeVasseur", "Co-champions", "Sectional semifinals"],
-  [2014, 12, 7, 0, "George LeVasseur", "", "First round"],
+  [2019, 25, 1, 0, "George LeVasseur", "NEC North", "Division 2 state final as the North's No. 3 seed: beat No. 14 Newburyport 3–0, No. 6 Burlington 3–1, No. 15 Bedford 3–0 and No. 1 Lynnfield 3–0 for the North title, then Dennis-Yarmouth 3–0, lost 3–2 to Canton"],
+  [2018, 18, 3, 0, "George LeVasseur", "NEC North", "Division 2 North first round as the No. 3 seed: lost 3–2 to No. 19 Wayland"],
+  [2017, 20, 3, 0, "George LeVasseur", "NEC North", "Division 2 North final as the No. 4 seed: beat No. 13 Bishop Fenwick 3–0, No. 5 Lynnfield 3–1 and No. 9 Burlington 3–0, lost 3–1 to No. 2 Melrose"],
+  [2016, 17, 2, 0, "George LeVasseur", "NEC North", "Division 2 North quarterfinals as the No. 2 seed, after a bye: lost 3–1 to No. 10 Bishop Fenwick"],
+  [2015, 15, 6, 0, "George LeVasseur", "Co-champions", "Division 2 North semifinals as the No. 9 seed: beat No. 8 Winchester 3–2 and No. 1 Boston English 3–1, lost 3–0 to No. 5 Melrose"],
+  [2014, 12, 7, 0, "George LeVasseur", "", "Division 2 North first round as the No. 10 seed: lost 3–2 to No. 7 Belmont"],
   [2013, 0, 16, 0, "George LeVasseur", "", "Did not qualify"]
 ];
 

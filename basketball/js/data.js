@@ -444,8 +444,8 @@ const TEAMS = {
       [1996, 7, 13, 0, "Pat Veilleux", "", ""],
       [1995, null, null, null, "Pat Veilleux", "", ""],
       [1994, null, null, null, "Pat Veilleux", "", ""],
-      [1993, null, null, null, "Pat Veilleux", "", ""],
-      [1992, null, null, null, "Pat Veilleux", "", ""],
+      [1993, 9, 13, 0, "Pat Veilleux", "", "Division 2 North first round as the No. 21 seed: beat No. 28 Stoneham 67–66 in overtime in the preliminary round, lost 73–72 in overtime to No. 12 Tewksbury"],
+      [1992, 14, 7, 0, "Pat Veilleux", "", "Division 2 North first round as the No. 11 seed: lost 59–55 in overtime to Tewksbury"],
       [1991, null, null, null, "Pat Veilleux", "", ""],
       [1990, null, null, null, "Pat Veilleux", "", ""],
       [1983, 14, 6, 0, "Rich Butterworth", "2nd", ""],
@@ -1148,7 +1148,10 @@ const TEAMS = {
       [1997, 16, 6, 0, "Jen Mscisz", "", "Division 2 North quarterfinals as the No. 6 seed: beat No. 11 Gloucester 61–23, lost 63–48 to No. 3 Masconomet"],
       [1996, 12, 9, 0, "Jen Mscisz", "", "Division 2 North quarterfinals as the No. 11 seed: beat No. 6 Chelsea 45–28, lost 49–35 to No. 3 Concord-Carlisle"],
       [1995, 5, 14, 0, "Jen Mscisz", "", ""],
-      [1994, 4, 15, 0, "Jen Mscisz", "", ""]
+      [1994, 4, 15, 0, "Jen Mscisz", "", ""],
+      [1993, null, null, null, "", "", "Division 2 North first round as the No. 15 seed: beat No. 18 Wilmington 64–56 in the preliminary round, lost 57–36 to No. 2 Wakefield"],
+      [1992, null, null, null, "", "", "Division 2 North preliminary round as the No. 19 seed: lost 44–37 to No. 14 Burlington"],
+      [1990, null, null, null, "", "", "Division 2 North quarterfinals as the No. 9 seed: beat No. 8 South Boston 48–46, lost 61–36 to No. 1 Salem"]
     ],
     honors: [
       { year: 2026, captains: "Angie Djoko, Lila Flynn, Kayda Brown", allLeague: "", note: "Angie Djoko: NEC Player of the Year and Boston Globe All-Scholastic; Dave Chisholm: NEC Coach of the Year" },

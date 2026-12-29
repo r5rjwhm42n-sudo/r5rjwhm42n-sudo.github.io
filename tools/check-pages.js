@@ -16,7 +16,7 @@ const PAGES = process.argv.length > 2 ? process.argv.slice(2) : ALL;
       p.on('pageerror', (e) => errs.push(e.message));
       p.on('console', (m) => { if (m.type() === 'error' && !/Failed to load resource|net::ERR/.test(m.text())) errs.push(m.text()); });
       await p.goto('http://localhost:8765/' + u, { waitUntil: 'networkidle' }); await p.waitForTimeout(700);
-      const side = await p.evaluate(() => document.documentElement.scrollWidth > innerWidth);
+      const side = await p.evaluate((w) => document.documentElement.scrollWidth > w, p.viewportSize().width);   // the real screen width: on a phone innerWidth grows with the page
       if (errs.length || side) bad++;
       console.log(`${errs.length || side ? 'XX' : 'ok'} [${kind}] /${u}${side ? ' SIDEWAYS' : ''}${errs.length ? ' ERR ' + errs.join(' ; ') : ''}`);
       await p.close();

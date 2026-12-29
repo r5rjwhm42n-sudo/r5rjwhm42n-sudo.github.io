@@ -3,7 +3,7 @@
 TEAMS["boys"].past.push(...[
  {
   "season": "2022–23",
-  "record": "2–3–0 in scored meets",
+  "record": "2–3–0",
   "post": "27th at the Division 2 meet",
   "awards": "Will Conklin, 7th in the Division 2 two-mile as a sophomore; Chris McCrea, 8th in the 600",
   "games": [
@@ -88,7 +88,7 @@ TEAMS["boys"].past.push(...[
     "Reggie Lewis Center, Boston"
    ]
   ],
-  "note": "Multi-team meets are scored by place."
+  "note": "The record counts only meets with a team score. Multi-team meets are scored by place."
  },
  {
   "season": "2021–22",
@@ -161,7 +161,7 @@ TEAMS["boys"].past.push(...[
 TEAMS["girls"].past.push(...[
  {
   "season": "2022–23",
-  "record": "1–4–0 in scored meets",
+  "record": "1–4–0",
   "post": "13th at the Division 2 meet",
   "awards": "3rd at the Division 2 meet: Emma Eagan (two-mile, 11:41.42) and Cali Abbatessa (shot put, 33-6); both went on to the All-State meet",
   "games": [
@@ -246,7 +246,7 @@ TEAMS["girls"].past.push(...[
     "Reggie Lewis Center, Boston"
    ]
   ],
-  "note": "Multi-team meets are scored by place."
+  "note": "The record counts only meets with a team score. Multi-team meets are scored by place."
  },
  {
   "season": "2021–22",

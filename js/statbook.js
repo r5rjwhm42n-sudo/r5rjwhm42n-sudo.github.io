@@ -45,11 +45,11 @@
       sec.querySelector("#sl-table").innerHTML = t.games
         ? `<table class="records sb-games"><caption class="vh">${esc(t.name)}</caption><thead><tr><th>Player</th><th>${esc(t.line || "Stat line")}</th><th>${esc(t.last || "Game")}</th></tr></thead><tbody>${t.games.map(([when, name, line, game], i) => `<tr>
       <th scope="row">${esc(name)}</th><td>${esc(line)}</td><td>${esc(game)}<small><span class="nw">${esc(when)}</span></small></td></tr>`).join("")}</tbody></table>`
-        : `<table class="records sb-stats"><caption class="vh">${esc(t.name)}, by season</caption><thead><tr><th>Season</th><th>Player</th>${t.cols.map((c) => { const [short, long] = [].concat(c); return `<th class="n"${long ? ` aria-label="${esc(long)}"` : ""}>${esc(short)}</th>`; }).join("")}</tr></thead><tbody>${t.rows.map(([when, name, ...v], i) => `<tr>
+        : `<table class="records sb-stats"><caption class="vh">${esc(t.name)}, by season</caption><thead><tr><th>Season</th><th>${esc(t.who || "Player")}</th>${t.cols.map((c) => { const [short, long] = [].concat(c); return `<th class="n"${long ? ` aria-label="${esc(long)}"` : ""}>${esc(short)}</th>`; }).join("")}</tr></thead><tbody>${t.rows.map(([when, name, ...v], i) => `<tr>
       <td class="yr">${i && t.rows[i - 1][0] === when ? `<span class="vh">${esc(when)}</span>` : esc(when)}</td><th scope="row">${esc(name)}</th>${t.cols.map((c, j) => `<td class="n${/[a-z].* /i.test(v[j]) ? " w" : ""}">${v[j] === "" || v[j] == null ? '<span class="pg-none">–</span>' : esc(typeof v[j] === "number" ? v[j].toLocaleString("en-US") : v[j])}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
       const keys = (t.cols || []).filter(Array.isArray).map(([s, l]) => `${s}: ${l.toLowerCase()}`).join(" · ");
       const gaps = t.rows && t.rows.some((r) => t.cols.some((c, j) => r[j + 2] === "" || r[j + 2] == null));
-      sec.querySelector("#sl-note").innerHTML = [keys, [t.note, gaps && "A dash means the number isn't available."].filter(Boolean).join(" ")].filter(Boolean).map(esc).join("<br>");
+      sec.querySelector("#sl-note").innerHTML = [keys, [t.note, gaps && (t.dash || "A dash means the number isn't available.")].filter(Boolean).join(" ")].filter(Boolean).map(esc).join("<br>");
       reset();
     };
     const reset = cutter(sec.querySelector("#sl-more"), () => sec.querySelector("#sl-table"), TOP);

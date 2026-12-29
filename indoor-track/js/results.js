@@ -1536,6 +1536,43 @@
   ]
  }
 };
+  /* 2019–20 and 2021–22: the Division 3 championships and the 2022 All-State meet, from the MIAA's result files (miaa.net) */
+  Object.assign(R.boys, {
+    "2021–22": [
+      { meet: "MIAA Division 3 Championship", date: "Feb. 16, 2022", team: "11th as a team, 22 points",
+        rows: [["55 hurdles", "Aidan Smith", "29th in prelims", "9.18"], ["300 meters", "Colin Kelter", "11th", "37.74"], ["300 meters", "Bryce Kassiotis", "26th", "39.63"],
+          ["1000 meters", "Luke Llewellyn", "3rd", "2:38.63"], ["Mile", "Mekonnen Eon", "3rd", "4:27.33"], ["Mile", "Sean Moore", "22nd", "4:58.34"], ["Mile", "Chuck Garlin", "27th", "5:10.62"],
+          ["Two-mile", "Kevin Rogers", "5th", "9:50.36"], ["Two-mile", "Evan Laws", "25th", "10:39.42"], ["4x200 relay", "Aidan Smith, Colin Kelter, Owen Gasinowski, Luke Llewellyn", "3rd", "1:35.41"],
+          ["Shot put", "Aidan Drislane", "14th", "39-00.25"]] },
+      { meet: "MIAA All-State", date: "Feb. 26, 2022", team: "",
+        rows: [["1000 meters", "Luke Llewellyn", "12th", "2:37.35"], ["Mile", "Mekonnen Eon", "17th", "4:29.72"], ["Two-mile", "Kevin Rogers", "18th", "9:52.64"],
+          ["4x200 relay", "Aidan Smith, Colin Kelter, Owen Gasinowski, Luke Llewellyn", "19th", "1:36.11"]] }
+    ],
+    "2019–20": [
+      { meet: "MIAA Division 3 Championship", date: "Feb. 14, 2020", team: "",
+        rows: [["300 meters", "JP Kelter", "27th", "52.01"], ["600 meters", "William Sheehan", "17th", "1:30.83"], ["1000 meters", "Luke Llewellyn", "9th", "2:41.72"], ["Mile", "Mekonnen Eon", "13th", "4:41.39"],
+          ["Two-mile", "TJ Glowik", "10th", "9:59.88"], ["Two-mile", "Kevin Rogers", "15th", "10:07.83"], ["4x200 relay", "Jacob Reardon, JP Kelter, Dillon McDermott, Will Flynn", "14th", "1:38.25"],
+          ["Shot put", "Jake Stone", "14th", "39-00.00"], ["Shot put", "Tom Walfield", "18th", "38-06.00"]] }
+    ]
+  });
+  Object.assign(R.girls, {
+    "2021–22": [
+      { meet: "MIAA Division 3 Championship", date: "Feb. 16, 2022", team: "20th as a team, 6 points",
+        rows: [["300 meters", "Arianna Bezanson", "10th", "44.29"], ["600 meters", "Mikayla Shaffaval", "16th", "1:46.22"], ["1000 meters", "Katie Walfield", "11th", "3:18.25"], ["1000 meters", "Bobbi Serino", "17th", "3:21.48"],
+          ["Mile", "Courtney Hinchion", "10th", "5:27.87"], ["Two-mile", "Emma Eagan", "7th", "12:23.57"], ["4x400 relay", "Mikayla Shaffaval, Courtney Hinchion, Katie Walfield, Arianna Bezanson", "6th", "4:23.86"],
+          ["Shot put", "Cali Abbatessa", "8th", "29-09.50"]] }
+    ],
+    "2019–20": [
+      { meet: "MIAA Division 3 Championship", date: "Feb. 14, 2020", team: "Tied for 20th as a team, 5 points",
+        rows: [["600 meters", "Haley Murphy", "4th", "1:41.62"], ["Mile", "Courtney Hinchion", "18th", "5:46.93"], ["Mile", "Gabby Sherrick", "23rd", "5:49.39"], ["Two-mile", "Ava Navarro", "25th", "13:22.01"],
+          ["4x800 relay", "Gabby Sherrick, Samantha Tenney, Allison Kasprzak, Haley Murphy", "16th", "10:50.36"], ["High jump", "Allison Kasprzak", "17th", "4-08.00"]] }
+    ]
+  });
+  const noMeets = "Meet scores for this season aren't on file.";
+  if (TEAMS.boys) TEAMS.boys.past.push({ season: "2019–20", gamesNote: noMeets, awards: "NEC all-stars: JP Kelter, Tom Walfield · Tom Walsh, NEC Coach of the Year",
+    tiles: [["Two-mile", "9:59.88", "TJ Glowik, 10th at the Division 3 meet"], ["1000 meters", "2:41.72", "Luke Llewellyn, 9th at the Division 3 meet"]] });
+  if (TEAMS.girls) TEAMS.girls.past.push({ season: "2019–20", gamesNote: noMeets, awards: "NEC all-stars: Allison Kasprzak, Gabby Sherrick · Salem News all-stars: Jianna Durand, Allison Kasprzak, Gabby Sherrick",
+    tiles: [["Division 3 meet", "T-20th", "5 points as a team"], ["600 meters", "1:41.62", "Haley Murphy, 4th at the Division 3 meet"]] });
   for (const k of Object.keys(R)) for (const p of (TEAMS[k] && TEAMS[k].past) || []) if (R[k][p.season]) p.results = R[k][p.season];
   /* best marks on file: the top five Danvers marks in each event across the meets above (not a full school record book) */
   const B = {

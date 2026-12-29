@@ -297,11 +297,11 @@ const MEETS = [
     summary: "Senior Grace Conklin ran a personal-best 19:36.3 to finish 11th and qualify for the MIAA State Championship meet as an individual at the Division 2B divisional meet in Wrentham. The time is fourth on the Danvers girls' all-time 5K list. Holliston's Lucy Downin won the girls race in 17:25.8 and Amherst-Pelham took the team title for a third straight year. In the boys race, East Longmeadow's Nick Rivera won in 15:40.7 and Groton-Dunstable won the team title with 78 points. Neither Danvers team finished in the top seven that move on.",
     boys: {
       race: "Division 2B · Groton-Dunstable won with 78 points",
-      finishers: [f("Marcus Morais", null, "18:34.4"), f("Jason Rooney", 108, "18:52.4", "PR"), f("Miles Pietal", null, "19:22.0"), f("Rowan Bartlett", 166, "20:45.2", "PR"), f("Miles LaMontagne", 181, "24:25.0", "PR")]
+      finishers: [f("Marcus Morais", 93, "18:34.4"), f("Jason Rooney", 108, "18:52.4", "PR"), f("Miles Pietal", 121, "19:22.0", "PR"), f("Levi James", 136, "19:48.7"), f("Rowan Bartlett", 166, "20:45.2", "PR"), f("Miles LaMontagne", 181, "24:25.0", "PR")]
     },
     girls: {
       race: "Division 2B · Grace Conklin qualified for the state meet",
-      finishers: [f("Grace Conklin", 11, "19:36.3", "PR · Qualified for the state meet"), f("Madyson Danish", 48, "21:33.4"), f("Kylie Walsh", 108, "23:27.5", "PR"), f("Makayla Cheung", 138, "26:14.3", "PR")]
+      finishers: [f("Grace Conklin", 11, "19:36.3", "PR · Qualified for the state meet"), f("Madyson Danish", 48, "21:33.4"), f("Emily Sullivan", 73, "22:05.6"), f("Paige Sherman", 107, "23:27.1", "PR"), f("Kylie Walsh", 108, "23:27.5", "PR"), f("Makayla Cheung", 138, "26:14.3", "PR")]
     },
     notes: [
       "Danvers ran in Division 2B (Wave B): seven girls and eight boys were entered",
@@ -319,11 +319,11 @@ const MEETS = [
   {
     id: 14, date: "2026-11-21T14:00", name: "MIAA State Championship Meet", short: "STA", postseason: true,
     home: false, league: false, site: "Devens", distance: "5K",
-    summary: "Senior captain Grace Conklin closed the Danvers season at the MIAA State Championship Meet at Devens, finishing 35th as an individual qualifier.",
+    summary: "Senior captain Grace Conklin closed the Danvers season at the MIAA State Championship Meet at Devens, finishing 34th in 20:44.17 as an individual qualifier.",
     boys: null,
-    girls: { race: "Division 2", finishers: [f("Grace Conklin", 35)] },
+    girls: { race: "Division 2", finishers: [f("Grace Conklin", 34, "20:44.17")] },
     notes: ["For teams and runners who qualified at the divisional meets"],
-    sources: [{ label: "Athletic Department newsletter (her 35th place)", url: "https://danversfalconsathletics.org/newsletter/#fall-sports-recap" }, { label: "State meet program (PDF)", url: "https://www.miaa.net/sites/default/files/2026-11/2026-fall-state-cross-country-program_0.pdf" }, { label: "MIAA cross country schedule (PDF)", url: "https://www.miaa.net/sites/default/files/2026-03/cross-country-2026-schedule.pdf" }]
+    sources: [{ label: "Meet results (PDF)", url: "https://www.miaa.net/sites/default/files/2026-11/results-girls-cross-country-2026.pdf" }, { label: "State meet program (PDF)", url: "https://www.miaa.net/sites/default/files/2026-11/2026-fall-state-cross-country-program_0.pdf" }, { label: "MIAA cross country schedule (PDF)", url: "https://www.miaa.net/sites/default/files/2026-03/cross-country-2026-schedule.pdf" }]
   }
 ];
 
@@ -395,7 +395,7 @@ const ALL_TIME = {
     ["Christina Montefusco", "20:08.8", 2008, "Sr."], ["Julie Kee", "20:16.0", 2018, "Jr."], ["Rachel Kaczynski", "20:23.0", 2008, "Fr."],
     ["Alison Barker", "20:31.1", 2013, "Sr."], ["Catherine Nemeskal", "20:37.0", 2018, "So."], ["Erin McGuirk", "20:39.1", 2001, null],
     ["Ivy O'Connor", "20:45.0", 2008, "Sr."], ["Emily Sullivan", "20:46.8", 2023, "Fr."], ["Katherine Crum", "21:03.9", 2016, "Sr."],
-    ["Courtney Godfrey", "21:08.0", 2007, "Fr."], ["Astrid O'Connor", "21:10.0", 2008, "Sr."], ["Olivia Veil", "21:11.0", 2018, "So."],
+    ["Courtney Godfrey", "21:08.0", 2007, "Fr."], ["Astrid O'Connor", "21:10.0", 2008, "Sr."], ["Olivia Viel", "21:11.0", 2018, "So."],
     ["Addison Lamar", "21:19.9", 2024, "Fr."], ["Madyson Danish", "21:20.8", 2025, "So."]
   ]
 };

@@ -3,6 +3,7 @@
   const $ = (sel, root = document) => root.querySelector(sel);
   const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
   const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const whole = (s) => esc(s).replace(/\d+–\d+/g, '<span class="nb">$&</span>').replace(/No\. (?=\d)/g, "No.&nbsp;");   // scores and seeds stay on one line
   /* where a video lives, for the "Watch on …" labels (a video's `by` names the channel) */
   const host = (url) => (/youtu/.test(url || "") ? "YouTube" : /nfhsnetwork/.test(url || "") ? "NFHS Network" : "Hudl");
   const page = document.body.dataset.page;
@@ -459,11 +460,8 @@
         <td>${s.w == null ? "" : `<div class="bar" title="${(pct(s) * 100).toFixed(0)}% (ties count as half a win)"><i style="width:${pct(s) * 100}%"></i></div>`}</td>
         <td>${esc(s.coach)}</td>
         <td>${/Champ/.test(s.finish) ? `<span class="note-pill">${esc(s.finish)}</span>` : esc(s.finish)}</td>
-        <td>${esc(s.post)}</td>
+        <td class="post">${whole(s.post)}</td>
       </tr>`).join("");
-    const more = $("#records-more");
-    more.textContent = `Show all ${SEASONS.length} seasons`;
-    more.addEventListener("click", () => { $$("#records .older").forEach((tr) => { tr.hidden = false; }); more.hidden = true; });
 
     const HON = T.honors || [];
     $("#honors").innerHTML = HON.map((h, i) => `<tr${i >= SHOWN ? ' class="older" hidden' : ""}>
@@ -474,10 +472,6 @@
         <td data-label="Notes">${esc(h.note || "")}</td>
       </tr>`).join("");
     $("#honors").closest("section").hidden = !HON.length;
-    const moreHonors = $("#honors-more");
-    moreHonors.textContent = `Show all ${HON.length} seasons`;
-    moreHonors.hidden = HON.length <= SHOWN;
-    moreHonors.addEventListener("click", () => { $$("#honors .older").forEach((tr) => { tr.hidden = false; }); moreHonors.hidden = true; });
 
     $("#timeline").innerHTML = T.milestones.map((m) => `<div class="item"><div class="y">${esc(m.year)}</div><p>${esc(m.text)}</p></div>`).join("");
   }

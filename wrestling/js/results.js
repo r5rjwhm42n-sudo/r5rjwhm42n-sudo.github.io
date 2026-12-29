@@ -1,4 +1,4 @@
-/* Wrestling: every Danvers place-winner at the MIAA Division 3 North sectional, the Division 3 state meet and All-States,
+/* Wrestling: every Danvers place-winner at the MIAA sectional, the state meet and All-States (Division 2 in 2019–20, Division 3 since),
    read from the MIAA's official bracket results (miaa.net). Each season's places were checked against the meet's team-score
    table, which counts every school's place-winners; 2021–22's PDFs have no team table, so its places were checked bout by
    bout. The 2023–24 PDFs can't be read as text, so that season isn't here. Loaded after archive.js. */
@@ -37,8 +37,22 @@
       { meet: "MIAA Division 3 state meet", head: H, notes: true, team: "",
         rows: [["120 lbs.", "Mark Haskins", "7th", "Won the 7th-place bout by fall"], ["138 lbs.", "Matthew Dowling", "—", "Didn't place"],
                ["145 lbs.", "Seth Fagone", "—", "Didn't place"], ["160 lbs.", "Joseph Baker", "—", "Didn't place"], ["170 lbs.", "Michael Ambliotis", "—", "Didn't place"]] }
+    ],
+    "2019–20": [
+      { meet: "MIAA Division 2 North sectional", head: H, notes: true, team: "",
+        rows: [["126 lbs.", "Max Leete", "1st", "Sectional champion"], ["132 lbs.", "Connor McCarthy", "5th", ""], ["182 lbs.", "Russ Canova", "1st", "Sectional champion"],
+               ["195 lbs.", "Chad Abboud", "4th", Q], ["220 lbs.", "Brendan Whalen", "4th", Q], ["285 lbs.", "Evan Glynos", "3rd", Q]] },
+      { meet: "MIAA Division 2 state meet", head: H, notes: true, team: "8th with 68 points; Central Catholic won with 118",
+        rows: [["126 lbs.", "Max Leete", "1st", "State champion; won the final 6–5"], ["182 lbs.", "Russ Canova", "1st", "State champion; won the final by fall in 5:22"],
+               ["195 lbs.", "Chad Abboud", "5th", "Won the 5th-place bout 1–0 and qualified for All-States"], ["220 lbs.", "Brendan Whalen", "—", "Didn't place"], ["285 lbs.", "Evan Glynos", "—", "Didn't place"]] },
+      { meet: "MIAA All-State meet", head: H, notes: true, team: "6th with 59.5 points; Springfield Central won with 119",
+        rows: [["126 lbs.", "Max Leete", "1st", "All-State champion; won the final 13–3 and stood at 52–0"], ["182 lbs.", "Russ Canova", "1st", "All-State champion; won the final 7–5 in sudden victory and stood at 50–2"],
+               ["195 lbs.", "Chad Abboud", "—", "Didn't place"]] }
     ]
   };
+  TEAMS.varsity.past.push({ season: "2019–20", record: "4–3", gamesNote: "Dual-meet scores for this season aren't on file.",
+    awards: "Max Leete, Salem News Wrestler of the Year and New England champion",
+    tiles: [["Record", "4–3", "in dual meets"], ["All-States", "6th", "59.5 points as a team"], ["Division 2 state meet", "8th", "68 points as a team"], ["All-State champions", "2", "Max Leete (126) and Russ Canova (182)"]] });
   for (const p of TEAMS.varsity.past) if (R[p.season]) {
     p.results = R[p.season];
     p.note = (p.note ? p.note + " " : "") + "";

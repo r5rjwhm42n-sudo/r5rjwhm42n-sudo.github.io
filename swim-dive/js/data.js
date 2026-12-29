@@ -120,7 +120,7 @@ const TEAMS = {
       { name: "Eddie Nardone", pos: ["Freestyle"], grade: null, captain: false },
       { name: "Olivia Zamore", pos: ["Freestyle"], grade: null, captain: false }
     ],
-    pastIntro: "The last five winters, meet by meet, with team scores.",
+    pastIntro: "Past winters, meet by meet, with team scores and state meet results.",
     past: [
       {
         season: "2025–26",
@@ -198,7 +198,8 @@ const TEAMS = {
       [2024, 4, 3, 0, "", "", ""],
       [2023, 4, 3, 0, "", "", ""],
       [2022, 4, 3, 0, "", "", "3rd at the NEC Championships"],
-      [2020, null, null, null, "", "", "Raphael Hicaro and the 200 free relay at the Division 2 state meet"]
+      [2020, null, null, null, "", "", "Raphael Hicaro and the 200 free relay at the Division 2 state meet"],
+      [2019, null, null, null, "Meghan Beaulieu", "", "24th at the North sectional (8 points) and 30th at the Division 2 state meet (6 points)"]
     ],
     honors: [
       { year: 2026, captains: "", allLeague: "", note: "NEC All-Stars: Caleb Clark, Max Scott. Division 2 state meet: Zachary Cotter 11th (100 back) and 17th (100 free), Max Scott 20th (100 breaststroke)" },
@@ -216,8 +217,8 @@ const TEAMS = {
       {
         name: "Jared Casey",
         role: "Captain 2018–19 · NEC Swimmer of the Year",
-        bio: "The conference's Male Swimmer of the Year in 2019, a winter when Danvers also had the Male Diver of the Year and the Coach of the Year. Casey broke the school record in the 100 backstroke with a 57.06.",
-        tags: ["57.06 backstroke", "NEC Male Swimmer of the Year"]
+        bio: "The conference's Male Swimmer of the Year in 2019, a winter when Danvers also had the Male Diver of the Year and the Coach of the Year. Casey swam the 100 backstroke in 56.10 at the 2019 Division 2 state meet to finish 13th, faster than the 57.06 listed as the school record.",
+        tags: ["56.10 backstroke", "NEC Male Swimmer of the Year"]
       },
       {
         name: "Zachary Cotter",

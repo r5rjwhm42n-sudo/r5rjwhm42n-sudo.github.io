@@ -1,0 +1,95 @@
+/* Cross country: Danvers at the divisional and state championship meets, season by season, drawn by ../js/statbook.js.
+   From the MIAA's official results (miaa.net), 2016 to 2026. The MIAA has no 2021 boys file, there were no meets in 2020,
+   and the 2019 girls file has no state meet. Names cut short in the files are spelled out. "" = no result listed. */
+(function () {
+  const cols = [["Div.", "Divisional meet, place and time"], ["State", "State meet, place and time"]];
+  const runners = (rows) => rows.map(([year, name, dp, dt, sp, st]) => [year, name, dp && `${dp} \n${dt}`, sp && `${sp} \n${st}`]);   // [season, runner, divisional place, time, state place, time]
+  const dash = "A dash means no result is listed for that meet.";
+  window.STAT_LEADERS = {
+    sub: "Danvers runners at the divisional and state championship meets, season by season.",
+    tables: [
+      { name: "Boys", who: "Runner", cols, dash, note: "Through 2019 the divisional meet was the Eastern Massachusetts championship. The 2021 results aren't listed.",
+        rows: runners([
+        ["2026", "Marcus Morais", "93rd", "18:34.4", "", ""], ["2026", "Jason Rooney", "108th", "18:52.4", "", ""], ["2026", "Miles Pietal", "121st", "19:22.0", "", ""],
+        ["2026", "Levi James", "136th", "19:48.7", "", ""], ["2026", "Rowan Bartlett", "166th", "20:45.2", "", ""],
+        ["2026", "Miles LaMontagne", "181st", "24:25.0", "", ""],
+        ["2025", "Marcus Morais", "122nd", "20:48.00", "", ""], ["2025", "Jason Rooney", "133rd", "21:10.77", "", ""],
+        ["2025", "Miles Pietal", "139th", "21:21.65", "", ""], ["2025", "Benjamin Wilhelm", "154th", "22:48.95", "", ""],
+        ["2024", "Will Conklin", "2nd", "15:53.05", "4th", "15:57.77"], ["2024", "Jonathan Rooney", "6th", "16:17.82", "8th", "16:25.13"],
+        ["2024", "Connor Wells", "110th", "19:18.21", "", ""], ["2024", "Kyle Hampe", "125th", "19:43.82", "", ""],
+        ["2024", "Cooper Guttadauro", "128th", "19:46.82", "", ""], ["2024", "Jason Rooney", "151st", "20:38.56", "", ""],
+        ["2024", "Benjamin Wilhelm", "175th", "23:38.74", "", ""],
+        ["2023", "Will Conklin", "5th", "16:05.2", "12th", "16:32.07"], ["2023", "Jonathan Rooney", "6th", "16:09.6", "10th", "16:24.51"],
+        ["2023", "Sean Moore", "7th", "16:12.3", "4th", "16:10.90"], ["2023", "Chuck Garlin", "18th", "16:42.4", "22nd", "16:54.07"],
+        ["2023", "William Dumont", "35th", "17:19.5", "69th", "17:43.96"], ["2023", "Cooper Guttadauro", "82nd", "18:21.1", "134th", "18:36.37"],
+        ["2023", "Lukas Venezia", "121st", "19:24.8", "171st", "19:21.31"],
+        ["2022", "Sean Moore", "14th", "16:37.33", "10th", "16:31.37"], ["2022", "Jonathan Rooney", "19th", "16:52.02", "26th", "16:57.45"],
+        ["2022", "Will Conklin", "20th", "16:54.37", "21st", "16:51.94"], ["2022", "Chuck Garlin", "24th", "17:00.27", "44th", "17:23.63"],
+        ["2022", "William Dumont", "37th", "17:17.89", "59th", "17:30.66"], ["2022", "Nathan Tibbetts", "89th", "18:40.82", "149th", "18:55.80"],
+        ["2022", "Lukas Venezia", "118th", "19:38.91", "", ""],
+        ["2019", "Kevin Rogers", "44th", "17:11.79", "", ""], ["2019", "TJ Glowik", "51st", "17:21.05", "", ""], ["2019", "Luke Llewellyn", "56th", "17:27.01", "", ""],
+        ["2019", "Brendan MacDonald", "116th", "18:19.36", "", ""], ["2019", "William Sheehan", "156th", "19:25.90", "", ""],
+        ["2019", "Chase Kassiotis", "163rd", "19:43.92", "", ""], ["2019", "Michael Volpe", "178th", "20:58.82", "", ""],
+        ["2018", "Liam Breen", "9th", "16:52.08", "141st", "18:46.39"], ["2018", "TJ Glowik", "53rd", "17:40.33", "", ""],
+        ["2018", "Kevin Rogers", "55th", "17:42.64", "", ""], ["2018", "Luke Llewellyn", "99th", "18:14.71", "", ""],
+        ["2018", "Griffin Pike", "114th", "18:30.48", "", ""], ["2018", "Brendan MacDonald", "141st", "19:09.82", "", ""],
+        ["2018", "William Sheehan", "191st", "21:20.84", "", ""],
+        ["2017", "Joseph Lauretti-Pereira", "29th", "17:07.23", "", ""], ["2017", "Liam Breen", "52nd", "17:37.15", "", ""],
+        ["2017", "Andrew Moriarty", "79th", "17:59.85", "", ""], ["2017", "Griffin Pike", "97th", "18:14.96", "", ""], ["2017", "Tim West", "103rd", "18:22.14", "", ""],
+        ["2016", "Joseph Lauretti-Pereira", "29th", "17:24.82", "", ""], ["2016", "Griffin Pike", "107th", "19:04.00", "", ""],
+        ["2016", "Tim West", "110th", "19:08.22", "", ""], ["2016", "John O'Neill", "117th", "19:22.24", "", ""], ["2016", "Evan Denman", "123rd", "19:31.42", "", ""],
+        ["2016", "Alex Douyotas", "129th", "19:46.81", "", ""], ["2016", "Declan Gill", "144th", "20:12.10", "", ""]
+        ]) },
+      { name: "Girls", who: "Runner", cols, dash, note: "Through 2019 the divisional meet was the Eastern Massachusetts championship.",
+        rows: runners([
+        ["2026", "Grace Conklin", "11th", "19:36.3", "34th", "20:44.17"], ["2026", "Madyson Danish", "48th", "21:33.4", "", ""],
+        ["2026", "Emily Sullivan", "73rd", "22:05.6", "", ""], ["2026", "Paige Sherman", "107th", "23:27.1", "", ""], ["2026", "Kylie Walsh", "108th", "23:27.5", "", ""],
+        ["2026", "Makayla Cheung", "138th", "26:14.3", "", ""],
+        ["2025", "Grace Conklin", "8th", "20:53.44", "24th", "19:55.28"], ["2025", "Madyson Danish", "15th", "21:40.39", "70th", "21:20.76"],
+        ["2025", "Addison Lamar", "24th", "22:25.16", "129th", "22:45.24"], ["2025", "Emily Sullivan", "51st", "23:32.94", "107th", "22:05.72"],
+        ["2025", "Tess Ryan", "121st", "26:49.84", "173rd", "24:42.83"], ["2025", "Makayla Cheung", "134th", "28:25.68", "", ""],
+        ["2025", "Paige Sherman", "", "", "169th", "24:26.87"],
+        ["2024", "Grace Conklin", "12th", "20:44.91", "44th", "21:21.59"], ["2024", "Addison Lamar", "20th", "21:19.84", "56th", "21:43.36"],
+        ["2024", "Emily Sullivan", "26th", "21:34.70", "87th", "22:22.28"], ["2024", "Madyson Danish", "33rd", "22:02.83", "78th", "22:15.38"],
+        ["2024", "Paige Sherman", "64th", "23:32.62", "147th", "23:55.79"], ["2024", "Tess Ryan", "67th", "23:37.00", "118th", "23:15.82"],
+        ["2023", "Emily Sullivan", "24th", "20:46.8", "59th", "21:31.98"], ["2023", "Grace Conklin", "38th", "21:36.8", "110th", "22:33.66"],
+        ["2023", "Arianna McNulty", "44th", "21:51.2", "", ""], ["2023", "Meghan Ryan", "121st", "25:24.8", "", ""], ["2023", "Tess Ryan", "135th", "26:46.8", "", ""],
+        ["2023", "Isha Patel", "136th", "27:05.4", "", ""], ["2023", "Lola Smith", "138th", "28:58.4", "", ""],
+        ["2022", "Shea Nemeskal", "4th", "19:20.43", "26th", "20:15.47"], ["2022", "Emma Eagan", "11th", "19:46.32", "19th", "19:52.37"],
+        ["2022", "Arianna McNulty", "67th", "23:04.15", "163rd", "23:27.27"], ["2022", "Sadie Bucco", "74th", "23:13.38", "164th", "23:33.10"],
+        ["2022", "Isha Patel", "77th", "23:18.85", "176th", "24:48.45"], ["2022", "Isabella Drakos", "113th", "25:14.98", "", ""],
+        ["2022", "Chloe Hertigan", "124th", "30:05.00", "", ""],
+        ["2021", "Shea Nemeskal", "13th", "20:49", "29th", "19:44.6"], ["2021", "Emma Eagan", "21st", "21:08", "58th", "20:09.2"],
+        ["2021", "Arianna McNulty", "96th", "23:59", "", ""], ["2021", "Jordan Ortins", "124th", "25:19", "", ""], ["2021", "Lola Smith", "151st", "28:03", "", ""],
+        ["2019", "Catherine Nemeskal", "38th", "20:55.53", "", ""], ["2019", "Gabby Sherrick", "67th", "21:38.45", "", ""],
+        ["2019", "Ava Navarro", "69th", "21:41.72", "", ""], ["2019", "Julie Kee", "85th", "21:59.57", "", ""], ["2019", "Olivia Viel", "88th", "22:01.70", "", ""],
+        ["2019", "Samantha Tenney", "95th", "22:08.32", "", ""], ["2019", "Emma Eagan", "112th", "22:26.94", "", ""],
+        ["2018", "Catherine Nemeskal", "42nd", "21:01.50", "", ""], ["2018", "Julie Kee", "68th", "21:44.09", "", ""],
+        ["2018", "Olivia Viel", "73rd", "21:49.50", "", ""], ["2018", "Ava Navarro", "84th", "22:10.26", "", ""], ["2018", "Cynthia Boyd", "97th", "22:26.78", "", ""],
+        ["2018", "Alex Marie", "105th", "23:03.96", "", ""], ["2018", "Gabby Sherrick", "111th", "23:17.88", "", ""],
+        ["2017", "Shayne Bower", "72nd", "21:30.03", "", ""], ["2017", "Cynthia Boyd", "78th", "21:37.89", "", ""],
+        ["2017", "Catherine Nemeskal", "83rd", "21:46.53", "", ""], ["2017", "Julie Kee", "99th", "22:35.66", "", ""],
+        ["2017", "Alex Gagnon", "110th", "23:17.03", "", ""], ["2017", "Morgan Brodsky", "112th", "23:19.63", "", ""],
+        ["2017", "Olivia Viel", "119th", "24:04.34", "", ""],
+        ["2016", "Katherine Crum", "47th", "21:18.01", "", ""], ["2016", "Olivia Foglietta", "68th", "22:06.24", "", ""],
+        ["2016", "Cynthia Boyd", "69th", "22:06.33", "", ""], ["2016", "Lindsay MacInnis", "94th", "22:46.17", "", ""],
+        ["2016", "Shayne Bower", "96th", "22:51.14", "", ""], ["2016", "Morgan Brodsky", "133rd", "24:23.66", "", ""],
+        ["2016", "Alex Gagnon", "138th", "24:54.92", "", ""]
+        ]) },
+      { name: "Team Finishes", who: "Team", dash, note: "In cross country the lowest score wins.",
+        cols: [["Div.", "Place at the divisional meet"], "Points", ["State", "Place at the state meet"], "Points"],
+        rows: [
+        ["2026", "Girls", "13th", "332", "", ""], ["2026", "Boys", "23rd", "591", "", ""],
+        ["2025", "Girls", "6th", "209", "15th", "397"],
+        ["2024", "Girls", "4th", "144", "11th", "283"], ["2024", "Boys", "14th", "357", "", ""],
+        ["2023", "Boys", "1st", "71", "1st", "92"], ["2023", "Girls", "11th", "343", "", ""],
+        ["2022", "Boys", "3rd", "114", "2nd", "120"], ["2022", "Girls", "8th", "213", "21st", "455"],
+        ["2021", "Girls", "13th", "402", "", ""],
+        ["2019", "Girls", "13th", "345", "", ""], ["2019", "Boys", "17th", "420", "", ""],
+        ["2018", "Boys", "12th", "330", "", ""], ["2018", "Girls", "13th", "363", "", ""],
+        ["2017", "Boys", "15th", "360", "", ""], ["2017", "Girls", "16th", "436", "", ""],
+        ["2016", "Girls", "15th", "360", "", ""], ["2016", "Boys", "16th", "482", "", ""]
+        ] }
+    ]
+  };
+})();

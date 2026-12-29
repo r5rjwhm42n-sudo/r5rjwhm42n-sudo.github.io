@@ -3,6 +3,7 @@
   const $ = (sel, root = document) => root.querySelector(sel);
   const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
   const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const whole = (s) => esc(s).replace(/\d+–\d+/g, '<span class="nb">$&</span>').replace(/No\. (?=\d)/g, "No.&nbsp;");   // scores and seeds stay on one line
   /* where a video lives, for the "Watch on …" labels (a video's `by` names the channel) */
   const host = (url) => (/youtu/.test(url || "") ? "YouTube" : /nfhsnetwork/.test(url || "") ? "NFHS Network" : "Hudl");
   const page = document.body.dataset.page;
@@ -435,13 +436,10 @@
         <td class="rec">${wlt(s)}${s.lw != null ? `<small>League ${s.lw}–${s.ll}</small>` : ""}${s.note ? `<small>${esc(s.note)}</small>` : ""}</td>
         <td><div class="bar" title="${(pct(s) * 100).toFixed(0)}% (ties count as half a win)"><i style="width:${pct(s) * 100}%"></i></div></td>
         <td>${esc(s.coach)}</td>
-        <td>${title ? `<span class="note-pill">${esc(title.label)}</span>${s.nec ? ` ${esc(s.nec)}` : ""}` : esc(s.nec || "")}</td>
-        <td>${esc(s.post || "")}</td>
+        <td>${title ? `<span class="note-pill">${esc(title.label)}</span>${s.nec && !title.label.toLowerCase().includes(s.nec.toLowerCase()) ? ` ${esc(s.nec)}` : ""}` : esc(s.nec || "")}</td>
+        <td class="post">${whole(s.post)}</td>
       </tr>`;
     }).join("");
-    const more = $("#records-more");
-    more.textContent = `Show all ${SEASONS.length} seasons`;
-    more.addEventListener("click", () => { $$("#records .older").forEach((tr) => { tr.hidden = false; }); more.hidden = true; });
 
     $("#honors").innerHTML = HONORS.map((h, i) => `<tr${i >= SHOWN ? ' class="older" hidden' : ""}>
         <td class="yr">${h.year}</td>
@@ -449,10 +447,6 @@
         <td data-label="All-League">${esc(h.allLeague || "")}</td>
         <td data-label="Notes">${esc(h.note || "")}</td>
       </tr>`).join("");
-    const moreHonors = $("#honors-more");
-    moreHonors.textContent = `Show all ${HONORS.length} seasons`;
-    moreHonors.hidden = HONORS.length <= SHOWN;
-    moreHonors.addEventListener("click", () => { $$("#honors .older").forEach((tr) => { tr.hidden = false; }); moreHonors.hidden = true; });
 
     const sum = (k) => PLAYED.reduce((n, s) => n + s[k], 0);
     const best = [...PLAYED].sort((a, b) => pct(b) - pct(a) || b.w - a.w)[0];

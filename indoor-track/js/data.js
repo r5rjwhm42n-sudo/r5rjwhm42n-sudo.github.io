@@ -294,7 +294,7 @@ const TEAMS = {
       { name: "Hayden Irgens", pos: ["Throws"], grade: null, captain: false },
       { name: "Riley Hinchion", pos: ["Middle distance"], grade: null, captain: false }
     ],
-    pastIntro: "The last five winters: every meet, the MIAA Division 4 championship and the athletes who scored there.",
+    pastIntro: "Past winters, meet by meet, plus every Danvers result at the MIAA state meets.",
     past: [
       {
         season: "2025–26",
@@ -357,7 +357,8 @@ const TEAMS = {
       [2025, null, null, null, "", "", "7th at the Division 4 meet"],
       [2024, null, null, null, "", "", "7th at the Division 4 meet"],
       [2023, null, null, null, "", "", "27th at the Division 2 meet"],
-      [2022, 4, 2, 0, "", "", ""],
+      [2022, 4, 2, 0, "", "", "11th at the Division 3 meet"],
+      [2020, null, null, null, "Tom Walsh", "", ""],
       [2013, null, null, null, "John Norris", "Unbeaten in the NEC South (7–0)", ""]
     ],
     honors: [
@@ -433,7 +434,7 @@ const TEAMS = {
     returningNote: "Every Falcon who competed at last winter's state meets and is back this winter. The cards are written in js/athletes.js.",
     returningTitle: "Returning athletes to watch",
     division: "MIAA Division 4",
-    historyNote: "The Record Book is the all-time top ten in every event (as of Nov. 30, 2026), with the year and meet of each mark; \"h\" marks a hand-timed mark. Every Danvers result at the state meets since 2023, and at three NEC meets (December 2022, January 2023 and December 2023), is under Meet by Meet, with final marks rather than seed marks. Danvers ran in Division 2 in 2023 and Division 4 since.",
+    historyNote: "The Record Book is the all-time top ten in every event (as of Nov. 30, 2026), with the year and meet of each mark; \"h\" marks a hand-timed mark. Every Danvers result at the state meets in 2020 and since 2022, and at three NEC meets (December 2022, January 2023 and December 2023), is under Meet by Meet, with final marks rather than seed marks. Danvers ran in Division 3 in 2020 and 2022, Division 2 in 2023 and Division 4 since.",
     seasonsLabel: "on file",
     recordsNote: "A season is listed by the year it ended. A dash means too few meets on file have a score to give a record, and blank cells are details not on file.",
     honorsNote: "Captains aren't on file for these seasons.",
@@ -666,7 +667,7 @@ const TEAMS = {
       { name: "Mary Margaret Andrews", pos: ["Sprints"], grade: null, captain: false },
       { name: "Serena Magee", pos: ["Middle distance"], grade: null, captain: false }
     ],
-    pastIntro: "The last five winters: every meet, the MIAA Division 4 championship and the athletes who scored there.",
+    pastIntro: "Past winters, meet by meet, plus every Danvers result at the MIAA state meets.",
     past: [
       {
         season: "2025–26",
@@ -720,7 +721,8 @@ const TEAMS = {
       [2025, null, null, null, "", "", "19th at the Division 4 meet"],
       [2024, null, null, null, "", "", "34th at the Division 4 meet"],
       [2023, null, null, null, "", "", "13th at the Division 2 meet"],
-      [2022, 3, 4, 0, "", "", ""]
+      [2022, 3, 4, 0, "", "", "20th at the Division 3 meet"],
+      [2020, null, null, null, "", "", "Tied for 20th at the Division 3 meet"]
     ],
     honors: [
       { year: 2026, captains: "", allLeague: "Tess Ryan", note: "NEC All-Star: Grace Conklin" },
@@ -784,7 +786,7 @@ const TEAMS = {
     returningNote: "Every Falcon who competed at last winter's state meets and is back this winter. The cards are written in js/athletes.js.",
     returningTitle: "Returning athletes to watch",
     division: "MIAA Division 4",
-    historyNote: "The Record Book is the all-time top ten in every event (as of Nov. 30, 2026), with the year and meet of each mark; \"h\" marks a hand-timed mark. Every Danvers result at the state meets since 2023, and at three NEC meets (December 2022, January 2023 and December 2023), is under Meet by Meet, with final marks rather than seed marks. Danvers ran in Division 2 in 2023 and Division 4 since.",
+    historyNote: "The Record Book is the all-time top ten in every event (as of Nov. 30, 2026), with the year and meet of each mark; \"h\" marks a hand-timed mark. Every Danvers result at the state meets in 2020 and since 2022, and at three NEC meets (December 2022, January 2023 and December 2023), is under Meet by Meet, with final marks rather than seed marks. Danvers ran in Division 3 in 2020 and 2022, Division 2 in 2023 and Division 4 since.",
     seasonsLabel: "on file",
     recordsNote: "A season is listed by the year it ended. A dash means too few meets on file have a score to give a record, and blank cells are details not on file.",
     honorsNote: "Captains aren't on file for these seasons."

@@ -3,6 +3,7 @@
   const $ = (sel, root = document) => root.querySelector(sel);
   const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
   const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const whole = (s) => esc(s).replace(/\d+–\d+/g, '<span class="nb">$&</span>').replace(/No\. (?=\d)/g, "No.&nbsp;");   // scores and seeds stay on one line
   const page = document.body.dataset.page;
   const LOGO = "images/falcons-logo.png";
 
@@ -480,11 +481,8 @@
         <td>${s.w == null ? "" : `<div class="bar" title="${(pct(s) * 100).toFixed(0)}% (ties count as half a win)"><i style="width:${pct(s) * 100}%"></i></div>`}</td>
         <td>${esc(s.coach)}</td>
         <td>${isTitle(s) ? `<span class="note-pill">NEC Champions</span>${s.finish ? ` ${esc(s.finish)}` : ""}` : esc(s.finish)}</td>
-        <td>${esc(s.post)}</td>
+        <td class="post">${whole(s.post)}</td>
       </tr>`).join("");
-    const more = $("#records-more");
-    more.textContent = `Show all ${YEARS.length} seasons`;
-    more.addEventListener("click", () => { $$("#records .older").forEach((tr) => { tr.hidden = false; }); more.hidden = true; });
 
     $("#honors").innerHTML = HONORS.map((h, i) => `<tr${i >= SHOWN ? ' class="older" hidden' : ""}>
         <td class="yr">${h.year}</td>
@@ -494,10 +492,6 @@
           .map(([k, v]) => `<div><small>${k}</small>${esc(v)}</div>`).join("")}</td>
         <td data-label="Notes">${esc(h.note || "")}</td>
       </tr>`).join("");
-    const moreHonors = $("#honors-more");
-    moreHonors.textContent = `Show all ${HONORS.length} seasons`;
-    moreHonors.hidden = HONORS.length <= SHOWN;
-    moreHonors.addEventListener("click", () => { $$("#honors .older").forEach((tr) => { tr.hidden = false; }); moreHonors.hidden = true; });
 
     $("#timeline").innerHTML = MILESTONES.map((m) => `<div class="item"><div class="y">${esc(m.year)}</div><p>${esc(m.text)}</p></div>`).join("");
   }

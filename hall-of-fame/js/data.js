@@ -61,6 +61,6 @@ const CLASSES = [
     { name: "Cyrus J. Newbegin", grad: "2000", what: "", sports: [], why: "" },
     { name: "Barbara Damon", grad: "", what: "Field hockey, swimming and softball coach", sports: ["field-hockey", "swim-dive"], why: "Won 251 field hockey games and 87 straight in the conference." },
     { name: "Paul Coleman Sr.", grad: "", what: "Principal", sports: [], why: "" },
-    { name: "1993–94 hockey team", team: true, what: "Division 2 state champions", sports: ["hockey"], why: "20–1–3, with a 5–4 overtime win over Taunton in the final." }
+    { name: "1993–94 hockey team", team: true, what: "Division 2 state champions", sports: ["hockey"], why: "20–3–1, with a 5–4 overtime win over Taunton in the final." }
   ] }
 ];

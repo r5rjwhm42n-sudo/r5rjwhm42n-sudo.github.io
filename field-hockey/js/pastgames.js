@@ -582,8 +582,8 @@ window.PAST_GAMES = {
 ]
 },
 "2022": {
-"record": "12–2–2",
-"note": "The season record was 16–3–3; scores for 6 of those games aren't available.",
+"record": "13–2–2",
+"note": "The season record was 16–3–3; scores for 5 of those games aren't available.",
 "rows": [
 [
 "2022-09-06",
@@ -720,10 +720,10 @@ window.PAST_GAMES = {
 1,
 "Notre Dame Academy (Hingham)",
 "Postseason",
-null,
-null,
-null,
-"No score on file"
+"W",
+3,
+1,
+""
 ],
 [
 "2022-11-08",

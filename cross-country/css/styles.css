@@ -450,3 +450,12 @@ table.alltime .yr { color: var(--muted); width: 36px; }
 @keyframes vt-out { to { opacity: 0; } }
 @keyframes vt-in { from { opacity: 0; transform: translateY(12px); } }
 @media (prefers-reduced-motion: reduce) { @view-transition { navigation: none; } }
+
+/* the narrowest phones: banners and tiles shrink to fit */
+.banners > *, .strip > * { min-width: 0; }
+@media (max-width: 360px) { .banner .y { font-size: 36px; } }
+
+/* Season Leaders: button and notes as on the other sports; on phones each place sits above its time */
+.show-more { display: block; margin: 14px auto 0; }
+.fine { font-size: 13px; margin: 12px 0 0; }
+@media (max-width: 700px) { #season-leaders .n.w { white-space: pre-line; } }
