@@ -1,7 +1,7 @@
 /* Swim & dive: the best times on file each season, drawn by ../js/statbook.js. MIAA meet times are in results.js.
    Where the others came from: tools/source-notes.md (Dec. 28, 2026, season leaders). */
 window.STAT_LEADERS = { varsity: {
-  sub: "Best times, season by season. All distances are in yards.",
+  sub: "Best times from the meets shown, season by season. All distances are in yards.",
   tables: [
     { name: "50 Free", cols: ["Time", "Meet"], note: "Season best is for the whole winter, not one meet.",
       rows: [["2015–16", "Tim Unczur", "24.14", "Season best"], ["2015–16", "Cambria Cloutier", "29.73", "Season best"]] },

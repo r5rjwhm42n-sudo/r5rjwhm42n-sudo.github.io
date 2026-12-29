@@ -114,19 +114,22 @@ UID:boys-basketball-5@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261228T163000
 DURATION:PT1H45M
-SUMMARY:Danvers Boys Basketball vs Excel Academy
+SUMMARY:Danvers Boys Basketball vs Excel Academy (W 62–41)
 LOCATION:Gloucester High School Field House\, Gloucester
-DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
- cs.org/basketball/?team=boys#schedule
+DESCRIPTION:Non-league\nFinal: Danvers 62\, Excel Academy 41\nDanvers won i
+ ts third straight\, beating Excel Academy 62–41 with its highest score o
+ f the season to reach the championship game of the BankGloucester Holiday 
+ Tournament.\nSchedule and results: https://danversfalconsathletics.org/bas
+ ketball/?team=boys#schedule
 URL:https://danversfalconsathletics.org/basketball/?team=boys#schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:boys-basketball-6@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
-DTSTART;TZID=America/New_York:20261229T163000
+DTSTART;TZID=America/New_York:20261229T180000
 DURATION:PT1H45M
-SUMMARY:Danvers Boys Basketball vs Holiday tournament: Gloucester or Salem 
- Academy
+SUMMARY:Danvers Boys Basketball vs Holiday tournament championship vs. Glou
+ cester
 LOCATION:Gloucester High School Field House\, Gloucester
 DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
  cs.org/basketball/?team=boys#schedule

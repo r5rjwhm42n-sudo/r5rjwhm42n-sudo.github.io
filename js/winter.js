@@ -66,8 +66,8 @@
   const scored = (g) => typeof g.us === "number" && typeof g.them === "number";
   const scoreOf = (g) => (scored(g) ? `${g.us}–${g.them}` : "");
   const withScore = played.filter(scored);
-  const pf = withScore.reduce((n, g) => n + g.us, 0);
-  const pa = withScore.reduce((n, g) => n + g.them, 0);
+  const pf = +withScore.reduce((n, g) => n + g.us, 0).toFixed(2);   // gymnastics and swim scores have decimals
+  const pa = +withScore.reduce((n, g) => n + g.them, 0).toFixed(2);
 
   const fmt = (iso, opts) => new Date(iso).toLocaleString("en-US", opts);
   const dateLong = (iso) => fmt(iso, { weekday: "long", month: "long", day: "numeric" });
@@ -860,7 +860,7 @@
       const s = past[active];
       const games = s.games || [];
       const done = games.filter((g) => ["W", "L", "T"].includes(g[4]) && g[5] != null);
-      const us = done.reduce((n, g) => n + g[5], 0), them = done.reduce((n, g) => n + g[6], 0);
+      const us = +done.reduce((n, g) => n + g[5], 0).toFixed(2), them = +done.reduce((n, g) => n + g[6], 0).toFixed(2);
       const whole = done.length === (String(s.record || "").match(/\d+/g) || []).reduce((n, x) => n + +x, 0);   // false when some of the season's games aren't listed
       $("#season-tiles").innerHTML = (s.tiles ? s.tiles.map(([k, v, d]) => [esc(k), /^[A-Za-z][A-Za-z ]{5,}$/.test(v) ? `<span class="words">${esc(v)}</span>` : esc(v), esc(d || "")]) : [
         ["Record", esc(s.record), esc(s.coach ? `Coach ${s.coach}` : "")],
@@ -887,6 +887,7 @@
       /* results (optional): a season's state meets, athlete by athlete —
          [{ meet, date, team, rows: [[event, athlete, place, mark]] }]
          head: other column names (wrestling: Weight, Wrestler, Place, Note); notes: true when the last column is text */
+      const tied = (s) => esc(s).replace(/\(?T-\d+\w*\)?/g, '<span style="white-space:nowrap">$&</span>');   // a tie mark ("T-14th") stays on one line
       let res = $("#season-results");
       if (!res) { $("#season-table").insertAdjacentHTML("afterend", '<div class="season-results" id="season-results"></div>'); res = $("#season-results"); }
       res.innerHTML = (s.results || []).map((m) => `
@@ -894,7 +895,7 @@
         ${m.team ? `<p class="sub fine">${esc(m.team)}</p>` : ""}
         <div class="card table-scroll"><table class="records results${m.notes ? " with-notes" : ""}">
           <thead><tr>${(m.head || ["Event", "Athlete", "Place", S.markTitle || "Mark"]).map((h) => `<th>${esc(h)}</th>`).join("")}</tr></thead>
-          <tbody>${m.rows.map(([e, a, p, mk]) => `<tr><td>${esc(e)}</td><td>${esc(a)}</td><td class="yr">${esc(p)}</td><td class="${m.notes ? "res-note" : "yr"}">${esc(mk)}</td></tr>`).join("")}</tbody>
+          <tbody>${m.rows.map(([e, a, p, mk]) => `<tr><td>${esc(e)}</td><td>${esc(a)}</td><td class="yr">${tied(p)}</td><td class="${m.notes ? "res-note" : "yr"}">${tied(mk)}</td></tr>`).join("")}</tbody>
         </table></div>`).join("");
       res.hidden = !(s.results || []).length;
       $("#season-note").textContent = s.note || "";

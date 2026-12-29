@@ -89,10 +89,13 @@ UID:girls-basketball-5@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261228T170000
 DURATION:PT1H45M
-SUMMARY:Danvers Girls Basketball vs Hamilton-Wenham
+SUMMARY:Danvers Girls Basketball vs Hamilton-Wenham (W 37–33)
 LOCATION:Danvers High School Field House\, Danvers
-DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
- cs.org/basketball/?team=girls#schedule
+DESCRIPTION:Non-league\nFinal: Danvers 37\, Hamilton-Wenham 33\nDanvers bea
+ t Hamilton-Wenham 37–33 in the first round of its own holiday tournament
+  and plays for the title on Tuesday. The Generals had beaten the Falcons 2
+ 6–21 in the same round last December.\nSchedule and results: https://dan
+ versfalconsathletics.org/basketball/?team=girls#schedule
 URL:https://danversfalconsathletics.org/basketball/?team=girls#schedule
 END:VEVENT
 BEGIN:VEVENT
@@ -100,8 +103,8 @@ UID:girls-basketball-6@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261229T183000
 DURATION:PT1H45M
-SUMMARY:Danvers Girls Basketball vs Holiday tournament: Revere or Essex Tec
- h
+SUMMARY:Danvers Girls Basketball vs Holiday tournament championship vs. Rev
+ ere or Essex Tech
 LOCATION:Danvers High School Field House\, Danvers
 DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
  cs.org/basketball/?team=girls#schedule

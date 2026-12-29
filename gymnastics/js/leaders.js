@@ -2,7 +2,7 @@
    gymnast's best of that winter's North sectional and state meet (results.js). "Season best" and "Season average" rows are
    scores from the paper's write-ups. Where each came from: tools/source-notes.md (Dec. 28, 2026, season leaders). */
 window.STAT_LEADERS = { varsity: {
-  sub: "Top scores, season by season.",
+  sub: "Top scores from the meets shown, season by season.",
   tables: [
     { name: "All-Around", cols: ["Score", "Meet"], note: "An all-around score adds up all four events, 40 points at most. 2026–27 is through Dec. 20. Season best and Season average are for the whole winter, not one meet.",
       rows: [

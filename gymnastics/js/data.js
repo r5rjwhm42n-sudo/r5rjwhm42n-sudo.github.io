@@ -96,7 +96,7 @@ const TEAMS = {
       { name: "Delainy Murphy", pos: ["All-around"], grade: "Sr.", captain: false },
       { name: "Cali Wiley", pos: [], grade: "8th gr.", captain: false }
     ],
-    pastIntro: "The last five winters, meet by meet, with team scores.",
+    pastIntro: "Each winter's meets and team scores, plus North sectional and state meet results.",
     past: [
       {
         season: "2025–26",
@@ -201,7 +201,7 @@ const TEAMS = {
         year: 2025,
         captains: "Maddie Wescott, Camryn Donovan",
         allLeague: "Kaylee Wescott (MVP), Camryn Donovan, Callie Donovan, Sophia Catinazzo",
-        note: "Boston Globe All-Scholastics: Kaylee Wescott, all-around champion at the MIAA State Individuals, and Camryn Donovan. At the state team meet (March 1) Wescott was 2nd in the all-around (38.4) won vault (9.7) and tied for first on floor (9.65), and Donovan was 4th; at the North sectional Wescott won floor (9.875) and was 2nd in the all-around (38.275)"
+        note: "Boston Globe All-Scholastics: Kaylee Wescott, all-around champion at the MIAA State Individuals, and Camryn Donovan. At the state team meet (March 1) Wescott was 2nd in the all-around (38.4), won vault (9.7) and tied for first on floor (9.65), and Donovan was 4th; at the North sectional Wescott won floor (9.875) and was 2nd in the all-around (38.275)"
       },
       { year: 2024, captains: "Maddie Wescott", allLeague: "Kaylee Wescott (all-around), Camryn Donovan (bars), Callie Donovan (vault)", note: "Kaylee Wescott, North sectional all-around (38.725) and beam (9.6) champion; Camryn Donovan 7th all-around and 4th on floor" },
       { year: 2023, captains: "Maddie Wescott", allLeague: "Maddie Wescott, Kaylee Wescott, Maddie Migliero, Camryn Donovan", note: "Salem News all-stars: Camryn Donovan, Maddie Migliero, Kaylee Wescott (team MVP as an eighth grader), Maddie Wescott. State meet: Wescott tied for 2nd in the all-around (38.6), Migliero 5th (36.75); North sectional: Wescott 3rd all-around and 1st on floor (9.8)" },
@@ -278,7 +278,7 @@ const TEAMS = {
     photos: [
       { src: "images/action/on-the-beam.jpg", caption: "On the beam", credit: "@danversfalconsathletics" }
     ],
-    historyNote: "Danvers didn\'t reach the state meet in 2017, 2018, 2022 or 2026. Every Danvers gymnast's scores at the sectional and state meets in 2015, 2016, 2019, 2020 and since 2023 are under Meet by Meet, and the Record Book lists the best of them.",
+    historyNote: "Danvers didn't reach the state meet in 2017, 2018, 2019, 2022 or 2026. Meet by Meet has every Danvers gymnast's scores at the North sectional in 2015, 2016, 2019, 2020 and 2023 to 2025, and at the state meet in 2015, 2023 and 2025. The Record Book lists the best of them.",
     titlesLabel: "MIAA state championships",
     titlesShort: "State titles",
     titleYear: "State title year",

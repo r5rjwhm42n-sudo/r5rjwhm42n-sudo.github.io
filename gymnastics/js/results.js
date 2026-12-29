@@ -604,6 +604,24 @@
      "DeAnna Figueiredo",
      "—",
      "vault 8.500 (T-31st), floor 8.550 (T-35th)"
+    ],
+    [
+     "Beam, floor",
+     "Callie Donovan",
+     "—",
+     "beam 8.400 (39th), floor 8.300 (42nd)"
+    ],
+    [
+     "Bars",
+     "Maddie Wescott",
+     "—",
+     "bars 8.800 (22nd)"
+    ],
+    [
+     "Vault",
+     "Ollie Marshall",
+     "—",
+     "vault 8.350 (T-35th)"
     ]
    ]
   }
@@ -613,9 +631,9 @@
   const noDuals = "Dual-meet scores for this season aren't on file.";
   TEAMS.varsity.past.push(
     { season: "2019–20", gamesNote: noDuals, tiles: [["North sectional", "9th", "132.350 as a team"], ["Top all-around", "34.175", "Jessica Mandri, 15th"]] },
-    { season: "2018–19", gamesNote: noDuals, awards: "Salem News all-stars: Caroline Boucher, Jessica Mandri, Allie Taylor", tiles: [["North sectional", "9th", "138.225 as a team"], ["Top all-around", "35.350", "Jessica Mandri and Allie Taylor"]] },
+    { season: "2018–19", gamesNote: noDuals, awards: "Salem News all-stars: Caroline Boucher, Jessica Mandri, Allie Taylor", tiles: [["North sectional", "9th", "138.225 as a team"], ["Top all-around", "35.350", "Jessica Mandri and Allie Taylor, tied for 14th"]] },
     { season: "2015–16", gamesNote: noDuals, tiles: [["North sectional", "12th", "128.725 as a team"], ["Top all-around", "34.625", "Rachel Hill, 11th"]] },
     { season: "2014–15", gamesNote: noDuals, tiles: [["North sectional", "2nd", "141.355 as a team"], ["State meet", "8th", "136.975 as a team"], ["Top all-around", "35.855", "Julia Valenti, 9th in the North"]] });
-  for (const p of TEAMS.varsity.past) if (R[p.season]) p.results = R[p.season];
+  for (const p of TEAMS.varsity.past) if (R[p.season]) p.results = R[p.season].map((m) => ({ ...m, notes: true }));   // notes: the scores get the full width on phones
   TEAMS.varsity.records = { "Best scores at the North sectional and state team meets, 2015–2025": {"All-around": [["Kaylee Wescott", "38.725", "North sectional, 2024"], ["Camryn Donovan", "37.250", "State meet, 2025"], ["Maddie Migliero", "36.750", "State meet, 2023"], ["Julia Valenti", "35.855", "North sectional, 2015"], ["Jackie Veatch", "35.425", "North sectional, 2015"]], "Vault": [["Kaylee Wescott", "9.750", "North sectional, 2024"], ["Camryn Donovan", "9.650", "North sectional, 2025"], ["Maddie Migliero", "9.450", "State meet, 2023"], ["Sophia Catinazzo", "9.450", "North sectional, 2025"], ["Caroline Boucher", "9.275", "North sectional, 2019"]], "Bars": [["Kaylee Wescott", "9.650", "North sectional, 2024"], ["Camryn Donovan", "9.600", "State meet, 2023"], ["Maddie Wescott", "9.400", "State meet, 2023"], ["Julia Valenti", "8.950", "North sectional, 2015"], ["Alyson Kelleher", "8.900", "North sectional, 2015"]], "Beam": [["Kaylee Wescott", "9.700", "North sectional, 2025"], ["Maddie Wescott", "9.575", "North sectional, 2023"], ["Camryn Donovan", "9.500", "North sectional, 2025"], ["Maddie Migliero", "9.450", "State meet, 2023"], ["Jessica Mandri", "9.300", "North sectional, 2020"]], "Floor": [["Kaylee Wescott", "9.875", "North sectional, 2025"], ["Maddie Migliero", "9.675", "North sectional, 2023"], ["Camryn Donovan", "9.650", "North sectional, 2024"], ["Callie Donovan", "9.400", "North sectional, 2024"], ["Jessica Mandri", "9.175", "North sectional, 2019"]]} };
 })();

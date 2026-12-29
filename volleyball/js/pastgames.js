@@ -703,7 +703,7 @@ window.PAST_GAMES = {
 "W",
 3,
 0,
-"The sets were 25–16, 25–10 and 25–6. Ava Newton had 12 aces and seven kills, and Jamie Walsh had nine assists and five aces."
+"The sets were 25–16, 25–10 and 25–6. Jamie Walsh had nine assists and five aces."
 ],
 [
 "2022-09-16",

@@ -824,7 +824,7 @@ const HONORS = [
   { year: 2007, captains: "Chris Martin, Kevin Keogh, Pat Hennessey", allLeague: "Chris Martin" },
   { year: 2006, captains: "Nick Steele, Pete Spiros, Brett Fravel" },
   { year: 2005, captains: "Alexander Perry, Kevin McCarthy, Derek McDonald", note: "Unbeaten at home since Thanksgiving 2002" },
-  { year: 2004, captains: "Chris Small, Anthony Wijeyesinghe, Ned Grady", note: "Chris Small threw for about 1,100 yards, accounted for 22 touchdowns and intercepted six passes. An estimated 7,000 fans attended the Thanksgiving game." },
+  { year: 2004, captains: "Chris Small, Anthony Wijeyesinghe, Ned Grady", note: "Chris Small threw for about 1,100 yards and accounted for 22 touchdowns. An estimated 7,000 fans attended the Thanksgiving game." },
   { year: 2003, captains: "Nick Hennessy, Nick Pisanelli, Sete King" },
   { year: 2002, captains: "Matt Smith, Jared Newbegin, Pat McGlaughlin" },
   { year: 2001, captains: "Chris Horn, Bryan Duggan, Brett Mullen, Daryle Crowley" },

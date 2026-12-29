@@ -47,10 +47,11 @@ window.STAT_LEADERS = {
     sub: "Top season averages and the biggest scoring games.",
     tables: [
       { name: "Season Averages", cols: [["Pts", "Points a game"], ["Reb", "Rebounds a game"], ["Ast", "Assists a game"], "Also"],
+        note: "In 2021–22 Gabby Chisholm had 67 assists and 61 steals in all.",
         rows: [
           ["2025–26", "Angie Djoko", "16.8", "11.3", "", ""],
           ["2024–25", "Angie Djoko", "15.4", "11.2", "", ""], ["2024–25", "Annabel Boyd", "6.7", "", "4.2", ""],
-          ["2021–22", "Kristina Yebba", "10.1", "", "", "20 threes"], ["2021–22", "Gabby Chisholm", "", "", "4.5", "4.1 steals a game; 67 assists and 61 steals in all"],
+          ["2021–22", "Kristina Yebba", "10.1", "", "", "20 threes"], ["2021–22", "Gabby Chisholm", "", "", "4.5", "4.1 steals a game"],
           ["2019–20", "Cheyenne Nessinger", "", "", "", "304 points, 157 rebounds, 65 blocks"],
           ["2018–19", "Autumn James", "18.3", "10.0", "5.6", ""]
         ] },
