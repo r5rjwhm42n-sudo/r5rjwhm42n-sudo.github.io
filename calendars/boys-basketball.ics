@@ -120,9 +120,9 @@ DESCRIPTION:Non-league\nFinal: Danvers 62\, Excel Academy 31\nDanvers beat
  Excel Academy 62–31\, its highest score of the season and third straight
   win\, to reach the BankGloucester Holiday Tournament final. Miguelangel M
  endez Moreno and Camden Sillars scored 13 each\, and Maher Bourote had 12 
- points and 6 rebounds. The Falcons led 49–19 after three quarters.\nSche
- dule and results: https://danversfalconsathletics.org/basketball/?team=boy
- s#schedule
+ points and 6 rebounds. The Falcons scored 27 points in the first quarter a
+ nd led 49–19 after three.\nSchedule and results: https://danversfalconsa
+ thletics.org/basketball/?team=boys#schedule
 URL:https://danversfalconsathletics.org/basketball/?team=boys#schedule
 END:VEVENT
 BEGIN:VEVENT
@@ -130,10 +130,16 @@ UID:boys-basketball-6@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261229T180000
 DURATION:PT1H45M
-SUMMARY:Danvers Boys Basketball: Holiday tournament final: Gloucester
+SUMMARY:Danvers Boys Basketball: Holiday tournament final: Gloucester (L 44
+ –61)
 LOCATION:Gloucester High School Field House\, Gloucester
-DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
- cs.org/basketball/?team=boys#schedule
+DESCRIPTION:Non-league\nFinal: Danvers 44\, Holiday tournament final: Glouc
+ ester 61\nHost Gloucester beat Danvers 61–44 in the championship game of
+  the BankGloucester Holiday Tournament. The Falcons cut the Fishermen's le
+ ad to 26–22 by halftime\, but Gloucester won the third quarter 21–14 a
+ nd the fourth 14–8. Danvers finished second in the tournament it won las
+ t year.\nSchedule and results: https://danversfalconsathletics.org/basketb
+ all/?team=boys#schedule
 URL:https://danversfalconsathletics.org/basketball/?team=boys#schedule
 END:VEVENT
 BEGIN:VEVENT

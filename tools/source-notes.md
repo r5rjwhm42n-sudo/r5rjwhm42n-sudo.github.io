@@ -1232,3 +1232,15 @@ All Salem News, Globe and Gloucester Times items below were read as search-resul
 - Field hockey, 2016: Rhianna Leslie, captain, 5 goals and 6 assists (Salem News 2016 all-stars, two searches).
 - Held, one source each: Julia Nearis 37–24–61 in 2013–14 (Globe, July 5, 2014); Izzy Primack's 123 career points; Maddy Jalbert's 65 wins, 1.89 and 18½ shutouts (one Kick Saves column, and its five varsity seasons don't fit the freshman 2014–15 season on file). Megan McGinnity's six 2022 field hockey shutouts stay out (28 against the record book's 27).
 - Held: Kevin Jordan's 2018 boys soccer totals now come back three ways (11–12, 16–11, 32–9).
+
+## Dec. 29, 2026 (night): basketball finals and full Dec. 28 box score
+MaxPreps and the Globe were read directly at the owner's request, a few seconds between pages.
+- Boys, Dec. 29: Gloucester 61, Danvers 44. MaxPreps game page and team page (quarters 11-15-21-14 and 6-16-14-8 add up) and the NFHS event's final score. SI, ArbiterLive and the Globe hadn't posted it at 8:12 p.m. MaxPreps and the NFHS Network have the same owner, so check it against SI or ArbiterLive in the morning.
+- NFHS event scores aren't used alone: they have 62–41 and 5–0 for the two Dec. 28 games (62–31 and 37–33 are right).
+- Boys, Dec. 28 quarters: MaxPreps (27-5-17-13, Excel 10-3-6-12). Its boys player stats still stop at Dec. 18, so the 13, 13 and 12 points stay in the summary only (Globe).
+- Girls, Dec. 28: full MaxPreps box score (game page, tab=Stats, entered by the coaches). Checked against each player's season totals minus the first three games: every number the same. Boyd had 5 steals; one recap's 6 is wrong.
+- Girls, Dec. 18: fouls and deflections are now on the MaxPreps box score and were added. This replaces "the Stats tab says No Stats".
+- Girls sheet: each player's own MaxPreps page, through four games. Godfried and DeCristoforo each have one more game played than box scores.
+- MaxPreps has no player stats for wrestling, boys hockey or the Beverly/Danvers girls, and no pages for Danvers gymnastics, swimming or indoor track. The Globe's hockey story pages have a headline and a total, no scoring table.
+- Its printable stat sheet (/print/) is closed to automated readers; use the player pages.
+- Girls, Dec. 29: Danvers 60, Revere 44, on the school's ArbiterLive schedule ("W 60-44"), posted about 8:11 p.m. MaxPreps, NFHS, SI and the Globe hadn't posted it yet. No quarter scores or player stats yet; look on MaxPreps (game page, tab=Stats).
