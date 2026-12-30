@@ -207,7 +207,7 @@ const TEAMS = {
       { year: 2023, captains: "", allLeague: "Spencer Keyes", note: "NEC All-Stars: Kylee McGraw, Zachary Cotter; Salem News all-star: Spencer Keyes" },
       { year: 2021, captains: "", allLeague: "", note: "Salem News all-stars: Ethan Keyes, Spencer Keyes" },
       { year: 2020, captains: "", allLeague: "", note: "Division 2 state meet: Raphael Hicaro (50 free) and the 200 free relay" },
-      { year: 2019, captains: "", allLeague: "", note: "Jared Casey, NEC Male Swimmer of the Year; Jack O'Neill, NEC Male Diver of the Year; Meghan Beaulieu, NEC Coach of the Year. NEC All-Stars: Raphael Hicaro, Ethan McGrath" },
+      { year: 2019, captains: "", allLeague: "", note: "Jared Casey, NEC Male Swimmer of the Year; Jack O'Neill, NEC Male Diver of the Year; Meghan Beaulieu, NEC Coach of the Year. NEC All-Stars: Raphael Hicaro, Ethan McGrath. Jared Casey: Moynihan Lumber Student-Athlete of the Month for January" },
       { year: 2017, captains: "", allLeague: "", note: "Meghan Beaulieu, NEC Coach of the Year" },
       { year: 2016, captains: "", allLeague: "", note: "Salem News all-star: Jared Casey, as a freshman" },
       { year: 2011, captains: "", allLeague: "", note: "Graham Beck, NEC Male Swimmer of the Year" }
@@ -242,7 +242,7 @@ const TEAMS = {
         name: "Barbara Damon",
         role: "Head coach · 1990–2016",
         bio: "Coached Danvers swimming for a quarter century while also leading the field hockey team to 251 wins. Damon ran the YMCA district swim meet for 50 years, and it now carries her name.",
-        tags: ["Hall of Fame 2010", "Salem State Hall of Fame"]
+        tags: ["Hall of Fame 2010", "Salem State Hall of Fame 1990"]
       }
     ],
     milestones: [

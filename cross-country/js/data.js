@@ -456,7 +456,7 @@ const STANDOUTS = [
     bio: "The Division 3 Eastern Massachusetts individual champion in 1981, three years after Bob Cosgrove won the same title for Danvers.",
     tags: ["Eastern Mass. champion"] },
   { name: "Will Conklin", role: "Boys", year: "2024",
-    bio: "Named Northeastern Conference Boys Cross Country Runner of the Year in 2024, after winning the conference meet by one second. The 15:53.1 Conklin ran that fall is the fastest 5K on the program's all-time list.",
+    bio: "Named Northeastern Conference Boys Cross Country Runner of the Year in 2024, after winning the conference meet by one second. The 15:53.1 Conklin ran that fall is the fastest 5K on the program's all-time list. Also the Moynihan Lumber Student-Athlete of the Month for November.",
     tags: ["NEC Runner of the Year", "15:53.1 5K"] },
   { name: "Shea Nemeskal", role: "Girls · Captain 2022", year: "2022",
     bio: "Ran 19:20.4 for 4th at the 2022 Division 2 championship, second on the girls' all-time 5K list. Nemeskal also broke the home course record that fall in 18:41, and was a Salem News all-star in 2021 and 2022.",

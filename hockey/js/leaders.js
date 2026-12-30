@@ -13,6 +13,7 @@ window.STAT_LEADERS = {
           ["2021–22", "Jimmy Thibodeau", 22, 16, 38], ["2021–22", "Connor Horn (D)", 7, 9, 16], ["2021–22", "Trevor McNeill", 15, "", ""], ["2021–22", "Brady Plaza (D)", 7, 5, 12],
           ["2019–20", "Brett Baldassare", 20, 19, 39], ["2019–20", "Calvin Mansfield", 19, 19, 38], ["2019–20", "Cam DiMeglio (D)", 1, 5, 6],
           ["2018–19", "Jared Mscisz", 15, 15, 30], ["2018–19", "Jack Thibodeau", "", "", 21], ["2018–19", "Cody Plaza (D)", 2, 10, 12],
+          ["2017–18", "Conor Purtell", 20, 31, 51],
           ["2016–17", "Tommy Mento", 30, "", ""],
           ["2011–12", "Joe Strangie", 21, 21, 42],
           ["2000–01", "Kyle McCullough", 37, 27, 64], ["2000–01", "Bryan Duggan", "", 43, ""],

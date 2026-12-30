@@ -389,7 +389,7 @@ const TEAMS = {
     honors: [
       { year: 2026, captains: "Ben Wilhelm, Mason Ellsworth, Zach Dunn", allLeague: "Zach Dunn", note: "NEC All-Star: Julian Capece; Salem News all-star: Zach Dunn" },
       { year: 2025, captains: "", allLeague: "Owen Shanbar, Will Conklin", note: "Will Conklin, Division 4 two-mile champion; Meet of Champions: JJ Rooney (mile), Will Conklin (two-mile); Salem News all-stars: Will Conklin, JJ Rooney, Owen Shanbar" },
-      { year: 2024, captains: "", allLeague: "", note: "Sean Moore, Division 4 two-mile champion and 8th at the Meet of Champions; Will Conklin 2nd in the Division 4 two-mile; Salem News all-stars: Sean Moore, JJ Rooney" },
+      { year: 2024, captains: "", allLeague: "", note: "Sean Moore, Division 4 two-mile champion and 8th at the Meet of Champions; Will Conklin 2nd in the Division 4 two-mile; Salem News all-stars: Sean Moore, JJ Rooney. Sean Moore: Moynihan Lumber Student-Athlete of the Month for May" },
       { year: 2023, captains: "", allLeague: "", note: "Will Conklin, 7th in the Division 2 two-mile as a sophomore; Chris McCrea, 8th in the 600" },
       { year: 2022, captains: "", allLeague: "", note: "Colin Kelter, NEC champion in the 300, an NEC Scholar Athlete and a Salem News all-star" },
       { year: 2021, captains: "", allLeague: "", note: "Salem News all-star: Luke Llewellyn; honorable mention: TJ Glowik (distance), Richard Poussard (high jump and 55 meters)" },
@@ -774,7 +774,7 @@ const TEAMS = {
     honors: [
       { year: 2026, captains: "", allLeague: "Tess Ryan", note: "NEC All-Star: Grace Conklin" },
       { year: 2025, captains: "", allLeague: "Tess Ryan, Jenea Cash, Flavia Locilento, Sabina Sturgeon", note: "Salem News all-star: Tess Ryan" },
-      { year: 2024, captains: "", allLeague: "", note: "Bobbi Serino, 8th in the Division 4 mile" },
+      { year: 2024, captains: "", allLeague: "", note: "Bobbi Serino, 8th in the Division 4 mile and Moynihan Lumber Student-Athlete of the Month for April" },
       { year: 2023, captains: "", allLeague: "", note: "3rd at the Division 2 meet: Emma Eagan (two-mile, 11:41.42) and Cali Abbatessa (shot put, 33-6); both went on to the All-State meet. Salem News all-stars: Cali Abbatessa, Emma Eagan, Courtney Hinchion; honorable mention: Lily Delafano, Bobbi Serino, Olivia St. Pierre, Katie Walfield" },
       { year: 2022, captains: "", allLeague: "", note: "Arianna Bezanson, NEC champion in the 300, an NEC Scholar Athlete and a Salem News all-star; honorable mention: Emma Eagan" },
       { year: 2020, captains: "", allLeague: "", note: "NEC all-stars: Allison Kasprzak, Gabby Sherrick; Salem News all-stars: Jianna Durand (high jump and hurdles), Allison Kasprzak (middle distance), Gabby Sherrick (distance)" },

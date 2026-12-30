@@ -565,7 +565,7 @@ const TEAMS = {
       [1946, null, null, null, "Ray Funchion", "", ""]
     ],
     honors: [
-      { year: 2026, captains: "Drew Godfried and Thomas Fish", allLeague: "Drew Godfried and Cooper Dunham", note: "NEC All-Stars: Evan Morey, Owen Swanton" },
+      { year: 2026, captains: "Drew Godfried and Thomas Fish", allLeague: "Drew Godfried and Cooper Dunham", note: "NEC All-Stars: Evan Morey, Owen Swanton. Drew Godfried: Moynihan Lumber Student-Athlete of the Month for May" },
       { year: 2025, captains: "Josh Henry and Seamus Cary", allLeague: "Josh Henry", note: "Salem News all-stars: Cooper Dunham, Josh Henry" },
       { year: 2024, captains: "Ty Langlais and Nick Robinson", allLeague: "Ty Langlais", note: "NEC all-stars: Mike DeLisio, Josh Henry; Salem News all-stars: Mike DeLisio, Ty Langlais" },
       { year: 2023, captains: "Trevor McNeill and Bobby Joyce", allLeague: "Trevor McNeill", note: "NEC all-star: Ty Langlais; Salem News all-star: Trevor McNeill" },
@@ -573,7 +573,7 @@ const TEAMS = {
       { year: 2021, captains: "Brian Taylor, Michael Papamechail", allLeague: "", note: "Andrew O'Neill, Steve Baldassare: 10 games" },
       { year: 2020, captains: "Calvin Mansfield, Tyler Puska, Cam DiMeglio", allLeague: "Cal Mansfield", note: "" },
       { year: 2019, captains: "Jared Mscisz, Jack Thibodeau", allLeague: "Jared Mscisz", note: "" },
-      { year: 2018, captains: "Tommy Mento, Conor Purtell, Nic DiSciullo, Matt Taylor", allLeague: "Yegor Bublik, Matt Taylor, Conor Purtell", note: "Matt Taylor was later named to the Salem News all-decade team for the 2010s" },
+      { year: 2018, captains: "Tommy Mento, Conor Purtell, Nic DiSciullo, Matt Taylor", allLeague: "Yegor Bublik, Matt Taylor, Conor Purtell", note: "Conor Purtell led the team with 20 goals and 31 assists for 51 points, and was a Moynihan Lumber Student-Athlete of the Month. Matt Taylor was later named to the Salem News all-decade team for the 2010s" },
       { year: 2017, captains: "", allLeague: "Matt Taylor", note: "" },
       { year: 2016, captains: "", allLeague: "Tom Mento, Matt Taylor, Rob Tibbetts", note: "" },
       { year: 2015, captains: "", allLeague: "Stephen Ganley", note: "" },
@@ -655,7 +655,7 @@ const TEAMS = {
       },
       Career: {
         Goals: [["Kyle McCullough", "80", "1999–2002"], ["Chris McNeill", "80", "1994–96"], ["Tommy Mento", "79", "2015–18"], ["Ryan Hayes", "77", "2000–03"], ["Jeff McGonagle", "72", "1993–96"]],
-        Assists: [["Dustin Hayes", "101", "2003–06"], ["Jeff McGonagle", "97", "1993–96"], ["Bryan Duggan", "97", "1999–2002"], ["Ryan Hayes", "83", "2000–03"], ["Connor Purtell", "77", "2015–18"]],
+        Assists: [["Dustin Hayes", "101", "2003–06"], ["Jeff McGonagle", "97", "1993–96"], ["Bryan Duggan", "97", "1999–2002"], ["Ryan Hayes", "83", "2000–03"], ["Conor Purtell", "77", "2015–18"]],
         Points: [["Jeff McGonagle", "169", "1993–96"], ["Ryan Hayes", "160", "2000–03"], ["Kyle McCullough", "151", "1999–2002"], ["Chris McNeill", "150", "1994–96"], ["Dustin Hayes", "150", "2003–06"]],
         "Goalie Wins": [
           ["Scott Bevan", "37", "1999–2001 · 37–16–6 · 2.46 GAA · 8 shutouts"],
@@ -666,7 +666,7 @@ const TEAMS = {
       },
       "100-Point Club": {
         "Career points": [["Jeff McGonagle", "169", "1993–96"], ["Ryan Hayes", "160", "2000–03"], ["Kyle McCullough", "151", "1999–2002"], ["Chris McNeill", "150", "1994–96"], ["Dustin Hayes", "150", "2003–06"], ["Bryan Duggan", "142", "1999–2002"]],
-        "\u200b": [["Tommy Mento", "137", "2015–18"], ["Bob Caron", "124", "1991–93"], ["Gary Munzing", "123", "1976–78"], ["Sean McNeill", "121", "1990–94"], ["Connor Purtell", "119", "2015–18"], ["Joe Strangie", "114", "2010–13"]],
+        "\u200b": [["Tommy Mento", "137", "2015–18"], ["Bob Caron", "124", "1991–93"], ["Gary Munzing", "123", "1976–78"], ["Sean McNeill", "121", "1990–94"], ["Conor Purtell", "119", "2015–18"], ["Joe Strangie", "114", "2010–13"]],
         "\u200b\u200b": [["John O'Neill", "107", "1984–86"], ["Brian Thibodeau", "104", "1988–91"], ["Duke St. Pierre", "102", "1981–84"], ["Cooper Dunham", "101", "2023–26"], ["Steve Baldassare", "101", "1988–91"]]
       }
     },

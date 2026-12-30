@@ -378,7 +378,7 @@ main p.sub.fine:empty, main p.fine:empty, p.credit:empty { display: none; }
 /* ---------- The stat book on the history pages (js/statbook.js): season leaders and team stats ---------- */
 #season-leaders .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 #season-leaders .filters { margin-bottom: 14px; }
-#season-leaders .show-more, #team-stats .show-more { margin-top: 14px; }
+#season-leaders .show-more, #team-stats .show-more, #college .show-more { margin-top: 14px; }
 .show-more[hidden] { display: none; }
 #season-leaders [hidden], #team-stats [hidden] { display: none !important; }
 table.records.sb-stats tbody th, table.records.sb-games tbody th { background: none; color: var(--ink); font-size: 15.5px; font-weight: 700; letter-spacing: 0; text-transform: none; padding: 8px 14px; border-top: 1px solid var(--line); border-radius: 0; }
@@ -389,6 +389,7 @@ table.records.sb-stats .n.w { white-space: normal; }
 #season-leaders #sl-note { max-width: 860px; }
 table.records.sb-games td, table.records.sb-games td:last-child { white-space: normal; min-width: 0; vertical-align: top; }
 table.records.sb-games tbody th { vertical-align: top; white-space: nowrap; }
+@media (min-width: 721px) { table.records.sb-college td:nth-child(2) { white-space: nowrap; } }
 table.records.sb-games small, table.records.sb-team small { display: block; font-size: 12.5px; font-weight: 600; color: var(--muted); }
 table.records.sb-team tbody th { background: none; color: var(--ink); font-size: 22px; letter-spacing: 0; text-transform: none; padding: 8px 14px; border-top: 1px solid var(--line); border-radius: 0; white-space: nowrap; }
 table.records.sb-team tbody th small { font-family: var(--body); }
@@ -405,7 +406,7 @@ table.records.sb-team td, table.records.sb-team td:last-child { min-width: 0; wh
   table.records.sb-games tr { display: block; padding: 11px 14px; border-top: 1px solid var(--line); }
   table.records.sb-games tr[hidden] { display: none; }
   table.records.sb-games tbody th, table.records.sb-games td { display: block; padding: 0; border: 0; background: none !important; font-size: 15.5px; }
-  table.records.sb-games td + td { font-size: 14px; color: var(--muted); }
+  table.records.sb-games td + td { font-size: 14px; color: var(--muted); } table.records.sb-college td:empty { display: none; }
   table.records.sb-games small { display: inline; font-size: 14px; font-weight: 400; } table.records.sb-games small::before { content: " · "; }
   table.records.sb-team tr { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px 8px; padding: 13px 14px; border-top: 1px solid var(--line); }
   table.records.sb-team tr:first-child, table.records.sb-games tr:first-child { border-top: 0; }

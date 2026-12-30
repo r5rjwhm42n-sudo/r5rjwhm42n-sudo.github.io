@@ -201,7 +201,7 @@ const TEAMS = {
         year: 2025,
         captains: "Maddie Wescott, Camryn Donovan",
         allLeague: "Kaylee Wescott (MVP), Camryn Donovan, Callie Donovan, Sophia Catinazzo",
-        note: "Boston Globe All-Scholastics: Kaylee Wescott, all-around champion at the MIAA State Individuals, and Camryn Donovan. At the state team meet (March 1) Wescott was 2nd in the all-around (38.4), won vault (9.7) and tied for first on floor (9.65), and Donovan was 4th; at the North sectional Wescott won floor (9.875) and was 2nd in the all-around (38.275)"
+        note: "Boston Globe All-Scholastics: Kaylee Wescott, all-around champion at the MIAA State Individuals, and Camryn Donovan. At the state team meet (March 1) Wescott was 2nd in the all-around (38.4), won vault (9.7) and tied for first on floor (9.65), and Donovan was 4th; at the North sectional Wescott won floor (9.875) and was 2nd in the all-around (38.275). Wescott was the Moynihan Lumber Student-Athlete of the Month for February"
       },
       { year: 2024, captains: "Maddie Wescott", allLeague: "Kaylee Wescott (all-around), Camryn Donovan (bars), Callie Donovan (vault)", note: "Kaylee Wescott, North sectional all-around (38.725) and beam (9.6) champion; Camryn Donovan 7th all-around and 4th on floor" },
       { year: 2023, captains: "Maddie Wescott", allLeague: "Maddie Wescott, Kaylee Wescott, Maddie Migliero, Camryn Donovan", note: "Salem News all-stars: Camryn Donovan, Maddie Migliero, Kaylee Wescott (team MVP as an eighth grader), Maddie Wescott. State meet: Wescott tied for 2nd in the all-around (38.6), Migliero 5th (36.75); North sectional: Wescott 3rd all-around and 1st on floor (9.8)" },

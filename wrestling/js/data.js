@@ -409,7 +409,7 @@ const TEAMS = {
       {
         name: "Max Leete",
         role: "State champion 2018, 2019, 2020",
-        bio: "The program's all-time wins leader with 207, and the holder of the single-season record with 57. Leete went 52–3 as a freshman and won three straight Division 2 titles and three straight All-State titles, moving up a weight class each year: 113, 120 and 126 pounds. A New England championship followed in 2020, and later a conference (EIWA) title at American University.",
+        bio: "The program's all-time wins leader with 207, and the holder of the single-season record with 57. Leete went 52–3 as a freshman and won three straight Division 2 titles and three straight All-State titles, moving up a weight class each year: 113, 120 and 126 pounds. A New England championship followed in 2020. Wrestling for American University, Leete went to the NCAA championships in 2024 and 2026, and won the conference (EIWA) title at 133 pounds in 2026, American's first since 2012.",
         tags: ["207 career wins", "3 All-State titles", "New England champion 2020"]
       },
       {

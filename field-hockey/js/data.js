@@ -651,8 +651,8 @@ const MILESTONES = [
 
 const LEGENDS = [
   { name: "Barb Damon", role: "Head coach · 1985–2002, 2006–2012",
-    bio: "The winningest coach in program history with 251 victories and 13 conference championships, 11 of them in a row. Her teams won 87 straight NEC games from 1987 to 1995, and she received the MIAA's Distinguished Women in Sports award in 2001.",
-    tags: ["251 wins", "13 NEC titles", "New Agenda Hall of Fame", "Danvers Hall of Fame 2010"] },
+    bio: "The winningest coach in program history with 251 victories and 13 conference championships, 11 of them in a row. Damon's teams won 87 straight NEC games from 1987 to 1995. Damon played basketball, field hockey and soccer and swam at Salem State, and received the MIAA's Distinguished Women in Sports award in 2001.",
+    tags: ["251 wins", "13 NEC titles", "New Agenda Hall of Fame", "Salem State Hall of Fame 1990", "Danvers Hall of Fame 2010"] },
   { name: "Liz Flood", role: "Captain 1998 · NEC Player of the Year 1997",
     bio: "Her 34 goals are the single-season record. A Globe and Herald All-Scholastic in 1997, she captained the 1998 team that was unbeaten in the regular season and reached the North semifinals.",
     tags: ["34 goals in a season", "All-Scholastic", "Hall of Fame 2010"] },
