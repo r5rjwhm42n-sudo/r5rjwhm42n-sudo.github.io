@@ -59,11 +59,17 @@ window.STAT_LEADERS = {
         rows: [
           ["2025–26", "Meredith Johnston", 23, 18, 41],
           ["2024–25", "Asuka Keough", "", "", 27],
-          ["2022–23", "Halle Greenleaf", 15, 7, 22], ["2022–23", "Clara Cary", "", "", 22],
-          ["2021–22", "Halle Greenleaf", "", "", 34], ["2021–22", "Jamie Dupont", "", "", 33], ["2021–22", "Kayleigh Crowell", "", "", 24], ["2021–22", "Shea Nemeskal", "", "", 20], ["2021–22", "Bradie Arnold", "", "", 16], ["2021–22", "Sadie Papamechail (D)", 4, 5, 9]
+          ["2022–23", "Halle Greenleaf", 15, 7, 22], ["2022–23", "Clara Cary", 13, 9, 22],
+          ["2021–22", "Halle Greenleaf", 21, 13, 34], ["2021–22", "Jamie Dupont", 15, 18, 33], ["2021–22", "Kayleigh Crowell", 15, 9, 24], ["2021–22", "Shea Nemeskal", 8, 12, 20], ["2021–22", "Bradie Arnold", 7, 9, 16], ["2021–22", "Sadie Papamechail (D)", 4, 5, 9],
+          ["2019–20", "Jamie Dupont", 10, 8, 18], ["2019–20", "Cayla Greenleaf (D)", 4, 4, 8],
+          ["2016–17", "McKinley Karpa", 35, 38, 73], ["2016–17", "Izzy Primack", 34, 39, 73], ["2016–17", "Brittany Foster", 20, 30, 50],
+          ["2015–16", "Izzy Primack", "", "", 32], ["2015–16", "McKinley Karpa", 24, "", ""],
+          ["2014–15", "Caitlin McBride (D)", 10, 23, 33], ["2014–15", "Anna O'Neill", "", 25, ""],
+          ["2013–14", "Nicole Woods", "", "", 70], ["2013–14", "Kristen McCarthy", "", 41, ""],
+          ["2012–13", "Nicole Woods", "", "", 46], ["2012–13", "Caitlin McBride (D)", 6, 27, 33]
         ] },
       { name: "Goalies", cols: ["Wins", ["GAA", "Goals against average"], ["Sv%", "Save percentage"], "Saves", ["SO", "Shutouts"]],
-        rows: [["2022–23", "Megan McGinnity", 9, "2.21", ".914", 405, ""], ["2021–22", "Megan McGinnity", 7, "3.40", ".847", "", 1]] },
+        rows: [["2022–23", "Megan McGinnity", 9, "2.21", ".914", 405, ""], ["2021–22", "Megan McGinnity", 7, "3.40", ".847", 344, 1], ["2021–22", "Jamie Dupont", 2, "1.61", ".919", 57, 1]] },
       { name: "Big Games", games: [
         ["Jan. 31, 2026", "Meredith Johnston", "4 goals", "Beat Marblehead 6–2"],
         ["Feb. 11, 2026", "Asuka Keough", "3 goals and 2 assists to clinch the league title", "Beat Winthrop 7–1"],

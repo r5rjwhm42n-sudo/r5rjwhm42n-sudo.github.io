@@ -573,7 +573,7 @@ const TEAMS = {
       { year: 2021, captains: "Brian Taylor, Michael Papamechail", allLeague: "", note: "Andrew O'Neill, Steve Baldassare: 10 games" },
       { year: 2020, captains: "Calvin Mansfield, Tyler Puska, Cam DiMeglio", allLeague: "Cal Mansfield", note: "" },
       { year: 2019, captains: "Jared Mscisz, Jack Thibodeau", allLeague: "Jared Mscisz", note: "" },
-      { year: 2018, captains: "Tommy Mento, Conor Purtell, Nic DiSciullo, Matt Taylor", allLeague: "Yegor Bublik, Matt Taylor, Conor Purtell", note: "Conor Purtell led the team with 20 goals and 31 assists for 51 points, and was a Moynihan Lumber Student-Athlete of the Month. Matt Taylor was later named to the Salem News all-decade team for the 2010s" },
+      { year: 2018, captains: "Tommy Mento, Conor Purtell, Nic DiSciullo, Matt Taylor", allLeague: "Yegor Bublik, Matt Taylor, Conor Purtell", note: "Conor Purtell led the team with 20 goals and 31 assists for 51 points, and was a Moynihan Lumber Student-Athlete of the Month. Matt Taylor, a defenseman with 17 goals and 53 assists for a career, was later named to the Salem News all-decade team for the 2010s" },
       { year: 2017, captains: "", allLeague: "Matt Taylor", note: "" },
       { year: 2016, captains: "", allLeague: "Tom Mento, Matt Taylor, Rob Tibbetts", note: "" },
       { year: 2015, captains: "", allLeague: "Stephen Ganley", note: "" },
@@ -1152,6 +1152,18 @@ const TEAMS = {
         role: "Forward · Class of 2016 · Danvers",
         bio: "Finished with 154 career points and came back as an assistant, then as head coach in 2024–25. McCarthy was also the conference's field hockey Player of the Year for Danvers in 2015.",
         tags: ["154 career points", "Head coach 2024–25"]
+      },
+      {
+        name: "Nicole Woods",
+        role: "Forward · Captain 2014 · Beverly",
+        bio: "Set the program's season record with 46 points as a junior, then had 70 as a senior, a North Shore record at the time, and passed the program's career mark of 116 that January. Woods went on to play field hockey at Louisville and for the U.S. national team.",
+        tags: ["70 points in 2013–14", "U.S. field hockey team"]
+      },
+      {
+        name: "Izzy Primack",
+        role: "Forward · Captain 2017 · Ipswich",
+        bio: "In 2016–17 Primack had 34 goals and 39 assists, and the 73 points matched linemate McKinley Karpa for the North Shore record.",
+        tags: ["73 points in 2016–17"]
       }
     ],
     seasons: [

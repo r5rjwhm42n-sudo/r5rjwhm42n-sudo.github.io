@@ -5,13 +5,13 @@ window.STAT_LEADERS = {
     sub: "Top season averages and the biggest scoring games.",
     tables: [
       { name: "Season Averages", cols: [["Pts", "Points a game"], ["Reb", "Rebounds a game"], ["Ast", "Assists a game"], "Also"],
-        note: "2022–23 is through January, 2020–21 through early February and 2012–13 through 16 games.",
+        note: "2022–23 is through January and 2012–13 through 16 games.",
         rows: [
           ["2025–26", "Kyle Sillars", "14.5", "5", "3.5", "34 threes"],
           ["2024–25", "Kevin Ahearn", "11.6", "", "3.8", ""], ["2024–25", "Kyle Sillars", "11.5", "6", "3.5", "27 threes"],
           ["2022–23", "Deryn Lanphere", "17.6", "10.1", "", ""],
           ["2021–22", "Aris Xerras", "", "7.5", "", ""], ["2021–22", "Quinton Shairs", "", "", "", "31 threes"],
-          ["2020–21", "Jared Berry", "21.6", "6.7", "", "2.6 steals a game"],
+          ["2020–21", "Jared Berry", "22.4", "7", "3", ""],
           ["2019–20", "Jared Berry", "16.7", "", "", ""], ["2019–20", "Max Beuvelet", "12.8", "11.4", "", ""],
           ["2018–19", "Justin DiTomaso", "15.5", "8.2", "2.5", ""],
           ["2014–15", "Devan Harris", "19.9", "10.3", "", ""],
@@ -52,6 +52,7 @@ window.STAT_LEADERS = {
           ["2025–26", "Angie Djoko", "16.8", "11.3", "", ""],
           ["2024–25", "Angie Djoko", "15.4", "11.2", "", ""], ["2024–25", "Annabel Boyd", "6.7", "", "4.2", ""],
           ["2021–22", "Kristina Yebba", "10.1", "", "", "20 threes"], ["2021–22", "Gabby Chisholm", "", "", "4.5", "4.1 steals a game"],
+          ["2020–21", "Julia Vaillancourt", "9.1", "5.6", "", "136 points, 84 rebounds, 41 steals"],
           ["2019–20", "Cheyenne Nessinger", "", "", "", "304 points, 157 rebounds, 65 blocks"],
           ["2018–19", "Autumn James", "18.3", "10.0", "5.6", ""]
         ] },

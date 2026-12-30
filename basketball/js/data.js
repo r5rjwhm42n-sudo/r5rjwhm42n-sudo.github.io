@@ -777,7 +777,7 @@ const TEAMS = {
         notes: [],
         sources: [{ label: "MaxPreps recap", url: "https://www.maxpreps.com/news/B_6UPWwUi0OGRnfojBmT6g/basketball-recap-danvers-skates-past-winthrop-with-ease--how-to-watch.htm" }] },
       { id: 5, highlights: "https://www.nfhsnetwork.com/highlights/hlta39de19c1a", tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gam80b8b571d4", date: "2026-12-28T17:00", opponent: "Hamilton-Wenham", mascot: "Generals", home: true, league: false, site: "Danvers High School Field House, Danvers", result: "W", us: 37, them: 33, tag: "Holiday tournament",
-        summary: "Danvers beat Hamilton-Wenham 37–33 in the first round of its own holiday tournament to reach the championship game. Annabel Boyd had 12 points and 6 steals, and Kendall Murphy had 8 points and 3 steals. The Generals had beaten the Falcons 26–21 in the same round last December.",
+        summary: "Danvers beat Hamilton-Wenham 37–33 in the first round of its own holiday tournament to reach the championship game. Annabel Boyd had 12 points, and Kendall Murphy had 8 points and 3 steals. The Generals had beaten the Falcons 26–21 in the same round last December.",
         notes: [],
         sources: [{ label: "The Advocate", url: "https://advocatenews.net/revere/sports/rhs-patriots-sports-roundup-boys-basketball-battles-somerville-to-the-wire-roach-continues-to-make-impact-on-ice" }] },
       {
@@ -1161,7 +1161,7 @@ const TEAMS = {
       { year: 2024, captains: "Reese Holland, Aundrea Gaudino, Molly Godfried", allLeague: "Angie Djoko", note: "" },
       { year: 2023, captains: "Eliana Anderson, Kaylee Marsello, Emma McCullough", allLeague: "", note: "" },
       { year: 2022, captains: "Kristina Yebba, Gabby Chisholm", allLeague: "", note: "NEC all-star: Gabby Chisholm; Salem News all-stars: Gabby Chisholm, Kristina Yebba; honorable mention: Eliana Anderson, Emma Dunn" },
-      { year: 2021, captains: "Julia Vaillancourt, Gabby Chisholm", allLeague: "", note: "Salem News all-stars: Gabby Chisholm, Julia Vaillancourt (14 points and 6 rebounds a game); honorable mention: Eliana Anderson, Reese Pszenny, Kristina Yebba" },
+      { year: 2021, captains: "Julia Vaillancourt, Gabby Chisholm", allLeague: "", note: "Salem News all-stars: Gabby Chisholm, Julia Vaillancourt (9.1 points and 5.6 rebounds a game); honorable mention: Eliana Anderson, Reese Pszenny, Kristina Yebba" },
       { year: 2020, captains: "Cheyenne Nessinger, Maddie Montanari", allLeague: "Cheyenne Nessinger", note: "Salem News all-star: Cheyenne Nessinger (304 points, 157 rebounds, 65 blocks)" },
       { year: 2019, captains: "Hailey Chisholm, Ava Lanning", allLeague: "Autumn James", note: "NEC all-stars: Gabby Chisholm, Hailey Chisholm, Maddie Montanari; Pat Veilleux: NEC Coach of the Year" },
       { year: 2018, captains: "Siobhan Moriarty, Sarah Unczur, Lilly Montanari", allLeague: "Sarah Unczur", note: "NEC all-stars: Elizabeth Montanari, Siobhan Moriarty, Lydia Runnals. Runnals also won the 2018 Salem News Student-Athlete Award" },
