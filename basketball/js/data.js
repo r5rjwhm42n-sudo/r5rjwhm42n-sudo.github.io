@@ -132,7 +132,9 @@ const TEAMS = {
         sources: [{ label: "Winthrop Sun Transcript", url: "https://winthroptranscript.com/2026/12/24/annual-david-green-hoop-tournament-is-set-for-dec-28-29/" }, { label: "Box score (MaxPreps)", url: "https://www.maxpreps.com/ma/basketball/game/danvers-vs-winthrop/12-18-2026/?c=52cdb6e6-d31e-4ab7-a1fb-73af2e3d94d1&tab=Stats" }] },
       { id: 5, highlights: BOYS_REEL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YjM0Yzk5MTdhNWMwMDFlZjE0NTk0YWY%3D", watch: "https://www.nfhsnetwork.com/events/gloucester-high-school-gloucester-ma/gam7b1933eb35", date: "2026-12-28T16:30", opponent: "Excel Academy", home: false, league: false, site: "Gloucester High School Field House, Gloucester", result: "W", us: 62, them: 31, neutral: true, tag: "BankGloucester Holiday Tournament",
         line: { us: [27, 5, 17, 13], them: [10, 3, 6, 12] },
-        summary: "Danvers beat Excel Academy 62–31, its highest score of the season and third straight win, to reach the BankGloucester Holiday Tournament final. Miguelangel Mendez Moreno and Camden Sillars scored 13 each, and Maher Bourote had 12 points and 6 rebounds. The Falcons scored 27 points in the first quarter and led 49–19 after three.",
+        stats: { "Maher Bourote": { pts: 14, reb: 7, blk: 1 }, "Camden Sillars": { pts: 13, reb: 3, ast: 2, stl: 2, blk: 1, tpm: 2 }, "Miguelangel Mendez Moreno": { pts: 13, reb: 1, ast: 2, stl: 2, blk: 1, tpm: 1 }, "Adrian Shehu": { pts: 11, reb: 3, tpm: 2 }, "Cole Andrews": { pts: 5, reb: 4, ast: 4, stl: 1, tpm: 1 }, "Reece Leshin": { pts: 4, reb: 5, ast: 1, stl: 1 }, "Matthew McCrea": { pts: 2, reb: 2, ast: 5, stl: 5 }, "Andrew Dos Santos": { reb: 3, ast: 3 }, "Darrian Harris": { reb: 3, stl: 1 }, "Jordan Fernandez": { reb: 2, ast: 1 }, "Max Burke": { reb: 2, stl: 2 } },
+        box: { "Andrew Dos Santos": [0, 2, 0, 1, 0, 0, 1, 2, 3, 3, 1], "Matthew McCrea": [1, 6, 0, 1, 0, 0, 1, 1, 1, 2, 5], "Jordan Fernandez": [0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0], "Cole Andrews": [2, 3, 1, 2, 0, 0, 2, 2, 2, 0, 2], "Max Burke": [0, 2, 0, 0, 0, 0, 0, 2, 1, 2, 2], "Miguelangel Mendez Moreno": [6, 13, 1, 2, 0, 0, 1, 0, 1, 0, 5], "Adrian Shehu": [4, 4, 2, 2, 1, 1, 0, 3, 4, 2, 0], "Camden Sillars": [5, 8, 2, 5, 1, 3, 0, 3, 1, 2, 3], "Reece Leshin": [1, 2, 0, 1, 2, 2, 2, 3, 1, 2, 2], "Maher Bourote": [7, 9, 0, 0, 0, 0, 1, 6, 4, 1, 1], "Darrian Harris": [0, 4, 0, 1, 0, 2, 0, 3, 2, 1, 2] },
+        summary: "Danvers beat Excel Academy 62–31, its highest score of the season and third straight win, to reach the BankGloucester Holiday Tournament final. Maher Bourote led the Falcons with 14 points and 7 rebounds, Miguelangel Mendez Moreno and Camden Sillars scored 13 each, and Adrian Shehu had 11 without missing a shot. Matthew McCrea added 5 assists and 5 steals. The Falcons scored 27 points in the first quarter and led 49–19 after three.",
         notes: [] },
       {
         id: 6, watch: "https://www.nfhsnetwork.com/events/gloucester-high-school-gloucester-ma/gamf678bbdbab",
@@ -170,18 +172,18 @@ const TEAMS = {
     /* season stat sheet, one row a player: games, field goals made and tried, 3-pointers made and tried,
        free throws made and tried, offensive and defensive rebounds, assists, steals, blocks, turnovers.
        Replace the rows and through: together after a game. */
-    sheet: { through: "2026-12-18", games: 4, rows: {
-      "Andrew Dos Santos": [4, 3, 26, 2, 17, 2, 2, 4, 10, 6, 4, 1, 12],
-      "Matthew McCrea": [4, 8, 31, 3, 15, 6, 8, 3, 11, 19, 8, 0, 12],
-      "Jordan Fernandez": [1, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0],
-      "Cole Andrews": [4, 15, 37, 10, 25, 1, 2, 4, 12, 6, 5, 0, 5],
-      "Max Burke": [3, 2, 3, 1, 1, 0, 0, 1, 2, 2, 2, 0, 2],
-      "Miguelangel Mendez Moreno": [4, 9, 38, 0, 9, 10, 15, 3, 16, 3, 5, 3, 11],
-      "Adrian Shehu": [2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1],
-      "Camden Sillars": [4, 7, 18, 7, 18, 0, 0, 3, 1, 3, 2, 0, 2],
-      "Reece Leshin": [4, 8, 18, 0, 1, 2, 4, 8, 8, 3, 3, 2, 4],
-      "Maher Bourote": [4, 8, 26, 0, 2, 7, 15, 7, 21, 4, 4, 1, 2],
-      "Darrian Harris": [3, 1, 5, 0, 1, 0, 0, 1, 4, 1, 3, 0, 2]
+    sheet: { through: "2026-12-28", games: 5, rows: {
+      "Andrew Dos Santos": [5, 3, 28, 2, 18, 2, 2, 5, 12, 9, 4, 1, 15],
+      "Matthew McCrea": [5, 9, 37, 3, 16, 6, 8, 4, 12, 24, 13, 0, 13],
+      "Jordan Fernandez": [2, 0, 1, 0, 1, 0, 0, 1, 1, 1, 0, 0, 1],
+      "Cole Andrews": [5, 17, 40, 11, 27, 1, 2, 6, 14, 10, 6, 0, 7],
+      "Max Burke": [4, 2, 5, 1, 1, 0, 0, 1, 4, 2, 4, 0, 3],
+      "Miguelangel Mendez Moreno": [5, 15, 51, 1, 11, 10, 15, 4, 16, 5, 7, 4, 12],
+      "Adrian Shehu": [3, 4, 4, 2, 2, 1, 1, 0, 3, 0, 0, 0, 5],
+      "Camden Sillars": [5, 12, 26, 9, 23, 1, 3, 3, 4, 5, 4, 1, 3],
+      "Reece Leshin": [5, 9, 20, 0, 2, 4, 6, 10, 11, 4, 4, 2, 5],
+      "Maher Bourote": [5, 15, 35, 0, 2, 7, 15, 8, 27, 4, 4, 2, 6],
+      "Darrian Harris": [4, 1, 9, 0, 2, 0, 2, 1, 7, 1, 4, 0, 4]
     } },
     players: [
       { name: "Andrew Dos Santos", num: 1, pos: ["SG", "SF"], grade: "Sr.", captain: false, last: { rows: [["13 games", "1.2 points, 0.8 rebounds a game"], ["Totals", "15 points, 10 rebounds, 2 assists, 2 steals, 1 block"], ["Shooting", "6–20 FG · 1–7 3PT · 2–6 FT"]] } },
@@ -743,7 +745,7 @@ const TEAMS = {
     short: "Girls",
     headCoach: "David Chisholm",
     heroTitle: "Holiday tournament champions",
-    preview: "The Falcons are 4–1 and won their own holiday tournament, beating Hamilton-Wenham 37–33 on Dec. 28 and Revere 60–44 in the championship game on Dec. 29. They also have league wins at Peabody (52–34) and over Winthrop (59–26), and a 48–46 loss at Melrose. Next is a league game with Masconomet at Danvers High on Monday, Jan. 4 at 6:30 p.m. Last winter Danvers won the Northeastern Conference and set a school record at 19–2.",
+    preview: "The Falcons are 4–1 and won their own holiday tournament, beating Hamilton-Wenham 37–33 on Dec. 28 and Revere 60–44 in the championship game on Dec. 29. Annabel Boyd was the tournament MVP, and Kendall Murphy made the all-tournament team. They also have league wins at Peabody (52–34) and over Winthrop (59–26), and a 48–46 loss at Melrose. Next is a league game with Masconomet at Danvers High on Monday, Jan. 4 at 6:30 p.m. Last winter Danvers won the Northeastern Conference and set a school record at 19–2.",
     stripTile: ["NEC titles", 5, "Latest in 2026"],
     scheduleNote: "Dates, times and gyms can change.",
     links: {
@@ -799,9 +801,11 @@ const TEAMS = {
         result: "W", us: 60, them: 44,
         name: "Holiday tournament final: Revere",
         tag: "Holiday tournament",
-        summary: "Danvers won its own holiday tournament, beating Revere 60–44 in the championship game. The 60 points are the Falcons' most this season, and the win was their third in a row.",
-        notes: ["Danvers beat Hamilton-Wenham 37–33 and Revere beat Essex Tech 44–40 on Monday to reach the final"],
-        sources: [{ label: "ArbiterLive", url: "https://www.arbiterlive.com/Teams?entityId=7679703" }, { label: "The Advocate", url: "https://advocatenews.net/revere/sports/rhs-patriots-sports-roundup-boys-basketball-battles-somerville-to-the-wire-roach-continues-to-make-impact-on-ice" }]
+        stats: { "Sienna Lynch": { pts: 19, reb: 3, ast: 1, stl: 4, blk: 1, tpm: 4 }, "Kyla Moroney": { pts: 11, reb: 6, ast: 1, blk: 1 }, "Kendall Murphy": { pts: 9, reb: 4, ast: 6 }, "Annabel Boyd": { pts: 8, reb: 3, ast: 5, stl: 1, tpm: 2 }, "Stella Shairs": { pts: 8, reb: 1, ast: 1, stl: 2, tpm: 2 }, "Avery Baril": { pts: 5, reb: 1, stl: 1, tpm: 1 }, "Sienna Goldberg": { reb: 2, ast: 6 }, "Emma DeCristoforo": { reb: 1 }, "Raegan Cassidy": { reb: 1 }, "Courtney Godfried": {} },
+        box: { "Sienna Lynch": [7, 11, 4, 6, 1, 2, 1, 2, 5, 1, 6], "Avery Baril": [2, 5, 1, 1, 0, 0, 0, 1, 0, 1, 3], "Courtney Godfried": [0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0], "Sienna Goldberg": [0, 4, 0, 0, 0, 0, 1, 1, 0, 0, 1], "Kyla Moroney": [5, 7, 0, 0, 1, 2, 3, 3, 0, 1, 1], "Stella Shairs": [3, 5, 2, 3, 0, 2, 0, 1, 4, 1, 1], "Kendall Murphy": [3, 6, 0, 0, 3, 4, 2, 2, 1, null, 1], "Emma DeCristoforo": [0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0], "Raegan Cassidy": [0, 1, 0, 1, 0, 0, 0, 1, 1, 1, 0], "Annabel Boyd": [3, 12, 2, 7, 0, 0, 0, 3, 0, 1, 2] },
+        summary: "Danvers won its own holiday tournament, beating Revere 60–44 in the championship game. Sienna Lynch led the Falcons with 19 points, 4 steals and four 3-pointers, Kyla Moroney had 11 points and 6 rebounds, and Kendall Murphy had 9 points and 6 assists. Annabel Boyd, the tournament MVP, added 8 points and 5 assists. The 60 points are the Falcons' most this season, and the win was their third in a row.",
+        notes: ["All-tournament team: Annabel Boyd (MVP) and Kendall Murphy of Danvers, Allyson Ollivierra of Revere, Rose Dunn of Essex Tech and Asa Labell of Hamilton-Wenham", "Lynch's 19 points are the most by a Falcon in a game this season", "Danvers beat Hamilton-Wenham 37–33 and Revere beat Essex Tech 44–40 on Monday to reach the final"],
+        sources: [{ label: "Danvers Athletics on Instagram", url: "https://www.instagram.com/danversfalconsathletics/" }, { label: "Season stats (MaxPreps)", url: "https://www.maxpreps.com/ma/danvers/danvers-falcons/basketball/girls/stats/" }, { label: "ArbiterLive", url: "https://www.arbiterlive.com/Teams?entityId=7679703" }, { label: "The Advocate", url: "https://advocatenews.net/revere/sports/rhs-patriots-sports-roundup-boys-basketball-battles-somerville-to-the-wire-roach-continues-to-make-impact-on-ice" }]
       },
       { id: 7, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/game6e0c9e927", date: "2027-01-04T18:30", opponent: "Masconomet", mascot: "Chieftains", home: true, league: true, site: "Danvers High School Field House, Danvers", result: null,
         notes: ["Masconomet comes in 1–4. Its win was 47–35 over Gloucester on Dec. 18"] },
@@ -823,17 +827,17 @@ const TEAMS = {
     /* season stat sheet, one row a player: games, field goals made and tried, 3-pointers made and tried,
        free throws made and tried, offensive and defensive rebounds, assists, steals, blocks, turnovers.
        Replace the rows and through: together after a game. */
-    sheet: { through: "2026-12-28", games: 4, rows: {
-      "Sienna Lynch": [4, 10, 37, 2, 15, 5, 7, 7, 17, 8, 7, 1, 7],
-      "Avery Baril": [4, 9, 29, 0, 4, 2, 4, 5, 3, 9, 8, 1, 11],
-      "Courtney Godfried": [2, 0, 0, 0, 0, 0, 2, 0, 0, 0, 1, 0, 1],
-      "Sienna Goldberg": [4, 1, 9, 0, 0, 1, 2, 1, 4, 3, 7, 1, 10],
-      "Kyla Moroney": [4, 12, 26, 0, 0, 5, 11, 11, 17, 7, 6, 1, 10],
-      "Stella Shairs": [4, 6, 26, 4, 15, 4, 8, 1, 12, 5, 2, 2, 12],
-      "Kendall Murphy": [4, 15, 29, 1, 8, 9, 12, 5, 11, 11, 11, 0, 13],
-      "Emma DeCristoforo": [2, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0],
-      "Raegan Cassidy": [3, 1, 6, 0, 2, 0, 0, 1, 4, 0, 1, 0, 0],
-      "Annabel Boyd": [4, 20, 45, 10, 24, 3, 6, 3, 5, 7, 21, 1, 10]
+    sheet: { through: "2026-12-29", games: 5, rows: {
+      "Sienna Lynch": [5, 17, 48, 6, 21, 6, 9, 8, 19, 9, 11, 2, 12],
+      "Avery Baril": [5, 11, 34, 1, 5, 2, 4, 5, 4, 9, 9, 1, 11],
+      "Courtney Godfried": [3, 0, 1, 0, 1, 0, 2, 0, 0, 0, 1, 0, 1],
+      "Sienna Goldberg": [5, 1, 13, 0, 0, 1, 2, 2, 5, 9, 7, 1, 10],
+      "Kyla Moroney": [5, 17, 33, 0, 0, 6, 13, 14, 20, 8, 6, 2, 10],
+      "Stella Shairs": [5, 9, 31, 6, 18, 4, 10, 1, 13, 6, 4, 2, 16],
+      "Kendall Murphy": [5, 18, 35, 1, 8, 12, 16, 7, 13, 17, 11, 0, 14],
+      "Emma DeCristoforo": [3, 0, 1, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0],
+      "Raegan Cassidy": [4, 1, 7, 0, 3, 0, 0, 1, 5, 0, 1, 0, 1],
+      "Annabel Boyd": [5, 23, 57, 12, 31, 3, 6, 3, 8, 12, 22, 1, 10]
     } },
     players: [
       { name: "Sienna Lynch", num: 1, pos: ["PF", "PG"], grade: "Jr.", last: { rows: [["21 games", "5.6 points, 3.5 rebounds a game"], ["Totals", "117 points, 74 rebounds, 40 assists, 41 steals, 22 blocks"], ["Shooting", "42–131 FG · 11–47 3PT · 22–45 FT"]] } },
@@ -1402,12 +1406,13 @@ const TEAMS = {
     ],
     photos: [
       { src: "images/action/girls-on-the-break.jpg", caption: "Bringing the ball up the floor", credit: "@danversfalconsathletics" },
+      { src: "images/action/girls-all-tournament.jpg", caption: "Kendall Murphy, left, and tournament MVP Annabel Boyd, right", credit: "@danversfalconsathletics" },
       { src: "images/action/girls-against-essex-tech.jpg", caption: "Working against Essex Tech's defense", credit: "@danversfalconsathletics" },
       { src: "images/action/girls-hands-up.jpg", caption: "Hands up on defense", credit: "@danversfalconsathletics" }
     ],
     returning: [
-      { name: "Annabel Boyd", grade: "Sr.", note: "NEC All-Star last winter, and on the varsity since her sophomore year." },
-      { name: "Kendall Murphy", grade: "Sr.", note: "6 points, 7 rebounds and 6 assists at Masconomet last winter." },
+      { name: "Annabel Boyd", grade: "Sr.", note: "MVP of this winter's Danvers holiday tournament and an NEC All-Star last winter. On the varsity since sophomore year." },
+      { name: "Kendall Murphy", grade: "Sr.", note: "All-tournament pick at this winter's Danvers holiday tournament, with 9 points and 6 assists in the final." },
       { name: "Kyla Moroney", grade: "Sr.", note: "A 16-point, 8-rebound game at Winthrop as a sophomore." },
       { name: "Stella Shairs", grade: "So.", note: "16 points, 7 rebounds and 5 steals against Salem as a freshman." }
     ],
