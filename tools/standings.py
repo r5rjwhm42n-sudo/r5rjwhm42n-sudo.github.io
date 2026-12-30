@@ -35,6 +35,20 @@ GAME = "https://www.bostonglobe.com/partners/data-high-school-sports-services/pr
 FIXES = {
     "boys-hockey": [("boys-hockey/20261227-1-danvers-gloucester", "Gloucester 4, Danvers 0", {"Gloucester": 2, "Danvers": 1})],   # it was 6-1
 }
+# Basketball games the Globe is missing or has wrong: (a team's page there, what that page says while it is still wrong,
+# and what to add to each team's row: league wins, league losses, wins, losses, points scored, points allowed).
+# A fix stops by itself once the Globe's page changes. Remove it then.
+SCHOOL = "https://www.bostonglobe.com/partners/data-high-school-sports-services/prd/{}/school/{}/{}.js"
+RESULTS = {
+    "girls-basketball": [
+        # Gloucester 49, Salem 28 (Dec. 22): filed under Salem, N.J.
+        ("gloucester", r"Dec\. 22 Salem \(N\.J\.\) W, 49-28", {"Gloucester": (1, 0, 0, 0, 0, 0), "Salem": (0, 1, 0, 1, 28, 49)}),
+        # Winthrop 49, Salem 24 (Dec. 21): not there
+        ("winthrop", r"^(?!.*Dec\. 21 at Salem)", {"Winthrop": (1, 0, 1, 0, 49, 24), "Salem": (0, 1, 0, 1, 24, 49)}),
+        # Amesbury 47, Swampscott 35 (Dec. 22): there as a Swampscott win
+        ("swampscott", r"Dec\. 22 at Amesbury W, 47-35", {"Swampscott": (0, 0, -1, 1, -12, 12)}),
+    ],
+}
 HEAD = """/* Conference standings on the basketball and hockey pages.
    Written by tools/standings.py. Don't edit by hand: run python3 tools/standings.py
    Each row: team, league record, overall record, scored, allowed (per game in basketball, total in hockey). */
@@ -72,6 +86,22 @@ def fetch(url):
         return r.read().decode("utf-8", "ignore")
 
 
+def fix_results(groups, sport, folder_season):
+    """Put right the games in RESULTS: records, and the points per game worked out again from the new totals."""
+    rows = {r[0]: r for g in groups for r in g["rows"]}
+    for school, wrong, change in RESULTS.get(sport, []):
+        page = html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", fetch(SCHOOL.format(folder_season, school, sport)))))
+        if "Schedule and results" not in page or not re.search(wrong, page):
+            continue
+        for team, (lw, ll, w, l, pf, pa) in change.items():
+            r = rows[team]
+            league, overall = [list(map(int, x.split("-"))) for x in r[1:3]]
+            played = sum(overall)
+            scored, allowed = [round(float(x) * played) for x in r[3:5]]
+            league, overall = [league[0] + lw, league[1] + ll], [overall[0] + w, overall[1] + l]
+            r[1:] = ["{}-{}".format(*league), "{}-{}".format(*overall), f"{(scored + pf) / sum(overall):.1f}", f"{(allowed + pa) / sum(overall):.1f}"]
+
+
 def fix(groups, sport, folder_season):
     """Add the goals a wrong Globe final left out: each team's own to its scored, the other team's to its allowed."""
     rows = {r[0]: r for g in groups for r in g["rows"]}
@@ -100,6 +130,7 @@ def load(sport, league, folder_season, where):
                 groups.append({"name": name, "rows": []})
             groups[-1]["rows"].append([SPELLING.get(c[0], c[0]), c[1], c[2], c[5], c[6]])
     fix(groups, sport, folder_season)
+    fix_results(groups, sport, folder_season)
     if where:
         move(groups, where)
     groups.sort(key=lambda g: not any("Danvers" in r[0] for r in g["rows"]))   # Danvers' division first

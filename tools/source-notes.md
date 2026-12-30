@@ -1275,3 +1275,13 @@ The owner asked for every livestream and highlight on the school's Hudl fan page
 - Boys hockey Dec. 30 vs Swampscott: the user says it's on DCAT's YouTube channel. The link is the channel's live page until the game's own video link is known; replace it then.
 - Boys, Dec. 28 vs Excel Academy: same method. The game page says "No Stats", but the coaches' season totals moved to five games. The eleven lines add up to exactly 62 points (26 field goals, six 3-pointers, 4 free throws) and match the known 13 points each for Mendez Moreno and Camden Sillars. They make Bourote 14 points and 7 rebounds; the Globe's roundup had 12 and 6, so the team's numbers replace it.
 - Boys, Dec. 29 at Gloucester: still no player stats anywhere (MaxPreps has the quarters only). When the boys' totals reach six games, subtract the five box scores.
+
+## Dec. 30, 2026 (afternoon): stat sheets and standings
+- The user's MaxPreps printouts (boys and girls stats by player, printed Dec. 30, 12:09 and 12:10 p.m.) match both season sheets on the site: 21 players, every column, no differences. The boys' sheet still has five of six games; the Dec. 29 final isn't in it.
+- Girls standings, three games the Globe has wrong, now corrected in `tools/standings.py` (RESULTS):
+  - Dec. 22, Gloucester 49, Salem 28: the Globe files it under Salem, N.J. (its Gloucester page has the score); MaxPreps has it for Salem, Mass.
+  - Dec. 21, Winthrop 49, Salem 24: not on the Globe; MaxPreps and SI both have it.
+  - Dec. 22, Amesbury 47, Swampscott 35: the Globe has it as a Swampscott win; Amesbury's MaxPreps page and SI both have Amesbury winning at Swampscott.
+- The new Salem row agrees with the user's MaxPreps standings (1–4, 129 points for, 225 against).
+- Kept as they were: Masconomet boys 5–0 (MaxPreps' 6–0 lists the Dec. 27 game with Holland Tech twice) and Peabody girls 1–4 (MaxPreps doesn't have the Dec. 29 loss at Waltham yet). MaxPreps' league records count only its five "Large" schools; the site's count every conference opponent.
+- Not used, one source only: Ipswich 49, Winthrop 25 (Dec. 29, SI).
