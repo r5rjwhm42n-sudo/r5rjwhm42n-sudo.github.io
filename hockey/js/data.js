@@ -65,8 +65,8 @@ const TEAMS = {
     short: "Boys",
     division: "MIAA Division 3",
     headCoach: "Bill Sheehan",
-    heroTitle: "Swampscott at Bourque Arena Wednesday",
-    preview: "The Falcons are 1–4–1. They shut out Marblehead 3–0 for their first win to reach the Cape Ann Savings Bank Holiday Tournament final, then lost to Gloucester 6–1. They host Swampscott at noon on Wednesday, Dec. 30. Last winter Danvers went 10–10–2, finished second in the conference and won a state tournament game at Westfield before falling in the Round of 16.",
+    heroTitle: "Falcons beat Swampscott 5–1",
+    preview: "The Falcons are 2–4–1. They beat Swampscott 5–1 on Dec. 30, four days after shutting out Marblehead 3–0 for their first win to reach the Cape Ann Savings Bank Holiday Tournament final, where they lost to Gloucester 6–1. Next is a rematch with the Fishermen, a league game at Talbot Rink on Wednesday, Jan. 6 at 6 p.m. Last winter Danvers went 10–10–2, finished second in the conference and won a state tournament game at Westfield before falling in the Round of 16.",
     stripTile: ["State titles", 2, "1994 · 2001"],
     scheduleNote: "Dates, times and rinks can change.",
     links: {
@@ -161,8 +161,9 @@ const TEAMS = {
         tag: "Cape Ann Savings Bank Holiday Tournament",
         notes: ["Danvers beat Marblehead 3–0 in the semifinals", "Gloucester reached the final by beating Medfield 2–1 in overtime on a goal by Jackson Harnish", "Medfield beat Marblehead 1–0 in the consolation game"]
       },
-      { id: 7, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.youtube.com/c/DanversCommunityAccessTelevision/streams", watchBy: "DCAT (YouTube)", watchNote: "It's free to watch. Look for Danvers vs. Swampscott on DCAT's YouTube channel.", /* DCAT's channel page; swap in the game's own video link once it is known */ date: "2026-12-30T12:00", opponent: "Swampscott", mascot: "Big Blue", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: null,
-        notes: ["Swampscott is 1–2: a 4–1 loss to Masconomet, a 5–2 win over Greater Lowell/Nashoba Tech and a 4–3 loss to Manchester Essex"] },
+      { id: 7, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.youtube.com/c/DanversCommunityAccessTelevision/streams", watchBy: "DCAT (YouTube)", watchNote: "It's free to watch. Look for Danvers vs. Swampscott on DCAT's YouTube channel.", /* DCAT's channel page; swap in the game's own video link once it is known */ date: "2026-12-30T12:00", opponent: "Swampscott", mascot: "Big Blue", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: "W", us: 5, them: 1,
+        summary: "Danvers beat Swampscott 5–1 at Bourque Arena for its first home win of the season and its second win in three games. The five goals are the Falcons' most this season.",
+        sources: [{ label: "ArbiterLive", url: "https://www.arbiterlive.com/Teams?entityId=5538" }] },
       { id: 8, watch: "https://www.nfhsnetwork.com/events/gloucester-high-school-gloucester-ma/gama949bc443e", date: "2027-01-06T18:00", opponent: "Gloucester", mascot: "Fishermen", home: false, league: true, site: "Dorothy Talbot Rink, Gloucester", result: null, notes: ["A rematch of the Cape Ann Savings Bank tournament final, which Gloucester won 6–1", "Gloucester was 3–2 after the final, with three straight wins: 7–3 over Woburn, 2–1 over Medfield in overtime and 6–1 over Danvers"] },
       {
         id: 9,

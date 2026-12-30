@@ -146,10 +146,13 @@ UID:boys-hockey-7@danversfalconsathletics.org
 DTSTAMP:20260801T000000Z
 DTSTART;TZID=America/New_York:20261230T120000
 DURATION:PT1H45M
-SUMMARY:Danvers Boys Hockey vs Swampscott
+SUMMARY:Danvers Boys Hockey vs Swampscott (W 5–1)
 LOCATION:Raymond J. Bourque Arena\, Endicott College\, Beverly
-DESCRIPTION:Non-league\nSchedule and results: https://danversfalconsathleti
- cs.org/hockey/?team=boys#schedule
+DESCRIPTION:Non-league\nFinal: Danvers 5\, Swampscott 1\nDanvers beat Swamp
+ scott 5–1 at Bourque Arena for its first home win of the season and its 
+ second win in three games. The five goals are the Falcons' most this seaso
+ n.\nSchedule and results: https://danversfalconsathletics.org/hockey/?team
+ =boys#schedule
 URL:https://danversfalconsathletics.org/hockey/?team=boys#schedule
 END:VEVENT
 BEGIN:VEVENT

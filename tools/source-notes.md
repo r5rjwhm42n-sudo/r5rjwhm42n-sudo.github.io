@@ -1285,3 +1285,10 @@ The owner asked for every livestream and highlight on the school's Hudl fan page
 - The new Salem row agrees with the user's MaxPreps standings (1–4, 129 points for, 225 against).
 - Kept as they were: Masconomet boys 5–0 (MaxPreps' 6–0 lists the Dec. 27 game with Holland Tech twice) and Peabody girls 1–4 (MaxPreps doesn't have the Dec. 29 loss at Waltham yet). MaxPreps' league records count only its five "Large" schools; the site's count every conference opponent.
 - Not used, one source only: Ipswich 49, Winthrop 25 (Dec. 29, SI).
+
+## Dec. 30, 2026 (2 p.m.): update of every sport
+- Boys hockey: Danvers 5, Swampscott 1, on the school's ArbiterLive schedule ("W 5-1") about two hours after the noon start. No second source or goal scorers yet; look at the Globe, MyHockeyLive and the Salem News roundup. The preview notes on Swampscott came off with the result.
+- Girls hockey vs Woburn started at 2 p.m.; no result yet.
+- Beverly girls basketball is 5–0 on the Globe (standings rerun).
+- Fall: the Salem News 2026 all-star picks for football, soccer, golf, volleyball, field hockey and cross country were already on the site. Nothing newer found.
+- The Globe's gymnastics season preview (Dec. 26) and Dec. 30 Schools Insider don't mention Danvers.
