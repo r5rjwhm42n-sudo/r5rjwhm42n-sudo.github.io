@@ -250,7 +250,7 @@ const SCHEDULE = [
     sources: [
       { label: "Salem News roundup, Oct. 1", url: null },
       { label: "MaxPreps box score", url: MP + "danvers-vs-gloucester/10-1-2026/?c=d11bc06e-0b5b-4eae-adb7-05b2c2f1fa2f" },
-      { label: "Full-game replay on NFHS Network", url: "https://www.nfhsnetwork.com/events/gloucester-high-school-gloucester-ma/gamd65855a3ea" }
+      { label: "Full-game replay on the NFHS Network (subscription)", url: "https://www.nfhsnetwork.com/events/gloucester-high-school-gloucester-ma/gamd65855a3ea" }
     ] },
 
   { id: 9, date: "2026-10-02T16:30", opponent: "Swampscott", mascot: "Big Blue", home: false, league: true, site: "Blocksidge Field, Swampscott",

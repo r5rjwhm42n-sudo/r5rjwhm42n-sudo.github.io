@@ -45,6 +45,9 @@ const SPORT = {
   ties: false, spanYears: true
 };
 
+/* Hudl's videos: add a video's id to the end */
+const REEL = "https://fan.hudl.com/usa/ma/danvers/organization/17204/danvers-high-school/team/233964/boys-varsity-wrestling/watch?ot=TEAM&oi=233964&hr=";
+
 const SCHOOL = {
   school: "Danvers High School", name: "Danvers Falcons", location: "Danvers, MA",
   conference: "Northeastern Conference", athletics: "https://www.danversfalconsathletics.com/"
@@ -212,7 +215,7 @@ const TEAMS = {
         result: null,
         notes: ["A Saturday meet in the King Philip Regional gym with King Philip and three other teams", "Added Dec. 16; the time hasn't been set"]
       },
-      { id: 11, date: "2027-01-20T18:30", opponent: "Marblehead/Swampscott", home: false, league: true, site: "Marblehead High School, Marblehead", result: null, notes: ["Marblehead and Swampscott wrestle as one co-op team"] },
+      { id: 11, watch: "https://fan.hudl.com/usa/ma/marblehead/organization/15302/marblehead-high-school/team/707729/boys-varsity-wrestling/watch?b=QnJvYWRjYXN0NDk2NTA1Nw%3D%3D", date: "2027-01-20T18:30", opponent: "Marblehead/Swampscott", home: false, league: true, site: "Marblehead High School, Marblehead", result: null, notes: ["Marblehead and Swampscott wrestle as one co-op team"] },
       {
         id: 12,
         date: "2027-01-23T10:00",
@@ -485,7 +488,10 @@ const TEAMS = {
       { title: "Danvers at Saugus", sub: "Full meet replay · Jan. 13, 2022", season: "2021–22", len: "Replay", url: "https://www.youtube.com/watch?v=0NKFRiJKAfo", by: "Saugus TV (YouTube)" },
       { title: "Danvers vs. Salem", sub: "Full meet replay · June 14, 2021", season: "2020–21", len: "Replay", url: "https://www.youtube.com/watch?v=RPHJ-LXXD4A", by: "DCAT (YouTube)" },
       { title: "Danvers vs. Saugus", sub: "Full meet replay · June 2, 2021", season: "2020–21", len: "Replay", url: "https://www.youtube.com/watch?v=3IkQSgFYsnA", by: "DCAT (YouTube)" },
-      { title: "Danvers vs. Triton", sub: "Full meet replay · May 13, 2021", season: "2020–21", len: "Replay", url: "https://www.youtube.com/watch?v=JCVBerw6qYE", by: "DCAT (YouTube)" }
+      { title: "Danvers at Marblehead", sub: "May 18, 2021", season: "2020–21", len: "Highlights", url: REEL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2MGE1NDc0ZGRhNTBmMjBjNjQ3YmZmZGQ%3D" },
+      { title: "Danvers vs. Triton", sub: "Full meet replay · May 13, 2021", season: "2020–21", len: "Replay", url: "https://www.youtube.com/watch?v=JCVBerw6qYE", by: "DCAT (YouTube)" },
+      { title: "All-State meet", sub: "The 2020 MIAA All-State meet", season: "2019–20", len: "Highlights", url: REEL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk1ZmY3NzYyYzVjYTkzZjE0ZTgxYjFlZmY%3D" },
+      { title: "Sectionals", sub: "The 2020 MIAA sectional meet", season: "2019–20", len: "Highlights", url: REEL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk1ZTRkYjQ0YTVjYTk4ZjA5NDhjNTJkZmY%3D" }
     ],
     follow: [
       { kind: "Schedule", title: "Official schedule", text: "Every meet, time and change on the school's ArbiterLive page.", url: "https://www.arbiterlive.com/Teams?entityId=5538", go: "ArbiterLive" },

@@ -191,7 +191,7 @@
     if (g.notes?.length) body += `<h4>Notes</h4><ul>${g.notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>`;
     let srcs = [
       ...(g.video ? [{ label: "Highlights on Hudl", url: g.video }] : []),
-      ...(g.replay ? [{ label: `Full game replay on ${g.replayBy || host(g.replay)}`, url: g.replay }] : []),
+      ...(g.replay ? [{ label: `Full game replay on ${g.replayBy || host(g.replay)}${/nfhsnetwork/.test(g.replay) ? " (subscription)" : ""}`, url: g.replay }] : []),
       ...(g.sources || []),
       ...(g.result || g.cancelled || awaiting(g) ? [] : [{ label: "Watch live on Hudl", url: T.links.hudl }])
     ];
@@ -492,7 +492,7 @@
       $("#videos").innerHTML = all.filter((v) => active === "All" || (active === "Full games" ? v.full : !v.full && v.season === +active)).map((v) => `
         <a class="card lift video" href="${v.url || T.links.hudlVideo}" target="_blank" rel="noopener">
           <div class="thumb"><img src="${LOGO}" alt=""><span class="yr">${v.season}</span><span class="play"></span><span class="len">${v.len}</span></div>
-          <div class="cap-txt"><h3>${esc(v.title)}</h3><span>${esc(v.sub)} · Watch on ${esc(v.by || host(v.url))} <span aria-hidden="true">↗</span></span></div>
+          <div class="cap-txt"><h3>${esc(v.title)}</h3><span>${esc(v.sub)} · Watch on ${esc(v.by || host(v.url))}${/nfhsnetwork/.test(v.url || "") ? " (subscription)" : ""} <span aria-hidden="true">↗</span></span></div>
         </a>`).join("");
     };
     $("#video-filters").addEventListener("click", (e) => {

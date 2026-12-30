@@ -96,6 +96,7 @@
      the game is over, unless replay: (and replayBy:) points somewhere else. */
   const host = (url) => (/youtu/.test(url || "") ? "YouTube" : /nfhsnetwork/.test(url || "") ? "NFHS Network" : /hudl/.test(url || "") ? "Hudl" : "the stream page");
   const watchBy = (g) => g.watchBy || host(g.watch);
+  const paid = (url) => /nfhsnetwork/.test(url || "");   // Hudl and YouTube are free to watch; the NFHS Network needs a subscription
   const isOver = (g) => !!(g.result || g.place);
   const streams = (g) => !!g.watch && !g.cancelled && !isOver(g);
   /* a hockey or basketball game is done about two hours after it starts, a meet about three: from then until its score
@@ -393,12 +394,12 @@
     /* the stream (or, once it's over, the replay) gets a button of its own, as on the fall sites */
     const rp = replayOf(g), clip = clipOf(g);
     if (streams(g)) {
-      const note = g.watchNote || `The stream opens a few minutes before the start.${/nfhsnetwork/.test(g.watch) ? " The NFHS Network needs a subscription." : ""}`;
+      const note = g.watchNote || `The stream opens a few minutes before the start. ${paid(g.watch) ? "The NFHS Network needs a subscription." : "It's free to watch."}`;
       body += `<h4>Watch</h4><p class="watch-row"><a class="btn btn-watch" href="${esc(g.watch)}" target="_blank" rel="noopener"><span aria-hidden="true">▶</span> ${watchVerb(g)} on ${esc(watchBy(g))}</a><small>${esc(note)}</small></p>`;
     }
     else if ((rp || clip) && !g.cancelled) body += `<h4>Watch</h4><p class="watch-row">${[
-      rp && `<a class="btn btn-watch" href="${esc(rp.url)}" target="_blank" rel="noopener"><span aria-hidden="true">▶</span> Full replay on ${esc(rp.by)}</a>`,
-      clip && `<a class="btn btn-watch" href="${esc(clip.url)}" target="_blank" rel="noopener"><span aria-hidden="true">▶</span> Highlights on ${esc(clip.by)}</a>`].filter(Boolean).join(" ")}</p>`;
+      rp && `<a class="btn btn-watch" href="${esc(rp.url)}" target="_blank" rel="noopener"><span aria-hidden="true">▶</span> Full replay on ${esc(rp.by)}${paid(rp.url) ? " (subscription)" : ""}</a>`,
+      clip && `<a class="btn btn-watch" href="${esc(clip.url)}" target="_blank" rel="noopener"><span aria-hidden="true">▶</span> Highlights on ${esc(clip.by)}</a>`].filter(Boolean).sort((a, b) => paid(a) - paid(b)).join(" ")}</p>`;   // the free one first
     /* tickets: { label, note, url } on a game that sells them */
     if (g.tickets && !isOver(g) && !g.cancelled) body += `<h4>Tickets</h4><p class="watch-row"><a class="btn btn-watch" href="${esc(g.tickets.url)}" target="_blank" rel="noopener">${esc(g.tickets.label || "Buy tickets")}</a>${g.tickets.note ? `<small>${esc(g.tickets.note)}</small>` : ""}</p>`;
     if (g.field?.length) body += `<h4>The Field</h4><div class="srcs">${g.field.map((n) => `<span class="tag">${esc(n)}</span>`).join("")}</div>`;
@@ -516,7 +517,7 @@
         <div class="btn-row">
           ${watchBtn(todayStream)}
           <button class="btn ${todayStream ? "btn-ghost" : "btn-primary"}" data-game="${prev.id}">${todayStream ? `Last ${S.game} recap` : `${cap(S.game)} recap`}</button>
-          ${todayStream ? "" : replayOf(prev) ? `<a class="btn btn-ghost" href="${esc(replayOf(prev).url)}" target="_blank" rel="noopener"><span aria-hidden="true">▶</span> Replay</a>` : clipOf(prev) ? `<a class="btn btn-ghost" href="${esc(clipOf(prev).url)}" target="_blank" rel="noopener"><span aria-hidden="true">▶</span> Highlights</a>` : `<a class="btn btn-ghost" href="#schedule">Full schedule</a>`}
+          ${todayStream ? "" : replayOf(prev) && !(clipOf(prev) && paid(replayOf(prev).url)) ? `<a class="btn btn-ghost" href="${esc(replayOf(prev).url)}" target="_blank" rel="noopener"><span aria-hidden="true">▶</span> Replay</a>` : clipOf(prev) ? `<a class="btn btn-ghost" href="${esc(clipOf(prev).url)}" target="_blank" rel="noopener"><span aria-hidden="true">▶</span> Highlights</a>` : `<a class="btn btn-ghost" href="#schedule">Full schedule</a>`}
         </div>`;
       /* a result posted before its score shows W / L in place of the points */
       const mark = (r) => ({ W: "W", L: "L", T: "T" }[r] || "");
@@ -1116,7 +1117,7 @@
         const when = `${dayOf(g, dateShort)}${g.result ? ` · ${outcome[g.result]} ${scoreOf(g)}`.trimEnd() : ""}`;
         return [
           replayOf(g) && { ...card, len: "Replay", ...replayOf(g), sub: `${g.scrimmage ? "Scrimmage" : `Full ${S.game}`} replay · ${when}` },
-          clipOf(g) && { ...card, len: "Highlights", ...clipOf(g), sub: when }].filter(Boolean);
+          clipOf(g) && { ...card, len: "Highlights", ...clipOf(g), sub: when }].filter(Boolean).sort((a, b) => paid(a.url) - paid(b.url));   // the free one first
       }),
       ...(T.videos || [])
     ];
@@ -1124,17 +1125,17 @@
       <section class="block" id="watch-live"><div class="wrap">
         <div class="section-head"><h2>Watch Live</h2></div>
         <p class="sub">${esc(T.watchNote || `Upcoming ${S.games} streamed live. Each button opens that ${S.game}'s own stream page.`)}</p>
-        <div class="grid g3" id="streams">${ahead.slice(0, 6).map((g) => `
+        <div class="grid g3" id="streams">${ahead.map((g) => `
           <a class="card lift news stream ${onNow(g) ? "on" : ""}" href="${esc(g.watch)}" target="_blank" rel="noopener">
             <span class="when">${onNow(g) ? `<i class="dot-live"></i>Live now` : esc([dayOf(g, dateShort), startOf(g)].filter(Boolean).join(" · "))}</span>
             <h3>${multi(g) ? esc(who(g)) : `${vs(g)} ${esc(g.opponent)}`}</h3>
             <p>${esc([COMPETE ? "" : g.home ? "Home" : "Away", kind(g), g.site].filter(Boolean).join(" · "))}</p>
-            <span class="go"><span aria-hidden="true">▶</span> Watch on ${esc(watchBy(g))} <span aria-hidden="true">↗</span></span>
+            <span class="go"><span aria-hidden="true">▶</span> Watch ${paid(g.watch) ? "" : "free "}on ${esc(watchBy(g))}${paid(g.watch) ? " (subscription)" : ""} <span aria-hidden="true">↗</span></span>
           </a>`).join("")}</div>
       </div></section>
       <section class="block" id="game-film"><div class="wrap">
         <div class="section-head"><h2>Highlights</h2></div>
-        <p class="sub">Full-${esc(S.game)} replays and highlights. Each card opens the video where it lives; NFHS Network replays need a subscription.</p>
+        <p class="sub">Full-${esc(S.game)} replays and highlights. Each card opens the video where it lives. Hudl and YouTube are free; the NFHS Network needs a subscription.</p>
         <div class="filters" id="video-filters"></div>
         <div class="grid g3" id="videos"></div>
       </div></section>`;
@@ -1154,7 +1155,7 @@
         $("#videos").innerHTML = film.filter((v) => active === "All" || v.season === active).map((v) => `
           <a class="card lift video" href="${esc(v.url)}" target="_blank" rel="noopener">
             <div class="thumb"><img src="${LOGO}" alt=""><span class="yr">${esc(v.season)}</span><span class="play"></span><span class="len">${esc(v.len || "Video")}</span></div>
-            <div class="cap-txt"><h3>${esc(v.title)}</h3><span>${esc(v.sub || "")} · Watch on ${esc(v.by || host(v.url))} <span aria-hidden="true">↗</span></span></div>
+            <div class="cap-txt"><h3>${esc(v.title)}</h3><span>${esc(v.sub || "")} · Watch on ${esc(v.by || host(v.url))}${paid(v.url) ? " (subscription)" : ""} <span aria-hidden="true">↗</span></span></div>
           </a>`).join("");
       };
       $("#video-filters").addEventListener("click", (e) => {

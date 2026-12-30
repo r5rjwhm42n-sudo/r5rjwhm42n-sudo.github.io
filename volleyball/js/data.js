@@ -157,7 +157,7 @@ const SCHEDULE = [
     notes: ["Season opener and Sarah Griffin's first match as head coach"],
     sources: [
       { label: "MaxPreps box score", url: MP + "barnstable-hyannis-vs-danvers/9-7-2026/?c=fa299626-1812-472e-871b-a1cf2d75c92c" },
-      { label: "Full-match replay on Hudl", url: HUDL_TEAM + "/watch?b=QnJvYWRjYXN0NDM4NTc2Mw%3D%3D" }
+      { label: "Full-match replay on Hudl", url: "https://fan.hudl.com/usa/ma/hyannis/organization/17746/barnstable-high-school/team/55091/girls-varsity-volleyball/watch?b=QnJvYWRjYXN0NDM1OTE4OA%3D%3D" }
     ] },
 
   { id: 2, date: "2026-09-09T17:15", opponent: "Triton", mascot: "Vikings", home: false, league: false, site: "Triton Regional HS, Byfield",
@@ -203,7 +203,7 @@ const SCHEDULE = [
     notes: ["Home opener"],
     sources: [
       { label: "MaxPreps box score", url: MP + "danvers-vs-gloucester/9-10-2026/?c=dbb2c681-c9c7-483a-9298-6db1d01abb5a" },
-      { label: "Match replay on NFHS Network", url: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gameeab0e6382" }
+      { label: "Match replay on the NFHS Network (subscription)", url: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gameeab0e6382" }
     ] },
 
   { id: 4, date: "2026-09-14T17:30", opponent: "Marblehead", mascot: "Magicians", home: false, league: true, site: "Marblehead High School",
@@ -269,7 +269,7 @@ const SCHEDULE = [
     sources: [
       { label: "Salem News roundup, Sept. 17", url: null },
       { label: "MaxPreps box score", url: MP + "danvers-vs-gloucester/9-17-2026/?c=93e0a4f3-4e4f-45ee-8989-46f72289a29b" },
-      { label: "Match replay on NFHS Network", url: "https://www.nfhsnetwork.com/events/gloucester-high-school-gloucester-ma/gamb3db8b3998" }
+      { label: "Match replay on the NFHS Network (subscription)", url: "https://www.nfhsnetwork.com/events/gloucester-high-school-gloucester-ma/gamb3db8b3998" }
     ] },
 
   { id: 7, date: "2026-09-23T17:15", opponent: "Beverly", mascot: "Panthers", home: true, league: true, site: HOME,
@@ -290,7 +290,7 @@ const SCHEDULE = [
     sources: [
       { label: "Salem News roundup, Sept. 23", url: null },
       { label: "MaxPreps box score", url: MP + "beverly-vs-danvers/9-23-2026/?c=15a06c0b-ee40-4541-972a-4bbff2df95b3" },
-      { label: "Match replay on NFHS Network", url: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gam1123b82d64" }
+      { label: "Match replay on the NFHS Network (subscription)", url: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gam1123b82d64" }
     ] },
 
   { id: 8, date: "2026-09-25T17:30", opponent: "Peabody", mascot: "Tanners", home: false, league: true, site: "Peabody Veterans Memorial HS",
@@ -310,7 +310,7 @@ const SCHEDULE = [
     notes: [],
     sources: [
       { label: "MaxPreps box score", url: MP + "danvers-vs-peabody-veterans-memorial/9-25-2026/?c=c2fb8032-37cb-47cb-899a-c0701c7e0b3c" },
-      { label: "Full-match replay on Hudl", url: HUDL_TEAM + "/watch?b=QnJvYWRjYXN0NDM4Mjg5Nw%3D%3D" }
+      { label: "Full-match replay on Hudl", url: "https://fan.hudl.com/usa/ma/peabody/organization/31344/peabody-veterans-high-school/team/667969/girls-varsity-volleyball/watch?b=QnJvYWRjYXN0NDM2MTg0NA%3D%3D" }
     ] },
 
   { id: 9, date: "2026-09-28T17:30", opponent: "Saugus", mascot: "Sachems", home: false, league: true, site: "Saugus Middle High School",
@@ -602,7 +602,7 @@ const SCHEDULE = [
     sources: [
       { label: "MIAA Division 3 bracket", url: "https://www.miaa.net/miaa-fall-volleyball-2026-division-3-state-tournament" },
       { label: "MaxPreps box score", url: MP + "danvers-vs-notre-dame-academy-worcester/11-5-2026/?c=00aaf372-4c6f-480a-b090-e565412ff317" },
-      { label: "Match replay on NFHS Network", url: "https://www.nfhsnetwork.com/events/notre-dame-academy-worcester-worcester-ma/gam2b29c4f396" }
+      { label: "Match replay on the NFHS Network (subscription)", url: "https://www.nfhsnetwork.com/events/notre-dame-academy-worcester-worcester-ma/gam2b29c4f396" }
     ] }
 ];
 
@@ -792,20 +792,21 @@ const RECORDS = {
    Example: { src: "photos/beverly-01.jpg", caption: "Lindeman attacks vs. Beverly" }
    --------------------------------------------------------------------- */
 const HL = HUDL_TEAM + "/watch?ot=TEAM&oi=752824&hr=";   // highlight / recap videos
-const RP = HUDL_TEAM + "/watch?b=";                        // full-match livestream replays
+const HL_2019 = "https://fan.hudl.com/usa/ma/danvers/organization/17204/danvers-high-school/team/290932/girls-varsity-volleyball/watch?ot=TEAM&oi=290932&hr=";   // the 2019 team has its own Hudl page
+/* A full-match replay on Hudl: link the host school's own page. Hudl hides the visitors' copy once the match is over. */
 /* DCAT (Danvers Community Access Television) full games on YouTube: free to watch */
 const DCAT = "https://www.youtube.com/watch?v=";
 const VIDEOS = [
   { title: "Danvers at Notre Dame Academy", sub: "MIAA Round of 32 Replay · Nov. 5", season: 2026, len: "Replay", url: "https://www.nfhsnetwork.com/events/notre-dame-academy-worcester-worcester-ma/gam2b29c4f396" },
   { title: "Danvers at Beverly", sub: "Full-Match Replay · Oct. 19", season: 2026, len: "Replay", by: "BevCam (YouTube)", url: "https://www.youtube.com/watch?v=f7tc1weMt7c" },
   { title: "Danvers at Saugus", sub: "Full-Match Replay · Sept. 28", season: 2026, len: "Replay", by: "Saugus TV (YouTube)", url: "https://www.youtube.com/watch?v=XY-vEy-If4U" },
-  { title: "Danvers at Peabody", sub: "Full-Match Replay · Sept. 25", season: 2026, len: "Replay", url: RP + "QnJvYWRjYXN0NDM4Mjg5Nw%3D%3D" },
+  { title: "Danvers at Peabody", sub: "Full-Match Replay · Sept. 25", season: 2026, len: "Replay", url: "https://fan.hudl.com/usa/ma/peabody/organization/31344/peabody-veterans-high-school/team/667969/girls-varsity-volleyball/watch?b=QnJvYWRjYXN0NDM2MTg0NA%3D%3D" },
   { title: "Danvers vs. Beverly", sub: "Full-Match Replay · Sept. 23", season: 2026, len: "Replay", url: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gam1123b82d64" },
   { title: "Danvers at Gloucester", sub: "Full-Match Replay · Sept. 17", season: 2026, len: "Replay", url: "https://www.nfhsnetwork.com/events/gloucester-high-school-gloucester-ma/gamb3db8b3998" },
   { title: "Danvers vs. Gloucester", sub: "Full-Match Replay · Sept. 10", season: 2026, len: "Replay", url: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gameeab0e6382" },
   { title: "Danvers at Triton", sub: "Full-Match Replay · Sept. 9", season: 2026, len: "Replay", by: "Triton Volleyball Boosters (YouTube)", url: "https://www.youtube.com/watch?v=obZrI-Fztos" },
   { title: "Danvers at Triton", sub: "Match Recap · Sept. 9", season: 2026, len: "2:02", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YWEyNTMzZDRkM2JhOGM1YzdhZTVhZjM%3D" },
-  { title: "Danvers at Barnstable", sub: "Full-Match Replay · Sept. 7", season: 2026, len: "Replay", url: RP + "QnJvYWRjYXN0NDM4NTc2Mw%3D%3D" },
+  { title: "Danvers at Barnstable", sub: "Full-Match Replay · Sept. 7", season: 2026, len: "Replay", url: "https://fan.hudl.com/usa/ma/hyannis/organization/17746/barnstable-high-school/team/55091/girls-varsity-volleyball/watch?b=QnJvYWRjYXN0NDM1OTE4OA%3D%3D" },
   { title: "Danvers vs. Bishop Fenwick", sub: "Highlights · Oct. 24", season: 2025, len: "1:38", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2OTA3YmFmZGQxMGExMTA5MGJhNGNmNjU%3D" },
   { title: "Danvers vs. Marblehead", sub: "Highlights · Oct. 21", season: 2025, len: "1:38", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2OTAxZWM3MmRlNDkwYjQwZWMyYWViZjk%3D" },
   { title: "Danvers vs. Andover", sub: "Highlights · Oct. 9", season: 2025, len: "1:38", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2OTAxMmI1YzQ0NmNmYWQ2ZjA0Y2FiMDU%3D" },
@@ -824,12 +825,41 @@ const VIDEOS = [
   { title: "Danvers vs. Masconomet", sub: "Highlights · Oct. 16", season: 2024, len: "1:38", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NzEwZTcwZGI4MGMyYzFhZjdiY2EzYzY%3D" },
   { title: "Danvers vs. Beverly", sub: "Highlights · Oct. 7", season: 2024, len: "1:38", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NzIzM2I2NjNlNmQwMWYyYzI4YWZjZjY%3D" },
   { title: "Danvers vs. Saugus", sub: "Highlights · Sept. 6", season: 2024, len: "1:38", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NzI1ZmRmMWI2NmNjNDBmNzkyODkzMjk%3D" },
+  { title: "Danvers at Reading", sub: "Highlights · Oct. 9", season: 2024, len: "1:38", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NzA3ZDdlM2MxMTdjYjYwMjYyZGVkZTY%3D" },
+  { title: "Danvers vs. Dennis-Yarmouth", sub: "Highlights · Oct. 4", season: 2024, len: "1:38", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NzEwOWNhYjM0MzY1MjRlNTRmZDVkZGE%3D" },
+  { title: "Danvers vs. Peabody", sub: "Highlights · Oct. 1", season: 2024, len: "1:38", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NmZkOTRkMmU0MzkyMDgzZTBiNjIyZmE%3D" },
+  { title: "Danvers vs. Swampscott", sub: "Highlights · Sept. 27", season: 2024, len: "1:38", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NmZhMTg4NWM0NDgxYmJkMDIwYTEyZTQ%3D" },
+  { title: "Danvers at Marblehead", sub: "Highlights · Sept. 26", season: 2024, len: "1:38", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NmY3MjFjMmU0NjVlYzEwMzkyOGIwNTk%3D" },
+  { title: "Danvers at Dennis-Yarmouth", sub: "Highlights · Sept. 23", season: 2024, len: "1:35", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NmYyYzhlNDQxNjgzNjY5ZTIwN2IzY2Q%3D" },
+  { title: "Danvers vs. Masconomet", sub: "Highlights · Sept. 18", season: 2024, len: "1:38", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NmVkZWFiZWRlNjkyYTc2ZDU1N2IzMDQ%3D" },
+  { title: "Danvers vs. Salem", sub: "Highlights · Sept. 12", season: 2024, len: "1:38", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NmVjZGZiNzIzNzZiM2ZiY2VjMjE3NmI%3D" },
+  { title: "Danvers vs. Beverly", sub: "Highlights · Sept. 10", season: 2024, len: "1:38", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NmU5NjBlNmQ4NmUyZDgwMzU1YWE5ZTk%3D" },
+  { title: "Danvers at Peabody", sub: "Highlights · Sept. 4", season: 2024, len: "1:35", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NmRmYjg5YWYxMDg5OTk2YjcyMWVkNjM%3D" },
+  { title: "Danvers at Barnstable", sub: "Highlights · Sept. 2", season: 2024, len: "1:38", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NmVhMTQ5MzQ1M2Q5YjI5ZGU2M2Y5ZGU%3D" },
   { title: "Danvers vs. Marblehead", sub: "Full-Match Replay · Oct. 22, 2024", season: 2024, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "XEQV6UAWbEk" },
   { title: "Danvers at Beverly", sub: "Full-Match Replay · Oct. 7, 2024", season: 2024, len: "Replay", by: "BevCam (YouTube)", url: "https://www.youtube.com/watch?v=6xxHE7WBB9c" },
   { title: "Danvers vs. Peabody", sub: "Full-Match Replay · Oct. 1, 2024", season: 2024, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "AKjdsqQObZI" },
   { title: "Danvers vs. Beverly", sub: "Full-Match Replay · Sept. 10, 2024", season: 2024, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "ukkzzYcQaDY" },
   { title: "Danvers at Saugus", sub: "Full-Match Replay · Sept. 6, 2024", season: 2024, len: "Replay", by: "Saugus TV (YouTube)", url: "https://www.youtube.com/watch?v=WAH7kEt26yA" },
   { title: "Danvers vs. Barnstable", sub: "Full-Match Replay · Sept. 3, 2024", season: 2024, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "M0KnZKQ6BVI" },
+  { title: "Danvers vs. Arlington Catholic", sub: "Tournament Highlights · Nov. 3", season: 2023, len: "1:38", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NTQ3MmY1NTM4NjM2ZjBmN2MzNDFiY2I%3D" },
+  { title: "Danvers vs. Reading", sub: "Highlights · Oct. 27", season: 2023, len: "1:38", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NTNkZmMzY2MxMWEyNDBiZDgyMzIyZDM%3D" },
+  { title: "Danvers at Wakefield", sub: "Highlights · Oct. 26", season: 2023, len: "1:38", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NTNjM2Q1YTJhYjEwNzBhODgzYTk3Njg%3D" },
+  { title: "Danvers vs. Marblehead", sub: "Highlights · Oct. 24", season: 2023, len: "1:38", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NTM5ODU5NzE2MDBiYzBhOTBiZmE0YWE%3D" },
+  { title: "Danvers vs. Peabody", sub: "Highlights · Oct. 18", season: 2023, len: "1:38", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NTM1ZGY2Yjk2NzYwNjA5MjQwY2Y2ZmM%3D" },
+  { title: "Danvers vs. Winthrop", sub: "Highlights · Oct. 17", season: 2023, len: "1:38", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NTM1YTJjMjM4NmU0YzA5OGM5OThlNTc%3D" },
+  { title: "Danvers at Marblehead", sub: "Highlights · Oct. 13", season: 2023, len: "1:38", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NTJiYTRjYzNkZjViODA5YjA5ZjJmOGM%3D" },
+  { title: "Danvers vs. Beverly", sub: "Highlights · Oct. 11", season: 2023, len: "1:38", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NTJmMjM1MDBjNTQwNzA5ODQ0ZDBkZDU%3D" },
+  { title: "Danvers at Arlington Catholic", sub: "Highlights · Oct. 6", season: 2023, len: "1:38", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NTIxMmQ3OGQ0NWViNjA3NzhhMWZhYzg%3D" },
+  { title: "Danvers at Swampscott", sub: "Highlights · Oct. 4", season: 2023, len: "1:38", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NTIwZGRlZTIzNDdhMDA2MmMzOTE4ZTY%3D" },
+  { title: "Danvers at Masconomet", sub: "Highlights · Oct. 2", season: 2023, len: "1:38", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NTFlZWI5MWE2ODFiMTA4MGM2M2E4OTA%3D" },
+  { title: "Danvers vs. Saugus", sub: "Highlights · Sept. 26", season: 2023, len: "1:38", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NTE3MDMxMWMxMjRkMzA3ODRmZDBhM2I%3D" },
+  { title: "Danvers at Dennis-Yarmouth", sub: "Highlights · Sept. 25", season: 2023, len: "1:38", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NTE2ZmZjMmI1MzRkMzAwZTRkZGVkOTk%3D" },
+  { title: "Danvers at Billerica", sub: "Highlights · Sept. 22", season: 2023, len: "1:38", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NTBmODgxZGU5ODU4MTBhMGM4YTk1Zjg%3D" },
+  { title: "Danvers at Peabody", sub: "Highlights · Sept. 20", season: 2023, len: "1:38", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NTBjMzE4NWIwMjI5NjBiNDQ0NjZiMTI%3D" },
+  { title: "Danvers at Salem", sub: "Highlights · Sept. 14", season: 2023, len: "1:38", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NTBjY2U0MGJlZTExMjA5YjA5YWIyODk%3D" },
+  { title: "Danvers vs. Dennis-Yarmouth", sub: "Highlights · Sept. 11", season: 2023, len: "1:38", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NTAwYjYyNmRhNWJhYTA2YTg4MGM0Yjk%3D" },
+  { title: "Danvers at Andover", sub: "Highlights · Sept. 7", season: 2023, len: "1:38", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NGZhOTQxZDM0NDkzNTA2NDg2N2MzNGY%3D" },
   { title: "Danvers vs. Reading", sub: "Full-Match Replay · Oct. 27, 2023", season: 2023, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "TEQ8Dy52jOE" },
   { title: "Danvers vs. Peabody", sub: "Full-Match Replay · Oct. 18, 2023", season: 2023, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "4RQu99dXK-U" },
   { title: "Danvers vs. Saugus", sub: "Full-Match Replay · Sept. 26, 2023", season: 2023, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "pWZq5b0UA6s" },
@@ -850,6 +880,9 @@ const VIDEOS = [
   { title: "Danvers vs. Beverly", sub: "Full-Match Replay · March 16, 2021", season: 2020, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "9gkBufBnAaI" },
   { title: "Danvers at Saugus", sub: "Full-Match Replay · March 11, 2021", season: 2020, len: "Replay", by: "Saugus TV (YouTube)", url: "https://www.youtube.com/watch?v=7gnhcz6f348" },
   { title: "Danvers at Masconomet", sub: "Full-Match Replay · March 4, 2021", season: 2020, len: "Replay", by: "Masconomet Athletics (YouTube)", url: "https://www.youtube.com/watch?v=j3m_mdlgSEU" },
+  { title: "Danvers vs. Lynnfield", sub: "Tournament Highlights · Nov. 9", season: 2019, len: "1:38", url: HL_2019 + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk1ZTU1NmU4MTMyZGNiMjA5MGM4NDJjMmM%3D" },
+  { title: "Danvers vs. Bedford", sub: "Tournament Highlights · Nov. 7", season: 2019, len: "1:36", url: HL_2019 + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk1ZTU1OGU2ODVjYTk4ZjBjMTA3ZWI3NGU%3D" },
+  { title: "Danvers at Marblehead", sub: "Highlights · Oct. 17", season: 2019, len: "1:38", url: HL_2019 + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk1ZTU2OTZkYzk2NzY2ZDBkNDgzYTBhNmE%3D" },
   { title: "Danvers vs. Canton", sub: "Full-Match Replay · Nov. 16, 2019", season: 2019, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "i-wVBvfJaCM" },
   { title: "Danvers vs. Dennis-Yarmouth", sub: "Full-Match Replay · Nov. 13, 2019", season: 2019, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "qfXuv60ZRM0" },
   { title: "Danvers vs. Lynnfield", sub: "Full-Match Replay · Nov. 9, 2019", season: 2019, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "iUukl5mZVxs" },

@@ -504,7 +504,7 @@ const SCHEDULE = [
       { label: "Boston Globe box score", url: "https://www.bostonglobe.com/sports/high-schools/story/?season=202627&sport=football&id=20261126-1-danvers-gloucester" },
       { label: "Boston Globe Thanksgiving live blog", url: "https://www.bostonglobe.com/2026/11/26/sports/massachusetts-thanksgiving-football-live-scores/" },
       { label: "Full-game replay on Cape Ann LIVE! (YouTube)", url: "https://www.youtube.com/watch?v=-5I3Yt7j_xY" },
-      { label: "Full-game stream on NFHS Network", url: "https://www.nfhsnetwork.com/events/gloucester-high-school-gloucester-ma/gam6c9d84ba83" }
+      { label: "Full-game stream on the NFHS Network (subscription)", url: "https://www.nfhsnetwork.com/events/gloucester-high-school-gloucester-ma/gam6c9d84ba83" }
     ] }
 ];
 
@@ -966,6 +966,9 @@ const VIDEOS = [
   { title: "Danvers vs. Winthrop", sub: "Full-Game Replay · Sept. 29, 2023", season: 2023, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "IL6kgRBSaqc" },
   { title: "Danvers vs. Reading", sub: "Full-Game Replay · Sept. 22, 2023", season: 2023, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "L0lOU1APmZc" },
   { title: "Danvers at Tewksbury", sub: "Full-Game Replay · Sept. 8, 2023", season: 2023, len: "Replay", by: "TewksburyTV (YouTube)", url: "https://www.youtube.com/watch?v=TOqGTqfdBWU" },
+  { title: "Danvers vs. Marblehead", sub: "Game Recap · Oct. 28, 2022", season: 2022, len: "1:10", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NTM3ZjlkYzY2NTYwZTE1ODhiZWE3YjA%3D" },
+  { title: "Danvers at Reading", sub: "Game Recap · Sept. 23, 2022", season: 2022, len: "1:49", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2MzJmM2ViODlhOTFiMDA1MjgyMzM0MTc%3D" },
+  { title: "Danvers vs. Haverhill", sub: "Game Recap · Sept. 15, 2022", season: 2022, len: "1:25", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2MzI1NDg0MjkwZWVkMDA4YTQ3NGY5NmI%3D" },
   { title: "Danvers at Gloucester", sub: "Full-Game Replay · Nov. 24, 2022", season: 2022, len: "Replay", by: "Cape Ann LIVE! (YouTube)", url: "https://www.youtube.com/watch?v=CLrg1KLvGm8" },
   { title: "Danvers vs. Salem", sub: "Full-Game Replay · Nov. 10, 2022", season: 2022, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "6vm7-8bKCI8" },
   { title: "Danvers vs. Marblehead", sub: "Full-Game Replay · Oct. 28, 2022", season: 2022, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "YiJl9yDYQHE" },
@@ -974,6 +977,14 @@ const VIDEOS = [
   { title: "Danvers at Reading", sub: "Full-Game Replay · Sept. 23, 2022", season: 2022, len: "Replay", by: "RCTV (YouTube)", url: "https://www.youtube.com/watch?v=0FsLSnxw3hQ" },
   { title: "Danvers vs. Haverhill", sub: "Full-Game Replay · Sept. 15, 2022", season: 2022, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "p4twkUDFp7A" },
   { title: "Danvers vs. Tewksbury", sub: "Full-Game Replay · Sept. 9, 2022", season: 2022, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "M2jk8UREX2U" },
+  { title: "Danvers vs. Gloucester", sub: "Thanksgiving Recap · Nov. 25, 2021", season: 2021, len: "2:14", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2MWE1YzdkNzIzNDc1MTA2NTg0Mzg1M2E%3D" },
+  { title: "Danvers at Duxbury", sub: "Playoff Recap · Nov. 12, 2021", season: 2021, len: "2:09", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2MTkxZjdiZTY2NTYyZTA4YmNmYTJiNjM%3D" },
+  { title: "Danvers vs. Wayland", sub: "Playoff Recap · Nov. 5, 2021", season: 2021, len: "2:07", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2MTg3NThlM2MxMWE1OTA5NTQ0MjExNmY%3D" },
+  { title: "Danvers at Marblehead", sub: "Game Recap · Oct. 29, 2021", season: 2021, len: "1:11", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2MTdkYmY1NGFiOTI3MjA5MTA2ODU4OGI%3D" },
+  { title: "Danvers at Swampscott", sub: "Game Recap · Oct. 15, 2021", season: 2021, len: "1:48", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2MTcxYWQ3NjA0MWQ4YzA1MjBiOGMwNjk%3D" },
+  { title: "Danvers at Beverly", sub: "Game Recap · Oct. 8, 2021", season: 2021, len: "1:42", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2MTY0YmEzMzY4OTAxMTA1YjQzMjA2NmY%3D" },
+  { title: "Danvers vs. Reading", sub: "Game Recap · Sept. 24, 2021", season: 2021, len: "1:58", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2MTUxMDZkNWU5N2FiZDA1MmNmODg3NzU%3D" },
+  { title: "Danvers at Tewksbury", sub: "Game Recap · Sept. 11, 2021", season: 2021, len: "1:40", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2MTNkYTJmZjJhYTZhOTA2Njg1YTZlZGI%3D" },
   { title: "Danvers vs. Gloucester", sub: "Full-Game Replay · Nov. 25, 2021", season: 2021, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "gNODVzQzCBk" },
   { title: "Danvers vs. Gloucester", sub: "Full-Game Replay · Nov. 25, 2021", season: 2021, len: "Replay", by: "Cape Ann LIVE! (YouTube)", url: "https://www.youtube.com/watch?v=EyMEe4-S-A0" },
   { title: "Danvers vs. Wayland", sub: "Full-Game Replay · Nov. 5, 2021", season: 2021, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "-XDvw604a88" },
@@ -984,11 +995,15 @@ const VIDEOS = [
   { title: "Danvers vs. Winthrop", sub: "Full-Game Replay · Oct. 1, 2021", season: 2021, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "kwkCHbHHBJY" },
   { title: "Danvers vs. Reading", sub: "Full-Game Replay · Sept. 24, 2021", season: 2021, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "3biRSf3VeTU" },
   { title: "Danvers at Tewksbury", sub: "Full-Game Replay · Sept. 11, 2021", season: 2021, len: "Replay", by: "TewksburyTV (YouTube)", url: "https://www.youtube.com/watch?v=V6JG8J5N1mA" },
+  { title: "Danvers vs. Gloucester", sub: "Game Recap · April 23, 2021", season: 2020, len: "1:07", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2MDg2YTM2YjQyMDc3MTA1OTAyZjRmODM%3D" },
+  { title: "Danvers vs. Beverly", sub: "Game Recap · March 26, 2021", season: 2020, len: "5:32", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2MDVlYTc3YjNkZWI0NDBjZjQwMDRlZWY%3D" },
   { title: "Danvers vs. Gloucester", sub: "Full-Game Replay · April 23, 2021", season: 2020, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "0qiALZe2Pog" },
   { title: "Danvers vs. Marblehead", sub: "Full-Game Replay · April 9, 2021", season: 2020, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "ehGQ3GL8dEo" },
   { title: "Danvers at Peabody", sub: "Full-Game Replay · April 1, 2021", season: 2020, len: "Replay", by: "Peabody TV (YouTube)", url: "https://www.youtube.com/watch?v=hglw3yTPhQg" },
   { title: "Danvers vs. Beverly", sub: "Full-Game Replay · March 26, 2021", season: 2020, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "4SYquRKDJZY" },
   { title: "Danvers at Beverly", sub: "Full-Game Replay · March 20, 2021", season: 2020, len: "Replay", by: "BevCam (YouTube)", url: "https://www.youtube.com/watch?v=lw0tdjn4TSQ" },
+  { title: "Danvers vs. Belmont", sub: "Game Recap", season: 2019, len: "2:14", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk1ZTkxMzJlMjhjZDNkNzBlODQ4NDAzNjc%3D" },
+  { title: "Danvers vs. Lynn Classical", sub: "Game Recap", season: 2019, len: "2:24", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk1ZGIwYzA2NDAyYmM5MzBjN2NlODJiZGU%3D" },
   { title: "Danvers at Gloucester", sub: "Full-Game Replay · Nov. 28, 2019", season: 2019, len: "Replay", by: "Cape Ann LIVE! (YouTube)", url: "https://www.youtube.com/watch?v=5G557Xivuvg" },
   { title: "Danvers vs. Winchester", sub: "Full-Game Replay · Nov. 8, 2019", season: 2019, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "hApp3I9QDjA" },
   { title: "Danvers vs. Belmont", sub: "Full-Game Replay · Nov. 2, 2019", season: 2019, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "QLqiOcuw0ps" },
@@ -1006,8 +1021,16 @@ const VIDEOS = [
   { title: "Danvers vs. Peabody", sub: "Full-Game Replay · Sept. 14, 2018", season: 2018, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "VpavKMsZDUc" },
   { title: "Danvers vs. Masconomet", sub: "Full-Game Replay · Sept. 7, 2018", season: 2018, len: "Replay", by: "DCAT (YouTube)", url: DCAT + "E8BfvsBvJcA" },
   { title: "Danvers at Peabody", sub: "Full-Game Replay · Sept. 15, 2017", season: 2017, len: "Replay", by: "Peabody TV (YouTube)", url: "https://www.youtube.com/watch?v=l51hMTCwC6k" },
+  { title: "Danvers vs. Lynn Classical", sub: "Game Recap", season: 2015, len: "1:40", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk1N2MwYjc0ZDBhZmY3YTZlYjRiMmNhZWQ%3D" },
+  { title: "Danvers vs. Winthrop", sub: "Game Recap", season: 2015, len: "1:55", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk1N2MwYjYyMjBhZmY3YTZlYjRiMmNhN2E%3D" },
+  { title: "Danvers vs. Marblehead", sub: "Game Recap", season: 2015, len: "1:44", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk1N2MwYjVkMGRhNTExNDNkNDhmMGYwZmY%3D" },
+  { title: "Danvers vs. Lynn English", sub: "Game Recap", season: 2015, len: "1:48", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk1N2MwYjI4Y2Y2MTcwODExNDA4NTJjMzE%3D" },
+  { title: "Danvers vs. Lynnfield", sub: "Game Recap", season: 2015, len: "1:21", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk1N2MwYjAzZGRhNTBiMDBhNjQ3MWRkM2I%3D" },
+  { title: "2015 Season Highlights", sub: "The Season in One Video", season: 2015, len: "6:31", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk1NzIxYTYwNTA0MWRkYzFiMDAyMTQ5NjA%3D" },
   { title: "Danvers at Peabody", sub: "Full-Game Replay · Oct. 23, 2015", season: 2015, len: "Replay", by: "Peabody TV (YouTube)", url: "https://www.youtube.com/watch?v=_RgGMzK0VEY" },
-  { title: "Danvers at Revere", sub: "Full-Game Replay · Nov. 14, 2014", season: 2014, len: "Replay", by: "RevereTV (YouTube)", url: "https://www.youtube.com/watch?v=t5L7WsR9tC8" }
+  { title: "2014 Season Highlights", sub: "The Season in One Video", season: 2014, len: "7:16", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk1NzIxYTRkZjE5YTUzZTJhMTgyNzRmYWE%3D" },
+  { title: "Danvers at Revere", sub: "Full-Game Replay · Nov. 14, 2014", season: 2014, len: "Replay", by: "RevereTV (YouTube)", url: "https://www.youtube.com/watch?v=t5L7WsR9tC8" },
+  { title: "2013 Season Highlights", sub: "The Season in One Video", season: 2013, len: "11:01", url: HL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk1NzIxYTNlOWU5ODRkNDEzZDRjYmZkMDM%3D" }
 ];
 
 /* Newspaper stories, newest first. Each card opens the story on the paper's own site. */

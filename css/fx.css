@@ -451,3 +451,6 @@ table.records.sb-team td, table.records.sb-team td:last-child { min-width: 0; wh
   table.records:has(td.post) td:nth-child(4), table.records:has(td.post) td:nth-child(5) { white-space: normal; }
   table.records:has(td.post) td.post { min-width: 200px; }
 }
+
+/* the arrow stays on the line it belongs to on a video card */
+.video .cap-txt span span { display: inline; margin: 0; }

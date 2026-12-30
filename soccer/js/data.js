@@ -55,13 +55,11 @@ const MORSE = "Morse Field, Danvers";
 
 const GIRLS_HUDL = HUDL_ORG + "752826/girls-varsity-soccer";
 const GIRLS_WATCH = GIRLS_HUDL + "/watch?ot=TEAM&oi=752826&hr=";
-const GIRLS_REPLAY = GIRLS_HUDL + "/watch?b=";
 const GIRLS_MP = "https://www.maxpreps.com/ma/soccer/girls/match/";
 const X = "https://x.com/GirlsDanvers/status/";   // the team's own posts on X
 
 const BOYS_HUDL = HUDL_ORG + "752825/boys-varsity-soccer";
 const BOYS_WATCH = BOYS_HUDL + "/watch?ot=TEAM&oi=752825&hr=";
-const BOYS_REPLAY = BOYS_HUDL + "/watch?b=";
 const BOYS_MP = "https://www.maxpreps.com/ma/danvers/danvers-falcons/soccer/schedule/";
 
 /* DCAT (Danvers Community Access Television) full games on YouTube: free to watch */
@@ -299,7 +297,7 @@ const TEAMS = {
         ],
         standouts: ["Ali Doucette", "Maddie Hanas", "Maggie Lamar", "Raegan Cassidy", "Kaia Glover"],
         notes: [],
-        replay: GIRLS_REPLAY + "QnJvYWRjYXN0NDQ2MjIyNg%3D%3D",
+        replay: "https://fan.hudl.com/usa/ma/peabody/organization/31344/peabody-veterans-high-school/team/667971/girls-varsity-soccer/watch?b=QnJvYWRjYXN0NDQ1OTI4OA%3D%3D",
         sources: [
           { label: "Salem News roundup, Sept. 28", url: null },
           { label: "Danvers Girls Soccer on X", url: X + "2104697292322115833" },
@@ -725,8 +723,10 @@ const TEAMS = {
       { title: "Danvers vs. Lynnfield", sub: "Game Highlights", season: 2025, len: "1:31", url: GIRLS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2OGY0NzRkNDczMTE5MWIwNDllYzY2ZjE%3D" },
       { title: "Danvers vs. Marblehead", sub: "Game Highlights", season: 2025, len: "0:46", url: GIRLS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2OGY1MTg2NDliMTE3MDdhNmM5YzRkMjI%3D" },
       { title: "Danvers vs. Swampscott", sub: "Game Highlights", season: 2025, len: "1:27", url: GIRLS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2OGY1MjIzMzgzNTY3MjRmMTc3NzhiZmI%3D" },
-      { title: "Danvers vs. Bishop Fenwick", sub: "Game Highlights", season: 2025, len: "1:12", url: null },
-      { title: "Danvers vs. Gloucester", sub: "Game Highlights", season: 2025, len: "1:33", url: null },
+      { title: "Danvers vs. Bishop Fenwick", sub: "Game Highlights", season: 2025, len: "1:12", url: GIRLS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2OGM4ZGMxZTRiMjRhYzZiYTUwZDNmNzM%3D" },
+      { title: "Danvers vs. Gloucester", sub: "Game Highlights", season: 2025, len: "1:33", url: GIRLS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2OGMyNmRiODI4Mjc3MDdlNWMxNTM4YjQ%3D" },
+      { title: "Danvers vs. Beverly", sub: "Game Highlights · Sept. 5, 2025", season: 2025, len: "1:22", url: GIRLS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2OGJkY2U2MWRiMzBmYjQzYzFiZjE0Yjc%3D" },
+      { title: "Danvers at Peabody", sub: "Game Highlights · Sept. 3, 2025", season: 2025, len: "1:39", url: GIRLS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2OGJhMmMzMjM0M2UxN2QyOGFlMDlmNjA%3D" },
       { title: "Danvers vs. Chelsea", sub: "State Tournament Full Game · Nov. 3, 2025", season: 2025, len: "Full game", by: "DCAT (YouTube)", url: DCAT + "LF8-eE2AjlY" },
       { title: "Danvers vs. Andover", sub: "Full Game · Oct. 28, 2025", season: 2025, len: "Full game", by: "DCAT (YouTube)", url: DCAT + "C9OURrIHRzs" },
       { title: "Danvers vs. Bishop Feehan", sub: "Full Game · Oct. 25, 2025", season: 2025, len: "Full game", by: "DCAT (YouTube)", url: DCAT + "r52yFvgPgv8" },
@@ -739,6 +739,23 @@ const TEAMS = {
       { title: "Danvers vs. Gloucester", sub: "Full Game · Sept. 8, 2025", season: 2025, len: "Full game", by: "DCAT (YouTube)", url: DCAT + "BB-lsLTvu3s" },
       { title: "Danvers vs. Beverly", sub: "Full Game · Sept. 5, 2025", season: 2025, len: "Full game", by: "DCAT (YouTube)", url: DCAT + "3bjHnU11iOw" },
       { title: "Danvers at Peabody", sub: "Full Game · Sept. 3, 2025", season: 2025, len: "Full game", by: "Peabody TV (YouTube)", url: "https://www.youtube.com/watch?v=Bmhz9gq0XXw" },
+      { title: "Danvers at Medfield", sub: "Playoff Highlights · Nov. 13, 2024", season: 2024, len: "1:39", url: GIRLS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NzM1ODJkOTJhMzQ2OGY0MGIxNTFlNjU%3D" },
+      { title: "Danvers vs. Dedham", sub: "Playoff Highlights · Nov. 5, 2024", season: 2024, len: "1:02", url: GIRLS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NzJjMGRjOGVhMDBmNmY4M2FlMmIyYTM%3D" },
+      { title: "Danvers vs. Brookline", sub: "Game Highlights · Oct. 26, 2024", season: 2024, len: "1:14", url: GIRLS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NzFmYzM0NDVjNGNhZjJlNmY0NDY1OGU%3D" },
+      { title: "Danvers vs. Andover", sub: "Game Highlights · Oct. 21, 2024", season: 2024, len: "1:34", url: GIRLS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NzE4MTlkODNiMGQ0ZGFhOTIwZTBlNGM%3D" },
+      { title: "Danvers at Marblehead", sub: "Game Highlights · Oct. 16, 2024", season: 2024, len: "1:07", url: GIRLS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NzExZDU5MzA1NjlmOWVhZmVhOGNhMDk%3D" },
+      { title: "Danvers at North Andover", sub: "Game Highlights · Oct. 14, 2024", season: 2024, len: "1:32", url: GIRLS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NzBlM2Q0ZTRjNjIxN2YyNGI0ZjYxZDI%3D" },
+      { title: "Danvers vs. Lynnfield", sub: "Game Highlights · Oct. 12, 2024", season: 2024, len: "1:34", url: GIRLS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NzBjMTQ3ZDg2NGZmMDQxOGMzZjUzZGI%3D" },
+      { title: "Danvers vs. Masconomet", sub: "Game Highlights · Oct. 9, 2024", season: 2024, len: "0:50", url: GIRLS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NzA3YWI5NjhlMTU0NTk2MTAzM2NhOTk%3D" },
+      { title: "Danvers vs. Saugus", sub: "Game Highlights · Oct. 7, 2024", season: 2024, len: "1:30", url: GIRLS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NzA1MDZmYWZhNGE2MmM3ZGYxYWMzOWM%3D" },
+      { title: "Danvers at Bishop Fenwick", sub: "Game Highlights · Oct. 4, 2024", season: 2024, len: "1:20", url: GIRLS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NzAxYzRjZWI5Nzk3MzA4YTU0ZmQ1NGE%3D" },
+      { title: "Danvers at Salem", sub: "Game Highlights · Oct. 2, 2024", season: 2024, len: "1:34", url: GIRLS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NmZmMDViMDdlMTFlNzliZGY0OTMxMzU%3D" },
+      { title: "Danvers vs. Beverly", sub: "Game Highlights · Sept. 30, 2024", season: 2024, len: "1:33", url: GIRLS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NmZjODNhZjM4NjY3NWNkNWZiZmJhODY%3D" },
+      { title: "Danvers at Peabody", sub: "Game Highlights · Sept. 25, 2024", season: 2024, len: "1:32", url: GIRLS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NmY1M2U1MGM2NjAzNjQ5OGU3MjM5NDI%3D" },
+      { title: "Danvers vs. Marblehead", sub: "Game Highlights · Sept. 20, 2024", season: 2024, len: "1:34", url: GIRLS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NmYzYWUwYzNkMTkxOGU3YTViM2NhZWQ%3D" },
+      { title: "Danvers vs. Winthrop", sub: "Game Highlights · Sept. 12, 2024", season: 2024, len: "1:34", url: GIRLS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NmU5MWRjMGRmNWQxMTllOGY0MGRhMDQ%3D" },
+      { title: "Danvers at Beverly", sub: "Game Highlights · Sept. 6, 2024", season: 2024, len: "1:26", url: GIRLS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NmUyYmQ2M2Q2MjZhYzU1NDRmNzA5NTE%3D" },
+      { title: "Danvers vs. Peabody", sub: "Game Highlights · Sept. 4, 2024", season: 2024, len: "1:38", url: GIRLS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NmQ5NzcxY2E4MTc5MGZkZmM3MTkyMjk%3D" },
       { title: "Danvers vs. Newburyport", sub: "State Tournament Full Game · Nov. 8, 2024", season: 2024, len: "Full game", by: "DCAT (YouTube)", url: DCAT + "H8KkDu70JJk" },
       { title: "Danvers vs. Dedham", sub: "State Tournament Full Game · Nov. 5, 2024", season: 2024, len: "Full game", by: "DCAT (YouTube)", url: DCAT + "0XZVLUoMqBM" },
       { title: "Danvers at Marblehead", sub: "Full Game · Oct. 16, 2024", season: 2024, len: "Full game", by: "MHTV (YouTube)", url: "https://www.youtube.com/watch?v=b1JC1TsWTpA" },
@@ -747,6 +764,16 @@ const TEAMS = {
       { title: "Danvers vs. Marblehead", sub: "Full Game · Sept. 20, 2024", season: 2024, len: "Full game", by: "DCAT (YouTube)", url: DCAT + "NyDclr6I-QQ" },
       { title: "Danvers at Beverly", sub: "Full Game · Sept. 6, 2024", season: 2024, len: "Full game", by: "BevCam (YouTube)", url: "https://www.youtube.com/watch?v=AOlhVrH_HrI" },
       { title: "Danvers vs. Peabody", sub: "Full Game · Sept. 4, 2024", season: 2024, len: "Full game", by: "DCAT (YouTube)", url: DCAT + "4-cX9WOS84Y" },
+      { title: "Danvers vs. St. Mary's", sub: "Playoff Highlights · Nov. 4, 2023", season: 2023, len: "1:34", url: GIRLS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NTRkOTcwZDBkYzllZDA1ZTgxOGU3YWI%3D" },
+      { title: "Danvers vs. Salem", sub: "Game Highlights · Oct. 25, 2023", season: 2023, len: "1:17", url: GIRLS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NTRkNmQ2YmRmZDdmNjBiYmNkZTNjMGM%3D" },
+      { title: "Danvers at Beverly", sub: "Game Highlights · Oct. 19, 2023", season: 2023, len: "1:40", url: GIRLS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NTRkNzBjMGIzYzllNDExMGNkNWM4MjU%3D" },
+      { title: "Danvers at Lynnfield", sub: "Game Highlights · Oct. 7, 2023", season: 2023, len: "1:02", url: GIRLS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NTI2YjA1ODIzNTI2ZjA5ZjAzNjEzMDY%3D" },
+      { title: "Danvers vs. Bishop Fenwick", sub: "Game Highlights · Sept. 23, 2023", season: 2023, len: "1:27", url: GIRLS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NTFmNGQzMGQ0NWViNjA3Nzg5ZjE0ZTY%3D" },
+      { title: "Danvers vs. Beverly", sub: "Game Highlights · Sept. 18, 2023", season: 2023, len: "1:30", url: GIRLS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NTFmNGM2Y2I1MzQ5YzA4OWM5ZTZmYzE%3D" },
+      { title: "Danvers at Andover", sub: "Game Highlights · Sept. 15, 2023", season: 2023, len: "1:02", url: GIRLS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NTA1ZjE5MGY1NmFkYTAxNTRjYmE1NmI%3D" },
+      { title: "Danvers vs. Gloucester", sub: "Game Highlights · Sept. 11, 2023", season: 2023, len: "1:37", url: GIRLS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NTA1ZWE1OWY1NmFkYTAxNTRjYmEwMDQ%3D" },
+      { title: "Danvers vs. Masconomet", sub: "Game Highlights · Sept. 8, 2023", season: 2023, len: "0:46", url: GIRLS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NTA2MDA5ZWRhNWJlZjBiZTg2M2VhMjU%3D" },
+      { title: "Danvers at Peabody", sub: "Game Highlights · Sept. 6, 2023", season: 2023, len: "1:37", url: GIRLS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NGZhMDc1OGRmZDllMDA4N2MzOWQxNTU%3D" },
       { title: "Danvers vs. St. Mary's", sub: "State Tournament Full Game · Nov. 4, 2023", season: 2023, len: "Full game", by: "DCAT (YouTube)", url: DCAT + "yES0ot_09mQ" },
       { title: "Danvers vs. Salem", sub: "Full Game · Oct. 25, 2023", season: 2023, len: "Full game", by: "DCAT (YouTube)", url: DCAT + "V_mTW0_x6Qs" },
       { title: "Danvers at Beverly", sub: "Full Game · Oct. 19, 2023", season: 2023, len: "Full game", by: "BevCam (YouTube)", url: "https://www.youtube.com/watch?v=FZQ8OjLw6S4" },
@@ -991,10 +1018,10 @@ const TEAMS = {
         summary: "Goalkeeper Drew Maioli kept a clean sheet as Danvers held Peabody scoreless on the road for a 0–0 draw, a month after the Tanners won 3–0 in Danvers. The tie ended a nine-game losing streak.",
         scorers: [], assists: [],
         shutout: ["Drew Maioli"],
-        replay: BOYS_REPLAY + "QnJvYWRjYXN0NDMxMzIyNA%3D%3D",
+        replay: "https://fan.hudl.com/usa/ma/peabody/organization/31344/peabody-veterans-high-school/team/667970/boys-varsity-soccer/watch?b=QnJvYWRjYXN0NDIzMjg0Mg%3D%3D",
         notes: ["Second meeting — Peabody won 3–0 on Sept. 28"],
         sources: [
-          { label: "Livestream on Hudl", url: BOYS_REPLAY + "QnJvYWRjYXN0NDMxMzIyNA%3D%3D" },
+          { label: "Livestream on Hudl", url: "https://fan.hudl.com/usa/ma/peabody/organization/31344/peabody-veterans-high-school/team/667970/boys-varsity-soccer/watch?b=QnJvYWRjYXN0NDIzMjg0Mg%3D%3D" },
           { label: "MaxPreps box score", url: "https://www.maxpreps.com/ma/soccer/match/danvers-vs-peabody-veterans-memorial/10-26-2026/?c=8e9d8f0b-8683-43f8-aee6-928d7f9c9b7f" }
         ] },
       { id: 17, date: "2026-10-28T18:30", opponent: "Gloucester", mascot: "Fishermen", home: true, league: true, site: HOME,
@@ -1244,6 +1271,13 @@ const TEAMS = {
       { title: "Danvers vs. Pioneer Charter", sub: "Game Highlights", season: 2024, len: "1:19", url: BOYS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NzBlM2IyODRhNjdiMjM1MWJiMzU3ZjQ%3D" },
       { title: "Danvers vs. Bishop Fenwick", sub: "Game Highlights", season: 2024, len: "1:38", url: BOYS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NzAxZDliODczMDNiMTk5NzRkMmRmZWE%3D" },
       { title: "Danvers vs. Swampscott", sub: "Game Highlights", season: 2024, len: "1:02", url: BOYS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NmZhZjllZDljMTdlMzQ4OTNiNWFhYmU%3D" },
+      { title: "Danvers vs. Peabody", sub: "Game Highlights · Sept. 25, 2024", season: 2024, len: "0:54", url: BOYS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NmY1YzljZDZhNzA1YWU4Nzg3NDgyOTU%3D" },
+      { title: "Danvers at Marblehead", sub: "Game Highlights · Sept. 20, 2024", season: 2024, len: "1:36", url: BOYS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NmVlYTM0MDU3MWY2MDc5M2RkOGE4NWQ%3D" },
+      { title: "Danvers vs. Masconomet", sub: "Game Highlights · Sept. 16, 2024", season: 2024, len: "1:05", url: BOYS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NmU5OTM5NzAyNzA5YTc3YzJmNjk5YWM%3D" },
+      { title: "Danvers vs. Salem Academy", sub: "Game Highlights · Sept. 13, 2024", season: 2024, len: "1:20", url: BOYS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NmU1Njc1OTliNjU5MzJkYTQ4NGUxNWU%3D" },
+      { title: "Danvers vs. Gloucester", sub: "Game Highlights · Sept. 9, 2024", season: 2024, len: "1:06", url: BOYS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NmUwOTFmZmU3NGU4YzI2NThjMzBhNzk%3D" },
+      { title: "Danvers vs. Beverly", sub: "Game Highlights · Sept. 6, 2024", season: 2024, len: "1:06", url: BOYS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NmRkMWU4MzRlNzBkN2Y4NzFkODAyYWU%3D" },
+      { title: "Danvers at Peabody", sub: "Game Highlights · Sept. 4, 2024", season: 2024, len: "1:23", url: BOYS_WATCH + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2NmRkMmQ2NjZjMTNhZTcyZTYwZDVjZDQ%3D" },
       { title: "Danvers vs. Marblehead", sub: "Full Game · Oct. 16, 2024", season: 2024, len: "Full game", by: "DCAT (YouTube)", url: DCAT + "90EoO2OnsPA" },
       { title: "Danvers vs. Pioneer Charter", sub: "Full Game · Oct. 11, 2024", season: 2024, len: "Full game", by: "DCAT (YouTube)", url: DCAT + "6-7B4zXlQfY" },
       { title: "Danvers at Saugus", sub: "Full Game · Oct. 7, 2024", season: 2024, len: "Full game", by: "Saugus TV (YouTube)", url: "https://www.youtube.com/watch?v=K_7dnYEc_Do" },

@@ -700,6 +700,7 @@ const TEAMS = {
       { title: "Danvers vs. Amesbury", sub: "Full game replay · Dec. 16, 2025 · Loss 4–6", season: "2025–26", len: "Replay", url: DCAT + "u-TCFrYQE3I", by: "DCAT (YouTube)" },
       { title: "Danvers vs. Amesbury", sub: "Dec. 16, 2025 · Loss 4–6", season: "2025–26", len: "Highlights", url: BOYS_REEL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2OTVjZjgwOTFjMDAxNmEwYTYyNGUwYjI%3D" },
       { title: "Danvers at Gloucester", sub: "Full game replay · Dec. 13, 2025 · Win 5–2", season: "2025–26", len: "Replay", url: "https://www.youtube.com/watch?v=82guSmSnyx4", by: "Cape Ann LIVE! (YouTube)" },
+      { title: "Danvers vs. Burnt Hills", sub: "Dec. 6, 2025", season: "2025–26", len: "Highlights", url: BOYS_REEL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2OTM3YjJiNzliMWU2YzdjOTJhMDU4Y2Q%3D" },
       { title: "Danvers vs. Nashoba", sub: "Full game replay · MIAA tournament · Feb. 27, 2025 · Win 4–3", season: "2024–25", len: "Replay", url: DCAT + "wKyp9zIVfXo", by: "DCAT (YouTube)" },
       { title: "Danvers vs. Amesbury", sub: "Full game replay · Feb. 14, 2025 · Loss 1–4", season: "2024–25", len: "Replay", url: DCAT + "2NZ98gE8BU8", by: "DCAT (YouTube)" },
       { title: "Danvers vs. Littleton/Bromfield", sub: "Full game replay · Feb. 1, 2025 · Win 5–3", season: "2024–25", len: "Replay", url: DCAT + "beOH7OwovD0", by: "DCAT (YouTube)" },
@@ -763,6 +764,7 @@ const TEAMS = {
       { title: "Danvers at Peabody", sub: "Full game replay · Jan. 2, 2016", season: "2015–16", len: "Replay", url: "https://www.youtube.com/watch?v=Ae7f5TU6lZI", by: "Peabody TV (YouTube)" }
     ],
     follow: [
+      { kind: "Video", title: "Free on Hudl", text: "The team's Hudl page, with short highlight videos from this winter and the last three. No subscription needed.", url: "https://fan.hudl.com/usa/ma/danvers/organization/17204/danvers-high-school/team/193846/boys-varsity-ice-hockey", go: "Hudl" },
       { kind: "Watch", title: "NFHS Network", text: "Gloucester streams its Jan. 6 home game with Danvers live, and the Falcons' 2018 and 2020 playoff games are on demand. A subscription is needed.", url: "https://www.nfhsnetwork.com/schools/danvers-high-school-danvers-ma/ice-hockey/boys/varsity", go: "NFHS Network" },
       { kind: "Instagram", title: "@danversfalconshockey", text: "The official Instagram of DHS Falcons boys hockey: game days, scores and photos.", url: "https://www.instagram.com/danversfalconshockey/", go: "Instagram" },
       { kind: "Schedule", title: "Official schedule", text: "Every level's games, times and changes on the school's ArbiterLive page.", url: "https://www.arbiterlive.com/Teams?entityId=5538", go: "ArbiterLive" },

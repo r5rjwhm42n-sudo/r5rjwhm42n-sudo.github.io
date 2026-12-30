@@ -570,7 +570,7 @@
      game opens its list first (extras.js sends fx:show). ---------- */
   (function longLists() {
     const PHONE = matchMedia("(max-width: 760px)").matches;
-    const LISTS = [["#players", 6, "players"], ["#videos", 3, "videos"], ["#upcoming", 6, null], ["#results[data-cap]", 3, null],
+    const LISTS = [["#players", 6, "players"], ["#videos", 3, "videos"], ["#streams", 6, "streams"], ["#upcoming", 6, null], ["#results[data-cap]", 3, null],
       ["#legends", PHONE ? 3 : 6, null], ["#standouts", PHONE ? 3 : 6, null]];
     const deep = /^#(p|g)=/.test(location.hash);
     const boxes = [];
