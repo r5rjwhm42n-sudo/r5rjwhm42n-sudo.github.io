@@ -144,7 +144,7 @@ const TEAMS = {
         result: "L", us: 44, them: 61,
         line: { us: [6, 16, 14, 8], them: [11, 15, 21, 14] },
         name: "Holiday tournament final: Gloucester",
-        summary: "Host Gloucester beat Danvers 61–44 in the championship game of the BankGloucester Holiday Tournament. The Falcons cut the Fishermen's lead to 26–22 by halftime, but Gloucester won the third quarter 21–14 and the fourth 14–8. Danvers finished second in the tournament it won last year.",
+        summary: "Host Gloucester beat Danvers 61–44 in the championship game of the BankGloucester Holiday Tournament. The Falcons trailed 26–22 at halftime, but Gloucester won the third quarter 21–14 and the fourth 14–8. Danvers finished second in the tournament it won last year.",
         notes: ["Gloucester beat Salem Academy 49–41 on Monday to reach the final"],
         sources: [{ label: "MaxPreps", url: "https://www.maxpreps.com/ma/basketball/game/danvers-vs-gloucester/12-29-2026/?c=2306e3a9-f1fc-4f9e-91b8-41aa0853c64b" }, { label: "NFHS Network", url: "https://www.nfhsnetwork.com/events/gloucester-high-school-gloucester-ma/gamf678bbdbab" }],
         neutral: true, tag: "BankGloucester Holiday Tournament"
