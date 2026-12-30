@@ -490,8 +490,8 @@ const TEAMS = {
       { title: "Danvers vs. Saugus", sub: "Full meet replay · June 2, 2021", season: "2020–21", len: "Replay", url: "https://www.youtube.com/watch?v=3IkQSgFYsnA", by: "DCAT (YouTube)" },
       { title: "Danvers at Marblehead", sub: "May 18, 2021", season: "2020–21", len: "Highlights", url: REEL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk2MGE1NDc0ZGRhNTBmMjBjNjQ3YmZmZGQ%3D" },
       { title: "Danvers vs. Triton", sub: "Full meet replay · May 13, 2021", season: "2020–21", len: "Replay", url: "https://www.youtube.com/watch?v=JCVBerw6qYE", by: "DCAT (YouTube)" },
-      { title: "All-State meet", sub: "The 2020 MIAA All-State meet", season: "2019–20", len: "Highlights", url: REEL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk1ZmY3NzYyYzVjYTkzZjE0ZTgxYjFlZmY%3D" },
-      { title: "Sectionals", sub: "The 2020 MIAA sectional meet", season: "2019–20", len: "Highlights", url: REEL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk1ZTRkYjQ0YTVjYTk4ZjA5NDhjNTJkZmY%3D" }
+      { title: "Danvers at All-States", sub: "2020 MIAA All-State meet", season: "2019–20", len: "Highlights", url: REEL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk1ZmY3NzYyYzVjYTkzZjE0ZTgxYjFlZmY%3D" },
+      { title: "Danvers at Sectionals", sub: "2020 Division 2 North sectional", season: "2019–20", len: "Highlights", url: REEL + "SGlnaGxpZ2h0UmVlbFN1bW1hcnk1ZTRkYjQ0YTVjYTk4ZjA5NDhjNTJkZmY%3D" }
     ],
     follow: [
       { kind: "Schedule", title: "Official schedule", text: "Every meet, time and change on the school's ArbiterLive page.", url: "https://www.arbiterlive.com/Teams?entityId=5538", go: "ArbiterLive" },

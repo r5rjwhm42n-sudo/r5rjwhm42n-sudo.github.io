@@ -94,9 +94,10 @@
   /* Watching a game. watch: the game's own stream page (an NFHS Network event, a Hudl broadcast, a local TV
      channel's YouTube); watchBy names the channel when the address doesn't. The same page carries the replay once
      the game is over, unless replay: (and replayBy:) points somewhere else. */
-  const host = (url) => (/youtu/.test(url || "") ? "YouTube" : /nfhsnetwork/.test(url || "") ? "NFHS Network" : /hudl/.test(url || "") ? "Hudl" : "the stream page");
+  const host = (url) => (/youtu/.test(url || "") ? "YouTube" : /nfhsnetwork/.test(url || "") ? "the NFHS Network" : /hudl/.test(url || "") ? "Hudl" : "the stream page");
   const watchBy = (g) => g.watchBy || host(g.watch);
   const paid = (url) => /nfhsnetwork/.test(url || "");   // Hudl and YouTube are free to watch; the NFHS Network needs a subscription
+  const free = (url) => /hudl|youtu/.test(url || "");
   const isOver = (g) => !!(g.result || g.place);
   const streams = (g) => !!g.watch && !g.cancelled && !isOver(g);
   /* a hockey or basketball game is done about two hours after it starts, a meet about three: from then until its score
@@ -394,7 +395,7 @@
     /* the stream (or, once it's over, the replay) gets a button of its own, as on the fall sites */
     const rp = replayOf(g), clip = clipOf(g);
     if (streams(g)) {
-      const note = g.watchNote || `The stream opens a few minutes before the start. ${paid(g.watch) ? "The NFHS Network needs a subscription." : "It's free to watch."}`;
+      const note = g.watchNote || `The stream opens a few minutes before the start.${paid(g.watch) ? " The NFHS Network needs a subscription." : free(g.watch) ? " It's free to watch." : ""}`;
       body += `<h4>Watch</h4><p class="watch-row"><a class="btn btn-watch" href="${esc(g.watch)}" target="_blank" rel="noopener"><span aria-hidden="true">▶</span> ${watchVerb(g)} on ${esc(watchBy(g))}</a><small>${esc(note)}</small></p>`;
     }
     else if ((rp || clip) && !g.cancelled) body += `<h4>Watch</h4><p class="watch-row">${[
@@ -436,8 +437,8 @@
     }
     if (g.notes?.length) body += `<h4>Notes</h4><ul>${g.notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>`;
     let srcs = [
-      ...(streams(g) ? [{ label: `${watchVerb(g)} on ${watchBy(g)}`, url: g.watch }] : []),
-      ...(rp && !g.cancelled ? [{ label: `Full replay on ${rp.by}`, url: rp.url }] : []),
+      ...(streams(g) ? [{ label: `${watchVerb(g)} on ${watchBy(g)}${paid(g.watch) ? " (subscription)" : ""}`, url: g.watch }] : []),
+      ...(rp && !g.cancelled ? [{ label: `Full replay on ${rp.by}${paid(rp.url) ? " (subscription)" : ""}`, url: rp.url }] : []),
       ...(clip ? [{ label: `Highlights on ${clip.by}`, url: clip.url }] : []),
       ...(g.sources || []),
     ];
@@ -1130,7 +1131,7 @@
             <span class="when">${onNow(g) ? `<i class="dot-live"></i>Live now` : esc([dayOf(g, dateShort), startOf(g)].filter(Boolean).join(" · "))}</span>
             <h3>${multi(g) ? esc(who(g)) : `${vs(g)} ${esc(g.opponent)}`}</h3>
             <p>${esc([COMPETE ? "" : g.home ? "Home" : "Away", kind(g), g.site].filter(Boolean).join(" · "))}</p>
-            <span class="go"><span aria-hidden="true">▶</span> Watch ${paid(g.watch) ? "" : "free "}on ${esc(watchBy(g))}${paid(g.watch) ? " (subscription)" : ""} <span aria-hidden="true">↗</span></span>
+            <span class="go"><span aria-hidden="true">▶</span> Watch ${free(g.watch) ? "free " : ""}on ${esc(watchBy(g))}${paid(g.watch) ? " (subscription)" : ""} <span aria-hidden="true">↗</span></span>
           </a>`).join("")}</div>
       </div></section>
       <section class="block" id="game-film"><div class="wrap">
@@ -1155,7 +1156,7 @@
         $("#videos").innerHTML = film.filter((v) => active === "All" || v.season === active).map((v) => `
           <a class="card lift video" href="${esc(v.url)}" target="_blank" rel="noopener">
             <div class="thumb"><img src="${LOGO}" alt=""><span class="yr">${esc(v.season)}</span><span class="play"></span><span class="len">${esc(v.len || "Video")}</span></div>
-            <div class="cap-txt"><h3>${esc(v.title)}</h3><span>${esc(v.sub || "")} · Watch on ${esc(v.by || host(v.url))}${paid(v.url) ? " (subscription)" : ""} <span aria-hidden="true">↗</span></span></div>
+            <div class="cap-txt"><h3>${esc(v.title)}</h3><span>${esc(v.sub || "")} · Watch on ${esc(v.by || host(v.url))}${paid(v.url) ? " (subscription)" : ""}&nbsp;<span aria-hidden="true">↗</span></span></div>
           </a>`).join("");
       };
       $("#video-filters").addEventListener("click", (e) => {

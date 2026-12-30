@@ -5,7 +5,7 @@
   const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const whole = (s) => esc(s).replace(/\d+–\d+/g, '<span class="nb">$&</span>').replace(/No\. (?=\d)/g, "No.&nbsp;");   // scores and seeds stay on one line
   /* where a video lives, for the "Watch on …" labels (a video's `by` names the channel) */
-  const host = (url) => (/youtu/.test(url || "") ? "YouTube" : /nfhsnetwork/.test(url || "") ? "NFHS Network" : "Hudl");
+  const host = (url) => (/youtu/.test(url || "") ? "YouTube" : /nfhsnetwork/.test(url || "") ? "the NFHS Network" : "Hudl");
   const page = document.body.dataset.page;
   const LOGO = "images/falcons-logo.png";
 
@@ -492,7 +492,7 @@
       $("#videos").innerHTML = all.filter((v) => active === "All" || (active === "Full games" ? v.full : !v.full && v.season === +active)).map((v) => `
         <a class="card lift video" href="${v.url || T.links.hudlVideo}" target="_blank" rel="noopener">
           <div class="thumb"><img src="${LOGO}" alt=""><span class="yr">${v.season}</span><span class="play"></span><span class="len">${v.len}</span></div>
-          <div class="cap-txt"><h3>${esc(v.title)}</h3><span>${esc(v.sub)} · Watch on ${esc(v.by || host(v.url))}${/nfhsnetwork/.test(v.url || "") ? " (subscription)" : ""} <span aria-hidden="true">↗</span></span></div>
+          <div class="cap-txt"><h3>${esc(v.title)}</h3><span>${esc(v.sub)} · Watch on ${esc(v.by || host(v.url))}${/nfhsnetwork/.test(v.url || "") ? " (subscription)" : ""}&nbsp;<span aria-hidden="true">↗</span></span></div>
         </a>`).join("");
     };
     $("#video-filters").addEventListener("click", (e) => {
