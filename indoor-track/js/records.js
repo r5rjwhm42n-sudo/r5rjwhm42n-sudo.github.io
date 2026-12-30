@@ -1,4 +1,5 @@
 /* Indoor track all-time lists: athletic.net's top ten in every event for Danvers, boys and girls (as of Nov. 30, 2026),
+   plus this winter's marks that reach the lists (through the Dec. 28, 2026 NEC Invitational, from the meets in data.js),
    copied from the team's athletic.net records page, with the year and meet of each mark. Loaded after results.js; it
    replaces the "best marks on file" lists built from the meets on this site.
    Left out as athletic.net glitches: shot puts of 72 to 111 feet and a 16-foot high jump entered under the team's name;
@@ -13,6 +14,7 @@
   const relay = (...names) => names.join(", ").replace(/, ([^,]+)$/, " and $1");
   const at = (year, meet) => `${year} · ${meet}`;
   const W3 = "NEC Week #3, Winthrop, Danvers and Peabody";
+  const NI = "Northeast Conference Invitational";
 
   const B = {
     "45 yard dash": [["Zachary Dunn", "5.1h", at(2026, W3)], ["Anish Patel", "5.2h", at(2026, W3)], ["Julian Capece", "5.6h", at(2026, W3)]],
@@ -52,6 +54,7 @@
       ["Will Dumont", "10:28.80", at(2023, "NEC Championship")]],
     "45 yard hurdles": [["Bennett Tenney", "6.5h", at(2026, W3)], ["Chris Davis", "6.6h", at(2026, W3)], ["Calvin Bucco", "7.5h", at(2026, W3)]],
     "55 hurdles (39 in.)": [["Zachary Persson", "8.15", at(2015, "Northeast Champs")], ["Brandon Ruta", "8.25", at(2007, "Division 3 State Championships")],
+      ["Bennett Tenney", "8.38", at(2026, NI)],
       ["Ryan Levesque", "8.42", at(2013, "NEC Champs")], ["A. Kurkuvelos", "8.52", at(2006, "D3 Champs")], ["Matt Dabrieo", "8.56", at(2007, "Mass State Coaches Meet")],
       ["Kyle Sullivan", "8.58", at(2013, "Coaches Invitational Meet")], ["Steven Hennessey", "8.62", at(2010, "Northeast Conference Meet")],
       ["Nicholas Caldarone", "8.63", at(2013, "MIAA Division III Championship")], ["Jack Brown", "8.77", at(2017, "NEC Sprint Speed Classic")]],
@@ -102,8 +105,10 @@
     "Long jump": [["John Thomas", "21-6¾", at(2015, "MIAA D4 Indoor State Championships")], ["Zachary Persson", "20-9", at(2014, "MIAA Division IV Championships")],
       ["Julian Capece", "19-10½", at(2026, "NEC Week #2, Saugus, Danvers and Gloucester")], ["Jerry Dixon", "17-7¾", at(2016, "Last Chance to Qualify Meet")],
       ["Jack Brown", "17-3", at(2017, "NEC Sprint Speed Classic")], ["Calvin Bucco", "17-2½", at(2026, "NEC Week #2, Saugus, Danvers and Gloucester")],
+      ["Brandon Weeks", "16-11", at(2026, NI)],
       ["JP Kelter", "16-10", at(2020, "Northeast Conference Championships")], ["Brendan Lahr", "16-9", at(2022, "NEC Meet #1")],
-      ["Zachary Dunn", "15-6", at(2024, "NEC League Championship")], ["Stephan M.", "15-5", at(2026, "NEC Week #6, Gloucester, Swampscott, Danvers and Beverly")]]
+      ["Zachary Dunn", "15-6", at(2024, "NEC League Championship")]],
+    "Triple jump": [["Julian Capece", "41-1¾", at(2026, NI)]]
   };
 
   const KAL = "MSTCA Kalperis Relays, Division 4";
@@ -116,14 +121,14 @@
       ["Kylie Walsh", "7.4h", at(2026, "NEC Week #5, Salem, Swampscott, Saugus, Marblehead and Danvers")], ["Lauren Ahearn", "7.6h", at(2023, "Beverly Dual Meet")]],
     "55 meters": [["Tess Ryan", "7.30", at(2026, "MIAA Division 4 Championship")], ["Xanthi Pantazelos", "7.56", at(2013, "NEC Champs")], ["Angela Caldarone", "7.83", at(2015, "Northeast Champs")],
       ["Jenea Cash", "7.9h", at(2024, "Danvers vs. Saugus, Beverly vs. Masconomet")], ["Oriana Rodriguez", "8.0h", at(2025, "NEC Week #4, Marblehead, Danvers and Swampscott")],
-      ["Lily Delafano", "8.04", at(2023, "MSTCA Qualifier Meet")], ["Lauren Sundquist", "8.10", at(2011, "NEC Championship")],
-      ["Lauren Ahearn", "8.1h", at(2024, "Danvers vs. Saugus, Beverly vs. Masconomet")], ["Ashley Sullivan", "8.1h", at(2006, "MSTCA Invite")],
-      ["Claudia Drakos", "8.11", at(2026, "NEC Week #2, Saugus, Danvers and Gloucester")]],
-    "300 meters": [["Christina Kaczynski", "43.53", at(2009, "Winter Festival, Small Schools")], ["Lexy Bean", "44.07", at(2013, "Coaches Invitational Meet")],
+      ["Lily Delafano", "8.04", at(2023, "MSTCA Qualifier Meet")], ["Flavia Locilento", "8.04", at(2026, NI)], ["Lauren Sundquist", "8.10", at(2011, "NEC Championship")],
+      ["Lauren Ahearn", "8.1h", at(2024, "Danvers vs. Saugus, Beverly vs. Masconomet")], ["Ashley Sullivan", "8.1h", at(2006, "MSTCA Invite")]],
+    "300 meters": [["Christina Kaczynski", "43.53", at(2009, "Winter Festival, Small Schools")], ["Flavia Locilento", "44.03", at(2026, NI)],
+      ["Lexy Bean", "44.07", at(2013, "Coaches Invitational Meet")],
       ["Maria Pantazelos", "44.21", at(2010, "Northeast Conference Meet")], ["Sabina Sturgeon", "44.21", at(2026, "Northeast Conference Championship")],
       ["Arianna Bezanson", "44.29", at(2022, "Division 3 Indoor Championships")], ["Tess Ryan", "44.33", at(2026, "Northeast Conference Championship")],
-      ["Corinne Previte", "44.58", at(2012, "Last Chance")], ["Flavia Locilento", "45.54", at(2026, "Northeast Conference Championship")],
-      ["Emily Behem", "46.02", at(2011, "MSTCA Girls State Coaches")], ["Renee' Pohle", "46.24", at(2011, "Auerbach Freshman/Sophomore, Small Schools")]],
+      ["Corinne Previte", "44.58", at(2012, "Last Chance")], ["Daniella Scarpaci", "45.75", at(2026, NI)],
+      ["Emily Behem", "46.02", at(2011, "MSTCA Girls State Coaches")]],
     "600 meters": [["Kaitlyn Hartnett", "1:39.20", at(2008, "All State Meet")], ["Christina Kaczynski", "1:40.85", at(2010, "MIAA Div. 3 Championships")],
       ["Haley Murphy", "1:41.62", at(2020, "MIAA D3 Championship")], ["Corinne Previte", "1:42.55", at(2013, "MIAA Division III Championship")],
       ["Ava Newton", "1:45.68", at(2023, "NEC Championship")], ["Ava Patch", "1:45.94", at(2025, "MIAA Division 4 Championship")],
@@ -151,7 +156,7 @@
       ["Natalie Bahret", "9.9h", at(2023, "Peabody & Masco Tri Meet")]],
     "55 hurdles (33 in.)": [["Erin St. Pierre", "8.95", at(2016, "NEC Champs")], ["Amanda Caldarone", "9.06", at(2010, "Northeast Conference Meet")],
       ["Devon Sigman", "9.33", at(1997, "21st Annual MSTCA Girls' Invitational")], ["Jennifer Bottari", "9.70", at(2011, "NEC Championship")],
-      ["Kristen Delisio", "9.81", at(1997, "21st Annual MSTCA Girls' Invitational")], ["Ella Stefanek", "10.0h", at(2025, "NEC Week #1, Masconomet, Danvers, Saugus and Winthrop")],
+      ["Ella Stefanek", "9.78", at(2026, "Masconomet, at Swampscott")], ["Kristen Delisio", "9.81", at(1997, "21st Annual MSTCA Girls' Invitational")],
       ["Skye Lovell", "10.43", at(2017, "Northeast Conference Championships")], ["Ashley DeRocco", "10.54", at(2018, "Northeast Conference Championship")],
       ["Katrina Staaf", "10.59", at(2010, "MSTCA Team Pentathlon")], ["Pia Kurkuvelos", "10.59", at(2006, "D3 Champs")]],
     "4x50 yard shuttle relay": [[relay("Tess Ryan", "Claudia Drakos", "Jenea Cash", "Lily Delafano"), "25.67", at(2026, KAL)], [R, "26.73", at(2015, "MSTCA Indoor Relays, Division 4")],
@@ -200,10 +205,10 @@
       ["Allison Kasprzak", "4-8", at(2020, "Northeast Conference Championships")], ["Amanda Caldarone", "4-8", at(2009, "Winter Festival, Small Schools")],
       ["Devon Sigman", "4-8", at(1997, "21st Annual MSTCA Girls' Invitational")]],
     "Long jump": [["Angela Caldarone", "17-0¼", at(2015, "MSTCA Invitational")], ["Erin St. Pierre", "16-5¼", at(2014, "MSTCA Speed Classic")],
-      ["Maria Pantazelos", "14-11½", at(2010, "MSTCA Team Pentathlon")], ["Jennifer Bottari", "14-0½", at(2011, "Division 3 Relays")], ["Jordan Turcotte", "13-4½", at(2022, "NEC Meet #1")],
+      ["Maria Pantazelos", "14-11½", at(2010, "MSTCA Team Pentathlon")], ["Daniella Scarpaci", "14-8", at(2026, NI)],
+      ["Jennifer Bottari", "14-0½", at(2011, "Division 3 Relays")], ["Jordan Turcotte", "13-4½", at(2022, "NEC Meet #1")],
       ["Kelsey O'Brien", "13-4¼", at(2010, "MSTCA Team Pentathlon")], ["Amanda Caldarone", "13-4", at(2011, "Division 3 Relays")],
-      ["Shileigh Carpenter", "13-3½", at(2026, "NEC Week #6, Gloucester, Swampscott, Danvers and Beverly")], ["Claudia Drakos", "13-0¾", at(2023, "NEC Championship")],
-      ["Emily Behem", "12-10½", at(2012, "NEC Champs")]]
+      ["Shileigh Carpenter", "13-3½", at(2026, "NEC Week #6, Gloucester, Swampscott, Danvers and Beverly")], ["Claudia Drakos", "13-0¾", at(2023, "NEC Championship")]]
   };
 
   const LINK = "https://www.athletic.net/team/19210/track-and-field-indoor/records";
