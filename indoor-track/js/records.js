@@ -1,5 +1,5 @@
 /* Indoor track all-time lists: athletic.net's top ten in every event for Danvers, boys and girls (as of Nov. 30, 2026),
-   plus this winter's marks that reach the lists (through the Dec. 28, 2026 NEC Invitational, from the meets in data.js),
+   plus this winter's marks that reach the lists (through the Dec. 29, 2026 NEC Freshman-Sophomore Championship, from the meets in data.js),
    copied from the team's athletic.net records page, with the year and meet of each mark. Loaded after results.js; it
    replaces the "best marks on file" lists built from the meets on this site.
    Left out as athletic.net glitches: shot puts of 72 to 111 feet and a 16-foot high jump entered under the team's name;
@@ -34,8 +34,8 @@
     "600 meters": [["Drew Piazza", "1:23.16", at(2013, "New England Championship")], ["Charles (Chuck) Garlin", "1:25.68", at(2025, "MIAA Division 4 Championship")],
       ["Luke Llewellyn", "1:25.75", at(2022, "MSTCA Last Chance")], ["Colin Lynch", "1:26.94", at(2006, "D3 Champs")],
       ["Chris McCrea", "1:28.82", at(2023, "MIAA Division 3 Championships")], ["Will Sheehan", "1:29.82", at(2020, "MSTCA Coaches Invitational, Small Schools")],
-      ["Kevin Jordan", "1:30.78", at(2019, "Northeast Conference Championship")], ["Thomas Brennan", "1:30.86", at(2016, "NEC Champs")],
-      ["Nick Pasquariello", "1:31.10", at(2010, "Northeast Conference Meet")], ["Ben Pasquariello", "1:31.14", at(2010, "Coaches Invitational Meet")]],
+      ["Kevin Jordan", "1:30.78", at(2019, "Northeast Conference Championship")], ["Andrew Morse", "1:30.81", at(2026, "NEC Freshman-Sophomore Championship")],
+      ["Thomas Brennan", "1:30.86", at(2016, "NEC Champs")], ["Nick Pasquariello", "1:31.10", at(2010, "Northeast Conference Meet")]],
     "1000 meters": [["Drew Piazza", "2:35.18", at(2013, "NEC Champs")], ["Luke Llewellyn", "2:37.35", at(2022, "MIAA All-State Championships")],
       ["Mike Rockett", "2:40.73", at(2002, "New England Championships")], ["Mekonnen Eon", "2:40.85", at(2022, "MSTCA Last Chance")],
       ["Jeremy Hilton", "2:43.81", at(2019, "MIAA Division 3 Championship")], ["Charles (Chuck) Garlin", "2:44.22", at(2023, "MIAA Division 3 Championships")],

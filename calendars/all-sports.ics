@@ -2873,8 +2873,12 @@ DTSTART;TZID=America/New_York:20261229T093000
 DURATION:PT3H
 SUMMARY:Danvers Boys Indoor Track: NEC Freshman/Sophomore Championship
 LOCATION:Gloucester High School\, Gloucester
-DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
- alconsathletics.org/indoor-track/?team=boys#schedule
+DESCRIPTION:Northeastern Conference\nAndrew Morse won the high jump at 5-4 
+ and was second in the 600 meters in a personal-best 1:30.81 in Gloucester.
+  Riley Hinchion (1:45.46) and Brayden Hinchion (1:47.38) were fifth and si
+ xth in the 600\, and Bradley Wilson was fifth in the shot put at 30-9\, al
+ l personal bests. The boys set 10 personal bests.\nSchedule and results: h
+ ttps://danversfalconsathletics.org/indoor-track/?team=boys#schedule
 URL:https://danversfalconsathletics.org/indoor-track/?team=boys#schedule
 END:VEVENT
 BEGIN:VEVENT
@@ -2884,8 +2888,13 @@ DTSTART;TZID=America/New_York:20261229T093000
 DURATION:PT3H
 SUMMARY:Danvers Girls Indoor Track: NEC Freshman/Sophomore Championship
 LOCATION:Gloucester High School\, Gloucester
-DESCRIPTION:Northeastern Conference\nSchedule and results: https://danversf
- alconsathletics.org/indoor-track/?team=girls#schedule
+DESCRIPTION:Northeastern Conference\nElla Cangiano\, Serena Magee\, Margare
+ t Lamar and Rylee Sullivan took second in the 4x400 relay in 4:56.99 in Gl
+ oucester. Magee was also fifth in the 1000 meters (3:36.92)\, and Sullivan
+  (8.35 in the 55) and Kylie Walsh (6:34.54 in the mile) were each sixth\, 
+ all in personal bests. The girls set eight personal bests.\nSchedule and r
+ esults: https://danversfalconsathletics.org/indoor-track/?team=girls#sched
+ ule
 URL:https://danversfalconsathletics.org/indoor-track/?team=girls#schedule
 END:VEVENT
 BEGIN:VEVENT

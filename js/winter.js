@@ -387,7 +387,7 @@
     if (g.summary) body += `<h4>Recap</h4><p>${esc(g.summary)}</p>`;
     if (g.cancelled) body += `<h4>Cancelled</h4><p>Originally scheduled for ${dateLong(g.date)} at ${timeOf(g.date)}${g.site ? `, ${esc(g.site)}` : ""}.</p>`;
     else if (!g.place && g.resultNote && awaiting(g)) body += `<h4>Result</h4><p>${esc(g.resultNote)}${g.site ? `<br>${esc(g.site)}` : ""}</p>${g.unofficial ? `<p class="unofficial">${esc(g.unofficial)}</p>` : ""}`;
-    else if (g.place) body += `<h4>Result</h4><p>${esc(g.place)}${g.score != null ? ` · score ${esc(g.score)}` : ""}${g.division ? `<br>${esc(g.division)}` : ""}${g.site ? `<br>${esc(g.site)}` : ""}</p>`;
+    else if (g.place) body += `<h4>Result</h4><p>${esc(g.place)}${g.score != null ? ` · ${typeof g.score === "number" ? "score " : ""}${esc(g.score)}` : ""}${g.division ? `<br>${esc(g.division)}` : ""}${g.site ? `<br>${esc(g.site)}` : ""}</p>`;
     else if (!g.result) body += `<h4>${g.scrimmage ? "Scrimmage" : esc(S.start)}</h4><p>${esc([dayOf(g, dateLong), startOf(g) || "Time to be announced"].filter(Boolean).join(" · "))}${g.site ? `<br>${esc(g.site)}` : ""}</p>`;
     if (g.spotlight?.blurb && !isOver(g) && !g.cancelled) body += `<h4>${esc(g.spotlight.kicker || "Preview")}</h4><p>${esc(g.spotlight.blurb)}</p>`;
     /* the stream (or, once it's over, the replay) gets a button of its own, as on the fall sites */
@@ -659,7 +659,8 @@
     const lastIn = (list) => (list.length ? apDay(list[list.length - 1].date) : "");
     const counted = MEET ? MEETS : played.filter((g) => g.stats);
     /* the team's numbers cover every game played; a line under the tiles says so when the players' numbers don't yet */
-    const done = GAMES.filter((g) => played.includes(g) || counted.includes(g));
+    const done = GAMES.filter((g) => played.includes(g) || counted.includes(g))
+      .filter((g, i, all) => !MEET || all.findIndex((x) => x.date === g.date && x.site === g.site) === i);   // a tri-meet's two scores are one meet
     const asOf = T.statsAsOf || (counted.length ? `Through ${plural(done.length, S.game)} (${lastIn(done)})` : "");
     const gap = counted.length && counted.length < done.length
       ? `${MEET ? "Individual results are" : "Player scoring is"} on file for ${counted.length} of ${plural(done.length, S.game)} so far.` : "";
