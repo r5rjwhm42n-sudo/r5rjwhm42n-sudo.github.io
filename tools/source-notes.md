@@ -1297,3 +1297,9 @@ The owner asked for every livestream and highlight on the school's Hudl fan page
 - Girls hockey: Woburn 6, co-op 2 (MyHockeyLive schedule). The Globe's standings moved from 4-1, 17-7 to 4-2, 19-13 the same day, which is the same 6-2. ArbiterLive and the Globe's team page don't have it yet. No scorers yet.
 - Boys hockey 5-1 over Swampscott: MyHockeyLive agrees with ArbiterLive. No scorers yet.
 - Standings rerun for basketball and hockey. MaxPreps basketball stats still stop before the boys' Dec. 29 final.
+
+## Dec. 31, 2026 (2 p.m.): update of every sport
+- Nothing new since the morning update: ArbiterLive (all six sports), the Globe's scoreboard, team pages, standings and Dec. 31 stories, MaxPreps stats (boys still without the Dec. 29 final), the Winthrop Sun Transcript and Salem News searches.
+- The Dec. 30 Globe note on Danvers 5, Swampscott 1 names only Colby Medeiros and Austin Patuto (a goal and an assist each). The other three goals have no scorer yet.
+- Hockey standings: the Globe's conference column counts Danvers' tournament win over Marblehead and the Swampscott game, but not Gloucester's 6-1 tournament win over Danvers (Gloucester is 0-0-0) or Saugus' 8-5 win over Masconomet on Dec. 23 (Masconomet is 2-0-0). The numbers are kept as the Globe has them; the line under the tables no longer says every game counts.
+- Wrestling, Jan. 2: the Globe lists only Foxborough at Danvers, so the quad's fourth team is still unknown.

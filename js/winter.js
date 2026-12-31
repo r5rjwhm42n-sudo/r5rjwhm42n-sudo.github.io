@@ -636,7 +636,7 @@
       <tbody>${table.groups.map((g) => `${named ? `<tr class="grp"><th colspan="5" scope="colgroup">${esc(g.name)} Division</th></tr>` : ""}${g.rows.map(([team, lg, all, f, a]) => `<tr class="${/Danvers/.test(team) ? "us" : ""}">
         <td>${esc(team)}</td><td>${dash(lg)}</td><td>${dash(all)}</td><td>${esc(f)}</td><td>${esc(a)}</td></tr>`).join("")}`).join("")}</tbody>`;
     $("#standings-asof").textContent = `As of ${table.asOf}`;
-    $("#standings-note").textContent = LEAGUE === "NEC" ? "Every game between conference teams counts here, holiday tournaments included." : "";
+    $("#standings-note").textContent = LEAGUE === "NEC" ? "Conference records here can include tournament and non-league games between conference teams." : "";
   }
 
   /* ---------- TEAM ---------- */
