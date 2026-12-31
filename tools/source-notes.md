@@ -1303,3 +1303,6 @@ The owner asked for every livestream and highlight on the school's Hudl fan page
 - The Dec. 30 Globe note on Danvers 5, Swampscott 1 names only Colby Medeiros and Austin Patuto (a goal and an assist each). The other three goals have no scorer yet.
 - Hockey standings: the Globe's conference column counts Danvers' tournament win over Marblehead and the Swampscott game, but not Gloucester's 6-1 tournament win over Danvers (Gloucester is 0-0-0) or Saugus' 8-5 win over Masconomet on Dec. 23 (Masconomet is 2-0-0). The numbers are kept as the Globe has them; the line under the tables no longer says every game counts.
 - Wrestling, Jan. 2: the Globe lists only Foxborough at Danvers, so the quad's fourth team is still unknown.
+
+## Dec. 31, 2026 (5:30 p.m.): update of every sport
+- Hockey standings rerun: Beverly boys 2-4-0 and Peabody girls 2-4-0 on the Globe. No other changes: ArbiterLive, the Globe's scoreboard and MyHockeyLive have no new Danvers results, and MaxPreps still has no boys stats for Dec. 29 and nothing for hockey or wrestling.
