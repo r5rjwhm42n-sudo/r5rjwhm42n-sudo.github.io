@@ -1290,5 +1290,10 @@ The owner asked for every livestream and highlight on the school's Hudl fan page
 - Boys hockey: Danvers 5, Swampscott 1, on the school's ArbiterLive schedule ("W 5-1") about two hours after the noon start. No second source or goal scorers yet; look at the Globe, MyHockeyLive and the Salem News roundup. The preview notes on Swampscott came off with the result.
 - Girls hockey vs Woburn started at 2 p.m.; no result yet.
 - Beverly girls basketball is 5–0 on the Globe (standings rerun).
-- Fall: the Salem News 2026 all-star picks for football, soccer, golf, volleyball, field hockey and cross country were already on the site. Nothing newer found.
+- Fall: the Salem News 2026 all-star picks for football, girls soccer, golf, volleyball, field hockey and cross country were already on the site. The boys soccer list was not found.
 - The Globe's gymnastics season preview (Dec. 26) and Dec. 30 Schools Insider don't mention Danvers.
+
+## Dec. 30, 2026 (8 p.m.): quick update of every sport
+- Girls hockey: Woburn 6, co-op 2 (MyHockeyLive schedule). The Globe's standings moved from 4-1, 17-7 to 4-2, 19-13 the same day, which is the same 6-2. ArbiterLive and the Globe's team page don't have it yet. No scorers yet.
+- Boys hockey 5-1 over Swampscott: MyHockeyLive agrees with ArbiterLive. No scorers yet.
+- Standings rerun for basketball and hockey. MaxPreps basketball stats still stop before the boys' Dec. 29 final.
