@@ -118,6 +118,7 @@ const TEAMS = {
         stats: { "Colby Medeiros": { g: 1 }, "Reardon Zaccaria": { a: 1 }, "Foster Bittner": { sv: 35 } },
         sources: [{ label: "Salem News roundup", url: "https://www.cnhi.com/rss_feed/wednesdays-area-roundup-landman-leads-beverly-boys-hoop-to-first-win/" }, { label: "Boston Globe scoreboard", url: "https://www.bostonglobe.com/sports/high-schools/scoreboard/?sport=boys-hockey" }],
         watch: "https://www.youtube.com/watch?v=74L6dp8p-CA", watchBy: "DCAT (YouTube)",
+        replay: DCAT + "Bqv8KMd5C3c", replayBy: "DCAT (YouTube)",
         watchNote: "The full game, free on YouTube." },
       {
         id: 5,
@@ -161,7 +162,7 @@ const TEAMS = {
         tag: "Cape Ann Savings Bank Holiday Tournament",
         notes: ["Danvers beat Marblehead 3–0 in the semifinals", "Gloucester reached the final by beating Medfield 2–1 in overtime on a goal by Jackson Harnish", "Medfield beat Marblehead 1–0 in the consolation game"]
       },
-      { id: 7, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.youtube.com/c/DanversCommunityAccessTelevision/streams", watchBy: "DCAT (YouTube)", watchNote: "It's free to watch. Look for Danvers vs. Swampscott on DCAT's YouTube channel.", /* DCAT's channel page; swap in the game's own video link once it is known */ date: "2026-12-30T12:00", opponent: "Swampscott", mascot: "Big Blue", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: "W", us: 5, them: 1,
+      { id: 7, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.youtube.com/watch?v=Vf4iWIxrQUI", watchBy: "DCAT (YouTube)", watchNote: "The full game, free on YouTube.", date: "2026-12-30T12:00", opponent: "Swampscott", mascot: "Big Blue", home: true, league: false, site: "Raymond J. Bourque Arena, Endicott College, Beverly", result: "W", us: 5, them: 1,
         summary: "Danvers beat Swampscott 5–1 at Bourque Arena for its first home win of the season and its second win in three games. The five goals are the Falcons' most this season.",
         sources: [{ label: "ArbiterLive", url: "https://www.arbiterlive.com/Teams?entityId=5538" }, { label: "MyHockeyLive", url: "https://www.myhockeylive.com/miaa/schedules/4238-danvers" }] },
       { id: 8, watch: "https://www.nfhsnetwork.com/events/gloucester-high-school-gloucester-ma/gama949bc443e", date: "2027-01-06T18:00", opponent: "Gloucester", mascot: "Fishermen", home: false, league: true, site: "Dorothy Talbot Rink, Gloucester", result: null, notes: ["A rematch of the Cape Ann Savings Bank tournament final, which Gloucester won 6–1", "Gloucester was 3–2 after the final, with three straight wins: 7–3 over Woburn, 2–1 over Medfield in overtime and 6–1 over Danvers"] },
