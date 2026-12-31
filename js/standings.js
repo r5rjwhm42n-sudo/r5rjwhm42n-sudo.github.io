@@ -4,7 +4,7 @@
 window.STANDINGS = {
  "basketball": {
   "boys": {
-   "asOf": "Dec. 30",
+   "asOf": "Dec. 31",
    "groups": [
     {
      "name": "Dunn",
@@ -29,7 +29,7 @@ window.STANDINGS = {
    ]
   },
   "girls": {
-   "asOf": "Dec. 30",
+   "asOf": "Dec. 31",
    "groups": [
     {
      "name": "Dunn",
@@ -56,7 +56,7 @@ window.STANDINGS = {
  },
  "hockey": {
   "boys": {
-   "asOf": "Dec. 30",
+   "asOf": "Dec. 31",
    "groups": [
     {
      "name": "",
@@ -74,15 +74,15 @@ window.STANDINGS = {
    ]
   },
   "girls": {
-   "asOf": "Dec. 30",
+   "asOf": "Dec. 31",
    "groups": [
     {
      "name": "North",
      "rows": [
       ["Beverly/Danvers", "3-0-0", "4-2-0", "19", "13"],
       ["Peabody", "2-1-0", "2-3-0", "10", "11"],
-      ["Medford", "1-1-0", "2-2-1", "12", "10"],
-      ["Winthrop", "0-1-0", "2-3-0", "14", "19"]
+      ["Winthrop", "1-1-0", "3-3-0", "24", "23"],
+      ["Medford", "1-1-0", "2-2-1", "12", "10"]
      ]
     },
     {
@@ -91,7 +91,7 @@ window.STANDINGS = {
       ["Gloucester", "1-1-0", "3-3-0", "14", "13"],
       ["Masconomet", "1-1-0", "2-3-0", "4", "13"],
       ["Marblehead", "0-1-0", "1-5-0", "8", "25"],
-      ["Newburyport", "0-2-0", "0-5-0", "5", "22"]
+      ["Newburyport", "0-3-0", "0-6-0", "9", "32"]
      ]
     }
    ]
