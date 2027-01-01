@@ -1319,3 +1319,12 @@ The owner asked for every livestream and highlight on the school's Hudl fan page
 - Opponent notes: records and scores through Dec. 31 from the Globe's team pages plus its live scoreboard; last winter's meetings from the site's own season lists. Wakefield girls hockey is a co-op with Wilmington (Globe; North Shore Night Out weekend report).
 - The Globe labels the Jan. 6 wrestling opponent "Salem (N.J.)"; it is Salem, Mass. (MaxPreps, ArbiterLive).
 - Still not posted anywhere found: boys hockey scorers for Dec. 19, Dec. 27 and three of the five goals on Dec. 30; girls hockey scorers for Dec. 26 and Dec. 30; wrestling individuals; Danvers swim places on Dec. 23; Dec. 19 diving results.
+
+## Jan. 1, 2027 (6 p.m.): second deep search, aimed at the missing scorers
+- JV and freshman results, from the school's ArbiterLive team pages (boys JV basketball 3843056, boys freshman 7679700, girls JV 7679702, JV hockey 7957884): boys JV 2-1, freshmen 1-3, girls JV 4-1 (the boosters' site has the same five scores), JV hockey 2-1. They're in each team's About text, worded so the line stays true after the next game. Boys JV also has Dec. 7 (Mystic Valley) and Dec. 16 (Essex Tech) listed with no score, so that line gives no count of games. JV and freshman players' names and averages are on ArbiterLive but left off the site.
+- Wrestling, Dec. 23: Marshfield's free Hudl stream of its meet with Danvers is now the replay on the Marshfield dual. It's titled for that dual only, so it isn't on the other four.
+- Boys basketball, Dec. 16: Essex Tech has a second Hudl broadcast with the same title that starts at 8:26 p.m., after the first one ends. Not added; it isn't clear what it shows.
+- Saugus 5, Danvers 3 (boys hockey, Dec. 19): the Advocate's stories name only Saugus and Everett scorers.
+- No Danvers scorers or individual results in: Neutral Zone (its Danvers page has one game and no player stats), Masconomet girls hockey's site (the Dec. 26 score isn't even posted), the Salem News, Globe and Item searches, FloWrestling, Hudl pages of 14 more opponents.
+- Neutral Zone's box score for Dec. 16 (Essex Tech 8, Danvers 0) matches the site's goals, assists, periods and 12 saves exactly.
+- The Item's own Dec. 27 roundup (the original of the Dec. 23 swim story) is for subscribers after the first lines; not read further. Danvers' swim places for Dec. 23 are still missing.

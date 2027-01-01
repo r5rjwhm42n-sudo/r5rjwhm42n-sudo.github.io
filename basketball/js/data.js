@@ -83,7 +83,9 @@ const TEAMS = {
     about: [
       "Danvers boys basketball has won eight Northeastern Conference titles and three state championships. All three state titles came in a four-year run under coach John Walsh: Division 3 in 2012 and 2013, then Division 2 in 2015, when the Falcons went 27–0.",
       "The Falcons play their home games in the Danvers High School Field House and face Northeastern Conference rivals Beverly, Peabody, Marblehead, Masconomet, Gloucester, Salem, Saugus, Swampscott and Winthrop.",
-      "Junior guard Matthew McCrea is this winter's captain."
+      "Junior guard Matthew McCrea is this winter's captain.",
+      "The JV team, coached by Jani Mired, won 75–12 at Winthrop and 76–58 at St. Mary's of Lynn after a 60–37 loss to Peabody.",
+      "The freshman team, coached by Peter Spiros, won 58–42 at Collegiate Charter School of Lowell. It lost to Peabody (54–26), Essex Tech (46–36) and St. Mary's (61–47)."
     ],
     statsNote: "One point in the Dec. 16 win at Essex Tech isn't credited to a player.",
     rosterNote: "The 2026–27 roster will be posted once the team is set.",
@@ -760,7 +762,7 @@ const TEAMS = {
       "Danvers girls basketball is coming off the best season in program history: 19–2, a Northeastern Conference championship and the conference's Player of the Year in Angie Djoko, who finished her career with 1,001 points.",
       "The program has won five conference titles and has four 1,000-point scorers. One of the most anticipated games each winter is the rivalry game with Beverly, when family and friends pack the field house.",
       "This winter's captains are seniors Kyla Moroney, Annabel Boyd and Kendall Murphy.",
-      "The JV team, coached by Patrick Ziemba, won three of its first four games: 37–23 at Melrose, 36–23 over Winthrop and 34–4 over Newburyport after a 42–40 loss at Peabody."
+      "The JV team, coached by Patrick Ziemba, won four of its first five games: 37–23 at Melrose, 36–23 over Winthrop, 34–4 over Newburyport and 49–20 over Essex Tech after a 42–40 loss at Peabody."
     ],
     statsNote: "",
     rosterNote: "The 2026–27 roster will be posted once the team is set.",

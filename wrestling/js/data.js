@@ -155,7 +155,7 @@ const TEAMS = {
         summary: "Scituate beat the Falcons 63–18 at Marshfield. On the day, junior Alejandro Ruiz stepped up to 190 pounds and won twice, with a pin against Middleboro. Jack Malyerck won two matches at 175, and eighth-grader Parker Parente won three of five at 113.",
         notes: ["One of five duals at a six-team meet at Marshfield High School; each counts in the record"],
         sources: [{ label: "Salem News roundup", url: "https://www.cnhi.com/rss_feed/wednesdays-area-roundup-landman-leads-beverly-boys-hoop-to-first-win/" }, { label: "Boston Globe scoreboard", url: "https://www.bostonglobe.com/sports/high-schools/scoreboard/?sport=boys-wrestling" }] },
-      { id: 6, date: "2026-12-23T12:30", opponent: "Marshfield", home: false, league: false, site: "Marshfield High School, Marshfield",
+      { id: 6, replay: "https://fan.hudl.com/usa/ma/marshfield/organization/7098/marshfield-high-school/team/71071/boys-varsity-wrestling/watch?b=QnJvYWRjYXN0NTA4NTkyNg%3D%3D", date: "2026-12-23T12:30", opponent: "Marshfield", home: false, league: false, site: "Marshfield High School, Marshfield",
         result: "L", us: 24, them: 59,
         summary: "Host Marshfield beat the Falcons 59–24. On the day, junior Alejandro Ruiz stepped up to 190 pounds and won twice, with a pin against Middleboro. Jack Malyerck won two matches at 175, and eighth-grader Parker Parente won three of five at 113.",
         notes: ["One of five duals at a six-team meet at Marshfield High School; each counts in the record"],

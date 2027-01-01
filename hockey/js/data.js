@@ -80,6 +80,7 @@ const TEAMS = {
       "Danvers boys hockey has two state championships, in 1994 and 2001, and 11 Northeastern Conference titles. The Falcons play their home games at the Raymond J. Bourque Arena at Endicott College in Beverly.",
       "The Falcons skate in the Northeastern Conference against Gloucester, Marblehead, Masconomet, Saugus and Winthrop. The most anticipated games each winter are against rivals Beverly and Peabody.",
       "This winter's captains are seniors Hunter DeDominicis and Colby Medeiros, with seniors Keegan Crowley and Reardon Zaccaria as alternates.",
+      "The JV team, coached by Shane Swanton, won two of its first three games: 2–1 at Winthrop and 1–0 over Essex Tech before a 1–0 loss to Winthrop.",
       "The Danvers Hockey Boosters support the program at danversfalconshockey.com."
     ],
     rosterNote: "The 2026–27 roster will be posted once the team is set.",
