@@ -4,7 +4,7 @@
 window.STANDINGS = {
  "basketball": {
   "boys": {
-   "asOf": "Dec. 31",
+   "asOf": "Jan. 1",
    "groups": [
     {
      "name": "Dunn",
@@ -29,7 +29,7 @@ window.STANDINGS = {
    ]
   },
   "girls": {
-   "asOf": "Dec. 31",
+   "asOf": "Jan. 1",
    "groups": [
     {
      "name": "Dunn",
@@ -56,7 +56,7 @@ window.STANDINGS = {
  },
  "hockey": {
   "boys": {
-   "asOf": "Dec. 31",
+   "asOf": "Jan. 1",
    "groups": [
     {
      "name": "",
@@ -74,7 +74,7 @@ window.STANDINGS = {
    ]
   },
   "girls": {
-   "asOf": "Dec. 31",
+   "asOf": "Jan. 1",
    "groups": [
     {
      "name": "North",

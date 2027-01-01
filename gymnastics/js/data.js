@@ -81,9 +81,9 @@ const TEAMS = {
         ],
         notes: [],
         sources: [{ label: "Danvers Falcons results on X", url: "https://x.com/WeAreDanvers/status/2134762513057108155" }] },
-      { id: 3, date: "2027-01-03T14:00", opponent: "Hamilton-Wenham", mascot: "Generals", home: true, league: false, site: "Yellow Jackets Gymnastics, Peabody", result: null },
-      { id: 4, date: "2027-01-16T17:30", opponent: "Winthrop", mascot: "Vikings", home: true, league: true, site: "Yellow Jackets Gymnastics, Peabody", result: null },
-      { id: 5, date: "2027-01-17T12:00", opponent: "Essex Tech", mascot: "Hawks", home: true, league: false, site: "Yellow Jackets Gymnastics, Peabody", result: null },
+      { id: 3, date: "2027-01-03T14:00", opponent: "Hamilton-Wenham", mascot: "Generals", home: true, league: false, site: "Yellow Jackets Gymnastics, Peabody", result: null, notes: ["Hamilton-Wenham/Manchester Essex won both meetings last winter, 133.05–121.95 and 136.05–127.8", "Danvers has scored 128.1 and 128 in its first two meets this winter, higher than in either of those"] },
+      { id: 4, date: "2027-01-16T17:30", opponent: "Winthrop", mascot: "Vikings", home: true, league: true, site: "Yellow Jackets Gymnastics, Peabody", result: null, notes: ["Winthrop beat Medford/Somerville 129–119 on Dec. 30"] },
+      { id: 5, date: "2027-01-17T12:00", opponent: "Essex Tech", mascot: "Hawks", home: true, league: false, site: "Yellow Jackets Gymnastics, Peabody", result: null, notes: ["Essex Tech won last winter's meet 119.7–109.35"] },
       { id: 6, date: "2027-01-31T17:00", opponent: "Bishop Fenwick", mascot: "Crusaders", home: false, league: false, site: "Legends Gymnastics, North Andover", result: null }
     ],
     /* the school's 2026–27 roster on Arbiter Live (Dec. 3, 2026): Danvers gymnasts only */

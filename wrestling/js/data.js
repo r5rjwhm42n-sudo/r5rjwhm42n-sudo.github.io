@@ -186,9 +186,9 @@ const TEAMS = {
         tag: "Home quad",
         site: "Danvers High School (Vye Gym), Danvers",
         result: null,
-        notes: ["A Saturday-morning quad meet in the Vye Gym at Danvers High: the Falcons wrestle Foxborough, Malden Catholic and one other team", "Malden Catholic beat East Boston 56–24 on Dec. 22. Danvers beat East Boston 60–18 on Dec. 19"]
+        notes: ["A Saturday-morning quad meet in the Vye Gym at Danvers High: the Falcons wrestle Foxborough, Malden Catholic and one other team", "Malden Catholic beat East Boston 56–24 on Dec. 22. Danvers beat East Boston 60–18 on Dec. 19", "Foxborough lost its opener 53–22 at Westford on Dec. 12. It beat Danvers 63–18 at last January's home quad"]
       },
-      { id: 8, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gam1b345ca22c", date: "2027-01-06T17:30", opponent: "Salem", mascot: "Witches", home: true, league: true, site: "Danvers High School (Vye Gym), Danvers", result: null },
+      { id: 8, tickets: { label: "Falcon Pass", note: "Danvers hasn't posted single-game tickets for this game on GoFan yet. Its GoFan page has the Falcon Pass, a $40 student season pass.", url: "https://gofan.co/app/school/MA14553" }, watch: "https://www.nfhsnetwork.com/events/danvers-high-school-danvers-ma/gam1b345ca22c", date: "2027-01-06T17:30", opponent: "Salem", mascot: "Witches", home: true, league: true, site: "Danvers High School (Vye Gym), Danvers", result: null, notes: ["Salem lost to Gloucester 58–21 on Dec. 16", "Salem won last winter's match 48–24"] },
       {
         id: 9,
         date: "2027-01-09T09:00",
@@ -199,7 +199,7 @@ const TEAMS = {
         tag: "Tri-meet",
         site: "Wilmington High School, Wilmington",
         result: null,
-        notes: ["A Saturday-morning meet at Wilmington High School with Wilmington and one other team"]
+        notes: ["A Saturday-morning meet at Wilmington High School with Wilmington and one other team", "Wilmington lost 42–0 at Melrose on Dec. 10 and beat Watertown 40–36 on Dec. 31"]
       },
       { id: 10, watch: "https://www.nfhsnetwork.com/events/gloucester-high-school-gloucester-ma/gam4e56305281", date: "2027-01-13T19:00", opponent: "Gloucester", mascot: "Fishermen", home: false, league: true, site: "Gloucester High School, Gloucester", result: null },
       {

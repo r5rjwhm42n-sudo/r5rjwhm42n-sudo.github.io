@@ -1306,3 +1306,16 @@ The owner asked for every livestream and highlight on the school's Hudl fan page
 
 ## Dec. 31, 2026 (5:30 p.m.): update of every sport
 - Hockey standings rerun: Beverly boys 2-4-0 and Peabody girls 2-4-0 on the Globe. No other changes: ArbiterLive, the Globe's scoreboard and MyHockeyLive have no new Danvers results, and MaxPreps still has no boys stats for Dec. 29 and nothing for hockey or wrestling.
+
+## Jan. 1, 2027 (4:30 p.m.): deep update of every winter sport
+- No Danvers games since Dec. 30 (ArbiterLive, the Globe's scoreboard for all sports through Jan. 1). Standings rerun; no record changed.
+- New Hudl recaps added: Gloucester's recap of the boys' Dec. 29 final and Danvers' recap of the girls' Dec. 29 final with Revere (both posted Dec. 30). Also linked the host schools' recaps of Salem Academy (boys, Dec. 12) and Winthrop (boys and girls, Dec. 18). Checked 20 schools on Hudl; no other Danvers videos since Dec. 10 that the site doesn't have.
+- MaxPreps basketball audit: all 11 boys and 10 girls with stats match the site on points, rebounds, assists, steals, blocks and 3-pointers. Only difference: MaxPreps credits Emma DeCristoforo and Courtney Godfried with 3 games and the site shows 2; the third game has no stats and MaxPreps doesn't say which it was, so it's left alone. The boys' Dec. 29 final still has no player stats there (Danvers or Gloucester).
+- MaxPreps hockey: no player stats for Danvers, Winthrop, Gloucester or Marblehead, and no scorers on the Dec. 14 to Dec. 30 game pages. Wrestling has none. Indoor track, swimming and gymnastics have no Danvers page (404).
+- MaxPreps computer ranking, Dec. 31: boys basketball 145th in Massachusetts, 37th in Division 2. Girls not ranked yet. Not on the site because it changes twice a week.
+- MIAA power rankings page: no winter 2026-27 rankings yet.
+- Swimming, Dec. 23: the Item's Dec. 28-30 roundup ("Busy weekend on the ice") covers Marblehead 97, Danvers 78. Only search text could be read (newsbreak.com isn't an allowed host), and the swimmers it names look like Marblehead's. No Danvers names seen.
+- The boys basketball (Dec. 29) and boys hockey (Dec. 27) tournament finals were marked as neutral-site games. Both were against Gloucester on its own court and rink (MaxPreps lists both "@ Gloucester"), so they now read Away.
+- Opponent notes: records and scores through Dec. 31 from the Globe's team pages plus its live scoreboard; last winter's meetings from the site's own season lists. Wakefield girls hockey is a co-op with Wilmington (Globe; North Shore Night Out weekend report).
+- The Globe labels the Jan. 6 wrestling opponent "Salem (N.J.)"; it is Salem, Mass. (MaxPreps, ArbiterLive).
+- Still not posted anywhere found: boys hockey scorers for Dec. 19, Dec. 27 and three of the five goals on Dec. 30; girls hockey scorers for Dec. 26 and Dec. 30; wrestling individuals; Danvers swim places on Dec. 23; Dec. 19 diving results.
